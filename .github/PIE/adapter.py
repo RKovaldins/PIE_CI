@@ -602,6 +602,7 @@ def main():
                 raw = read_bytes(e["GITHUB_EVENT_PATH"], MAX_INPUT)
                 req = authorize_event(raw, context_env(), GitHub(e.get("GH_TOKEN"), e.get("GITHUB_REPOSITORY", "")))
             except Refusal as r:
+                print(json.dumps({"admission": r.disposition, "reason": r.reason}))
                 output("accepted", "false"); summary(f"PIE intake: {r.disposition} / {r.reason}")
                 return 1 if r.disposition == "BLOCKED" else 0
             args.out.mkdir(parents=True, exist_ok=True)
