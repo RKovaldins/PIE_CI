@@ -1,0 +1,613 @@
+{
+  "schema": "cross_chat_reward_handoff_layer_strong_v0_1",
+  "object": "reward_guided_same_source_handoff",
+  "current_runtime_state": {
+    "round_trip_equation": "C\\xrightarrow{\\operatorname{Generate}}\\mathcal D\\xrightarrow{\\operatorname{RecoverParent}}[C]",
+    "fixed_point_equation": "C_{n+1}=\\operatorname{RecoverParent}\\left(\\operatorname{GenerateDescendants}(C_n)\\right)",
+    "seat_condition": "[C_{n+1}]=[C_n]",
+    "runtime_gate_status": {
+      "ForwardRecoverySeededOK": true,
+      "BroadReplayCoverageOK": true,
+      "ExactConstraintRouteSeededOK": true,
+      "BackwardRecoveryOK": true,
+      "CausalNecessityOK": true,
+      "NontrivialityOK": true,
+      "NoPrivateCheatingOK": true,
+      "SelfAuditRecoveryOK": true,
+      "RoundTripSeatOK": true,
+      "AncestralIdentifiabilityOK": true,
+      "SingularRouteDiscoveryOK": true,
+      "AncestorCandidateFormalizedOK": true,
+      "TheoryLabelAuditOK": true,
+      "RealityAuditOK": true,
+      "AllPacketsAdmittedToCommonFurnace": true,
+      "AllPacketsHaveDynamicDescendants": true,
+      "NoLocalEventAsGlobalBoundaryOK": true,
+      "HingeTypeSeatedOK": true,
+      "ProjectionMismatchAuditOK": true,
+      "ConstraintAttractorAuditOK": true,
+      "CatProjectionWitnessOK": true
+    },
+    "status_interpretation": {
+      "seeded": "the runtime now separates theory admission, label admission, hinge motion, boundary witness, projection mismatch, and attractor selection as distinct lawful checks",
+      "not_yet_closed": "hinge and projection laws are seated, but they still need to be exercised against live comparator/Hessian/tournament pressure instead of being promoted from local events by narration"
+    }
+  },
+  "current_parent_candidate": {
+    "parent_object_equation": "\\mathfrak C_{\\rm th}=\\left(T_\\star,X_{\\rm common},\\{\\beta_k\\},\\{\\rho_k\\},\\{\\Pi_k\\},\\{R_k\\}\\right)",
+    "t_star_equation": "T_\\star=\\operatorname{Compare}\\rightarrow\\operatorname{Distinguish}\\rightarrow\\operatorname{Audit}\\rightarrow\\operatorname{Select}\\rightarrow\\operatorname{Project}\\rightarrow\\operatorname{Close/Carry}",
+    "ancestor_candidate_equation": "\\mathfrak M_\\star=\\operatorname{LocalizeRecoverableDistinction}\\circ T_\\star",
+    "boundary_law": "\\operatorname{PermittedWithin}(e,a)\\land\\operatorname{ObjectiveLive}(G(a))\\Rightarrow\\bigl(e\\not\\Rightarrow\\operatorname{Terminate}(a)\\bigr)",
+    "hinge_type_law": "\\operatorname{Hinge}(A,B)=\\operatorname{PreservedCoupling}(A,B)+\\operatorname{RestrictedTransformation}(A,B)+\\operatorname{RecoverableRelation}(A,B)",
+    "projection_law": "\\pi_d(X)\\neq\\pi_{d+1}(X)\\not\\Rightarrow X\\text{ contradictory}",
+    "constraint_attractor_law": "\\text{meta-constraints}\\to\\text{admissible forms}\\to\\text{candidate attractors}"
+  },
+  "same_source_common_furnace": {
+    "generic_invariants": [
+      {
+        "label": "I_cov",
+        "equation": "E[X] = 0 <=> E[T(X)] = 0"
+      },
+      {
+        "label": "I_act",
+        "equation": "delta S = 0"
+      },
+      {
+        "label": "I_stab",
+        "equation": "delta^2 S classifies stable, unstable, and neutral modes"
+      },
+      {
+        "label": "I_cons",
+        "equation": "partial_mu J^mu = 0"
+      },
+      {
+        "label": "I_ent",
+        "equation": "Delta S_tot >= 0"
+      },
+      {
+        "label": "I_relax",
+        "equation": "dF/dt <= 0"
+      },
+      {
+        "label": "I_loc",
+        "equation": "|v_signal| <= c"
+      },
+      {
+        "label": "I_obs",
+        "equation": "H_int = 0 => no readout"
+      },
+      {
+        "label": "I_erase",
+        "equation": "E_erase >= k_B T ln 2"
+      }
+    ],
+    "generic_engine_equations": [
+      "X = Pi X Pi + I_X + QXQ",
+      "I_X = Pi X Q + Q X Pi",
+      "Cat(X) subseteq D(X)",
+      "Pi_star = mu(Cat(X)) = argmin_{Pi in Cat(X)} E_face[Pi]",
+      "P_pack(X) = Pi_star X Pi_star",
+      "d2(P_pack(X)) = (Y_minus, Y_plus)",
+      "Fer(Y_minus, Y_plus) = Y_rec",
+      "Close_one(X) = Close(Fer(d2(P_pack(X))))",
+      "Render_face(S_exact, F_face) = I_F",
+      "T_cont(S_iter_t) = o_next",
+      "Audit_min(Y) = (Extract(Y), WrongFace(Y), DeleteStress(Y), Carry_iter(Y), rho(Y))",
+      "WrongFace(Y) = 1 iff a candidate face survives only by misbinding role, state, or witness",
+      "DeleteStress(S_any) = {x in S_any : del(x) => rho_x}",
+      "Carry_iter(r) = 1 iff residue r changes the next legal operation",
+      "rho(Y) = typed residue surviving test pressure",
+      "Cov_bind(X,T):  T(X) in Cat(X) => parent(T(X)) = parent(X)",
+      "Canon_cov(X,T):  mu(Cat(T(X))) = mu(Cat(X)) under lawful transport T",
+      "J_carry = J(S_iter_t, I_X)",
+      "partial_mu J_carry^mu = 0",
+      "v_signal = v(T_cont, I_X)",
+      "|v_signal| <= c",
+      "S_route(X) = S(P_pack(X), I_X, T_cont(S_iter_t))",
+      "delta S_route(X) = 0",
+      "delta^2 S_route(X) classifies Mode(P_pack(X), I_X, QXQ)",
+      "Delta S_tot(P_pack(X), I_X, QXQ) >= 0",
+      "dF(S_iter_t, QXQ)/dt <= 0"
+    ],
+    "common_derivation_route": [
+      "P_k -> Slot_k(D,A,L,X,Pi,O,G,U,B,C,rho,W,Prov)",
+      "Slot_k -> O_k^(common_source)",
+      "O_k^(common_source) -> E_k^(generic_furnace)",
+      "E_k^(generic_furnace) -> S_k^(stationary)",
+      "S_k^(stationary) -> F_k^(field_family)",
+      "F_k^(field_family) -> Compare_common -> D_ij^(ancestry,residue,noncomparability)"
+    ],
+    "main_same_source_class_count": 35
+  },
+  "cross_lane_reward_geometry": {
+    "transfer_protocol": {
+      "step_1": "send weak layer first",
+      "step_2": "if recovery remains ambiguous, send medium sector block",
+      "step_3": "if still ambiguous, send strong full transported delta",
+      "step_4": "if still unresolved, carry rho_order rather than guessing"
+    },
+    "dominant_sector": "admission_externalization",
+    "top_mismatch_names_substantive": [
+      "external_pressure_count",
+      "next_seed_count",
+      "typed_residue_count",
+      "survey_compare_open",
+      "domain_accepted"
+    ],
+    "group_norms_substantive": {
+      "admission": 3.4641016151377544,
+      "identity_transport": 2.0,
+      "stabilization": 0.0,
+      "survey_witness": 0.0,
+      "core_ancestry": 0.0
+    },
+    "top_delta_h_rows": [
+      {
+        "feature": "survey_compare_open",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "domain_accepted",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "cycle_1_can_close",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "cycle_2_can_open",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "external_pressure_count",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "next_seed_count",
+        "row_norm": 12.688577540449518
+      },
+      {
+        "feature": "typed_residue_count",
+        "row_norm": 5.07444578254611
+      },
+      {
+        "feature": "faithful_transport_ok",
+        "row_norm": 4.5
+      }
+    ],
+    "frobenius_delta_h": 32.44225639501666
+  },
+  "cross_theory_reward_geometry": {
+    "atlas_top_compound": {
+      "theory_id": "P_reconciler_stress_family",
+      "label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+      "role": "reconciler_stress_test",
+      "population_mode": "fibered_family_packet",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_reconciler_stress_family_v0_2.json",
+      "gr_stage": {
+        "support_vector": {
+          "projection_bridge": 0.9917721518987341,
+          "constraint_admissibility": 0.9950414241276295,
+          "readout_surface": 1.0,
+          "carry_residue": 0.9660337552742616,
+          "quotient_label_control": 0.8773291447226584,
+          "boundary_preservation": 0.9785864978902955,
+          "exact_recovery_bridge": 0.9619198312236286,
+          "ancestry_preservation": 0.9345991561181435
+        },
+        "same_same_score": 0.9631602451569189,
+        "critical_score": 0.981829976285072,
+        "band": "strong",
+        "delta_vector": {
+          "projection_bridge": -0.008227848101265867,
+          "constraint_admissibility": 0.00495857587237053,
+          "readout_surface": 0.0,
+          "carry_residue": 0.03396624472573839,
+          "quotient_label_control": 0.12267085527734156,
+          "boundary_preservation": -0.021413502109704496,
+          "exact_recovery_bridge": -0.03808016877637138,
+          "ancestry_preservation": -0.06540084388185652
+        },
+        "top_residue": [
+          {
+            "coordinate": "quotient_label_control",
+            "delta": 0.12267085527734156,
+            "abs_delta": 0.12267085527734156
+          },
+          {
+            "coordinate": "ancestry_preservation",
+            "delta": -0.06540084388185652,
+            "abs_delta": 0.06540084388185652
+          },
+          {
+            "coordinate": "exact_recovery_bridge",
+            "delta": -0.03808016877637138,
+            "abs_delta": 0.03808016877637138
+          },
+          {
+            "coordinate": "carry_residue",
+            "delta": 0.03396624472573839,
+            "abs_delta": 0.03396624472573839
+          }
+        ],
+        "hessian_gap": 0.14610423083042082,
+        "top_delta_h_rows": [
+          {
+            "coordinate": "quotient_label_control",
+            "delta_row_norm": 0.12360329686119535
+          },
+          {
+            "coordinate": "ancestry_preservation",
+            "delta_row_norm": 0.06451783970596696
+          },
+          {
+            "coordinate": "exact_recovery_bridge",
+            "delta_row_norm": 0.03722101621661765
+          },
+          {
+            "coordinate": "boundary_preservation",
+            "delta_row_norm": 0.020599979468280547
+          }
+        ],
+        "admitted": true,
+        "anchor_id": "P_general_relativity",
+        "anchor_label": "General Relativity",
+        "candidate_id": "P_reconciler_stress_family",
+        "candidate_label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+        "compare_mode": "flat_fiber",
+        "selected_fiber_left": null,
+        "selected_fiber_right": "P_teves_mond",
+        "selection_coords": [
+          "projection_bridge",
+          "readout_surface",
+          "carry_residue",
+          "boundary_preservation",
+          "exact_recovery_bridge",
+          "ancestry_preservation"
+        ]
+      },
+      "lcdm_stage": {
+        "support_vector": {
+          "projection_bridge": 0.865819209039548,
+          "constraint_admissibility": 0.9216380056909563,
+          "readout_surface": 1.0,
+          "boundary_preservation": 0.8676553672316383
+        },
+        "reduction_same_same_score": 0.9137781454905356,
+        "compound_bridge_score": 0.9384691953237272,
+        "band": "strong",
+        "Delta_red": {
+          "projection_bridge": -0.134180790960452,
+          "constraint_admissibility": 0.07836199430904367,
+          "readout_surface": 0.0,
+          "boundary_preservation": 0.13234463276836173
+        },
+        "top_reduction_residue": [
+          {
+            "coordinate": "projection_bridge",
+            "delta": -0.134180790960452,
+            "abs_delta": 0.134180790960452
+          },
+          {
+            "coordinate": "boundary_preservation",
+            "delta": 0.13234463276836173,
+            "abs_delta": 0.13234463276836173
+          },
+          {
+            "coordinate": "constraint_admissibility",
+            "delta": 0.07836199430904367,
+            "abs_delta": 0.07836199430904367
+          },
+          {
+            "coordinate": "readout_surface",
+            "delta": 0.0,
+            "abs_delta": 0.0
+          }
+        ],
+        "top_guard_residue": [
+          {
+            "coordinate": "quotient_label_control",
+            "delta": 0.35496721514289253,
+            "abs_delta": 0.35496721514289253
+          },
+          {
+            "coordinate": "carry_residue",
+            "delta": 0.15847457627118644,
+            "abs_delta": 0.15847457627118644
+          },
+          {
+            "coordinate": "ancestry_preservation",
+            "delta": -0.11016949152542377,
+            "abs_delta": 0.11016949152542377
+          },
+          {
+            "coordinate": "exact_recovery_bridge",
+            "delta": -0.017655367231638464,
+            "abs_delta": 0.017655367231638464
+          }
+        ],
+        "hessian_gap_reduction": 0.23867892096035506,
+        "top_delta_h_rows_reduction": [
+          {
+            "coordinate": "projection_bridge",
+            "delta_row_norm": 0.19816952762079643
+          },
+          {
+            "coordinate": "boundary_preservation",
+            "delta_row_norm": 0.10864321244643169
+          },
+          {
+            "coordinate": "constraint_admissibility",
+            "delta_row_norm": 0.07676664655089038
+          },
+          {
+            "coordinate": "readout_surface",
+            "delta_row_norm": 0.0
+          }
+        ],
+        "admitted": true,
+        "eligible": true,
+        "anchor_id": "P_lambdacdm",
+        "anchor_label": "LambdaCDM",
+        "candidate_id": "P_reconciler_stress_family",
+        "candidate_label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+        "compare_mode": "flat_fiber",
+        "selected_fiber_left": null,
+        "selected_fiber_right": "P_teves_mond",
+        "selection_coords": [
+          "projection_bridge",
+          "readout_surface",
+          "carry_residue",
+          "boundary_preservation",
+          "exact_recovery_bridge",
+          "ancestry_preservation"
+        ]
+      },
+      "gr_pair_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\pair_receipts\\P_reconciler_stress_family__P_general_relativity_staged_pair_v0_2.json",
+      "lcdm_pair_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\pair_receipts\\P_reconciler_stress_family__P_lambdacdm_staged_pair_v0_2.json"
+    },
+    "network_thresholds": {
+      "same_same_min": 0.983710986267166,
+      "hessian_gap_max": 0.07593741249774331
+    },
+    "top_edges": [
+      {
+        "left_id": "P_seiberg_electric",
+        "right_id": "P_seiberg_magnetic",
+        "same_same_score": 1.0,
+        "bridge_score": 1.0,
+        "hessian_gap": 0.0,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_quantum_gravity_generic",
+        "right_id": "P_string_theory",
+        "same_same_score": 1.0,
+        "bridge_score": 1.0,
+        "hessian_gap": 0.0,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_minreal_A",
+        "right_id": "P_minreal_B",
+        "same_same_score": 0.9986559139784946,
+        "bridge_score": 0.9973118279569892,
+        "hessian_gap": 0.013881660739094543,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_quantum_gravity_generic",
+        "right_id": "P_loop_quantum_gravity",
+        "same_same_score": 0.9977678571428571,
+        "bridge_score": 0.9955357142857142,
+        "hessian_gap": 1.1102230246251565e-16,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_loop_quantum_gravity",
+        "right_id": "P_string_theory",
+        "same_same_score": 0.9977678571428571,
+        "bridge_score": 0.9955357142857142,
+        "hessian_gap": 1.1102230246251565e-16,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_ryu_takayanagi",
+        "right_id": "P_asymptotic_safety_gravity",
+        "same_same_score": 0.9937370197300104,
+        "bridge_score": 0.9934882312218761,
+        "hessian_gap": 0.02146205058044168,
+        "network_edge": true,
+        "top_residue_left": "constraint_admissibility"
+      },
+      {
+        "left_id": "P_tduality_radius",
+        "right_id": "P_tduality_dual",
+        "same_same_score": 0.993710986267166,
+        "bridge_score": 0.9939138576779026,
+        "hessian_gap": 0.025937412497743315,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_eft_inflation",
+        "right_id": "P_rg_relative_entropy",
+        "same_same_score": 0.9911526645397613,
+        "bridge_score": 0.988951908306747,
+        "hessian_gap": 0.04091320639259999,
+        "network_edge": true,
+        "top_residue_left": "constraint_admissibility"
+      },
+      {
+        "left_id": "P_structured_cospans",
+        "right_id": "P_null_readability_operator",
+        "same_same_score": 0.9909447348767737,
+        "bridge_score": 0.9871405899925318,
+        "hessian_gap": 0.05531411722099169,
+        "network_edge": true,
+        "top_residue_left": "constraint_admissibility"
+      },
+      {
+        "left_id": "P_quantum_fisher_canonical_energy",
+        "right_id": "P_asymptotic_safety_gravity",
+        "same_same_score": 0.9885964160164623,
+        "bridge_score": 0.9910400411557918,
+        "hessian_gap": 0.04984506433969634,
+        "network_edge": true,
+        "top_residue_left": "ancestry_preservation"
+      },
+      {
+        "left_id": "P_systems_theory",
+        "right_id": "P_cdt",
+        "same_same_score": 0.9884094942324756,
+        "bridge_score": 0.9859139307897071,
+        "hessian_gap": 0.050182476538279154,
+        "network_edge": true,
+        "top_residue_left": "boundary_preservation"
+      },
+      {
+        "left_id": "P_quantum_fisher_canonical_energy",
+        "right_id": "P_ryu_takayanagi",
+        "same_same_score": 0.9879268603465852,
+        "bridge_score": 0.9896576622494054,
+        "hessian_gap": 0.044836717188005415,
+        "network_edge": true,
+        "top_residue_left": "ancestry_preservation"
+      },
+      {
+        "left_id": "P_petz_recoverability",
+        "right_id": "P_ads_cft_holography",
+        "same_same_score": 0.9879032258064516,
+        "bridge_score": 0.9973118279569892,
+        "hessian_gap": 0.09228955691457912,
+        "network_edge": false,
+        "top_residue_left": "quotient_label_control"
+      },
+      {
+        "left_id": "P_rg_relative_entropy",
+        "right_id": "P_causal_sets",
+        "same_same_score": 0.9862637362637363,
+        "bridge_score": 0.9945054945054945,
+        "hessian_gap": 0.05345977845907096,
+        "network_edge": true,
+        "top_residue_left": "carry_residue"
+      },
+      {
+        "left_id": "P_warped_brane_sms",
+        "right_id": "P_petz_recoverability",
+        "same_same_score": 0.9856350806451614,
+        "bridge_score": 0.9913474462365591,
+        "hessian_gap": 0.049394780312089326,
+        "network_edge": true,
+        "top_residue_left": "carry_residue"
+      },
+      {
+        "left_id": "P_rg_relative_entropy",
+        "right_id": "P_ads_cft_holography",
+        "same_same_score": 0.9855252274607114,
+        "bridge_score": 0.988951908306747,
+        "hessian_gap": 0.04873638878241847,
+        "network_edge": true,
+        "top_residue_left": "quotient_label_control"
+      }
+    ],
+    "components": [
+      [
+        "P_ads_cft_holography",
+        "P_causal_sets",
+        "P_eft_inflation",
+        "P_rg_relative_entropy"
+      ],
+      [
+        "P_asymptotic_safety_gravity",
+        "P_quantum_fisher_canonical_energy",
+        "P_ryu_takayanagi"
+      ],
+      [
+        "P_loop_quantum_gravity",
+        "P_quantum_gravity_generic",
+        "P_string_theory"
+      ],
+      [
+        "P_cdt",
+        "P_systems_theory"
+      ],
+      [
+        "P_minreal_A",
+        "P_minreal_B"
+      ],
+      [
+        "P_null_readability_operator",
+        "P_structured_cospans"
+      ],
+      [
+        "P_petz_recoverability",
+        "P_warped_brane_sms"
+      ],
+      [
+        "P_seiberg_electric",
+        "P_seiberg_magnetic"
+      ]
+    ]
+  },
+  "hinge_projection_receipt": {
+    "schema": "epoch_5_hinge_projection_audit_v0_1",
+    "status": "HINGE_BOUNDARY_PROJECTION_LAYER_INTEGRATED",
+    "seeded_from": {
+      "runner_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_runner_v0_1.json",
+      "theory_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_label_reality_audit_v0_1\\epoch_5_theory_label_reality_audit_v0_1.json",
+      "root_self_check_v0_9_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_9\\root_self_check_runtime_v0_9.json",
+      "hessian_hinge_population_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_hessian_hinge_population_v0_1\\epoch_5_hessian_hinge_population_v0_1.json"
+    },
+    "laws": {
+      "NoLocalEventAsGlobalBoundary": "\\operatorname{PermittedWithin}(e,a)\\land\\operatorname{ObjectiveLive}(G(a))\\Rightarrow\\bigl(e\\not\\Rightarrow\\operatorname{Terminate}(a)\\bigr)",
+      "HingeType": "\\operatorname{Hinge}(A,B)=\\operatorname{PreservedCoupling}(A,B)+\\operatorname{RestrictedTransformation}(A,B)+\\operatorname{RecoverableRelation}(A,B)",
+      "ProjectionMismatchNotObjectContradiction": "\\pi_d(X)\\neq\\pi_{d+1}(X)\\not\\Rightarrow X\\text{ contradictory}",
+      "ConstraintAttractor": "\\text{meta-constraints}\\to\\text{admissible forms}\\to\\text{candidate attractors}",
+      "CatProjectionWitness": "\\text{the cat is not paradoxical; the audit interface is under-dimensioned}"
+    },
+    "runtime_checks": {
+      "NoLocalEventAsGlobalBoundaryOK": true,
+      "HingeTypeSeatedOK": true,
+      "ProjectionMismatchAuditOK": true,
+      "ConstraintAttractorAuditOK": true,
+      "CatProjectionWitnessOK": true
+    },
+    "typed_read": {
+      "regulated_event_not_termination_witness": true,
+      "local_success_not_global_closure": true,
+      "observation_not_identity_promotion": true,
+      "admission_not_type_promotion": true,
+      "labels_require_nonquotient_witness_for_promotion": true
+    },
+    "bridge_to_existing_runtime": {
+      "TheoryLabelAuditOK": true,
+      "RealityAuditOK": true,
+      "RoundTripSeatOK": true,
+      "AncestralIdentifiabilityOK": true,
+      "SingularRouteDiscoveryOK": true
+    },
+    "residue": {
+      "carried_question": "which local events are lawful hinge motions and which have a typed boundary witness strong enough for global promotion?",
+      "wrong_face_risk": "treating projection mismatch as object contradiction",
+      "promotion_risk": "treating story labels or local events as global closure without witness"
+    },
+    "verdict": "EPOCH_5_RUNTIME_NOW_DISTINGUISHES_HINGE_EVENT_VERSUS_BOUNDARY_WITNESS_AND_PROJECTION_MISMATCH_VERSUS_OBJECT_CONTRADICTION"
+  },
+  "paths": {
+    "transfer": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\cross_lane_transfer_package_v0_1.json",
+    "hessian": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_hessian_upgrade_v0_1\\cross_lane_hessian_upgrade_v0_1.json",
+    "ancestry": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\epoch_5_same_source_ancestry_tournament_v0_3.json",
+    "label": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_label_reality_audit_v0_1\\epoch_5_theory_label_reality_audit_v0_1.json",
+    "atlas": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\epoch_5_staged_theory_atlas_v0_8.json",
+    "network": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_network_v0_2\\theory_network_v0_2.json",
+    "root_v10": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_10\\root_self_check_runtime_v0_10.json",
+    "runtime_v10": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_10\\theoretical_cabbage_runtime_v0_10.json",
+    "hinge": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_hinge_projection_audit_v0_1\\epoch_5_hinge_projection_audit_v0_1.json"
+  }
+}

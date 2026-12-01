@@ -1,0 +1,85 @@
+{
+  "schema": "pie_ratio_construendi_core_update_audit_v0_1",
+  "checks": {
+    "parent_and_child_exist": true,
+    "parent_is_v0_32": true,
+    "owner_is_v23": true,
+    "operator_owns_ratio_construendi": true,
+    "noether_pressure_is_ancestry_scoped": true,
+    "wolfram_pressure_is_ancestry_scoped": true,
+    "every_failure_class_derives_unique_route": true,
+    "failure_runtime_consumes_bound_witness": true,
+    "failure_runtime_exports_minimal_pile": true,
+    "failure_runtime_exports_valentia": true,
+    "witness_is_bound_not_described": true,
+    "parent_projection_is_explicit": true,
+    "downstream_interfaces_untouched": true
+  },
+  "route_checks": {
+    "missing_operator": true,
+    "new_operator_required": true,
+    "misbound": true,
+    "under_specified": true,
+    "missing_separator": true,
+    "missing_seat": true,
+    "missing_witness": true,
+    "missing_ledger": true,
+    "missing_interpretation_bridge": true,
+    "label_bias": true,
+    "zero_ledger_bias": true,
+    "new_invariant_family_candidate": true,
+    "measurement_residue": true,
+    "metric_residue": true,
+    "open_external_pressure_carry": true,
+    "inline_fix_available": true
+  },
+  "passed": 13,
+  "total": 13,
+  "verdict": "RATIO_CONSTRUENDI_CORE_UPDATE_CANDIDATE_PASS",
+  "direct_read": "typed failures now derive, minimize, compile, and bind one construction witness before action export",
+  "valentia": {
+    "member_valences": {
+      "Noether-pressure": [
+        "invariant_transport",
+        "conserved_carry",
+        "parent_recovery"
+      ],
+      "Wolfram-pressure": [
+        "trajectory_execution",
+        "resource_account",
+        "readout_after_work"
+      ],
+      "constraint_intersection": [
+        "survivor_fiber",
+        "minimal_basis",
+        "conflict_location"
+      ],
+      "witness_realization": [
+        "compiled_witness",
+        "state_binding",
+        "future_affordance"
+      ],
+      "residue_recursion": [
+        "next_pressure"
+      ]
+    },
+    "internally_consumed_ports": [
+      "compiled_witness",
+      "invariant_transport",
+      "survivor_fiber",
+      "trajectory_execution"
+    ],
+    "outward_ports": [
+      "conflict_location",
+      "conserved_carry",
+      "future_affordance",
+      "minimal_basis",
+      "next_pressure",
+      "parent_recovery",
+      "readout_after_work",
+      "resource_account",
+      "state_binding"
+    ]
+  },
+  "carried_residue": []
+}

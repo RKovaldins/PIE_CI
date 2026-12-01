@@ -1,0 +1,20 @@
+{
+  "proposal_id": "c8166d354f312edbd1dc37473c4438c1",
+  "action": "DECONSTRUCT",
+  "expected_state": "absent",
+  "units": [
+    4637,
+    4638,
+    4639,
+    4640,
+    4641,
+    4642,
+    4643,
+    4644
+  ],
+  "returncode": 0,
+  "status": "PASS",
+  "output": "{\n  \"status\": \"PASS\",\n  \"receipt\": \"C:\\\\Users\\\\Administrator\\\\Downloads\\\\11D\\\\FIIIIIIn\\\\PIE_v1.0\\\\PIE_v2.0\\\\Fin\\\\runs\\\\factorio_qec_canary_v0_1\\\\20260911-001720-a83a12\\\\qec-persistence-receipt.json\",\n  \"units\": [\n    4637,\n    4638,\n    4639,\n    4640,\n    4641,\n    4642,\n    4643,\n    4644\n  ],\n  \"checks\": {\n    \"G_0_byte_identical\": true,\n    \"target_matches_expected_state_before_save\": true,\n    \"target_matches_expected_state_after_reload\": true,\n    \"persistent_expected_world_state\": true,\n    \"world_close_caused_target\": true,\n    \"curvature_descended_on_that_lineage\": true\n  },\n  \"rho\": []\n}\n{\n  \"status\": \"OBSERVER_RESTARTED\",\n  \"factory_pid\": 19140,\n  \"world_pid\": 14568\n}",
+  "error": "",
+  "checked_at_unix": 1789075072.0367246
+}

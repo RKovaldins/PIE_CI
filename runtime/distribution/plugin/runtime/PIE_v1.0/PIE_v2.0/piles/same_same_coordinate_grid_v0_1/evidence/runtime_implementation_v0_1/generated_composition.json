@@ -1,0 +1,90 @@
+{
+  "phase": "generated_composition",
+  "cache": "FORCING_CACHE_COLD",
+  "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+  "survivors": [
+    "pilot::constructed_composition"
+  ],
+  "cell": "pie-cell::838945ef4df88ec1b0ad5782",
+  "actual": {
+    "contract_identity": "pilot::constructed_composition",
+    "executed_step_count": 2,
+    "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+    "observed_values": {
+      "inputs": 1,
+      "affected": 2,
+      "history_preserved": true
+    },
+    "passed": true,
+    "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "execution_witness": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\7d6edc1fd7a5ef6425c7d92db8015916978b611d9bcde6217db2ddef9467d47a.json",
+      "sha256": "4c0e2980418c0d47cb635812cea820a186f7d895416f3f1deb36cdc12c28eab9"
+    }
+  },
+  "domain_memory_head": "77c961935067ba024f5f451daf78c17e9493e808a35f794a8d56207b0a452231",
+  "qwen_faces_generated": false,
+  "activity_source": "typed branch explicitly bypasses CPU; no old transaction receipt is opened",
+  "construction_check": {
+    "construction_state": "COMPILED_AWAITING_ACTUAL_RETURN",
+    "ratio_closure": "CONSTRUCTION_OPEN_CARRIED",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER"
+  },
+  "construction_return": {
+    "witness": {
+      "witness_id": "witness::pilot::constructed_composition::pilot::constructed_composition",
+      "route_id": "pilot::constructed_composition",
+      "action_class": "operator_refinement",
+      "realization_state": "BOUND_OPERATIONAL_WITNESS",
+      "trajectory": [
+        "first_refresh",
+        "second_refresh"
+      ],
+      "bound_to": "pilot::constructed_composition",
+      "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+      "preserves_parent": true,
+      "receipt_id": "4c0e2980418c0d47cb635812cea820a186f7d895416f3f1deb36cdc12c28eab9",
+      "provenance": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\request-inputs.json",
+          "sha256": "5e9324be43bec20bdaa730dc683992cd7ae097e91f9667c8005c98479a41c22c"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\pilot-interface.json",
+          "sha256": "b603d6dd06b6a85f1fbc7613ecf7b7ac08872620936f8e4668eb997e20283100"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_pie_forcing_pilot_v0_1.py",
+          "sha256": "3a0909f2251e89440891b1edeaba490815fa56b362e1c152009752d12dfc6325"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+          "sha256": "5adf51a155c785a5c42ed8d47a2439e6e3b457fd4d67e2d516002461d133d146"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\composition-input.json",
+          "sha256": "742f84436df9dd1312230105b76ff46c8707d7c71e357299154b1a88f1dea695"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\composition-interface.json",
+          "sha256": "8c1b6e5046ac93226205c52c85600ac425824cb1ffe2aea80d6a41c21280966b"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\construct_forced_generator_g_v0_1.py",
+          "sha256": "8cc72eb7cd0f60235820a99023e37de451ae8ab7a1155074e1aae9f18e5ddd63"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+          "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\7d6edc1fd7a5ef6425c7d92db8015916978b611d9bcde6217db2ddef9467d47a.json",
+          "sha256": "4c0e2980418c0d47cb635812cea820a186f7d895416f3f1deb36cdc12c28eab9"
+        }
+      ]
+    },
+    "carried_residue": [],
+    "closure": "CONSTRUCTION_WITNESS_BOUND"
+  },
+  "return": "CLOSE_CURRENT"
+}

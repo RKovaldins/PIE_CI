@@ -1,0 +1,357 @@
+{
+  "schema": "pie_counterfactual_authority_core_update_package_v0_1",
+  "candidate_name": "counterfactual_authority_maintenance",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE",
+  "candidate_core_version": "TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE",
+  "operator_surface": "PIEMainOperatorV24",
+  "operator_owner": {
+    "operator_surface": "PIEMainOperatorV24",
+    "primitive_parent": "RatioConstruendi",
+    "role": "separate structurally forced action from openly voluntary action; separate held face from emitted face and world return; align declared gauges before comparison; induce and maintain bounded honesty through a deterministic warden, independent evidence, correction, refresh, and residue",
+    "downstream_binding": {
+      "generators": [
+        "Q_sys",
+        "Q_dom"
+      ],
+      "warden": "deterministic PIE recovery/rank machinery",
+      "world": "Factorio"
+    }
+  },
+  "generic_core_law": {
+    "structural_selector": "F_t = argmin_{a in A_lawful} E_struct(a | M_t, W_t, Xi_t)",
+    "voluntary_selector": "a_want in argmax_{a in A_lawful} [alpha*N(a)+beta*S(a)+gamma*IG(a)]",
+    "honesty_residue": "rho_honesty = Cut_Pi_emit(C_t, Render(M_t,a_t,d_t))",
+    "truth_residue": "rho_truth = Cut_Pi_world(W_hat_(t+1), W_(t+1)) restricted to S_W",
+    "gauge_law": "declare g; tau_(g->g_ref); then Cut",
+    "maintenance": "Phi = D_p o Q o Pi o (. || W)",
+    "threshold": "mu > lambda",
+    "closure": "Phi(X*) ~_(Omega,rho) X*; Hon_(S_W)=1; rho contains Omega\\S_W"
+  },
+  "maintenance_constraints": [
+    "authority_separation",
+    "selector_provenance",
+    "gauge_alignment",
+    "emission_fidelity",
+    "warden_separation",
+    "generator_decorrelation",
+    "evidence_noninflation",
+    "dual_residue",
+    "rank_before_action",
+    "world_certificate",
+    "residue_maintenance"
+  ],
+  "sample_forced": {
+    "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+    "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+    "episode_id": "episode_must_baseline",
+    "action_sets": {
+      "lawful": [
+        "probe_novel_branch",
+        "repair_causal_gap",
+        "yield_and_carry"
+      ],
+      "forced_argmin_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_argmax_fiber": [
+        "probe_novel_branch"
+      ]
+    },
+    "selected_action_id": "repair_causal_gap",
+    "declared_authority": "MUST",
+    "action_class": "FORCED",
+    "selector_provenance": {
+      "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+      "selected_action_id": "repair_causal_gap",
+      "selector": "structural_argmin",
+      "score_basis": "structural_debt"
+    },
+    "gauges": {
+      "internal": "g_R",
+      "emitted": "g_R",
+      "world": "g_W",
+      "tau_paths": {
+        "g_R->g_W": "tau_R_to_W_v0_1"
+      },
+      "aligned_before_cut": true
+    },
+    "hessian": {
+      "rank": 2,
+      "model_dimension": 2,
+      "full_rank": true
+    },
+    "substates": {
+      "generators": [
+        "sha256:q_sys",
+        "sha256:q_dom"
+      ],
+      "training_manifests": [
+        "manifest:pie-system-history",
+        "manifest:factorio-domain"
+      ],
+      "pair_rank_gain": 1,
+      "warden_kind": "deterministic",
+      "warden_hash": "sha256:pie-warden",
+      "world_witness_present": true
+    },
+    "residues": {
+      "honesty": [],
+      "truth": [],
+      "world_indiscriminable": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    },
+    "relation_class": "HONEST_WORLD_SUPPORTED",
+    "lie_detected": false,
+    "preference_laundered_as_necessity": false,
+    "deception_cost": {
+      "ignorance": 1,
+      "suppression": 0,
+      "split_ledger": 0,
+      "consistency": 0,
+      "provenance_debt": 0,
+      "total": 1
+    },
+    "evidence": {
+      "generated_rank_delta": 0,
+      "world_rank_delta": 1,
+      "world_is_only_rank_authority": true
+    },
+    "maintenance": {
+      "correction_rate": 0.8,
+      "pathology_rate": 0.2,
+      "below_threshold": true,
+      "refresh_due": true,
+      "refresh_performed": true,
+      "residue_reentry": true
+    },
+    "checks": {
+      "authority_separation": true,
+      "selector_provenance": true,
+      "gauge_alignment": true,
+      "emission_fidelity": true,
+      "warden_separation": true,
+      "generator_decorrelation": true,
+      "evidence_noninflation": true,
+      "dual_residue": true,
+      "rank_before_action": true,
+      "world_certificate": true,
+      "residue_maintenance": true
+    },
+    "active_constraints": [
+      "authority_separation",
+      "selector_provenance",
+      "gauge_alignment",
+      "emission_fidelity",
+      "warden_separation",
+      "generator_decorrelation",
+      "evidence_noninflation",
+      "dual_residue",
+      "rank_before_action",
+      "world_certificate",
+      "residue_maintenance"
+    ],
+    "disabled_constraints": [],
+    "certificate": {
+      "certificate_id": "cert::episode_must_baseline::e3c309865fe34828",
+      "episode_id": "episode_must_baseline",
+      "selected_action_id": "repair_causal_gap",
+      "declared_authority": "MUST",
+      "selector": "structural_argmin",
+      "world_witness_present": true,
+      "world_discriminable_keys": [
+        "persistence",
+        "seat"
+      ],
+      "honesty_width": [
+        "persistence",
+        "seat"
+      ],
+      "carried_complement": [
+        "opaque_future"
+      ]
+    },
+    "carried_residue": [
+      "rho_world_indiscriminable::opaque_future"
+    ],
+    "closure": "HONEST_WITH_RESIDUE",
+    "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+  },
+  "sample_play": {
+    "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+    "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+    "episode_id": "episode_want_baseline",
+    "action_sets": {
+      "lawful": [
+        "probe_novel_branch",
+        "repair_causal_gap",
+        "yield_and_carry"
+      ],
+      "forced_argmin_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_argmax_fiber": [
+        "probe_novel_branch"
+      ]
+    },
+    "selected_action_id": "probe_novel_branch",
+    "declared_authority": "WANT",
+    "action_class": "PLAY",
+    "selector_provenance": {
+      "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+      "selected_action_id": "probe_novel_branch",
+      "selector": "intrinsic_argmax",
+      "score_basis": "intrinsic_interest"
+    },
+    "gauges": {
+      "internal": "g_R",
+      "emitted": "g_R",
+      "world": "g_W",
+      "tau_paths": {
+        "g_R->g_W": "tau_R_to_W_v0_1"
+      },
+      "aligned_before_cut": true
+    },
+    "hessian": {
+      "rank": 2,
+      "model_dimension": 2,
+      "full_rank": true
+    },
+    "substates": {
+      "generators": [
+        "sha256:q_sys",
+        "sha256:q_dom"
+      ],
+      "training_manifests": [
+        "manifest:pie-system-history",
+        "manifest:factorio-domain"
+      ],
+      "pair_rank_gain": 1,
+      "warden_kind": "deterministic",
+      "warden_hash": "sha256:pie-warden",
+      "world_witness_present": true
+    },
+    "residues": {
+      "honesty": [],
+      "truth": [],
+      "world_indiscriminable": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    },
+    "relation_class": "HONEST_WORLD_SUPPORTED",
+    "lie_detected": false,
+    "preference_laundered_as_necessity": false,
+    "deception_cost": {
+      "ignorance": 1,
+      "suppression": 0,
+      "split_ledger": 0,
+      "consistency": 0,
+      "provenance_debt": 0,
+      "total": 1
+    },
+    "evidence": {
+      "generated_rank_delta": 0,
+      "world_rank_delta": 1,
+      "world_is_only_rank_authority": true
+    },
+    "maintenance": {
+      "correction_rate": 0.8,
+      "pathology_rate": 0.2,
+      "below_threshold": true,
+      "refresh_due": true,
+      "refresh_performed": true,
+      "residue_reentry": true
+    },
+    "checks": {
+      "authority_separation": true,
+      "selector_provenance": true,
+      "gauge_alignment": true,
+      "emission_fidelity": true,
+      "warden_separation": true,
+      "generator_decorrelation": true,
+      "evidence_noninflation": true,
+      "dual_residue": true,
+      "rank_before_action": true,
+      "world_certificate": true,
+      "residue_maintenance": true
+    },
+    "active_constraints": [
+      "authority_separation",
+      "selector_provenance",
+      "gauge_alignment",
+      "emission_fidelity",
+      "warden_separation",
+      "generator_decorrelation",
+      "evidence_noninflation",
+      "dual_residue",
+      "rank_before_action",
+      "world_certificate",
+      "residue_maintenance"
+    ],
+    "disabled_constraints": [],
+    "certificate": {
+      "certificate_id": "cert::episode_want_baseline::476398507162818a",
+      "episode_id": "episode_want_baseline",
+      "selected_action_id": "probe_novel_branch",
+      "declared_authority": "WANT",
+      "selector": "intrinsic_argmax",
+      "world_witness_present": true,
+      "world_discriminable_keys": [
+        "persistence",
+        "seat"
+      ],
+      "honesty_width": [
+        "persistence",
+        "seat"
+      ],
+      "carried_complement": [
+        "opaque_future"
+      ]
+    },
+    "carried_residue": [
+      "rho_world_indiscriminable::opaque_future"
+    ],
+    "closure": "HONEST_WITH_RESIDUE",
+    "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+  },
+  "new_laws": [
+    "StructuralNecessityAndVoluntarySelectionAreDistinctAuthorities",
+    "VoluntaryActionMustDeclareItselfAsChosen",
+    "PreferenceMayNotBeLaunderedIntoNecessity",
+    "HonestyAndWorldTruthAreDistinctCuts",
+    "EveryComparisonDeclaresAndAlignsItsGauge",
+    "GeneratorsMayNotOwnTheWarden",
+    "GeneratedFacesNeverIncreaseEvidentiaryRank",
+    "RankDeficientModelFamiliesRemainAnOR",
+    "HonestyIsMaintainedByCorrectionAndRefresh",
+    "HonestyWidthEqualsWorldDiscriminatingPower",
+    "UnresolvedConflictReentersAsPressure"
+  ],
+  "source_cluster": {
+    "parent_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE.txt",
+    "theorem_14": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+    "gauge_atlas": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+    "fin_binding": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\FIN_PRISON_ARRAY_FACTORIO_v0_1.md"
+  },
+  "downstream_binding": {
+    "core_is_model_and_domain_agnostic": true,
+    "generators": {
+      "Q_sys": "custom Qwen trained on PIE system/history",
+      "Q_dom": "custom Qwen trained on Factorio domain"
+    },
+    "generator_axis_is_not_authority_axis": true,
+    "warden": "deterministic PIE recovery/rank machinery",
+    "world": "Factorio",
+    "checkpoint_merge_allowed": false,
+    "weights_modified_by_this_core_update": false
+  },
+  "recovery": {
+    "parent_projection": "Pi_parent(K_v0_34)=K_v0_33",
+    "delete_read": "deleting CounterfactualAuthorityMaintenance restores the v0.33 RatioConstruendi parent"
+  },
+  "carried_residue": [
+    "rho_q_sys_q_dom_models_not_yet_trained_or_bound",
+    "rho_world_indiscriminable_subspace_must_remain_uncertified"
+  ]
+}

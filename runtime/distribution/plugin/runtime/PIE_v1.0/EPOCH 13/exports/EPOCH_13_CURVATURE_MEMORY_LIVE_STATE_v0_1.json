@@ -1,0 +1,27 @@
+{
+  "schema": "epoch_13_curvature_memory_live_state_v0_1",
+  "generated_at": "2026-08-30T13:23:30.206276+00:00",
+  "mode": "SHADOW_WRITE",
+  "phase": "SHADOW_WRITE",
+  "chart_id": "epoch_13_curvature_memory_chart_v0_3",
+  "memory_count": 27,
+  "active_memory_count": 0,
+  "pending_shadow_count": 3,
+  "selection_influence_bound": 0.2,
+  "state_hash": "381c3f02343625d37c3b00124610cf54374dddd3d566098750b4090b126a133f",
+  "last_turn_id": "",
+  "last_read_verdict": "",
+  "last_write_verdict": "COMPLETION_FEEDBACK_APPLIED",
+  "read_receipt_path": null,
+  "write_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0274_memory_pre_reply_write_v0_1.json",
+  "phase_4_proof_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\curvature_memory_phase_4_causal_proof_v0_1.json",
+  "phase_4_proof_verdict": "CURVATURE_MEMORY_PHASE_4_CAUSAL_PROOF_PASS",
+  "direct_read": "memory mode SHADOW_WRITE; 0 readable basin(s); 3 shadow child write(s) parked; causal proof seated",
+  "intuitive_read": "shadow memory is reading admitted shape, parking provenance-gated child writes, and carrying a seated causal proof packet",
+  "would_bias_route": null,
+  "shape_control_verdict": "",
+  "required_next": [
+    "bounded_active_influence_gate",
+    "resident_recursive_learning_loop"
+  ]
+}

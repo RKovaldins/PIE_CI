@@ -1,0 +1,11 @@
+{
+  "schema": "pie-calibration-case-v0.1",
+  "kind": "finite_components",
+  "question": "What does the sourced fourth configuration contribute across recurrence and boundary reads, and what survives cyclic pitch transport?",
+  "adapter": "music_chord_observation",
+  "model_source": {
+    "path": "./music_observation.json",
+    "sha256": "38dd07a21fad9aa91250ebc3996f920d299661cd50027aff798a7c1c597caa5a"
+  },
+  "attribution": "Original tab-derived music readout; no audio ingestion; canonical-law finite adapter, not automatic discovery of musical role."
+}

@@ -1,0 +1,397 @@
+{
+  "combined_closure_status": "REJECTED",
+  "common_cause_bundle_count": 1,
+  "conflict_parent_closure_status": "ACCEPTED_WITH_RESIDUE",
+  "control_name": "false_control_independence_negative_control",
+  "descendant_risk_count": 2,
+  "evidence_identity_conserved": true,
+  "factorization_withheld_count": 1,
+  "likelihood_identity_conserved": true,
+  "parent_conflict_receipt": {
+    "combined_closure_status": "ACCEPTED_WITH_RESIDUE",
+    "control_name": "false_control_independence_negative_control__conflict_parent",
+    "evidence_identity_conserved": true,
+    "invariant_states": {
+      "authorized_access_enabled": {
+        "final_state": "SCOPED_RESOLVED_HOLD",
+        "raw_state": "CONFLICTING_CURRENT_EVIDENCE"
+      },
+      "service_mode_supported": {
+        "final_state": "NO_RECONCILIATION_REQUIRED",
+        "raw_state": "BREACH_OBSERVED"
+      }
+    },
+    "likelihood_identity_conserved": true,
+    "likelihood_parent_closure_status": "ACCEPTED_WITH_RESIDUE",
+    "parent_likelihood_receipt": {
+      "admitted_adapter_count": 4,
+      "combined_closure_status": "ACCEPTED_WITH_RESIDUE",
+      "control_name": "false_control_independence_negative_control__conflict_parent__likelihood_parent",
+      "evidence_identity_conserved": true,
+      "evidence_parent_closure_status": "ACCEPTED_WITH_RESIDUE",
+      "global_ranking": "WITHHELD",
+      "measure_classes": [
+        "declared_probability",
+        "empirical_rate",
+        "ordinal_class",
+        "scenario_weight"
+      ],
+      "parent_evidence_receipt": {
+        "admitted_evidence_count": 4,
+        "carried_evidence_residue_codes": [],
+        "combined_closure_status": "ACCEPTED_WITH_RESIDUE",
+        "control_name": "false_control_independence_negative_control__conflict_parent__likelihood_parent__evidence_parent",
+        "evidence_states": {
+          "authorization_adjudicator_c_hold": "ADMITTED_HOLD",
+          "authorization_observer_a_hold": "ADMITTED_HOLD",
+          "authorization_observer_b_breach": "ADMITTED_BREACH",
+          "fresh_mode_breach": "ADMITTED_BREACH"
+        },
+        "invariant_states": {
+          "authorized_access_enabled": "CONFLICTING_CURRENT_EVIDENCE",
+          "service_mode_supported": "BREACH_OBSERVED"
+        },
+        "likelihood_non_invention": true,
+        "rejected_evidence_codes": [],
+        "rejected_evidence_count": 0,
+        "risk_identity_conserved": true,
+        "runtime_cycle": {
+          "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+          "compile": {
+            "admitted_tools": [
+              "risk_evidence_admission_v0_1"
+            ],
+            "executable_state": "risk_catalog__controlled_access_service_conflict_v0_1",
+            "next_routes": [
+              "seat_likelihood_calibration_adapter",
+              "test_conflicting_evidence_reconciliation",
+              "expand_set_valued_invariant_predicates"
+            ],
+            "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+          },
+          "generate": {
+            "descendants": [
+              "risk__authorized_access_enabled__authorization_route_revocation",
+              "risk__service_mode_supported__unsupported_mode_transition"
+            ],
+            "lawful_route": "risk_structure_to_typed_evidence_readout",
+            "state_signature": "controlled_access_service_conflict_v0_1",
+            "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+          },
+          "recover": {
+            "primitive_fiber_active": false,
+            "recovered_class": "typed_evidence_readout(controlled_access_service_conflict_v0_1)",
+            "recovery_kind": "observation_recovery_from_evidence_receipt",
+            "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+          },
+          "sort": {
+            "ancestry_edges": [
+              "source::access_monitor_a::access-a-120400->evidence::authorization_observer_a_hold",
+              "source::access_monitor_b::access-b-120330->evidence::authorization_observer_b_breach",
+              "source::independent_access_adjudicator_c::access-c-120430->evidence::authorization_adjudicator_c_hold",
+              "source::mode_monitor_b::mode-b-120300->evidence::fresh_mode_breach"
+            ],
+            "carried_residue": [
+              "category_auto_derived",
+              "likelihood_unseated",
+              "pressure_coverage_not_claimed_complete"
+            ],
+            "real_separators": [
+              "authorized_route_unavailable",
+              "unsupported_operating_state"
+            ],
+            "same_operation_classes": [
+              "BREACH_OBSERVED",
+              "CONFLICTING_CURRENT_EVIDENCE"
+            ],
+            "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+          },
+          "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+        },
+        "schema": "pie-risk-evidence-validation-receipt-v0.1",
+        "structural_closure_status": "ACCEPTED_WITH_RESIDUE",
+        "structural_receipt": {
+          "carried_residue_codes": [
+            "category_auto_derived",
+            "likelihood_unseated",
+            "pressure_coverage_not_claimed_complete"
+          ],
+          "catalog_id": "risk_catalog__controlled_access_service_conflict_v0_1",
+          "closure_status": "ACCEPTED_WITH_RESIDUE",
+          "control_name": "false_control_independence_negative_control__conflict_parent__likelihood_parent__evidence_parent__structural",
+          "fatal_residue": [],
+          "multi_parent_ancestry_edges": [],
+          "recovered_parent_count": 2,
+          "recovered_support_parent_count": 0,
+          "recovered_target_parent_count": 2,
+          "risk_count": 2,
+          "route_inventory": {
+            "compound": 0,
+            "dependency": 0,
+            "direct": 2,
+            "explicit_seed": 0
+          },
+          "runtime_cycle": {
+            "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+            "compile": {
+              "admitted_tools": [
+                "risk_invariant_derivation_v0_1"
+              ],
+              "executable_state": "risk_catalog__controlled_access_service_conflict_v0_1",
+              "next_routes": [
+                "calibrate_likelihood",
+                "monitor_invariant_boundaries",
+                "expand_pressure_cover"
+              ],
+              "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+            },
+            "generate": {
+              "descendants": [
+                "risk__authorized_access_enabled__authorization_route_revocation",
+                "risk__service_mode_supported__unsupported_mode_transition"
+              ],
+              "lawful_route": "operational_invariant_to_risk_projection",
+              "state_signature": "controlled_access_service_conflict_v0_1",
+              "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+            },
+            "recover": {
+              "primitive_fiber_active": false,
+              "recovered_class": "operational_invariant_family(controlled_access_service_conflict_v0_1)",
+              "recovery_kind": "exact_parent_invariant_recovery_from_risk_receipts",
+              "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+            },
+            "sort": {
+              "ancestry_edges": [
+                "authorized_access_enabled->risk__authorized_access_enabled__authorization_route_revocation",
+                "service_mode_supported->risk__service_mode_supported__unsupported_mode_transition"
+              ],
+              "carried_residue": [
+                "category_auto_derived",
+                "likelihood_unseated",
+                "pressure_coverage_not_claimed_complete"
+              ],
+              "real_separators": [
+                "authorized_route_unavailable",
+                "unsupported_operating_state"
+              ],
+              "same_operation_classes": [
+                "access_control__authorized_route_unavailable",
+                "service_operation__unsupported_operating_state"
+              ],
+              "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+            },
+            "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+          },
+          "schema": "pie-risk-bedrock-validation-receipt-v0.2",
+          "source_pack_id": "controlled_access_service_conflict_v0_1",
+          "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1"
+        },
+        "withheld_evidence_count": 0
+      },
+      "rejected_adapter_codes": [],
+      "rejected_adapter_count": 0,
+      "risk_identity_conserved": true,
+      "runtime_cycle": {
+        "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+        "compile": {
+          "admitted_tools": [
+            "risk_likelihood_adapter_registry_v0_1"
+          ],
+          "executable_state": "risk_catalog__controlled_access_service_conflict_v0_1",
+          "next_routes": [
+            "seat_conflicting_evidence_reconciliation",
+            "expand_set_valued_and_multi_label_invariants",
+            "seat_common_cause_feedback_and_control_routes"
+          ],
+          "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+        },
+        "generate": {
+          "descendants": [
+            "risk__authorized_access_enabled__authorization_route_revocation",
+            "risk__service_mode_supported__unsupported_mode_transition"
+          ],
+          "lawful_route": "declared_likelihood_adapter_to_typed_measure_readout",
+          "state_signature": "controlled_access_likelihood_registry_v0_1",
+          "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+        },
+        "recover": {
+          "primitive_fiber_active": false,
+          "recovered_class": "typed_likelihood_family(risk_catalog__controlled_access_service_conflict_v0_1)",
+          "recovery_kind": "likelihood_adapter_recovery_with_measure_fidelity",
+          "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+        },
+        "sort": {
+          "ancestry_edges": [
+            "adapter::authorization_declared_probability->risk::risk__authorized_access_enabled__authorization_route_revocation",
+            "adapter::authorization_empirical_rate->risk::risk__authorized_access_enabled__authorization_route_revocation",
+            "adapter::mode_transition_ordinal_class->risk::risk__service_mode_supported__unsupported_mode_transition",
+            "adapter::mode_transition_scenario_weight->risk::risk__service_mode_supported__unsupported_mode_transition",
+            "source::authorization_event_ledger->adapter::authorization_empirical_rate",
+            "source::authorization_probability_model_receipt->adapter::authorization_declared_probability",
+            "source::mode_transition_assessment_receipt->adapter::mode_transition_ordinal_class",
+            "source::mode_transition_scenario_register->adapter::mode_transition_scenario_weight",
+            "source::service_exposure_ledger->adapter::authorization_empirical_rate"
+          ],
+          "carried_residue": [
+            "calibration_validity_domain_bound",
+            "category_auto_derived",
+            "cross_measure_comparison_withheld",
+            "pressure_coverage_not_claimed_complete"
+          ],
+          "real_separators": [
+            "authorized_route_unavailable",
+            "unsupported_operating_state"
+          ],
+          "same_operation_classes": [
+            "declared_probability",
+            "empirical_rate",
+            "ordinal_class",
+            "scenario_weight"
+          ],
+          "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+        },
+        "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+      },
+      "schema": "pie-risk-likelihood-validation-receipt-v0.1",
+      "withheld_comparison_count": 6
+    },
+    "raw_conflict_count": 1,
+    "raw_evidence_digests_preserved": true,
+    "rejected_route_codes": [],
+    "rejected_route_count": 0,
+    "resolved_conflict_count": 1,
+    "risk_identity_conserved": true,
+    "runtime_cycle": {
+      "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+      "compile": {
+        "admitted_tools": [
+          "risk_evidence_conflict_registry_v0_1"
+        ],
+        "executable_state": "risk_catalog__controlled_access_service_conflict_v0_1",
+        "next_routes": [
+          "expand_set_valued_and_multi_label_invariants",
+          "seat_common_cause_feedback_and_control_routes",
+          "expand_conflict_routes_beyond_independent_adjudication"
+        ],
+        "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+      },
+      "generate": {
+        "descendants": [
+          "risk__authorized_access_enabled__authorization_route_revocation",
+          "risk__service_mode_supported__unsupported_mode_transition"
+        ],
+        "lawful_route": "raw_evidence_conflict_to_scoped_recoverable_reconciliation",
+        "state_signature": "controlled_access_conflict_registry_v0_1",
+        "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+      },
+      "recover": {
+        "primitive_fiber_active": false,
+        "recovered_class": "evidence_conflict_readout(risk_catalog__controlled_access_service_conflict_v0_1)",
+        "recovery_kind": "independent_adjudication_with_raw_conflict_conservation",
+        "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+      },
+      "sort": {
+        "ancestry_edges": [
+          "conflict::authorization_current_state_conflict->resolution::authorization_independent_adjudication",
+          "evidence::authorization_adjudicator_c_hold->resolution::authorization_independent_adjudication",
+          "evidence::authorization_observer_a_hold->conflict::authorization_current_state_conflict",
+          "evidence::authorization_observer_b_breach->conflict::authorization_current_state_conflict",
+          "resolution::authorization_independent_adjudication->risk::risk__authorized_access_enabled__authorization_route_revocation"
+        ],
+        "carried_residue": [
+          "calibration_validity_domain_bound",
+          "category_auto_derived",
+          "conflict_resolution_domain_bound",
+          "cross_measure_comparison_withheld",
+          "pressure_coverage_not_claimed_complete",
+          "raw_evidence_conflict_preserved"
+        ],
+        "real_separators": [
+          "authorized_route_unavailable",
+          "unsupported_operating_state"
+        ],
+        "same_operation_classes": [
+          "NO_RECONCILIATION_REQUIRED",
+          "SCOPED_RESOLVED_HOLD"
+        ],
+        "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+      },
+      "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+    },
+    "schema": "pie-risk-evidence-conflict-validation-receipt-v0.1",
+    "unresolved_conflict_count": 0
+  },
+  "reconciliation_identity_conserved": true,
+  "rejected_assessment_codes": [
+    "control_independence_contradicted_by_shared_dependency"
+  ],
+  "rejected_assessment_count": 1,
+  "risk_identity_conserved": true,
+  "runtime_cycle": {
+    "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+    "compile": {
+      "admitted_tools": [],
+      "executable_state": "UNSEATED",
+      "next_routes": [
+        "repair_common_cause_registry_before_reseat"
+      ],
+      "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+    },
+    "generate": {
+      "descendants": [
+        "risk__authorized_access_enabled__authorization_route_revocation",
+        "risk__service_mode_supported__unsupported_mode_transition"
+      ],
+      "lawful_route": "declared_shared_ancestor_to_recoverable_common_cause_bundle",
+      "state_signature": "controlled_access_common_cause_registry_v0_1",
+      "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+    },
+    "recover": {
+      "primitive_fiber_active": false,
+      "recovered_class": "UNRESOLVED",
+      "recovery_kind": "shared_ancestry_with_non_erasing_descendant_conservation",
+      "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+    },
+    "sort": {
+      "ancestry_edges": [
+        "cause::shared_platform_outage->control::authorization_recovery_control",
+        "cause::shared_platform_outage->control::mode_recovery_control",
+        "cause::shared_platform_outage->evidence_source::access_monitor_a",
+        "cause::shared_platform_outage->evidence_source::access_monitor_b",
+        "cause::shared_platform_outage->evidence_source::mode_monitor_b",
+        "cause::shared_platform_outage->pressure::authorization_route_revocation",
+        "cause::shared_platform_outage->pressure::unsupported_mode_transition",
+        "control::authorization_recovery_control->pressure::authorization_route_revocation",
+        "control::mode_recovery_control->pressure::unsupported_mode_transition",
+        "dependency::shared_control_plane->control::authorization_recovery_control",
+        "dependency::shared_control_plane->control::mode_recovery_control",
+        "pressure::authorization_route_revocation->risk::risk__authorized_access_enabled__authorization_route_revocation",
+        "pressure::unsupported_mode_transition->risk::risk__service_mode_supported__unsupported_mode_transition"
+      ],
+      "carried_residue": [
+        "calibration_validity_domain_bound",
+        "category_auto_derived",
+        "conflict_resolution_domain_bound",
+        "control_effectiveness_unseated",
+        "control_independence_contradicted_by_shared_dependency",
+        "cross_measure_comparison_withheld",
+        "independence_debt_shared_ancestor",
+        "joint_likelihood_unseated_common_cause",
+        "observation_blindness_common_cause",
+        "pressure_coverage_not_claimed_complete",
+        "raw_evidence_conflict_preserved"
+      ],
+      "real_separators": [
+        "authorized_route_unavailable",
+        "unsupported_operating_state"
+      ],
+      "same_operation_classes": [
+        "WITHHELD_SHARED_ANCESTOR"
+      ],
+      "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+    },
+    "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+  },
+  "schema": "pie-risk-common-cause-validation-receipt-v0.1",
+  "unseated_joint_likelihood_count": 1
+}

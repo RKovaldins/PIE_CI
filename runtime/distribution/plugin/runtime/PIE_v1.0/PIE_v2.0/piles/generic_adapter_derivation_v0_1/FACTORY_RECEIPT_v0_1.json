@@ -1,0 +1,674 @@
+{
+  "contract_identity": "ConstructPile::841d476be985cb8a1eb0",
+  "request_digest": "a7c98d2c2198380014fac2ba91fd8d0b5e99de1bcc5db8283801f8b7fdaee208",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "ConstructedPile",
+      "pile_constructed": true,
+      "pile": {
+        "schema": "pie_v2_constraint_pile_spec_v0_1",
+        "pile_id": "generic_adapter_derivation_v0_1",
+        "unknown": "What must a generic derive_adapter preserve, distinguish and return when source and target constraints act together; which contracts are forced by which constraints, and which remain open alternatives?",
+        "historical_parent_epoch": {
+          "recovery_epoch": "EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE",
+          "parent_piles": [
+            "repo_wide_path_recovery_intake_v0_1"
+          ],
+          "immediate_parent": {
+            "path": "PIE_v2.0/piles/repo_wide_path_recovery_intake_v0_1/PILE_SPEC_v0_1.json",
+            "sha256": "c56336fa815a95a5b50deb556022736a7df23c0d566264e763e494e8710479ed"
+          }
+        },
+        "construction_triad": {
+          "actor": "a source-bound Ratio Construendi pile construction over the recovered adaptation mechanisms and the solver discrimination",
+          "actionable_surface": "grammar translation, source/target interfaces, reference-role preservation, invariant/authority preservation, executable realization, recovery/transport, returned consequences, explicit loss/residue, and the invertibility question",
+          "action": "derive the generic adapter contract; distinguish forced from open properties; retain counterexamples and alternatives"
+        },
+        "initial_residue": [
+          "derive_adapter has no declared operation binding; it is derived here as a construction obligation, not recovered as an existing callable.",
+          "The installed bundle intake compiler is not in the repository subpath (gap-derivation NEEDS_CONSTRUCTOR_BINDING).",
+          "Invertibility is NOT forced: the domain solver confirmed |S|>|T| => no invertible adapter (pigeonhole).",
+          "A finite source encoding proves only its declared scope; manual predicates do not establish exhaustive semantic recovery."
+        ],
+        "residents": [
+          {
+            "id": "R_grammar_translation",
+            "relation": "GRAMMAR_TRANSLATION_COMPONENT_OF_ADAPTATION",
+            "scope": "run_pie_universal_translation_v0_1.py",
+            "independence_family": "translation_component",
+            "aptitudo": "translate an operation or document between source and target grammars",
+            "valentia": "TRANSLATED_AND_ADMITTED_NOT_TRIED_OR_GRADED",
+            "obligations": [
+              "Translate representation/grammar without assuming it is the complete adaptation mechanism.",
+              "An UNRESOLVED_SOURCE return is not a translation of the demand."
+            ],
+            "source_ids": [
+              "S_translator",
+              "S_adapters"
+            ]
+          },
+          {
+            "id": "R_source_target_interfaces",
+            "relation": "SOURCE_TARGET_INTERFACE_PRESERVATION",
+            "scope": "declared operation input/output ports",
+            "independence_family": "interface_binding",
+            "aptitudo": "preserve typed source and target input/output ports across the adapter",
+            "valentia": "DECLARED_FORMS_ARE_NOT_DOMAIN_PROOFS",
+            "obligations": [
+              "Preserve the source interface and the target interface distinctly.",
+              "A name locates a declaration; it does not establish applicability."
+            ],
+            "source_ids": [
+              "S_adapters",
+              "S_catalogue"
+            ]
+          },
+          {
+            "id": "R_reference_role_preservation",
+            "relation": "OPERATIONAL_FLOOR_REFERENCE_ROLE_PRESERVATION",
+            "scope": "valere/valentia/residuum under Ratio Construendi",
+            "independence_family": "reference_role",
+            "aptitudo": "preserve the operational-floor reference roles (forcer, relation, forced-upon) across adaptation",
+            "valentia": "NORMATIVE_SOURCE_BOUND_GRAMMAR_LAW",
+            "obligations": [
+              "Preserve the valere/valentia/residuum roles.",
+              "Do not collapse the forcer/forced-upon distinction."
+            ],
+            "source_ids": [
+              "S_grammar"
+            ]
+          },
+          {
+            "id": "R_invariant_authority_preservation",
+            "relation": "INVARIANT_AND_AUTHORITY_PRESERVATION",
+            "scope": "certificate scope and authority across adaptation",
+            "independence_family": "authority_preservation",
+            "aptitudo": "preserve the invariant and the certificate scope across the adapter",
+            "valentia": "CONSTRAINT_PRESERVATION_SAT_WHEN_TARGET_ADMITS",
+            "obligations": [
+              "Preserve the source invariant image in the target.",
+              "Preserve the certificate scope; a tool return is not a domain goal."
+            ],
+            "source_ids": [
+              "S_grammar",
+              "S_solver_evidence"
+            ]
+          },
+          {
+            "id": "R_executable_realization",
+            "relation": "EXECUTABLE_SOURCE_BOUND_REALIZATION",
+            "scope": "invoke_declared/call_target",
+            "independence_family": "invocation_binding",
+            "aptitudo": "realize the adapter as a source-bound callable with a verified declaration",
+            "valentia": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+            "obligations": [
+              "The adapter target is injected from the verified declaration, never supplied by prose.",
+              "A stale source fails closed."
+            ],
+            "source_ids": [
+              "S_adapters",
+              "S_catalogue"
+            ]
+          },
+          {
+            "id": "R_recovery_transport",
+            "relation": "SUPPORTED_RECOVERY_AND_TRANSPORT",
+            "scope": "recoverable adapter chain",
+            "independence_family": "recovery_transport",
+            "aptitudo": "preserve recoverability and supported transport across the adapter",
+            "valentia": "RECOVERABLE_CARRIER_CHAIN",
+            "obligations": [
+              "Recover the adapter parent before lawful dispatch.",
+              "Require Decode_k(T_h_to_k(Encode_h(x))) = x for admitted transports."
+            ],
+            "source_ids": [
+              "S_adapters",
+              "S_task1_pile"
+            ]
+          },
+          {
+            "id": "R_returned_consequences",
+            "relation": "RETURNED_CONSEQUENCES_WITH_RESIDUE",
+            "scope": "adapter return contract",
+            "independence_family": "return_contract",
+            "aptitudo": "return the actual adapter consequence with its typed residue",
+            "valentia": "TYPED_RESULT_WITH_RESIDUE",
+            "obligations": [
+              "Return the actual consequence, not a substitute story.",
+              "Preserve the typed result coordinates."
+            ],
+            "source_ids": [
+              "S_adapters",
+              "S_task1_pile"
+            ]
+          },
+          {
+            "id": "R_explicit_loss_residue",
+            "relation": "EXPLICIT_LOSS_AND_RESIDUE_RETENTION",
+            "scope": "adapter loss/residue",
+            "independence_family": "loss_residue",
+            "aptitudo": "retain what the adapter cannot transport as explicit loss/residue",
+            "valentia": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+            "obligations": [
+              "Retain what the adapter cannot transport.",
+              "Do not silently demote an unmet obligation to exterior residue."
+            ],
+            "source_ids": [
+              "S_adapters",
+              "S_task1_pile"
+            ]
+          },
+          {
+            "id": "R_invertibility_open",
+            "relation": "ADAPTER_INVERTIBILITY_NOT_FORCED",
+            "scope": "derive_adapter invertibility",
+            "independence_family": "open_property",
+            "aptitudo": "distinguish adapters that are invertible from those that are not",
+            "valentia": "COUNTEREXAMPLE_CONFIRMED_PIGEONHOLE",
+            "obligations": [
+              "Do not assume every adapter is invertible.",
+              "A finite source encoding proves only its declared scope."
+            ],
+            "source_ids": [
+              "S_grammar",
+              "S_solver_evidence"
+            ]
+          }
+        ],
+        "hyperedges": [
+          {
+            "id": "E_translation_to_interface",
+            "members": [
+              "R_grammar_translation",
+              "R_source_target_interfaces"
+            ],
+            "joint_obligations": [
+              "Translation is one component; the adapter must also preserve source and target interfaces.",
+              "A translated language packet alone does not establish a working general adapter."
+            ]
+          },
+          {
+            "id": "E_invariant_to_authority",
+            "members": [
+              "R_invariant_authority_preservation",
+              "R_reference_role_preservation"
+            ],
+            "joint_obligations": [
+              "Invariant preservation and reference-role preservation are forced together by the grammar.",
+              "The certificate scope must survive adaptation."
+            ]
+          },
+          {
+            "id": "E_executable_to_recovery",
+            "members": [
+              "R_executable_realization",
+              "R_recovery_transport"
+            ],
+            "joint_obligations": [
+              "Executable realization must be recoverable across the adapter chain.",
+              "A label or reference is not execution."
+            ]
+          },
+          {
+            "id": "E_consequence_to_residue",
+            "members": [
+              "R_returned_consequences",
+              "R_explicit_loss_residue"
+            ],
+            "joint_obligations": [
+              "Returned consequences must retain explicit loss/residue.",
+              "An unmet obligation is not silently demoted."
+            ]
+          },
+          {
+            "id": "E_invertibility_constraint",
+            "members": [
+              "R_invertibility_open",
+              "R_grammar_translation",
+              "R_source_target_interfaces"
+            ],
+            "joint_obligations": [
+              "Invertibility is NOT forced by the adapter contract (pigeonhole counterexample).",
+              "Do not assume every domain shares a metric or every source can be adapted to every target."
+            ]
+          }
+        ],
+        "constituents": [
+          {
+            "id": "C_adapters",
+            "label": "Source-bound operation adapters",
+            "reference": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+            "provenance_class": "EXECUTABLE_SOURCE_ANCESTRY",
+            "source_contribution": "Supplies invoke_declared/call_target, construct_pile, and the Colosseum translate/admit/trial path — the recovered adaptation mechanisms.",
+            "pie_inference": "Binds the invocation, interface, executable realization, recovery, consequence and loss residents to runnable adapters.",
+            "user_cross_connection": "The user asked to derive adaptation generically from universal_translator as a component.",
+            "attribution_boundary": "Executable adapters; their returns are tool returns, not domain goals.",
+            "maps_to_residents": [
+              "R_grammar_translation",
+              "R_source_target_interfaces",
+              "R_executable_realization",
+              "R_recovery_transport",
+              "R_returned_consequences",
+              "R_explicit_loss_residue"
+            ],
+            "maps_to_hyperedges": [
+              "E_translation_to_interface",
+              "E_executable_to_recovery",
+              "E_consequence_to_residue"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          },
+          {
+            "id": "C_translator",
+            "label": "Universal translation registry",
+            "reference": "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+            "provenance_class": "EXECUTABLE_SOURCE_ANCESTRY",
+            "source_contribution": "Supplies the universal translator component used by the comparison path.",
+            "pie_inference": "Binds the grammar translation component.",
+            "user_cross_connection": "The user asked whether universal_translator is the complete adaptation mechanism.",
+            "attribution_boundary": "A translation component; an UNRESOLVED_SOURCE return is not a translation of the demand.",
+            "maps_to_residents": [
+              "R_grammar_translation"
+            ],
+            "maps_to_hyperedges": [
+              "E_translation_to_interface",
+              "E_invertibility_constraint"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          },
+          {
+            "id": "C_catalogue",
+            "label": "Compiled declared tool field",
+            "reference": "PIE_v2.0/Fin/pie_runtime/operation_catalogue.py",
+            "provenance_class": "EXECUTABLE_SOURCE_ANCESTRY",
+            "source_contribution": "Supplies the declaration-driven operation catalogue and the ColosseumTrial composition.",
+            "pie_inference": "Binds the source/target interface and executable realization residents to declared forms.",
+            "user_cross_connection": "The user asked for the declared operation's exact input form.",
+            "attribution_boundary": "Compiles declarations; signatures are not domain proofs.",
+            "maps_to_residents": [
+              "R_source_target_interfaces",
+              "R_executable_realization"
+            ],
+            "maps_to_hyperedges": [
+              "E_translation_to_interface",
+              "E_executable_to_recovery"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          },
+          {
+            "id": "C_grammar",
+            "label": "Ratio Construendi constraint-pile genesis grammar",
+            "reference": "PIE_v2.0/architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+            "provenance_class": "REPOSITORY_ANCESTRAL_GRAMMAR",
+            "source_contribution": "Supplies the valere/valentia/residuum vocabulary, the reference-role law, and the invertibility distinction.",
+            "pie_inference": "Binds the reference-role, invariant/authority and invertibility residents.",
+            "user_cross_connection": "The user asked to derive what an adapter must preserve.",
+            "attribution_boundary": "Defines the grammar; it does not identify any current executable realization.",
+            "maps_to_residents": [
+              "R_reference_role_preservation",
+              "R_invariant_authority_preservation",
+              "R_invertibility_open"
+            ],
+            "maps_to_hyperedges": [
+              "E_invariant_to_authority",
+              "E_invertibility_constraint"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          },
+          {
+            "id": "C_solver_evidence",
+            "label": "Domain solver adapter discrimination",
+            "reference": "PIE_v2.0/piles/generic_adapter_derivation_v0_1/SOLVER_EVIDENCE_v0_1.json",
+            "provenance_class": "GENERATED_MEASURED_ARTIFACT",
+            "source_contribution": "Supplies the C1 invertibility counterexample (UNSAT) and the C2 invariant preservation witness (SAT).",
+            "pie_inference": "Discriminates forced from open adapter properties.",
+            "user_cross_connection": "The user asked to retain counterexamples and alternatives.",
+            "attribution_boundary": "Solver discrimination, not proof of a general adapter.",
+            "maps_to_residents": [
+              "R_invertibility_open",
+              "R_invariant_authority_preservation"
+            ],
+            "maps_to_hyperedges": [
+              "E_invertibility_constraint",
+              "E_invariant_to_authority"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          },
+          {
+            "id": "C_task1_pile",
+            "label": "Task 1 repo-wide path recovery pile",
+            "reference": "PIE_v2.0/piles/repo_wide_path_recovery_intake_v0_1/PILE_SPEC_v0_1.json",
+            "provenance_class": "GENERATED_SOURCE_BOUND_PILE",
+            "source_contribution": "Supplies the recovered executable path connections and the repository-intake interface gap.",
+            "pie_inference": "Links the adapter derivation to the recovered path recovery.",
+            "user_cross_connection": "The user asked for a derivation linked to task 1.",
+            "attribution_boundary": "A source-bound pile; construction does not certify a physical model.",
+            "maps_to_residents": [
+              "R_recovery_transport",
+              "R_returned_consequences",
+              "R_explicit_loss_residue"
+            ],
+            "maps_to_hyperedges": [
+              "E_executable_to_recovery",
+              "E_consequence_to_residue"
+            ],
+            "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+          }
+        ],
+        "candidates": [],
+        "execution_order": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry"
+        ],
+        "candidate_contract": {
+          "required_parts": [
+            "construction_procedure",
+            "dynamics",
+            "readout_maps",
+            "residue"
+          ]
+        }
+      },
+      "source_snapshot": {
+        "sources": [
+          {
+            "source_id": "S_adapters",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_adapters.py",
+            "sha256": "e37caf52de95302fe3cb5c5b057f54f9ba49b83b44908962ef38d69173927636"
+          },
+          {
+            "source_id": "S_translator",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\run_pie_universal_translation_v0_1.py",
+            "sha256": "469d13f455bbb52867fba51c7e462562ffacf48a300faad672ec0a38060d5e0e"
+          },
+          {
+            "source_id": "S_catalogue",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\operation_catalogue.py",
+            "sha256": "3818100d9e6c37c63a397b55c3da47dab979c6105341d3d7cb2bd1f5b303b5b0"
+          },
+          {
+            "source_id": "S_grammar",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+            "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+          },
+          {
+            "source_id": "S_task1_pile",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\repo_wide_path_recovery_intake_v0_1\\PILE_SPEC_v0_1.json",
+            "sha256": "c56336fa815a95a5b50deb556022736a7df23c0d566264e763e494e8710479ed"
+          },
+          {
+            "source_id": "S_solver_evidence",
+            "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\generic_adapter_derivation_v0_1\\SOLVER_EVIDENCE_v0_1.json",
+            "sha256": "ae0ac95a867898e382ca6c0a4a81cde6f0ce2f56791fa9f60cda4a2d9691b61e"
+          }
+        ]
+      },
+      "factory_receipt": {
+        "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+        "generated_at": "2026-10-16T16:34:31.826666+00:00",
+        "pile_id": "generic_adapter_derivation_v0_1",
+        "historical_parent_epoch": {
+          "recovery_epoch": "EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE",
+          "parent_piles": [
+            "repo_wide_path_recovery_intake_v0_1"
+          ],
+          "immediate_parent": {
+            "path": "PIE_v2.0/piles/repo_wide_path_recovery_intake_v0_1/PILE_SPEC_v0_1.json",
+            "sha256": "c56336fa815a95a5b50deb556022736a7df23c0d566264e763e494e8710479ed"
+          }
+        },
+        "unknown": "What must a generic derive_adapter preserve, distinguish and return when source and target constraints act together; which contracts are forced by which constraints, and which remain open alternatives?",
+        "source_integrity": {
+          "status": "VALID",
+          "failures": []
+        },
+        "specification": {
+          "status": "VALID",
+          "failures": []
+        },
+        "execution_order": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry"
+        ],
+        "candidate_fiber": {
+          "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+          "evaluated_count": 0,
+          "survivors": [],
+          "open_by_candidate": {},
+          "rejected": [],
+          "minimal_sufficient_pile": null
+        },
+        "constituent_intake": {
+          "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+          "count": 6,
+          "ids": [
+            "C_adapters",
+            "C_translator",
+            "C_catalogue",
+            "C_grammar",
+            "C_solver_evidence",
+            "C_task1_pile"
+          ],
+          "direct_compile_forbidden": true,
+          "resident_support_complete": true
+        },
+        "valere": [
+          {
+            "resident_id": "R_grammar_translation",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "An UNRESOLVED_SOURCE return is not a translation of the demand.",
+              "Translate representation/grammar without assuming it is the complete adaptation mechanism."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_invertibility_constraint",
+              "E_translation_to_interface"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_source_target_interfaces",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "A name locates a declaration; it does not establish applicability.",
+              "Preserve the source interface and the target interface distinctly."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_invertibility_constraint",
+              "E_translation_to_interface"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_reference_role_preservation",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Do not collapse the forcer/forced-upon distinction.",
+              "Preserve the valere/valentia/residuum roles."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_invariant_to_authority"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_invariant_authority_preservation",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Preserve the certificate scope; a tool return is not a domain goal.",
+              "Preserve the source invariant image in the target."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_invariant_to_authority"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_executable_realization",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "A stale source fails closed.",
+              "The adapter target is injected from the verified declaration, never supplied by prose."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_executable_to_recovery"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_recovery_transport",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Recover the adapter parent before lawful dispatch.",
+              "Require Decode_k(T_h_to_k(Encode_h(x))) = x for admitted transports."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_executable_to_recovery"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_returned_consequences",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Preserve the typed result coordinates.",
+              "Return the actual consequence, not a substitute story."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_consequence_to_residue"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_explicit_loss_residue",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "Do not silently demote an unmet obligation to exterior residue.",
+              "Retain what the adapter cannot transport."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_consequence_to_residue"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          },
+          {
+            "resident_id": "R_invertibility_open",
+            "structural_state": "LOAD_BEARING_PRESSURE",
+            "unique_obligations_removed_by_ablation": [
+              "A finite source encoding proves only its declared scope.",
+              "Do not assume every adapter is invertible."
+            ],
+            "shared_obligations_touched": [],
+            "hyperedges_broken_by_ablation": [
+              "E_invertibility_constraint"
+            ],
+            "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+          }
+        ],
+        "joint_edges": [
+          {
+            "id": "E_translation_to_interface",
+            "members": [
+              "R_grammar_translation",
+              "R_source_target_interfaces"
+            ],
+            "joint_obligations": [
+              "Translation is one component; the adapter must also preserve source and target interfaces.",
+              "A translated language packet alone does not establish a working general adapter."
+            ]
+          },
+          {
+            "id": "E_invariant_to_authority",
+            "members": [
+              "R_invariant_authority_preservation",
+              "R_reference_role_preservation"
+            ],
+            "joint_obligations": [
+              "Invariant preservation and reference-role preservation are forced together by the grammar.",
+              "The certificate scope must survive adaptation."
+            ]
+          },
+          {
+            "id": "E_executable_to_recovery",
+            "members": [
+              "R_executable_realization",
+              "R_recovery_transport"
+            ],
+            "joint_obligations": [
+              "Executable realization must be recoverable across the adapter chain.",
+              "A label or reference is not execution."
+            ]
+          },
+          {
+            "id": "E_consequence_to_residue",
+            "members": [
+              "R_returned_consequences",
+              "R_explicit_loss_residue"
+            ],
+            "joint_obligations": [
+              "Returned consequences must retain explicit loss/residue.",
+              "An unmet obligation is not silently demoted."
+            ]
+          },
+          {
+            "id": "E_invertibility_constraint",
+            "members": [
+              "R_invertibility_open",
+              "R_grammar_translation",
+              "R_source_target_interfaces"
+            ],
+            "joint_obligations": [
+              "Invertibility is NOT forced by the adapter contract (pigeonhole counterexample).",
+              "Do not assume every domain shares a metric or every source can be adapted to every target."
+            ]
+          }
+        ],
+        "residue": [
+          "derive_adapter has no declared operation binding; it is derived here as a construction obligation, not recovered as an existing callable.",
+          "The installed bundle intake compiler is not in the repository subpath (gap-derivation NEEDS_CONSTRUCTOR_BINDING).",
+          "Invertibility is NOT forced: the domain solver confirmed |S|>|T| => no invertible adapter (pigeonhole).",
+          "A finite source encoding proves only its declared scope; manual predicates do not establish exhaustive semantic recovery.",
+          "candidate realizations not yet supplied"
+        ],
+        "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+        "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN"
+      },
+      "certificate_scope": "CONSTRUCTED_SOURCE_BOUND_PILE_NOT_REALIZATION_OR_PROMOTION"
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "observed_values": {
+    "pile_constructed": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+}

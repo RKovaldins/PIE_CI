@@ -1,0 +1,35 @@
+﻿{
+  "schema": "pie_tool_registry_v0_1",
+  "families": [
+    {
+      "family": "bridge",
+      "members": [
+        "cycle_11_self_diagnostic_closure_check_v0_1.py"
+      ]
+    },
+    {
+      "family": "probe",
+      "members": [
+        "run_pie_v1_0_cycle_1_epoch_domain_probe_v0_1.py",
+        "run_current_reality_placement_probe_v0_1.py"
+      ]
+    },
+    {
+      "family": "update_law",
+      "members": [
+        "compile_update_law_candidate_packet_v0_1.py",
+        "run_update_law_self_audit_v0_1.py",
+        "run_update_law_self_audit_v0_2.py",
+        "run_update_law_self_audit_v0_3.py",
+        "run_update_law_self_audit_v0_4.py"
+      ]
+    },
+    {
+      "family": "identity",
+      "members": [
+        "run_identity_boundary_check_v0_1.py"
+      ]
+    }
+  ],
+  "status": "compatibility-flat with canonical family registry"
+}

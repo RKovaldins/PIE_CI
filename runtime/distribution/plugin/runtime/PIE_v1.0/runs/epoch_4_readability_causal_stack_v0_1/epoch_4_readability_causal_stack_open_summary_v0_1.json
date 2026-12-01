@@ -1,0 +1,52 @@
+{
+  "schema": "epoch_4_readability_causal_stack_open_summary_v0_1",
+  "epoch": 4,
+  "parent_epoch": 3,
+  "opening_mode": "governing core promotion",
+  "local_entry_cycle": 1,
+  "cycles_completed": [
+    1
+  ],
+  "stopping_rule": "Epoch 4 local Cycle 1 permission gate opened",
+  "stop": "epoch_4_cycle_1_can_open",
+  "epoch_4_open": true,
+  "epoch_4_cycle_1_can_open": true,
+  "governing_update_changed": true,
+  "delta_gov": 1,
+  "seed_checks": {
+    "parent_core_hash_matches": true,
+    "candidate_core_hash_matches": true,
+    "package_hash_matches": true,
+    "prior_audit_passed": true,
+    "self_audit_passed": true,
+    "inter_audit_passed": true,
+    "parent_frozen": true,
+    "prior_epoch_bridge_carried": true,
+    "recoverable_promotion": true,
+    "passes": true
+  },
+  "parent_core_sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+  "candidate_core_sha256": "8591a2b97cc4dbad36f4b56881cb59a2ab7a2cf54ef405be147dd738a5bf9eb9",
+  "update_package_sha256": "c187342a221b4460ddf3f5d548a7840be7da601cb621b301eed2ecc2bac9c55f",
+  "core_paths": {
+    "parent_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt",
+    "candidate_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE.txt",
+    "epoch_core_snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\core\\TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE.txt"
+  },
+  "receipts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_4_readability_causal_stack_v0_1\\epoch_4_readability_causal_stack_core_update_audit_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_4_readability_causal_stack_v0_1\\epoch_4_readability_causal_stack_open_summary_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\runs\\epoch_4_readability_causal_stack_v0_1\\epoch_4_readability_causal_stack_core_update_audit_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\runs\\epoch_4_readability_causal_stack_v0_1\\epoch_4_readability_causal_stack_open_summary_v0_1.json"
+  ],
+  "residue": [
+    "rho_readability_causal_stack",
+    "rho_projection_stable_but_not_promoted",
+    "rho_curvature_requires_live_epoch_4_pressure"
+  ],
+  "reason": "Accepted governing core promotion changes the governing update object without mutating the ten-operator ring. By the epoch transition law, that governing change opens Epoch 4.",
+  "next_move": [
+    "begin Epoch 4 Cycle 1 under the v0.16 readability causal stack candidate",
+    "treat live pressure through admitted projection -> readability -> comparator -> Hessian order"
+  ]
+}

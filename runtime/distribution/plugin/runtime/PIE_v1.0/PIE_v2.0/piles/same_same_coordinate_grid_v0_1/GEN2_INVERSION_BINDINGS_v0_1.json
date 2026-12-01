@@ -1,0 +1,17 @@
+{
+  "schema": "manual_constructive_gen2_plan_inversion_v0_1",
+  "authority": "MANUAL_SEMANTIC_UNOREVERSO_APPLICATION_WITH_RETAINED_NEGATIVE_FACE",
+  "input": "GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+  "operator_source": "../../../docs/architecture/UNO_REVERSO_OPERATOR_FAMILY_v0_2.md",
+  "operator_face": "U_I_plus: negative prohibition -> positive admissibility/construction on the same invariant",
+  "source_verification": "Recovered from the existing Sort-plan inversion binding. This pass applies the documented semantic face manually; it does not claim a sentence-processing executable ran.",
+  "operation": "For each phase, retain forbidden structure and derive required structure and intermediate interfaces under the declared invariant. Do not delete the negative face or interpret its inversion as a changed parent obligation.",
+  "faces": [
+    {"id":"GF0","source":"/phases/0","positive":"Recover a typed located-gap construction packet from the active field and retained parents; make the constructor's own capacity, authority and output boundaries explicit.","interfaces":["gap-kind -> construction target","source parents -> constructor aperture"]},
+    {"id":"GF1","source":"/phases/1","positive":"Evaluate the joint survivor fiber and the scope of the comparison; provide consistency/nonemptiness and distinguishable-role witnesses, or return the precise unresolved condition.","interfaces":["typed constraints -> supported model predicates","survivor classes -> demanded resolution"]},
+    {"id":"GF2","source":"/phases/2","positive":"Recover sufficient component bases and construct their ordered intermediate ports; export the executable composition and its recovery witness together.","interfaces":["component result -> next precondition","minimal basis -> compatible compiled realization"]},
+    {"id":"GF3","source":"/phases/3","positive":"Execute one authorized construction and bind its actual consequence with the generated contract, forcing ancestry and declared effects.","interfaces":["compiled candidate -> tool invocation","generated artifacts -> scoped result packet"]},
+    {"id":"GF4","source":"/phases/4","positive":"Use matched condition/port perturbations to recover what survived; register the new reusable construction, carry the exterior and route governing-process changes separately.","interfaces":["perturbation return -> current applicability","construction result -> Sort_2/cache registration","governing-process change -> CoreUpdatePath"]}
+  ],
+  "boundary": "This is the constructive refinement of a plugin realization plan. It does not discharge the parent pile's physical equations or claim the runtime is implemented."
+}

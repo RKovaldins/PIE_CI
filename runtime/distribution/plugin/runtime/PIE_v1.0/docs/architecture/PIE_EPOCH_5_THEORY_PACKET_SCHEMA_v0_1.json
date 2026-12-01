@@ -1,0 +1,165 @@
+{
+  "schema": "pie_theory_packet_schema_v0_1",
+  "epoch": 5,
+  "epoch_5_open": true,
+  "parent_object": "M_star",
+  "parent_core": "TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt",
+  "packet_equation": "P_k = (L_k,S_k,R_k,O_k,C_k,rho_k,lambda_k,W_k)",
+  "common_space_equation": "P_k -> iota_k -> X_common -> Q_align -> Z_k -> nabla^2 -> (M_k,H_k)",
+  "class_test_equation": "P_i ~ P_j iff Delta_M = 0 and nu = 0 and ||Delta_H||_F <= tau",
+  "mechanism_basis": [
+    "projection_bridge",
+    "readability_null",
+    "lawful_comparator",
+    "hessian_audit",
+    "carry_residue",
+    "closure_selection",
+    "epoch_reseed",
+    "counterfactual_branching",
+    "sky_structure_compare",
+    "constants_anchor_reuse",
+    "constraint_admissibility"
+  ],
+  "quotient_fields": [
+    "scope_label",
+    "recurrence_label",
+    "interior_name",
+    "story_label"
+  ],
+  "required_sections": [
+    {
+      "name": "theory_id",
+      "type": "string",
+      "role": "stable packet id"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "role": "human-readable theory label"
+    },
+    {
+      "name": "family",
+      "type": "string",
+      "role": "broad import family"
+    },
+    {
+      "name": "import_priority",
+      "type": "integer",
+      "role": "ordering in Epoch 5 build-up"
+    },
+    {
+      "name": "import_phase",
+      "type": "string",
+      "role": "near_observable / structural_bridge / high_speculation"
+    },
+    {
+      "name": "source_receipts",
+      "type": "array",
+      "role": "provenance and source anchors"
+    },
+    {
+      "name": "Q_align_labels",
+      "type": "object",
+      "role": "quotient-only story fields"
+    },
+    {
+      "name": "core_law",
+      "type": "array",
+      "role": "typed statements of the theory core law"
+    },
+    {
+      "name": "state_objects",
+      "type": "array",
+      "role": "primary state-bearing objects"
+    },
+    {
+      "name": "projection_readout",
+      "type": "array",
+      "role": "observable/readout route"
+    },
+    {
+      "name": "observables",
+      "type": "array",
+      "role": "main empirical or structural outputs"
+    },
+    {
+      "name": "closure_rule",
+      "type": "array",
+      "role": "what counts as lawful closure"
+    },
+    {
+      "name": "residue_rule",
+      "type": "array",
+      "role": "what remains when closure is imperfect"
+    },
+    {
+      "name": "mechanism_claim",
+      "type": "array",
+      "role": "claims that can be compared to M_star"
+    },
+    {
+      "name": "theory_specific_witnesses",
+      "type": "array",
+      "role": "split witnesses unique to this theory family"
+    },
+    {
+      "name": "audit_hooks",
+      "type": "object",
+      "role": "comparator/Hessian import hooks"
+    },
+    {
+      "name": "population_state",
+      "type": "object",
+      "role": "source-grounded / seated / Hessian-ready flags"
+    }
+  ],
+  "packet_template": {
+    "schema": "pie_theory_packet_v0_1",
+    "theory_id": "",
+    "label": "",
+    "family": "",
+    "import_priority": 0,
+    "import_phase": "",
+    "status": "SCAFFOLD_ONLY",
+    "source_receipts": [],
+    "Q_align_labels": {
+      "scope_label": "unassigned",
+      "recurrence_label": "unassigned",
+      "interior_name": "unassigned",
+      "story_label": "unassigned"
+    },
+    "core_law": [],
+    "state_objects": [],
+    "projection_readout": [],
+    "observables": [],
+    "closure_rule": [],
+    "residue_rule": [],
+    "mechanism_claim": [],
+    "theory_specific_witnesses": [],
+    "audit_hooks": {
+      "compare_target": "M_star",
+      "common_space_parent": "M_star",
+      "required_basis": [
+        "projection_bridge",
+        "readability_null",
+        "lawful_comparator",
+        "hessian_audit",
+        "carry_residue",
+        "closure_selection",
+        "epoch_reseed",
+        "counterfactual_branching",
+        "sky_structure_compare",
+        "constants_anchor_reuse",
+        "constraint_admissibility"
+      ],
+      "requires_hessian_audit": true,
+      "requires_nonquotient_witness_test": true
+    },
+    "population_state": {
+      "source_grounded": false,
+      "mechanism_seated": false,
+      "hessian_ready": false,
+      "class_test_ready": false
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "schema": "pie_meta_process_description_core_candidate_v0_1",
+  "candidate_id": "meta::reflexive_pile_plan_development::v0_1",
+  "level": "META",
+  "status": "DESCRIPTION_SEATED_AS_CORE_PATH_CANDIDATE",
+  "scope": "Step 6 only: describe the development of the Sort_2/Gen_2 implementation plans, including development of the process that produces them.",
+  "authority": "USER_AUTHORIZED_DESCRIPTION_SEATING_NOT_PROCESS_EXECUTION_OR_CORE_PROMOTION",
+  "transaction_identity": "pie-tx::1ee05a19ca0f99b6a5b9e59f",
+  "anchor_hashes": {
+    "core_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5",
+    "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+    "pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "types": {
+    "ConstraintPile": "An ancestry-bearing admitted construction object.",
+    "ImplementationPlan": "A typed proposed implementation path; not its execution result.",
+    "DerivationField": "The currently admitted objects, constraints, relations, operators and ancestry.",
+    "DevelopmentState": "The Sort-side and Gen-side pile-plan developments and their actually available results.",
+    "RefinementProcessDescription": "A description of available refinement paths, plan-production relations, comparison relations and stopping conditions.",
+    "ProcessCandidate": {
+      "level": "PROCESS",
+      "payload": "A proposed construction, refinement, composition or plan within the developing process.",
+      "route": ["Sort_2", "Gen_2"]
+    },
+    "MetaCandidate": {
+      "level": "META",
+      "payload": "A proposed change to the governing description of refinement, plan production, path activation, comparison or stopping.",
+      "route": "CoreUpdatePath"
+    },
+    "InterfaceProduct": "Retained distinctions, crossing relations, omissions, provenance and residue; not merely a scalar comparison score.",
+    "PassIndex": "A traversal/refinement pass count.",
+    "ComparisonOrder": "The order of the comparison being requested; distinct from PassIndex."
+  },
+  "symbols": {
+    "K_S, P_S": ["ConstraintPile", "ImplementationPlan"],
+    "K_G, P_G": ["ConstraintPile", "ImplementationPlan"],
+    "F_t": "DerivationField",
+    "D_t": "DevelopmentState",
+    "R_t": "RefinementProcessDescription",
+    "I_t": "InterfaceProduct",
+    "C_process_t": "Set[ProcessCandidate]",
+    "C_meta_t": "Set[MetaCandidate]"
+  },
+  "typed_relations": [
+    {
+      "id": "candidate_routing",
+      "signature": "Route: ProcessCandidate + MetaCandidate -> ProcessPath + CoreUpdatePath",
+      "equations": [
+        "Route(c_process) = (Sort_2, Gen_2)",
+        "Route(c_meta) = CoreUpdatePath"
+      ],
+      "provenance": "Explicit user distinction in this conversation."
+    },
+    {
+      "id": "development_returns_candidates_at_two_levels",
+      "signature": "Develop_Rt: (DerivationField, DevelopmentState) -> (DerivationField, DevelopmentState, InterfaceProduct, Set[ProcessCandidate], Set[MetaCandidate])",
+      "equation": "Develop_Rt(F_t,D_t) = (F_(t+1),D_(t+1),I_t,C_process_t,C_meta_t)",
+      "meaning": "Developing the two plans can yield process-level results and expose changes needed in the description of their development. This is not a fixed loop that changes only its input objects.",
+      "status": "DESCRIPTIVE_CANDIDATE_NOT_AN_EXECUTED_TRANSITION"
+    },
+    {
+      "id": "meta_description_is_a_successor_candidate",
+      "signature": "CoreUpdatePath: MetaCandidate -> CorePathResult",
+      "equation": "c_meta -> CoreUpdatePath -> R_(t+1)^candidate",
+      "meaning": "A recovered process-description change enters the core-update path, rather than being silently installed by ordinary Sort_2/Gen_2 refinement.",
+      "status": "CURRENT_PACKET_IS_THE_META_CANDIDATE; successor outcome not asserted"
+    },
+    {
+      "id": "second_pass_precedes_second_order_comparison_when_new_data_is_required",
+      "equation": "description -> execution -> newly available data -> second-pass refinement -> second-order comparison",
+      "typing": "PassIndex != ComparisonOrder",
+      "meaning": "A second pass incorporates and types what execution produced; it is not automatically a second-order comparison.",
+      "status": "SEQUENCE_DESCRIBED_NOT_EXECUTED"
+    }
+  ],
+  "described_process": [
+    {
+      "step": 1,
+      "operation": "Trace the correlation of the generative tool-usage plan with the condensed Sort_2 description and its relevant tools.",
+      "required_trace": ["demand", "contract", "operator", "executable tool", "ancestry"],
+      "equation": "Trace(P_S,Description(Sort_2,T_S)) -> (chi_S,I_S)"
+    },
+    {
+      "step": "1.1",
+      "operation": "Refine the Sort-side pile and plan through inversion and any additional recovered paths; then verify pile-plan correspondence.",
+      "equation": "(K_S^0,P_S^0) -> Refine -> (K_S^1,P_S^1) -> Compare -> (C_S,I_S^1)"
+    },
+    {
+      "step": 2,
+      "operation": "Recover the Gen_2 conjugate through the Sort_2 correlation; expose its pile and implementation plan.",
+      "equations": ["chi_S -> Recover(J_H,K_G^0,P_G^0)", "Required(J_H): J_H^2 = 1 and H o J_H = H"],
+      "status": "CONJUGACY_REQUIREMENT_DESCRIBED; no complete map or invariant supplied by this seating"
+    },
+    {
+      "step": "2.1",
+      "operation": "Apply the same refinement and pile-plan verification demand to the Gen-side pair.",
+      "equation": "(K_G^0,P_G^0) -> Refine -> (K_G^1,P_G^1) -> Compare -> (C_G,I_G^1)"
+    },
+    {
+      "step": 3,
+      "operation": "Cross-reference both initial piles and their resulting plans, as new data, with relevant literature; expand, repeat refinement, remake and refine the plans, and compare again.",
+      "equation": "CrossReference({K_b^0,K_b^1,P_b^1}_{b in {S,G}},L) -> (F_(t+1),I_L) -> activated refinement paths",
+      "continuation": "Continuation or stopping is determined by the applicable stopping law. Its concrete derivation is not supplied by the description alone."
+    }
+  ],
+  "current_seating_boundary": {
+    "authorized": "Seat this typed meta-process description through the core-update candidate path, then stop.",
+    "steps_1_to_5_executed_by_this_action": false,
+    "piles_or_implementation_plans_modified_by_this_action": false,
+    "second_pass_executed": false,
+    "second_order_comparison_executed": false,
+    "core_successor_promoted": false,
+    "stop_after": "DESCRIPTION_AND_CORE_PATH_RECEIPT_RETAINED"
+  },
+  "unresolved_until_process_execution": [
+    "The fully traced chi_S correspondence.",
+    "The applicable Gen-side transport, its explicit invariant and conjugacy witness.",
+    "The actual process-level results and newly activated paths.",
+    "The concrete stopping-law refinement, if the process yields such a meta candidate.",
+    "The subsequent second-pass and second-order comparison objects."
+  ],
+  "source_ancestry": [
+    {
+      "path": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sections": ["13: developmental recursion", "14: compiled execution versus genesis", "23: recursive comparator"],
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "relation": "Development returns successor operator and pile; the comparator is itself a generation-indexed construction."
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+      "relation": "Existing process-level pile, retained unchanged."
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "relation": "Existing process-level plan, retained unchanged."
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/GENERATION_LINEAGE_RECOVERY_v0_1.json",
+      "sha256": "47b89179efd4e543e3c543a92f1f009e6b23e46071c7dfff1a11dac91fbf1e9e",
+      "relation": "Previously recovered generation ancestry; not execution of the present development request."
+    }
+  ],
+  "core_path_binding": {
+    "surface": "CoreUpdate",
+    "surface_script": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_main_core_update_tool_v0_2.py",
+    "contract": "frozen parent -> forcing residue -> minimal lawful change -> self-audit -> recoverable promotion",
+    "position_reached": "TYPED_META_DESCRIPTION_CANDIDATE_WITH_FROZEN_PARENT_ANCHORS",
+    "surface_execution_scope": "SURFACE_MANIFEST_RECOVERY_ONLY; not candidate validation or successor promotion",
+    "host_route": {
+      "action_class": "operator_refinement",
+      "surface": "CoreMechanismPullUp",
+      "verdict": "ACTUATION_REFUSED",
+      "interpretation": "The generic host route does not itself execute this description's core-candidate path. The source-bound description is retained explicitly; no callable process implementation is asserted."
+    }
+  }
+}

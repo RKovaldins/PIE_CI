@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-analysis-self-description-schema-v0.1",
+  "title": "PIE Risk Analysis Self-Description",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "description_id",
+    "target_role",
+    "universality_kind",
+    "runtime_operator",
+    "theorem_ancestry",
+    "laws",
+    "universality_boundaries"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-analysis-self-description-v0.1"},
+    "description_id": {"type": "string", "minLength": 1},
+    "target_role": {"type": "string", "minLength": 1},
+    "universality_kind": {"const": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"},
+    "runtime_operator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identity", "factorization", "phases"],
+      "properties": {
+        "identity": {"const": "RuntimeClosure(O_ring;I_D)|Y_risk_D"},
+        "factorization": {"const": "C_o_R_o_S_o_G"},
+        "phases": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["phase", "role", "witness_cycle_ids"],
+            "properties": {
+              "phase": {"enum": ["GENERATE", "SORT", "RECOVER", "COMPILE"]},
+              "role": {"type": "string", "minLength": 1},
+              "witness_cycle_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}, "uniqueItems": true}
+            }
+          }
+        }
+      }
+    },
+    "theorem_ancestry": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["cycle_id", "theorem_id", "parent_theorem_id"],
+        "properties": {
+          "cycle_id": {"type": "string"},
+          "theorem_id": {"type": "string"},
+          "parent_theorem_id": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "laws": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["law_id", "statement", "witness_cycle_ids"],
+        "properties": {
+          "law_id": {"type": "string"},
+          "statement": {"type": "string"},
+          "witness_cycle_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}, "uniqueItems": true}
+        }
+      }
+    },
+    "universality_boundaries": {
+      "type": "object",
+      "required": [
+        "complete_risk_enumeration",
+        "universal_probability_model",
+        "universal_risk_ranking",
+        "causal_completeness",
+        "unique_best_method",
+        "guaranteed_finite_termination"
+      ],
+      "properties": {
+        "complete_risk_enumeration": {"const": false},
+        "universal_probability_model": {"const": false},
+        "universal_risk_ranking": {"const": false},
+        "causal_completeness": {"const": false},
+        "unique_best_method": {"const": false},
+        "guaranteed_finite_termination": {"const": false},
+        "applicability_condition": {"type": "string"}
+      }
+    }
+  }
+}
+

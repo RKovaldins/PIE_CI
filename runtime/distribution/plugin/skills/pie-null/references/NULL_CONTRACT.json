@@ -1,0 +1,37 @@
+{
+  "schema": "pie-source-excerpt-v0.1",
+  "origin": {
+    "repository_path": "docs/architecture/NULL_APERTURE_OPERATOR_v0_1.md",
+    "sha256": "f78c4dd84c5e5d831708504a9f0de16a5dd2cf6aaf38e55b7bbddc761ae27f49"
+  },
+  "operator": "N_A(e)=q_A^b R_proj^(A->b)(e)",
+  "laws": [
+    "N_A(e)=0 does not imply e=0",
+    "N_A(e)=0 does not imply Delete(e)"
+  ],
+  "admitted_routes": [
+    "direct",
+    "joint",
+    "higher-order",
+    "intervention"
+  ],
+  "positive_read": "This aperture cannot read it; choose joint, higher-order, or intervention route.",
+  "source_lines": {
+    "operator": [
+      10,
+      16
+    ],
+    "laws": [
+      32,
+      45
+    ],
+    "routes": [
+      61,
+      68
+    ],
+    "positive_read": [
+      185,
+      208
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "pie-distribution-acceptance-v0.1",
+  "certificate_scope": "UNQUALIFIED_RELEASE_CANDIDATE",
+  "example_scope": "PLAN_ONLY_NO_DONOR_GAME_PAYLOAD",
+  "cases": [
+    {
+      "id": "native_hosts",
+      "requirement": "Both installed native hosts execute real work with separate histories.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "serena_cone",
+      "requirement": "One shared guarded Serena resolves the obligation-provided exact symbol targets.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "assisted_plan",
+      "requirement": "Generate/save/reload/correct the plan-only example without inferring human acceptance.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "planning_compare",
+      "requirement": "A supplied common face discriminates valid/bad candidates; absent face locates a binding obligation.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "qwen_construction_return",
+      "requirement": "An owned LIVE proposal is checked, materialized, executed and returned under the same construction identity.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "engine_continuity",
+      "requirement": "ENGINE carries an actual work return and recovers it in a fresh client.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "worker_exchange",
+      "requirement": "A worker seals owned work; the orchestrator consumes it and notices incident drift.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "adaptation_evidence",
+      "requirement": "Supported transports preserve roles/authority/loss and discriminate stale or wrong-role evidence.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "verify_update_certify",
+      "requirement": "Real domain comparisons and supported Hessian inputs identify corrections; Verify_2 checks the successor.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "paper_realization",
+      "requirement": "Actual run evidence enters real authoring/compilation; no invented results or citations.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "restart_relocation",
+      "requirement": "Clean relocated receiver, path with spaces, native restart, first delegated work/return.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    },
+    {
+      "id": "optional_modelica",
+      "requirement": "Declining Modelica leaves every required path available; its prerequisite is explicit.",
+      "status": "NOT_RUN",
+      "witnesses": []
+    }
+  ],
+  "release_certified": false
+}

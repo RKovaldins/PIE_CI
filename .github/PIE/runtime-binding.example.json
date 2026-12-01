@@ -1,0 +1,20 @@
+{
+  "schema": "pie-github-runtime-binding-v0.1",
+  "bound": false,
+  "project_id": "pie-dev-repo-v1",
+  "repository_id": null,
+  "workspace_file": null,
+  "session_id": null,
+  "lease_interface": null,
+  "isolation_interface": null,
+  "argv": [],
+  "sources": [],
+  "receipt_roots": [],
+  "budget_caps": {
+    "seconds": 600,
+    "model_tokens": 2048,
+    "tool_steps": 12,
+    "candidates": 2
+  },
+  "allow_review_artifacts": false
+}

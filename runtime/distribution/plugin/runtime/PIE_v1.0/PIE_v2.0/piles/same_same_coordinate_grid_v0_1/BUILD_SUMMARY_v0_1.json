@@ -1,0 +1,48 @@
+{
+  "sources": 31,
+  "residents": 7,
+  "hyperedges": 6,
+  "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN",
+  "atlas_text_files": 2565,
+  "atlas_occurrences": 182354,
+  "atlas_named_paths": 26722,
+  "exact_duplicate_classes": 696,
+  "zoo_dimension": 8,
+  "zoo_axes": [
+    "projection_bridge",
+    "constraint_admissibility",
+    "readout_surface",
+    "carry_residue",
+    "quotient_label_control",
+    "boundary_preservation",
+    "exact_recovery_bridge",
+    "ancestry_preservation"
+  ],
+  "cross_lane_dimension": 16,
+  "cross_lane_axes": [
+    "epoch",
+    "survey_compare_open",
+    "survey_witness_live",
+    "domain_accepted",
+    "cycle_1_can_close",
+    "cycle_2_can_open",
+    "faithful_transport_ok",
+    "no_teleology",
+    "external_pressure_count",
+    "next_seed_count",
+    "internal_open_count",
+    "typed_residue_count",
+    "parent_frozen",
+    "core_mutated_in_place",
+    "candidate_core_used",
+    "invariant_count"
+  ],
+  "hessian_replay": {
+    "analytic_hessian_max_error": 8.881784197001252e-16,
+    "historical_basis_equal": true,
+    "historical_delta_max_error": 0.0
+  },
+  "bounded_atlas_artifacts": 4,
+  "refinement": "FORCING_MAP_SPECIFICATION",
+  "diagnostic_evidence": "RETAINED_NOT_REEXECUTED"
+}

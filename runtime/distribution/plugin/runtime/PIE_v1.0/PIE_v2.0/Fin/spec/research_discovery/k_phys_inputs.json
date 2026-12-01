@@ -1,0 +1,33 @@
+{
+  "n": 11,
+  "k": 5,
+  "orbit": 6.283185307179586,
+  "beta": 0.016666666666666666,
+  "omega_retained": 0.9996213555471413,
+  "rho": 0.0003786444528587656,
+  "epsilon": 0.0006631455962162305,
+  "omega_q": 1.2124998920863397,
+  "s0": 0.18700344626421092,
+  "C": 0.9999977401554454,
+  "raw_reference": {
+    "alpha": 0.0072973646650294375,
+    "r": 1836.1551773425178
+  },
+  "mass_ratio_comparator": 1836.152673426,
+  "physical": {
+    "k": 8987551792.3,
+    "e": 1.602176634e-19,
+    "G": 6.6743e-11,
+    "mp": 1.67262192595e-27,
+    "hbar": 1.054571817e-34,
+    "c": 299792458.0
+  },
+  "unit_scale": 1.0,
+  "q_bridge_available": true,
+  "binding_policy": "FIXED_ARCHIVED_COMPARATORS",
+  "provenance_residue": [
+    "q_Q scalar producer not derived here",
+    "external electron/Planck bridge; no independent physical realization witness",
+    "baseline hierarchy mismatch is carried, not fitted"
+  ]
+}

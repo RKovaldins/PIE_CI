@@ -1,0 +1,77 @@
+TYPED_OPERATOR_RING_v0_27_EPOCH_9_TRIGGER_PULLBACK_CANDIDATE
+
+PARENT_EPOCH: 7
+CHILD_EPOCH: 9
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_26_EPOCH_7_TURTLE_INVARIANT_CANDIDATE
+SUCCESSOR_CHANGE: TriggerPullbackRecoveryInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.26 descendants
+remain unchanged. This child does not alter turtle, temporal pullback, hinge,
+boundary, comparator, Hessian, or q descendants. It adds one stricter control
+law over them: undocumented intervention is not left mystical once a later
+explicit trigger class can be seated. A missing trigger derivation may be
+retyped as temporally recoverable iff a later explicit trigger fires on a
+preserved historical state under the same trigger class, detector family, and
+intervention family, without reversing causal order.
+
+  M_star^(v0_27) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Turtle_pack,Trig_pack,Close/Carry,Reseed)
+
+Operational route:
+  detector family -> generic trigger class -> suggested operator -> later explicit trigger seat -> temporal pullback against preserved historical state -> intervention family match -> carry unresolved trigger residue -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Trigger classes are generic control types, not domain-specific if-then clutter.
+  Temporal trigger pullback recovers a missing trigger derivation, not a rewritten origin story.
+  The later trigger does not cause the earlier intervention; it only retypes why that intervention was lawful.
+  Pullback of trigger logic is not permission to teleport outcomes or skip detector witnesses.
+
+NEW DESCENDANTS:
+  Trig_class
+    T = {stagnation, conflict, compression, boundary, dependency, externalization, recovery, closure}
+    meaning: the system uses a small generic trigger family instead of bespoke domain triggers
+  Trig_detectors
+    detectors_domain -> T_i
+    meaning: domain-specific observations feed generic trigger classes
+  Trig_fire
+    S_t + detectors -> TriggerAudit(T_i)
+    meaning: the current state is audited for which generic trigger class actually fires
+  Trig_op
+    TriggerAudit(T_i) -> O_i
+    meaning: each generic trigger class selects an operator family rather than a hand-written intervention script
+  TrigPull_match
+    T_new(S_old) ~= I_human,old
+    meaning: a later explicit trigger can be tested against preserved historical intervention points
+  TrigPull_retype
+    missing_trigger_upstream + explicit_trigger_later + lawful_match => temporally_recoverable_trigger_missing
+    meaning: intuition is retyped as missing trigger derivation rather than erased or mythologized
+  TrigPull_no_reverse_cause
+    Pullback(T_later) does not invert causal arrows
+    meaning: the later explicit trigger changes readability of the old state, not the old causal order
+  TrigPull_residue_carry
+    trigger_mismatch_later => carried_trigger_residue_upstream
+    meaning: failed trigger recovery remains typed residue instead of fake closure
+
+NEW LAWS:
+  NoBespokeTriggerSprawl
+    domain-specific observations must map into a small generic trigger family before selecting operators
+  LaterExplicitTriggerCanRecoverMissingInterventionDerivation
+    later explicit trigger + preserved historical state + lawful match => missing trigger derivation is temporally recoverable
+  TriggerPullbackNeedsMatchedDetectorAndInterventionFamily
+    same trigger class and same detector/intervention family are required for lawful trigger pullback
+  TriggerPullbackPreservesCausalOrder
+    trigger pullback retypes presentation, not historical causation
+  TriggerMismatchStaysResidue
+    if the later explicit trigger fails on preserved historical state, the failed recovery remains carried residue
+  CompressionTriggerMayForceCoreUpdate
+    several independently earned seats demanding one parent may lawfully trigger a core update instead of more local patching
+
+FORCING_RESIDUE: rho_missing_trigger_derivation_under_preserved_impasse
+OPEN_OBLIGATION: O_epoch9_common_parent_trigger_application
+CAUSAL_HISTORY_MODE: system_necessary_trigger_pullback_reclassification
+DOMINANT_SECTOR: trigger_family_runtime_control
+TOP_MISMATCHES: bespoke_trigger_sprawl, later_trigger_vs_earlier_intervention, pullback_of_trigger_vs_causal_rewrite
+
+RECOVERY:
+  Pi_parent(K_v0_27) = K_v0_26 on the admissible parent domain
+  Delete(TriggerPullbackRecoveryInternalization_v0_1) => preserved impasses can force manual intervention without any recoverable trigger derivation, later explicit trigger classes cannot be tested against earlier states, and undocumented intuition stays outside lawful runtime control
+  Turtle, temporal pullback, hinge, comparator, Hessian, q, and boundary descendants remain seated; this child only adds trigger-family compression plus lawful trigger pullback over them.

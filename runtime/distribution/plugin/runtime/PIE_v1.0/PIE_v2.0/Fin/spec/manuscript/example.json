@@ -1,0 +1,127 @@
+{
+  "schema": "pie-manuscript-case-v0.1",
+  "target": "Explain a PIE-owned manuscript realization path and demonstrate it on the actual null-aperture recovery example.",
+  "law_sources": [
+    {
+      "path": "./PROOF_CLOSURE_THEOREM.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    {
+      "path": "./ORX_PAPER.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    }
+  ],
+  "claims": [
+    {
+      "id": "erased",
+      "kind": "observation",
+      "statement": "The erased joint chart has rank 3.",
+      "assumptions": [
+        "The explicitly supplied four-coordinate source signature and channel matrices."
+      ],
+      "boundary": "The two actual clean response-producer signatures in the source-bound null experiment.",
+      "evidence": [
+        {
+          "source": {
+            "path": "./NULL_ERASED.json",
+            "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea",
+            "pointer": "/actual_results/0/joint_rank"
+          },
+          "role": "actual_execution_readout"
+        },
+        {
+          "source": {
+            "path": "./NULL_ERASED.json",
+            "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea",
+            "pointer": "/actual_results/0/comparisons/0"
+          },
+          "role": "actual_execution_comparison"
+        }
+      ]
+    },
+    {
+      "id": "retained",
+      "kind": "observation",
+      "statement": "The retained joint chart has rank 4.",
+      "assumptions": [
+        "The explicitly supplied four-coordinate source signature and channel matrices."
+      ],
+      "boundary": "The two actual clean response-producer signatures in the source-bound null experiment.",
+      "evidence": [
+        {
+          "source": {
+            "path": "./NULL_RETAINED.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c",
+            "pointer": "/actual_results/0/joint_rank"
+          },
+          "role": "actual_execution_readout"
+        },
+        {
+          "source": {
+            "path": "./NULL_RETAINED.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c",
+            "pointer": "/actual_results/0/comparisons/0"
+          },
+          "role": "actual_execution_comparison"
+        }
+      ]
+    },
+    {
+      "id": "inverse",
+      "kind": "formal_result",
+      "statement": "The retained joint signature map is the identity and admits its displayed exact inverse.",
+      "assumptions": [
+        "The retained chart uses the supplied identity matrix on four signature coordinates."
+      ],
+      "boundary": "This declared linear signature map; not reconstruction of arbitrary response matrices.",
+      "evidence": [
+        {
+          "source": {
+            "path": "./NULL_RETAINED.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c",
+            "pointer": "/actual_results/0/joint_recovery_map"
+          },
+          "role": "exact_executable_matrix_readout"
+        }
+      ],
+      "proof_ledger": {
+        "sources": [
+          {
+            "path": "./NULL_RETAINED.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c",
+            "pointer": "/actual_results/0/composite"
+          },
+          {
+            "path": "./NULL_RETAINED.json",
+            "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c",
+            "pointer": "/actual_results/0/joint_recovery_map"
+          }
+        ]
+      }
+    },
+    {
+      "id": "next_route",
+      "kind": "design_commitment",
+      "statement": "Use a retained upstream carrier to continue this research question when the metric-only read is blind.",
+      "assumptions": [
+        "Source R remains available before the metric-only export."
+      ],
+      "boundary": "The exercised source/carrier example; no general physical orientation is chosen.",
+      "evidence": [
+        {
+          "source": {
+            "path": "./NULL_ERASED.json",
+            "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea",
+            "pointer": "/actual_results/0/next_construction"
+          },
+          "role": "located_construction_requirement"
+        }
+      ]
+    }
+  ],
+  "residue": [
+    "The full producer action pullback remains open.",
+    "Distinguishability does not select a preferred physical orientation.",
+    "The authoring adapter checks byte bindings and realization, not arbitrary proof soundness."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "terms": [
+    {
+      "id": "support",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "support"
+          },
+          true
+        ]
+      }
+    },
+    {
+      "id": "residue",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "residue"
+          },
+          true
+        ]
+      }
+    },
+    {
+      "id": "physical",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "physical"
+          },
+          true
+        ]
+      }
+    },
+    {
+      "id": "provenance",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "provenance"
+          },
+          true
+        ]
+      }
+    }
+  ],
+  "variable_meanings": "Boolean groups computed by the bound producer, not NLP-inferred predicates.",
+  "scope": "K_phys_coupled_construction",
+  "gauge": "computed_test_faces",
+  "invariant": "Same source-bound construction and retained mismatch."
+}

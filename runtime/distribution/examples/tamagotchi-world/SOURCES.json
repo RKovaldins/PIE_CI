@@ -1,0 +1,27 @@
+[
+  {
+    "id": "meowniverse",
+    "title": "Meowniverse upstream project",
+    "url": "https://github.com/akash098p/Meowniverse",
+    "role": "DONOR_REFERENCE_ONLY_NOT_BUNDLED",
+    "version": "downloaded package reports 1.0.0; commit unknown"
+  },
+  {
+    "id": "generative_agents",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "url": "https://arxiv.org/abs/2304.03442v2",
+    "role": "OPTIONAL_MEMORY_REFLECTION_RESEARCH_NOT_IMPLEMENTATION_PROOF"
+  },
+  {
+    "id": "voyager",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "url": "https://arxiv.org/abs/2305.16291v2",
+    "role": "OPTIONAL_SKILL_REUSE_RESEARCH_NOT_IMPLEMENTATION_PROOF"
+  },
+  {
+    "id": "user_design",
+    "title": "User-authored PIE/CABBAGE pet-world and Trace Morph design",
+    "url": null,
+    "role": "UNPUBLISHED_USER_DESIGN_NOT_ATTRIBUTED_TO_A_PAPER"
+  }
+]

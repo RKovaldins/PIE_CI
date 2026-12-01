@@ -1,0 +1,41 @@
+{
+  "schema": "pie_self_sort_execution_contract_v0_2_overlay",
+  "parent_contract": "orchestrator/PIE_SELF_SORT_EXECUTION_CONTRACT_v0_1.json",
+  "output_path": "runs/pie_self_sort_v0_2",
+  "active_binding_manifest": "tools/provenance/pie_repository_sort_lineage_v0_1/PIE_ACTIVE_ROOT_BINDINGS_v0_1.json",
+  "bootstrap_active_binding_manifest": "tools/PIE_ACTIVE_ROOT_BINDINGS_v0_1.json",
+  "recovered_provenance_relocations": [
+    {
+      "source": "tools/run_pie_repository_sort_v0_1.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_1.py"
+    },
+    {
+      "source": "tools/run_pie_repository_sort_v0_2.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_2.py"
+    },
+    {
+      "source": "tools/run_pie_repository_sort_v0_3.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_3.py"
+    },
+    {
+      "source": "tools/PIE_REPOSITORY_SORT_POLICY_v0_1.json",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/PIE_REPOSITORY_SORT_POLICY_v0_1.json"
+    },
+    {
+      "source": "tools/PIE_ACTIVE_ROOT_BINDINGS_v0_1.json",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/PIE_ACTIVE_ROOT_BINDINGS_v0_1.json"
+    },
+    {
+      "source": "tools/tests/test_pie_repository_sort_v0_1.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_1.py"
+    },
+    {
+      "source": "tools/tests/test_pie_repository_sort_v0_2.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_2.py"
+    },
+    {
+      "source": "tools/tests/test_pie_repository_sort_v0_3.py",
+      "target": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_3.py"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "schema": "pie-ci-source-assembly-v0.1",
+  "lane_sources": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "13064e7bea658e01e718b414fbb7b3b244f36411fe25ee2055c151f7b534547a",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/problem.yml",
+      "sha256": "7cfeacc09381fbd643f0b8dae58025e5c795f7854dc8ab5e8b242effc8f2248a",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/PIE/adapter.py",
+      "sha256": "05cf06d0252bbcd908a5e24050a2ddbd9973a36ab62116711cba907c068d8fbf",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/PIE/runtime-binding.example.json",
+      "sha256": "bb555c79c0e86486d3c4296dfd1747bec0d696efed0ef65f8cfbcc611a05058b",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "sha256": "459202f6f92a6dcb28c66ba134deb5254bd90d56657f6addf6a2f6e8181b51f8",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/bot.json",
+      "sha256": "d52e871801bd3a562c1d2dc59e59313e37148e173c2ef105ede5956504f33394",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/comment.json",
+      "sha256": "97beb1bab0fdd2e7c9b2eb05914ee29e3b99b07511be779a35140dc4c9c87043",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/duplicate.json",
+      "sha256": "97beb1bab0fdd2e7c9b2eb05914ee29e3b99b07511be779a35140dc4c9c87043",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/failed-job.json",
+      "sha256": "5caf3b66c4ec182178f4860aeeeb2894770a5d9fa4591aa6f51f7aee69348b43",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/issue.json",
+      "sha256": "7c2040117ffb3ae310d9d06846eadce01967d129ce19a9d5e1e00dd7e4df25c3",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/manual.json",
+      "sha256": "4add80a802722e521d26e95482182042dd7df2d2e26e37e71f19483e86981e3e",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/pr.json",
+      "sha256": "c39d7935daf04f112b7543082802aaa8020338371b949046de04949f85e48b93",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/ready-only.json",
+      "sha256": "7fe0b39dd092b797f49a6911ccf8abcdcabaf0b858114d6e5c459c8616786059",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/runtime_fixture.py",
+      "sha256": "a626fd983d8e66a8bba2c58e41e4531708105b5574790ad56b37e1293dc412fa",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/schedule.json",
+      "sha256": "68486e8e5c2630888ddd23c9a8d40dbc16980cb39dffe586b921f84a1e98ea5b",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/fixtures/unauthorized.json",
+      "sha256": "f43c975dfe3c4f77eda4c738b14b63589bf8adfcb6ec326e473139eaaa7fd7dd",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/tests/test_adapter.py",
+      "sha256": "1f9b80fa1a343f39c0d175b1a3a1c0dec84076a30ff4009cbb2f6f1c1bf30feb",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/workflows/pie-ci.yml",
+      "sha256": "931a18821a41a53f767889baa416d2b2b0f3d33b526c1fc1cc0170d1520ff722",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".github/workflows/pie-orchestrate.yml",
+      "sha256": "d7f00ad00a4d563e3eb4e7a7061867fc3f5abe233f2c3c73b126d1f77088fe97",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "generators/README.md",
+      "sha256": "ba2bb60ad0b5e203c1e12d8ff36523ee33009fc9297b1f940cb77069fe7c3714",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "integration/assemble.py",
+      "sha256": "53c274672d9a6f2d4ec72ad5d4430d29cceba2304bde277cef948aa9318a016e",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "runtime/bootstrap.py",
+      "sha256": "db211802eb21b828c0d720bdeab1f971fb546ed1b03adef59c0947ee21232bd2",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "runtime/relocation_smoke.py",
+      "sha256": "04ff3457a80176702046202361d77f18d219c32f0f84d616787c4118ffb79b43",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "runtime/runner.py",
+      "sha256": "79f6ea3a0168d84e04a0275259ca95961f3f859cdd48fd131e5340e304cfb9ee",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "runtime/test_runtime.py",
+      "sha256": "8aa7d69cf25bea80f7dc6ee2f183fba2d9499ec6e1627018815d834a09855493",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "verification/EVIDENCE.json",
+      "sha256": "98ad289b7fdf5caf5142b5a0434e9bff403b7d1d9488df2f31788652d76d727a",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "verification/README.md",
+      "sha256": "3d97734777358dee8314a63e4595b7ee119295eb6d15a5438546d89956f1bec2",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "verification/TEST_RETURN.txt",
+      "sha256": "f14b8857f887b3ffad887da65a924884b1bd70218a54c0a157c198ea91938e08",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "verification/test_verification_gate.py",
+      "sha256": "370710526fedcd3b318dd5a1e20cc8ea18b36a51bfc0626ac2b9a448467f0906",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": "verification/verification_gate.py",
+      "sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    }
+  ],
+  "distribution_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
+  "external_binary_members": [
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/base/Qwen3-0.6B/model.safetensors",
+      "bytes": 1503300328,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/_checkpoints/Q_dom/step_000025/adapter_model.safetensors",
+      "bytes": 20236472,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/_checkpoints/Q_dom/step_000025/optimizer.pt",
+      "bytes": 40699242,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/_checkpoints/Q_sys/step_000025/adapter_model.safetensors",
+      "bytes": 20236472,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/_checkpoints/Q_sys/step_000025/optimizer.pt",
+      "bytes": 40699242,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/Q_dom/adapter_model.safetensors",
+      "bytes": 20236472,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/dual_qwen_derivation_atlas_v0_5/Q_sys/adapter_model.safetensors",
+      "bytes": 20236472,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    },
+    {
+      "member": "PIE_plugin_20261128_02/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/factorio_player_assist_qdom_v0_1/20261011_01/Q_dom/adapter_model.safetensors",
+      "bytes": 20236472,
+      "role": "MODEL_OR_TRAINING_BINARY",
+      "source_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54"
+    }
+  ],
+  "external_binary_acquisition": "Use runtime/bootstrap.py with the complete pinned distribution archive.",
+  "source_attribution": "Original browser products remain unchanged; integration changes are separate successors."
+}

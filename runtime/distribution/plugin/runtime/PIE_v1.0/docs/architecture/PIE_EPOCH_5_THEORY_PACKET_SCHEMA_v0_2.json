@@ -1,0 +1,284 @@
+{
+  "schema": "pie_theory_packet_schema_v0_2",
+  "epoch": 5,
+  "epoch_5_open": true,
+  "parent_object": "M_star",
+  "parent_core": "TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt",
+  "pressure_source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_big_boy_plan_pressure_v0_1\\EPOCH_5_BIG_BOY_PLAN_PRESSURE_v0_1.md",
+  "packet_equation": "P_k = (D_k,A_k,L_k,X_k,Pi_k,O_k,G_k,U_k,B_k,C_k,rho_k,W_k,Prov_k,lambda_k)",
+  "import_loss_equation": "I_k = (Z_k,rho_iota_k,R_k,Prov_iota_k)",
+  "common_space_equation": "P_k -> iota_k -> X_common -> Q_align -> Z_k -> Inv(H_k^common)",
+  "class_test_equation": "P_i ~ P_j iff ImportOK_i = ImportOK_j = 1 and ||Delta_M|| <= eps_M and D_H^inv <= eps_H and W^- = 0",
+  "mechanism_basis": [
+    "projection_bridge",
+    "readability_null",
+    "lawful_comparator",
+    "hessian_audit",
+    "carry_residue",
+    "closure_selection",
+    "epoch_reseed",
+    "counterfactual_branching",
+    "sky_structure_compare",
+    "constants_anchor_reuse",
+    "constraint_admissibility"
+  ],
+  "quotient_fields": [
+    "scope_label",
+    "recurrence_label",
+    "interior_name",
+    "story_label"
+  ],
+  "required_sections": [
+    {
+      "name": "theory_id",
+      "type": "string",
+      "role": "stable packet id"
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "role": "human-readable theory label"
+    },
+    {
+      "name": "family",
+      "type": "string",
+      "role": "broad import family"
+    },
+    {
+      "name": "import_priority",
+      "type": "integer",
+      "role": "ordering in Epoch 5 build-up"
+    },
+    {
+      "name": "import_phase",
+      "type": "string",
+      "role": "near_observable / structural_bridge / high_speculation"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "role": "scaffold / grounded / admitted / compared"
+    },
+    {
+      "name": "D_k",
+      "type": "object",
+      "role": "domain, scale, regime, declared scope"
+    },
+    {
+      "name": "A_k",
+      "type": "object",
+      "role": "primitive assumptions and admitted starting objects"
+    },
+    {
+      "name": "L_k",
+      "type": "object",
+      "role": "core laws, action, update law, or operator family"
+    },
+    {
+      "name": "X_k",
+      "type": "object",
+      "role": "state-bearing objects and state space"
+    },
+    {
+      "name": "Pi_k",
+      "type": "object",
+      "role": "projection, measurement, and readout route"
+    },
+    {
+      "name": "O_k",
+      "type": "object",
+      "role": "structural and empirical observables"
+    },
+    {
+      "name": "G_k",
+      "type": "object",
+      "role": "symmetries, gauge freedoms, quotient structure"
+    },
+    {
+      "name": "U_k",
+      "type": "object",
+      "role": "units, dimensions, normalization, coordinates"
+    },
+    {
+      "name": "B_k",
+      "type": "object",
+      "role": "boundaries, limits, low-energy recovery, validity conditions"
+    },
+    {
+      "name": "C_k",
+      "type": "object",
+      "role": "closure, admissibility, and selection rules"
+    },
+    {
+      "name": "rho_k",
+      "type": "object",
+      "role": "residue, failure, mismatch, unresolved structure rules"
+    },
+    {
+      "name": "W_k",
+      "type": "object",
+      "role": "agreement, split, non-comparability, and scope witnesses"
+    },
+    {
+      "name": "Prov_k",
+      "type": "object",
+      "role": "source ancestry and transformation receipts"
+    },
+    {
+      "name": "lambda_k",
+      "type": "object",
+      "role": "ontology/story labels as quotient-only metadata"
+    },
+    {
+      "name": "I_k",
+      "type": "object",
+      "role": "import-loss receipt and recovery contract"
+    },
+    {
+      "name": "audit_hooks",
+      "type": "object",
+      "role": "common-space, comparator, Hessian, and gate hooks"
+    },
+    {
+      "name": "admission_state",
+      "type": "object",
+      "role": "typed gate booleans from import through reuse"
+    }
+  ],
+  "packet_template": {
+    "schema": "pie_theory_packet_v0_2",
+    "theory_id": "",
+    "label": "",
+    "family": "",
+    "import_priority": 0,
+    "import_phase": "",
+    "status": "SCAFFOLD_ONLY",
+    "D_k": {
+      "declared_scope": "",
+      "regime": "",
+      "scale": "",
+      "domain_exclusions": []
+    },
+    "A_k": {
+      "primitive_assumptions": [],
+      "starting_objects": [],
+      "admitted_defaults_forbidden": true
+    },
+    "L_k": {
+      "core_law_statements": [],
+      "action_or_update_law": [],
+      "operator_family": []
+    },
+    "X_k": {
+      "state_objects": [],
+      "state_space": [],
+      "degrees_of_freedom": []
+    },
+    "Pi_k": {
+      "projection_route": [],
+      "measurement_route": [],
+      "readout_route": []
+    },
+    "O_k": {
+      "structural_observables": [],
+      "empirical_observables": [],
+      "surrogate_observables": []
+    },
+    "G_k": {
+      "symmetries": [],
+      "gauge_freedoms": [],
+      "quotient_structure": []
+    },
+    "U_k": {
+      "unit_system": "",
+      "dimension_conventions": [],
+      "normalization_conventions": [],
+      "coordinate_conventions": []
+    },
+    "B_k": {
+      "validity_domain": [],
+      "limits": [],
+      "low_energy_recovery": [],
+      "boundary_conditions": []
+    },
+    "C_k": {
+      "closure_rule": [],
+      "admissibility_rule": [],
+      "selection_rule": []
+    },
+    "rho_k": {
+      "residue_rule": [],
+      "mismatch_rule": [],
+      "unresolved_structure_rule": []
+    },
+    "W_k": {
+      "agreement_witnesses": [],
+      "split_witnesses": [],
+      "noncomparability_witnesses": [],
+      "scope_witnesses": []
+    },
+    "Prov_k": {
+      "source_receipts": [],
+      "transformation_receipts": [],
+      "ancestry_notes": []
+    },
+    "lambda_k": {
+      "scope_label": "unassigned",
+      "recurrence_label": "unassigned",
+      "interior_name": "unassigned",
+      "story_label": "unassigned"
+    },
+    "I_k": {
+      "partial_embedding": "iota_k : P_k -> X_common",
+      "common_space_image": [],
+      "import_residue": [],
+      "recovery_map": [],
+      "provenance_receipt": [],
+      "recoverability_contract": "R_k(iota_k(P_k), rho_iota_k) ~= P_k"
+    },
+    "audit_hooks": {
+      "compare_target": "M_star",
+      "common_space_parent": "M_star",
+      "required_basis": [
+        "projection_bridge",
+        "readability_null",
+        "lawful_comparator",
+        "hessian_audit",
+        "carry_residue",
+        "closure_selection",
+        "epoch_reseed",
+        "counterfactual_branching",
+        "sky_structure_compare",
+        "constants_anchor_reuse",
+        "constraint_admissibility"
+      ],
+      "hessian_invariants": [
+        "rank",
+        "signature",
+        "nullity",
+        "spectrumBands",
+        "eigenspaceStructure"
+      ],
+      "requires_import_ok": true,
+      "requires_hessian_audit": true,
+      "requires_nonquotient_witness_test": true
+    },
+    "admission_state": {
+      "SourceGrounded_k": false,
+      "Typed_k": false,
+      "UnitsExplicit_k": false,
+      "ScopeExplicit_k": false,
+      "Recoverable_k": false,
+      "ProvenancePreserved_k": false,
+      "NoncollapsePreserved_k": false,
+      "ImportOK_k": false,
+      "PacketAdmissionOK_k": false,
+      "ComparatorAdmissionOK_k": false,
+      "HessianAdmissionOK_k": false,
+      "ClassPromotionOK_k": false,
+      "ReuseOK_k": false,
+      "ExternalAuditReady_k": false,
+      "RecoveryDemonstrated_k": false
+    }
+  }
+}

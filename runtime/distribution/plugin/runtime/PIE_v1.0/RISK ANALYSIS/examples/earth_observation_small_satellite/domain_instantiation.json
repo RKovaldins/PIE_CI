@@ -1,0 +1,357 @@
+{
+  "schema": "pie-risk-domain-instantiation-pack-v0.9",
+  "pack_id": "earth_observation_small_satellite_v0_1",
+  "domain_binding": {
+    "domain_id": "earth_observation_small_satellite",
+    "domain_label": "Earth-observation small-satellite development, launch, operations, and disposal mission",
+    "mission_type": "irreversible launch-gated system with coupled mass, power, thermal, radiation, communications, data, and orbital-sustainability constraints"
+  },
+  "source_register": [
+    {
+      "source_id": "ecss_risk_management",
+      "authority": "European Cooperation for Space Standardization",
+      "title": "ECSS-M-ST-80C Risk Management",
+      "url": "https://ecss.nl/standard/ecss-m-st-80c-risk-management/",
+      "scope": "integrated risk management across all space-project actors and phases"
+    },
+    {
+      "source_id": "ecss_project_management",
+      "authority": "European Cooperation for Space Standardization",
+      "title": "Active Space Project Management Standards",
+      "url": "https://ecss.nl/standards/active-standards/management/",
+      "scope": "project planning, reviews, configuration, cost, schedule, and risk management"
+    },
+    {
+      "source_id": "ecss_product_assurance",
+      "authority": "European Cooperation for Space Standardization",
+      "title": "Active Space Product Assurance Standards",
+      "url": "https://ecss.nl/standards/active-standards/product-assurance/",
+      "scope": "dependability, hazard analysis, critical items, quality, parts, software, and radiation-hardness assurance"
+    },
+    {
+      "source_id": "esa_debris_requirements",
+      "authority": "European Space Agency",
+      "title": "ESA Space Debris Mitigation Requirements ESSB-ST-U-007 Issue 1 Rev.1",
+      "url": "https://sdup.esoc.esa.int/documents/",
+      "scope": "debris release, break-up prevention, disposal, re-entry, and current ESA mitigation document register"
+    },
+    {
+      "source_id": "esa_space_environment_2025",
+      "authority": "European Space Agency",
+      "title": "ESA Space Environment Report 2025",
+      "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025",
+      "scope": "orbital-environment pressure and need for stricter debris mitigation"
+    }
+  ],
+  "required_domain_inputs": [
+    {
+      "input_id": "mission_objectives_and_success_criteria",
+      "state": "REQUIRED_UNSEATED",
+      "description": "observation products, coverage, resolution, latency, availability, lifetime, minimum success, and loss criteria",
+      "required_for": ["system requirements", "verification", "mission acceptance"]
+    },
+    {
+      "input_id": "orbit_launch_and_regulatory_baseline",
+      "state": "REQUIRED_UNSEATED",
+      "description": "target orbit, launch provider and interface, licensing, spectrum, registration, conjunction process, and applicable debris and re-entry obligations",
+      "required_for": ["launch", "communications", "operations", "disposal"]
+    },
+    {
+      "input_id": "mass_volume_and_mechanical_budgets",
+      "state": "REQUIRED_UNSEATED",
+      "description": "launch-interface limits, margins, centre of mass, inertia, loads, vibration, shock, deployment, and structural verification",
+      "required_for": ["launch acceptance", "deployment", "attitude control"]
+    },
+    {
+      "input_id": "power_energy_and_battery_budget",
+      "state": "REQUIRED_UNSEATED",
+      "description": "generation, storage, degradation, eclipse, peak loads, safe mode, depth of discharge, margins, and load shedding",
+      "required_for": ["survival", "payload operations", "communications", "disposal"]
+    },
+    {
+      "input_id": "thermal_environment_model_and_limits",
+      "state": "REQUIRED_UNSEATED",
+      "description": "hot and cold cases, component limits, heater and radiator capacity, attitudes, eclipses, degradation, and test correlation",
+      "required_for": ["survival", "performance", "battery safety"]
+    },
+    {
+      "input_id": "radiation_environment_and_parts_assurance",
+      "state": "REQUIRED_UNSEATED",
+      "description": "mission radiation environment, total dose, displacement damage, single-event effects, shielding, parts criticality, and assurance controls",
+      "required_for": ["electronics dependability", "lifetime", "safe mode"]
+    },
+    {
+      "input_id": "communications_and_ground_segment_budget",
+      "state": "REQUIRED_UNSEATED",
+      "description": "spectrum, link budgets, antennas, pointing, ground-station access, contact plan, command authentication, data security, and outage recovery",
+      "required_for": ["command", "telemetry", "payload delivery", "conjunction response"]
+    },
+    {
+      "input_id": "adcs_navigation_and_safe_mode_design",
+      "state": "REQUIRED_UNSEATED",
+      "description": "sensors, actuators, momentum management, detumble, pointing, ephemeris, fault detection, safe attitude, and recovery authority",
+      "required_for": ["power generation", "thermal control", "payload pointing", "communications"]
+    },
+    {
+      "input_id": "software_configuration_and_verification_baseline",
+      "state": "REQUIRED_UNSEATED",
+      "description": "flight and ground software requirements, configuration, tests, autonomy, time, command validation, update and rollback, and fault management",
+      "required_for": ["command safety", "mode control", "data integrity", "recovery"]
+    },
+    {
+      "input_id": "debris_disposal_and_passivation_plan",
+      "state": "REQUIRED_UNSEATED",
+      "description": "applicable disposal deadline and success target, manoeuvre capability, reserve, passivation, design for demise or controlled re-entry, and compliance verification",
+      "required_for": ["launch authorization", "end-of-life", "orbital sustainability"]
+    },
+    {
+      "input_id": "supplier_test_and_acceptance_evidence",
+      "state": "REQUIRED_UNSEATED",
+      "description": "supplier controls, critical items, parts traceability, analyses, environmental tests, software tests, nonconformance closure, reviews, and waivers",
+      "required_for": ["flight acceptance", "configuration integrity", "residual risk acceptance"]
+    }
+  ],
+  "operational_invariants": [
+    {
+      "invariant_id": "mission_requirements_and_configuration_recoverable",
+      "statement": "Mission success criteria, system requirements, interfaces, verification evidence, waivers, and as-flown configuration remain consistent and recoverable.",
+      "scope": "mission_and_configuration_management",
+      "predicate": {"value_type": "set[string]", "operator": "contains_all", "target": ["requirements", "interfaces", "verification", "waivers", "as_flown_configuration"]},
+      "horizon": {"kind": "project_and_mission_lifecycle"},
+      "consequence": {"end_state_id": "unverified_or_unrecoverable_flight_configuration", "description": "launch or operations proceed without knowing which requirements and evidence govern the spacecraft"},
+      "source_ids": ["ecss_project_management", "ecss_product_assurance"],
+      "input_ids": ["mission_objectives_and_success_criteria", "software_configuration_and_verification_baseline", "supplier_test_and_acceptance_evidence"]
+    },
+    {
+      "invariant_id": "launch_interface_and_structural_limits_met",
+      "statement": "Mass, volume, centre of mass, inertia, loads, vibration, shock, deployment, and mechanical interfaces remain within the launch provider's accepted limits with declared margins.",
+      "scope": "launch_and_mechanical",
+      "predicate": {"value_type": "number_or_vector", "operator": "within", "target": "accepted_launch_interface_envelope", "target_input_id": "mass_volume_and_mechanical_budgets"},
+      "horizon": {"kind": "gate", "before": "launch"},
+      "consequence": {"end_state_id": "launch_rejection_or_mechanical_mission_loss", "description": "the spacecraft is rejected, damaged, fails to deploy, or destabilizes after separation"},
+      "source_ids": ["ecss_project_management", "ecss_product_assurance"],
+      "input_ids": ["orbit_launch_and_regulatory_baseline", "mass_volume_and_mechanical_budgets", "supplier_test_and_acceptance_evidence"]
+    },
+    {
+      "invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "statement": "Generation, storage, distribution, margins, and safe-mode loads keep the spacecraft power-positive and the battery within its authorized state envelope in every required mission case.",
+      "scope": "electrical_power",
+      "predicate": {"value_type": "state_gate", "operator": "within", "target": "mission_power_and_battery_envelope", "target_input_id": "power_energy_and_battery_budget"},
+      "horizon": {"kind": "continuous", "during": "ground, launch, eclipse, operations, safe mode, and disposal"},
+      "consequence": {"end_state_id": "energy_depletion_or_battery_failure", "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability"},
+      "source_ids": ["ecss_product_assurance"],
+      "input_ids": ["power_energy_and_battery_budget", "adcs_navigation_and_safe_mode_design", "thermal_environment_model_and_limits"]
+    },
+    {
+      "invariant_id": "thermal_limits_maintained",
+      "statement": "All critical hardware remains inside qualified and operational temperature limits across required attitudes, eclipses, payload duty cycles, degradation, and safe mode.",
+      "scope": "thermal_control",
+      "predicate": {"value_type": "number_or_vector", "operator": "within", "target": "qualified_component_thermal_envelopes", "target_input_id": "thermal_environment_model_and_limits"},
+      "horizon": {"kind": "continuous", "through": "mission and disposal"},
+      "consequence": {"end_state_id": "thermal_degradation_or_failure", "description": "components fail, age rapidly, lose calibration, or create a battery or structural hazard"},
+      "source_ids": ["ecss_product_assurance"],
+      "input_ids": ["thermal_environment_model_and_limits", "power_energy_and_battery_budget", "adcs_navigation_and_safe_mode_design"]
+    },
+    {
+      "invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "statement": "The spacecraft can determine and control attitude, detumble, maintain power and thermal safe attitudes, point payload and antennas, and recover from admitted faults.",
+      "scope": "adcs_and_fault_recovery",
+      "predicate": {"value_type": "set[string]", "operator": "contains_all", "target": ["detumble", "state_estimation", "safe_attitude", "payload_pointing", "antenna_pointing", "fault_recovery"]},
+      "horizon": {"kind": "continuous", "from": "separation", "to": "passivation"},
+      "consequence": {"end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode", "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence"},
+      "source_ids": ["ecss_product_assurance", "ecss_risk_management"],
+      "input_ids": ["adcs_navigation_and_safe_mode_design", "software_configuration_and_verification_baseline"]
+    },
+    {
+      "invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "statement": "Authenticated command, health telemetry, time, orbit data, ground contact, and payload-data delivery remain within the mission latency and integrity requirements.",
+      "scope": "communications_ground_and_data",
+      "predicate": {"value_type": "set[string]", "operator": "contains_all", "target": ["authenticated_command", "health_telemetry", "time_and_orbit", "ground_contact", "payload_delivery"]},
+      "horizon": {"kind": "mission_defined_contact_and_latency_windows"},
+      "consequence": {"end_state_id": "loss_of_command_health_knowledge_or_mission_data", "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product"},
+      "source_ids": ["ecss_project_management", "ecss_product_assurance"],
+      "input_ids": ["communications_and_ground_segment_budget", "software_configuration_and_verification_baseline", "mission_objectives_and_success_criteria"]
+    },
+    {
+      "invariant_id": "radiation_and_parts_dependability_basis_preserved",
+      "statement": "Parts, shielding, architecture, fault handling, derating, critical-item controls, and test evidence remain adequate for the declared radiation environment and mission duration.",
+      "scope": "radiation_and_dependability",
+      "predicate": {"value_type": "boolean", "operator": "==", "target": true, "target_input_id": "radiation_environment_and_parts_assurance"},
+      "horizon": {"kind": "mission_lifetime"},
+      "consequence": {"end_state_id": "radiation_induced_degradation_or_single_event_loss", "description": "electronics degrade, upset, latch, corrupt state, or fail beyond the recovery design"},
+      "source_ids": ["ecss_product_assurance"],
+      "input_ids": ["radiation_environment_and_parts_assurance", "supplier_test_and_acceptance_evidence", "software_configuration_and_verification_baseline"]
+    },
+    {
+      "invariant_id": "flight_software_and_command_authority_integrity_preserved",
+      "statement": "Only authenticated, validated, correctly sequenced commands and approved software configurations can change safety-critical spacecraft state, with tested fault containment and recovery.",
+      "scope": "software_and_cyber_control",
+      "predicate": {"value_type": "boolean", "operator": "==", "target": true, "target_input_id": "software_configuration_and_verification_baseline"},
+      "horizon": {"kind": "continuous", "from": "integration", "to": "passivation"},
+      "consequence": {"end_state_id": "unauthorized_or_invalid_spacecraft_state", "description": "software or command error causes unsafe mode, corrupted data, resource depletion, collision exposure, or mission loss"},
+      "source_ids": ["ecss_product_assurance", "ecss_project_management"],
+      "input_ids": ["software_configuration_and_verification_baseline", "communications_and_ground_segment_budget"]
+    },
+    {
+      "invariant_id": "debris_mitigation_disposal_and_passivation_capability_preserved",
+      "statement": "The spacecraft retains the verified resources, command path, manoeuvre or natural-decay basis, passivation functions, and records needed to meet the applicable debris, disposal, and re-entry obligations.",
+      "scope": "orbital_sustainability_and_end_of_life",
+      "predicate": {"value_type": "set[string]", "operator": "contains_all", "target": "mission_specific_debris_compliance_set", "target_input_id": "debris_disposal_and_passivation_plan"},
+      "horizon": {"kind": "design_through_post_mission_disposal"},
+      "consequence": {"end_state_id": "noncompliant_derelict_or_breakup_risk", "description": "the spacecraft cannot vacate the protected orbit, passivate stored energy, or satisfy re-entry and debris obligations"},
+      "source_ids": ["esa_debris_requirements", "esa_space_environment_2025"],
+      "input_ids": ["orbit_launch_and_regulatory_baseline", "debris_disposal_and_passivation_plan", "power_energy_and_battery_budget", "communications_and_ground_segment_budget"]
+    }
+  ],
+  "pressure_routes": [
+    {
+      "pressure_id": "launch_interface_or_environment_exceedance",
+      "kind": "direct",
+      "description": "mass, mechanical interface, loads, vibration, shock, cleanliness, or launch environment exceeds the verified spacecraft envelope",
+      "target_invariant_ids": ["launch_interface_and_structural_limits_met", "mission_requirements_and_configuration_recoverable"],
+      "exposure_or_failure_routes": ["launch rejection", "structural damage", "connector or harness failure", "latent workmanship defect"],
+      "health_or_mission_effects": ["schedule loss", "failure at launch", "deployment failure", "early mission loss"],
+      "source_ids": ["ecss_project_management", "ecss_product_assurance"]
+    },
+    {
+      "pressure_id": "separation_or_deployment_failure",
+      "kind": "direct",
+      "description": "spacecraft separation, antenna, solar array, cover, or other deployment fails or leaves an unsafe state",
+      "target_invariant_ids": ["launch_interface_and_structural_limits_met", "power_energy_balance_and_battery_safety_maintained", "attitude_navigation_and_safe_recovery_available", "command_telemetry_and_payload_data_chain_available"],
+      "exposure_or_failure_routes": ["mechanism jam", "incomplete release", "unexpected tip-off rate", "blocked array or antenna"],
+      "health_or_mission_effects": ["power-negative state", "no communications", "uncontrolled attitude", "total mission loss"],
+      "source_ids": ["ecss_product_assurance"]
+    },
+    {
+      "pressure_id": "power_negative_energy_cycle",
+      "kind": "common_cause_descendant",
+      "description": "generation, pointing, eclipse, degradation, battery capacity, or loads create a repeated energy deficit",
+      "target_invariant_ids": ["power_energy_balance_and_battery_safety_maintained", "command_telemetry_and_payload_data_chain_available", "debris_mitigation_disposal_and_passivation_capability_preserved"],
+      "exposure_or_failure_routes": ["array underperformance", "long eclipse", "unexpected load", "battery degradation", "loss of sun pointing"],
+      "health_or_mission_effects": ["brownout", "battery damage", "safe-mode loop", "loss of payload and disposal capability"],
+      "source_ids": ["ecss_product_assurance"]
+    },
+    {
+      "pressure_id": "thermal_hot_or_cold_excursion",
+      "kind": "compound",
+      "description": "attitude, eclipse, payload duty, heater failure, radiator condition, degradation, or model error drives hardware outside its qualified temperature envelope",
+      "target_invariant_ids": ["thermal_limits_maintained", "power_energy_balance_and_battery_safety_maintained", "mission_requirements_and_configuration_recoverable"],
+      "exposure_or_failure_routes": ["overheating", "overcooling", "thermal cycling", "heater energy depletion", "model-test mismatch"],
+      "health_or_mission_effects": ["battery hazard", "sensor drift", "payload calibration loss", "component failure", "structural distortion"],
+      "source_ids": ["ecss_product_assurance"]
+    },
+    {
+      "pressure_id": "radiation_degradation_or_single_event_effect",
+      "kind": "common_cause_descendant",
+      "description": "total ionizing dose, displacement damage, charging, or a single-event effect exceeds the parts and architectural protection basis",
+      "target_invariant_ids": ["radiation_and_parts_dependability_basis_preserved", "flight_software_and_command_authority_integrity_preserved", "power_energy_balance_and_battery_safety_maintained", "command_telemetry_and_payload_data_chain_available"],
+      "exposure_or_failure_routes": ["bit upset", "latch-up", "functional interrupt", "memory corruption", "sensor degradation", "solar array degradation"],
+      "health_or_mission_effects": ["reset", "corrupted command or data", "permanent electronics failure", "progressive mission degradation"],
+      "source_ids": ["ecss_product_assurance"]
+    },
+    {
+      "pressure_id": "attitude_determination_or_control_loss",
+      "kind": "common_cause_descendant",
+      "description": "sensor, actuator, software, momentum, navigation, or configuration failure defeats attitude knowledge or control",
+      "target_invariant_ids": ["attitude_navigation_and_safe_recovery_available", "power_energy_balance_and_battery_safety_maintained", "thermal_limits_maintained", "command_telemetry_and_payload_data_chain_available"],
+      "exposure_or_failure_routes": ["tumbling", "lost sun pointing", "lost antenna pointing", "lost payload pointing", "momentum saturation"],
+      "health_or_mission_effects": ["energy depletion", "thermal excursion", "loss of contact", "unusable observations", "disposal failure"],
+      "source_ids": ["ecss_product_assurance", "ecss_risk_management"]
+    },
+    {
+      "pressure_id": "communications_or_ground_segment_outage",
+      "kind": "dependency",
+      "description": "space link, spectrum authorization, ground station, network, key material, operations staffing, time, or ephemeris becomes unavailable or invalid",
+      "target_invariant_ids": ["command_telemetry_and_payload_data_chain_available", "flight_software_and_command_authority_integrity_preserved", "debris_mitigation_disposal_and_passivation_capability_preserved"],
+      "exposure_or_failure_routes": ["missed passes", "link margin loss", "ground outage", "key or credential loss", "spectrum interference", "wrong orbit data"],
+      "health_or_mission_effects": ["loss of command", "telemetry blindness", "payload data loss", "missed conjunction or disposal action"],
+      "source_ids": ["ecss_project_management", "ecss_risk_management"]
+    },
+    {
+      "pressure_id": "flight_software_fault_or_invalid_command",
+      "kind": "common_cause_descendant",
+      "description": "requirements, implementation, timing, autonomy, state machine, update, operator procedure, or command validation fails",
+      "target_invariant_ids": ["flight_software_and_command_authority_integrity_preserved", "attitude_navigation_and_safe_recovery_available", "power_energy_balance_and_battery_safety_maintained", "command_telemetry_and_payload_data_chain_available"],
+      "exposure_or_failure_routes": ["deadlock", "mode loop", "bad parameter", "unsafe sequence", "failed update", "unauthorized command"],
+      "health_or_mission_effects": ["unsafe state", "resource depletion", "loss of contact", "corrupted payload data", "mission loss"],
+      "source_ids": ["ecss_product_assurance", "ecss_project_management"]
+    },
+    {
+      "pressure_id": "payload_or_data_product_failure",
+      "kind": "direct",
+      "description": "payload hardware, calibration, pointing, timing, processing, storage, downlink, or ground pipeline fails the mission product requirements",
+      "target_invariant_ids": ["mission_requirements_and_configuration_recoverable", "attitude_navigation_and_safe_recovery_available", "command_telemetry_and_payload_data_chain_available", "thermal_limits_maintained"],
+      "exposure_or_failure_routes": ["sensor failure", "calibration drift", "pointing error", "storage overflow", "pipeline corruption", "latency exceedance"],
+      "health_or_mission_effects": ["invalid observations", "coverage loss", "late products", "failure of mission success criteria"],
+      "source_ids": ["ecss_product_assurance", "ecss_risk_management"]
+    },
+    {
+      "pressure_id": "supplier_critical_item_or_configuration_escape",
+      "kind": "dependency",
+      "description": "a supplier, part, material, process, software item, nonconformance, waiver, counterfeit, or configuration discrepancy escapes assurance",
+      "target_invariant_ids": ["mission_requirements_and_configuration_recoverable", "launch_interface_and_structural_limits_met", "radiation_and_parts_dependability_basis_preserved", "flight_software_and_command_authority_integrity_preserved"],
+      "exposure_or_failure_routes": ["latent defect", "wrong part or version", "unclosed nonconformance", "insufficient test", "supplier discontinuity"],
+      "health_or_mission_effects": ["launch delay", "unquantified residual risk", "early failure", "loss of recovery capability"],
+      "source_ids": ["ecss_product_assurance", "ecss_project_management"]
+    },
+    {
+      "pressure_id": "orbital_collision_or_conjunction_response_failure",
+      "kind": "direct",
+      "description": "debris environment, tracking uncertainty, communication delay, propulsion, decision authority, or manoeuvre planning prevents an adequate conjunction response",
+      "target_invariant_ids": ["command_telemetry_and_payload_data_chain_available", "attitude_navigation_and_safe_recovery_available", "debris_mitigation_disposal_and_passivation_capability_preserved"],
+      "exposure_or_failure_routes": ["conjunction", "late warning", "insufficient manoeuvre reserve", "failed command", "new conjunction after manoeuvre"],
+      "health_or_mission_effects": ["collision", "spacecraft loss", "debris generation", "mission interruption"],
+      "source_ids": ["esa_space_environment_2025", "esa_debris_requirements"]
+    },
+    {
+      "pressure_id": "end_of_life_disposal_or_passivation_failure",
+      "kind": "compound",
+      "description": "propulsion, power, communications, attitude, software, reserve, passivation, orbit prediction, or regulatory planning is unavailable at end of mission",
+      "target_invariant_ids": ["debris_mitigation_disposal_and_passivation_capability_preserved", "power_energy_balance_and_battery_safety_maintained", "command_telemetry_and_payload_data_chain_available", "attitude_navigation_and_safe_recovery_available"],
+      "exposure_or_failure_routes": ["failed deorbit manoeuvre", "insufficient reserve", "loss of command", "unpassivated stored energy", "noncompliant natural decay"],
+      "health_or_mission_effects": ["persistent derelict", "break-up risk", "noncompliance", "hazard to other missions or re-entry population"],
+      "source_ids": ["esa_debris_requirements", "esa_space_environment_2025"]
+    }
+  ],
+  "controls": [
+    {"control_id": "requirements_configuration_and_review_chain", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["supplier_critical_item_or_configuration_escape", "flight_software_fault_or_invalid_command"]},
+    {"control_id": "system_budget_and_margin_control", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["power_negative_energy_cycle", "thermal_hot_or_cold_excursion", "launch_interface_or_environment_exceedance"]},
+    {"control_id": "fault_detection_isolation_and_safe_mode", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["radiation_degradation_or_single_event_effect", "attitude_determination_or_control_loss", "flight_software_fault_or_invalid_command"]},
+    {"control_id": "independent_verification_and_environmental_test", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["supplier_critical_item_or_configuration_escape", "thermal_hot_or_cold_excursion", "launch_interface_or_environment_exceedance"]},
+    {"control_id": "ground_segment_redundancy_and_command_security", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["communications_or_ground_segment_outage", "flight_software_fault_or_invalid_command"]},
+    {"control_id": "disposal_reserve_and_compliance_verification", "effectiveness_state": "UNSEATED", "target_pressure_ids": ["end_of_life_disposal_or_passivation_failure", "orbital_collision_or_conjunction_response_failure"]}
+  ],
+  "common_causes": [
+    {
+      "cause_id": "loss_of_attitude_control",
+      "descendant_pressure_ids": ["attitude_determination_or_control_loss", "power_negative_energy_cycle", "thermal_hot_or_cold_excursion", "communications_or_ground_segment_outage", "end_of_life_disposal_or_passivation_failure"],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    },
+    {
+      "cause_id": "radiation_or_space_weather_event",
+      "descendant_pressure_ids": ["radiation_degradation_or_single_event_effect", "power_negative_energy_cycle", "flight_software_fault_or_invalid_command", "communications_or_ground_segment_outage"],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    },
+    {
+      "cause_id": "configuration_and_verification_breakdown",
+      "descendant_pressure_ids": ["supplier_critical_item_or_configuration_escape", "flight_software_fault_or_invalid_command", "launch_interface_or_environment_exceedance", "end_of_life_disposal_or_passivation_failure"],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    }
+  ],
+  "evidence_policy": {
+    "state": "DESIGN_TIME_NO_MISSION_SPECIFIC_EVIDENCE",
+    "required_channels": ["requirements and verification matrix", "mass power thermal and data budgets", "radiation and dependability analyses", "environmental test records", "software test and configuration records", "telemetry and trend limits", "ground contact and command logs", "conjunction and disposal compliance records"],
+    "rule": "flight evidence may update states but cannot replace missing qualification or create risk identity"
+  },
+  "likelihood_policy": {
+    "state": "UNSEATED_UNTIL_MISSION_MODELS_AND_DATA",
+    "global_ranking": "WITHHELD",
+    "rule": "reliability, radiation, collision, launch, supplier, and disposal likelihoods require mission-specific models and evidence"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_SMALL_SATELLITE_MISSION_HAZARDS_ONLY",
+    "standards_boundary": "ECSS and ESA sources establish reference structure; the mission's tailored standards, launcher, licensing authority, and contracts govern",
+    "engineering_boundary": "no numerical design or launch decision is authorized until all REQUIRED_UNSEATED budgets and evidence are supplied",
+    "use_gate": "formal mission reviews must seat project-specific requirements, models, tests, waivers, and residual-risk acceptance"
+  }
+}

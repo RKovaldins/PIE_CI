@@ -1,0 +1,81 @@
+{
+  "mcpServers": {
+    "pie-host-runtime": {
+      "command": "python",
+      "args": [
+        "./mcp_proxy/pie_mcp_proxy_v0_1.py"
+      ],
+      "cwd": "./",
+      "env_vars": [
+        "PIE_ASSISTANT_HOST",
+        "PIE_ASSISTANT_PORT",
+        "PIE_HOST_XI_ROOT",
+        "PIE_RUNTIME_PYTHON",
+        "PLUGIN_ROOT",
+        "PLUGIN_DATA",
+        "PATH",
+        "SYSTEMROOT",
+        "SYSTEMDRIVE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "PYTHONUTF8",
+        "PYTHONIOENCODING"
+      ],
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 600
+    },
+    "pie-plugin-solver": {
+      "command": "python",
+      "args": [
+        "./mcp_proxy/pie_system_solver_v0_1.py"
+      ],
+      "cwd": "./",
+      "env_vars": [
+        "PIE_RUNTIME_PYTHON",
+        "PLUGIN_ROOT",
+        "PLUGIN_DATA",
+        "PATH",
+        "SYSTEMROOT",
+        "SYSTEMDRIVE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "PYTHONUTF8",
+        "PYTHONIOENCODING"
+      ],
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 600
+    },
+    "pie-solver": {
+      "command": "python",
+      "args": [
+        "./mcp_proxy/pie_domain_solver_v0_1.py"
+      ],
+      "cwd": "./",
+      "env_vars": [
+        "PIE_RUNTIME_PYTHON",
+        "PLUGIN_ROOT",
+        "PLUGIN_DATA",
+        "PATH",
+        "SYSTEMROOT",
+        "SYSTEMDRIVE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "PYTHONUTF8",
+        "PYTHONIOENCODING"
+      ],
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 600
+    },
+    "serena": {
+      "url": "http://127.0.0.1:9121/mcp",
+      "startup_timeout_sec": 180,
+      "tool_timeout_sec": 120
+    }
+  }
+}

@@ -1,0 +1,26 @@
+version: v0.1-proposed
+owner: thepppanda
+description: |
+  Proposed orchestrator manifest for one-shot orchestration of PIE lanes.
+  This manifest lives in orchestrator/proposed_orchestrator and is intended
+  to be used by the proposed orchestrator CLI (orchestrator.py).
+default_run:
+  lanes:
+    - name: lane_a_world_runtime
+      entry: "CABBAGE UNIVERSE/run_lane_a_world_runtime_cycle_0002_v0_1.py"
+      type: subprocess
+      note: "Lane A carrier-local world/runtime runner (CABBAGE UNIVERSE)."
+    - name: lane_b_observer
+      entry: "EPOCH 11/runner/run_lane_b_cycle_5_theory_convergence_replay_v0_1.py"
+      type: subprocess
+      note: "Lane B epoch-authority observer-side runner (EPOCH 11/runner)."
+  collision:
+    name: lane_ab_collision
+    entry: "CABBAGE UNIVERSE/run_lane_ab_same_same_interrogation_v0_1.py"
+    type: subprocess
+    depends_on: [lane_a_world_runtime, lane_b_observer]
+env:
+  require_cpp: false
+notes:
+  - "This is a proposed manifest. Adjust lane entry paths if you want to point to different runner scripts."
+  - "The orchestrator will run lanes in parallel and, if all lanes succeed, run the collision entry."

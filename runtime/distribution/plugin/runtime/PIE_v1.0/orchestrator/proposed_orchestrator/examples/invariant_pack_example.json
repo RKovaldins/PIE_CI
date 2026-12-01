@@ -1,0 +1,12 @@
+{
+  "name": "exact_transport_ring_v0_1_example",
+  "description": "Minimal invariant pack for exact binary transport ring (toy example).",
+  "params": {
+    "ring_size": 8,
+    "initial_occupied": [0, 3],
+    "period": 8,
+    "typed_orientation": "cw"
+  },
+  "author": "proposed_orchestrator",
+  "version": "v0_1"
+}

@@ -1,0 +1,159 @@
+{
+  "schema": "compare_recoverably_debt_v0_2",
+  "symbol": "D_ab",
+  "definition": "CompareRecoverably(S_a,S_b;C_ab)",
+  "order": 0,
+  "Delta_ab": {
+    "name": "Delta_ab",
+    "order": 0,
+    "carrier": "source-linked declaration-incidence delta",
+    "full": {
+      "K_history": 8.0,
+      "K_zoo": 0.0,
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_hessian": -1.0,
+      "K_comparison": 8.0,
+      "K_forcing": 32.0,
+      "document_kind": 1.0
+    },
+    "substantive": {
+      "K_history": 8.0,
+      "K_zoo": 0.0,
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_hessian": -1.0,
+      "K_comparison": 8.0,
+      "K_forcing": 32.0
+    },
+    "sector_blocks": {
+      "E_grid": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_comparison": 8.0
+      },
+      "E_curvature": {
+        "K_zoo": 0.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0
+      },
+      "E_reuse": {
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0
+      },
+      "E_pressure": {
+        "K_history": 8.0,
+        "K_cache": 20.0
+      },
+      "E_force": {
+        "K_forcing": 32.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_comparison": 8.0
+      },
+      "E_composition": {
+        "K_forcing": 32.0,
+        "K_lineage": 18.0,
+        "K_history": 8.0
+      }
+    },
+    "group_norms": {
+      "E_grid": 21.2602916254693,
+      "E_curvature": 8.06225774829855,
+      "E_reuse": 42.567593307585526,
+      "E_pressure": 21.540659228538015,
+      "E_force": 42.567593307585526,
+      "E_composition": 37.57658845611187
+    },
+    "top_substantive_features": [
+      "K_forcing",
+      "K_cache",
+      "K_lineage",
+      "K_history",
+      "K_comparison"
+    ]
+  },
+  "rho_ab": {
+    "user_external_pressure": [
+      "construction obligations require implementation"
+    ],
+    "user_next_seed": [],
+    "no_user_typed_residue": [
+      "Program execution and world consequences are not observed by this specification-incidence comparison.",
+      "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+      "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+    ],
+    "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+  },
+  "nu_ab": {
+    "user_only_features": [
+      "plan_interface::I_request_field",
+      "plan_interface::I_admission_effect",
+      "plan_interface::I_coordinate_trace",
+      "plan_interface::I_part_glue",
+      "plan_interface::I_system_domain",
+      "plan_interface::I_gap_generation",
+      "plan_interface::I_chart_curvature",
+      "plan_interface::I_return_schedule",
+      "plan_interface::I_change_restart",
+      "plan_interface::I_install_witness"
+    ],
+    "no_user_only_features": [
+      "pile_constituent::C_request",
+      "pile_constituent::C_ratio",
+      "pile_constituent::C_gauge",
+      "pile_constituent::C_zoo_packet",
+      "pile_constituent::C_zoo_comparator",
+      "pile_constituent::C_zoo_index",
+      "pile_constituent::C_zoo_pile",
+      "pile_constituent::C_zoo_ledger",
+      "pile_constituent::C_staged_atlas",
+      "pile_constituent::C_staged_receipt",
+      "pile_constituent::C_runtime_atlas",
+      "pile_constituent::C_atlas_cli",
+      "pile_constituent::C_sort2",
+      "pile_constituent::C_sort_exact",
+      "pile_constituent::C_cache",
+      "pile_constituent::C_assistant",
+      "pile_constituent::C_cache_readme",
+      "pile_constituent::C_cache_tests",
+      "pile_constituent::C_cross_tool",
+      "pile_constituent::C_cross_comparator",
+      "pile_constituent::C_cross_receipt",
+      "pile_constituent::C_response_tool",
+      "pile_constituent::C_lane_arity",
+      "pile_constituent::C_rank_atlas",
+      "pile_constituent::C_physics_atlas",
+      "pile_constituent::C_sector_atlas",
+      "pile_constituent::C_field_atlas",
+      "pile_constituent::C_inventory",
+      "pile_constituent::C_runtime_status",
+      "pile_constituent::C_forcing_request",
+      "pile_constituent::C_forcing_spec"
+    ],
+    "quotient_features": [
+      "document_kind"
+    ],
+    "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+  },
+  "W_C": {
+    "name": "W_C",
+    "compare_receipt_sha256": "72da542fcbb7ea0fa159067e53f70bf2dc9a6deca5f782ecc780b22beb69a663",
+    "transfer_receipt_sha256": "83d1a7acb047f4eab667db5086c67def0cb77852d36ee7964961aacd827e9d8c",
+    "same_parent": true,
+    "same_child_false": true,
+    "alignment_declared": true,
+    "substantive_mask_declared": true,
+    "deletion_leaves_residue": true,
+    "weak_instruction_preserved": true
+  },
+  "descendant_faces": {
+    "D_ab^(1)": "not built",
+    "D_ab^(2)": "cross_lane_hessian_upgrade_v0_1.json"
+  },
+  "interpretation": "recoverable comparison debt at lawful order 0; higher-order faces descend from the same comparator object",
+  "sha256": "8fdfb83162935698f3294abcf9bac428d63e8818438fd9817610b8ca8f1d45d9"
+}

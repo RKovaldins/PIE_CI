@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\title{Recoverable Proof Closure and Manuscript Realization\\A PIE Workflow Demonstration}
+\author{}
+\date{October 31, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a manuscript-realization path inside PIE by comparing the
+recoverable-proof-closure theorem with the authoring mechanics of OpenResearch's
+\texttt{orx-paper} skill. The resulting path retains source-bound claims,
+assumptions, proof and evidence references, boundaries and unresolved relations;
+the coordinating language model authors the text, and an explicit local executor
+compiles it. An actual null-aperture experiment provides the worked case:
+opposite-sign response producers have the same metric, but an upstream signed
+determinant supplies a complementary carrier that restores distinguishability.
+Document compilation, experimental observation and theorem seating remain
+distinct operations.
+\end{abstract}
+
+\section{Construction basis}
+The governing theorem describes a packet
+\begin{equation}
+ \theta=(A_\theta,C_\theta,\Pi_\theta,B_\theta,\rho_\theta,
+ \operatorname{Prov}_\theta),
+ \label{eq:packet}
+\end{equation}
+containing assumptions, a claimed consequence, a proof ledger, a boundary,
+residue and provenance. Its conditional closure requires sound admitted
+transitions, non-erasing sorting, faithful recovery and honest residue
+handling~\cite{proofclosure}. Compilation seats a result of a lawful derivation;
+it does not create the inferential consequence.
+
+The comparison target is an authoring mechanism. OpenResearch's
+\texttt{orx-paper} provides instructions for actual LaTeX files, templates,
+citations, measured results and compiler feedback~\cite{orx}. Those operations
+realize a research account as a document. They do not supply a general proof
+checker. PIE therefore retains the governing research packet and adapts the
+document mechanics, rather than transferring the research to another
+orchestrator.
+
+\section{A concrete research obstruction}
+The source experiment contains two actual clean diagonal response producers:
+\begin{equation}
+ R_\pm=\pm\operatorname{diag}
+ \left(\frac{11}{4\sqrt{2}},\frac{11}{4\sqrt{2}},\frac{11}{4}\right).
+ \label{eq:producer}
+\end{equation}
+With the declared identity index bridge and Euclidean frame metric,
+\begin{equation}
+ g(R_+)=g(R_-)=R_\pm^{T}R_\pm
+ =\operatorname{diag}\left(\frac{121}{32},\frac{121}{32},\frac{121}{16}\right).
+ \label{eq:metric}
+\end{equation}
+Metric-only observation cannot distinguish the two producers. Their determinants,
+computed from retained source matrices before metric-only export, are
+\begin{equation}
+ \det R_\pm=\pm\frac{1331}{128}.
+ \label{eq:determinant}
+\end{equation}
+This additional source measurement is not a sign inferred from the metric.
+
+Define the explicit source signature and visible aperture by
+\begin{equation}
+ x=(g_{00},g_{11},g_{22},\det R)^T,
+ \qquad A=[I_3\mid0].
+ \label{eq:aperture}
+\end{equation}
+The difference between the two signatures is
+\(d=(0,0,0,1331/64)^T\). Thus \(d\ne0\) while \(Ad=0\): the
+distinction is null under this aperture. It is neither absent nor permission to
+discard a producer.
+
+\section{Null analysis changes the next operation}
+Two actual native \texttt{ReadoutTransport} executions retain identical source
+signatures and visible metric readings. They differ only in whether the
+determinant carrier survives the export:
+\begin{equation}
+ M_0=\operatorname{diag}(1,1,1,0),\qquad M_1=I_4.
+ \label{eq:joint}
+\end{equation}
+The erased case has no joint inverse. The retained case has the displayed exact
+inverse \(M_1^{-1}=I_4\), so the supplied signature is recoverable. The native
+receipts report the results in Table~\ref{tab:results}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Carrier export & Joint rank & Signature recoverable \\
+\midrule
+Erased & 3 & No \\
+Retained & 4 & Yes \\
+\bottomrule
+\end{tabular}
+\caption{Actual source-bound readouts. The rank values select
+\texttt{/actual\_results/0/joint\_rank} in the packaged
+\texttt{NULL\_ERASED.json} and \texttt{NULL\_RETAINED.json} witnesses.}
+\label{tab:results}
+\end{table}
+
+The coordinating LLM chose the candidate upstream determinant carrier; the
+existing executor checked the explicit maps and their consequences. This is a
+documented research move, not a claim that the runtime autonomously invented
+the carrier. It unblocks distinguishability without selecting a preferred
+physical orientation. The recovery claim concerns the stated signature and
+clean family, not arbitrary response matrices.
+
+\section{The PIE-owned authoring path}
+\texttt{PrepareManuscript} checks the current governing sources and evidence
+selectors, preserves claim roles, assumptions, proof references, boundaries and
+residue, and writes immutable authoring inputs. The coordinating LLM then writes
+the actual TeX. \texttt{CompileManuscript} rechecks those inputs and sources,
+stages declared companion files and invokes the local compiler. It returns the
+actual TeX, PDF, logs and build receipt from a unique output directory.
+
+These are document-realization operations. Their receipt explicitly leaves
+proof-closure assessment to the admitted proof mechanism. The mathematical identity
+\(M_1^{-1}M_1=I_4\) is explicit in the worked chart; general proof acceptance
+continues to depend on the admitted proof mechanism and its witnesses. Current
+source bytes and a successful PDF build do not establish semantic citation
+support or arbitrary proof soundness.
+
+\section{Retained questions}
+The full functional-action pullback selecting response producers remains a
+separate open relation. Distinguishing the two source orientations does not
+choose one. Those questions do not prevent a labelled research draft from
+preserving the observed result and the construction that produced it.
+
+The reusable payoff is the manuscript path: the larger record of research can
+enter the same source-bound interface, including failed branches and unresolved
+relations, while further writing exposes any missing connections that deserve
+another research operation.
+
+\section*{Attribution and evidence}
+The authoring mechanics adapt the MIT-licensed \texttt{orx-paper} skill at the
+pinned commit beginning \texttt{f6b1ff31b25e3252}; the source ledger carries its
+complete identifier. The native experiments reported
+here ran in PIE. No experiment is attributed to the OpenResearch harness.
+The accompanying prepared-input ledger preserves exact source hashes and JSON
+readout pointers. This document is an exercised workflow example.
+
+\begin{thebibliography}{9}
+\bibitem{proofclosure} PIE theory archive.
+\emph{On the Lawful Construction of Theorems by Recoverable Proof Closure},
+v0.1. Packaged source: \texttt{PROOF\_CLOSURE\_THEOREM.md}; SHA-256 begins
+\texttt{14ee6e326f220b2c}.
+\bibitem{orx} alphaXiv. \emph{OpenResearch: orx-paper authoring skill}.
+Pinned source and MIT license accompany this example.
+\url{https://github.com/alphaXiv/OpenResearch}.
+\end{thebibliography}
+\end{document}

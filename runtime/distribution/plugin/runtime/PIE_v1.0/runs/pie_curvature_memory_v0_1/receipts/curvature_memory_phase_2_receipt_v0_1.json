@@ -1,0 +1,16 @@
+{
+  "schema": "pie_curvature_memory_phase_2_receipt_v0_1",
+  "generated_at": "2026-08-19T16:07:27.335115+00:00",
+  "mode": "SHADOW_READ",
+  "phase": "SHADOW_READ",
+  "chart_id": "epoch_13_curvature_memory_chart_v0_2",
+  "limits": {
+    "mode_bound": "SHADOW_READ",
+    "max_memory_count": 64,
+    "max_per_write_norm": 0.0,
+    "max_total_curvature_norm": 0.0,
+    "max_selection_influence": 0.2,
+    "ablation_supported": true
+  },
+  "verdict": "CURVATURE_MEMORY_PHASE_2_SHADOW_READ_SEATED"
+}

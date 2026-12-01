@@ -1,0 +1,60 @@
+{
+  "normative_contract": "architecture/ratio_construendi_workspace_contract_v0_1.json",
+  "piles": [
+    {
+      "historical_parent_epoch": "EPOCH 5",
+      "historical_parent_work": "theory_zoo",
+      "pile_id": "epoch_5_theory_zoo_generative_structure_v0_1",
+      "read_path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "runs/constraint_pile_factory_v0_1/EPOCH_5_THEORY_ZOO_GENERATIVE_STRUCTURE_LATEST_v0_1.json",
+      "spec_path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+      "status": "ACTIVE_CONSTRUCTION_SURFACE"
+    },
+    {
+      "historical_parent_epoch": "EPOCH 13",
+      "historical_parent_work": "self_projection_and_conjugate_operational_lanes",
+      "pile_id": "sweep_transport_operator_v0_1",
+      "read_path": "piles/sweep_transport_operator_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "runs/constraint_pile_factory_v0_1/SWEEP_TRANSPORT_OPERATOR_LATEST_v0_1.json",
+      "spec_path": "piles/sweep_transport_operator_v0_1/PILE_SPEC_v0_1.json",
+      "status": "ACTIVE_CONSTRUCTION_SURFACE"
+    },
+    {
+      "historical_parent_epoch": "EPOCH 5",
+      "historical_parent_work": "theory_zoo_response_hessian_with_epoch_13_sweep_descendant",
+      "pile_id": "em_gravity_scaling_coupling_v0_1",
+      "read_path": "piles/em_gravity_scaling_coupling_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "runs/constraint_pile_factory_v0_1/EM_GRAVITY_SCALING_COUPLING_LATEST_v0_1.json",
+      "spec_path": "piles/em_gravity_scaling_coupling_v0_1/PILE_SPEC_v0_1.json",
+      "status": "ACTIVE_RECONSTRUCTED_EXPERIMENT"
+    },
+    {
+      "historical_parent_epoch": "PIE v1.0 to PIE v2.0 active development",
+      "historical_parent_work": "Codex PIE Host, Serena, MCP-Solver, derivation atlas, prison array, and return-result continuity",
+      "pile_id": "pie_plugin_continuity_v0_1",
+      "read_path": "piles/pie_plugin_continuity_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "runs/constraint_pile_factory_v0_1/PIE_PLUGIN_CONTINUITY_LATEST_v0_1.json",
+      "spec_path": "piles/pie_plugin_continuity_v0_1/PILE_SPEC_v0_1.json",
+      "status": "FIRST_ORDER_SPECIFICATION_CLOSED_WITH_RESIDUE"
+    },
+    {
+      "pile_id": "same_same_coordinate_grid_v0_1",
+      "historical_parent_epoch": "EPOCH 5 same-same comparison; historical atlases and Fin runtime descendants",
+      "historical_parent_work": "same_same_theory_zoo_atlas_ancestry_and_route_reuse",
+      "spec_path": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "read_path": "piles/same_same_coordinate_grid_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "piles/same_same_coordinate_grid_v0_1/RATIO_CONSTRUENDI_RECEIPT_v0_1.json",
+      "status": "ACTIVE_CONSTRUCTION_SURFACE"
+    },
+    {
+      "historical_parent_epoch": "EPOCH 5 theory-zoo ancestry plus CABBAGE runtime/card/game-pressure sources and user design",
+      "historical_parent_work": "Trace Morph virtual-pet runtime composition",
+      "pile_id": "tamagotchi_trace_morph_runtime_pile_v0_1",
+      "read_path": "piles/tamagotchi_trace_morph_runtime_pile_v0_1/PILE_READ_v0_1.md",
+      "receipt_path": "runs/constraint_pile_factory_v0_1/tamagotchi_trace_morph_runtime_pile_v0_1_RECEIPT_v0_1.json",
+      "spec_path": "piles/tamagotchi_trace_morph_runtime_pile_v0_1/PILE_SPEC_v0_1.json",
+      "status": "ACTIVE_CONSTRUCTION_SURFACE"
+    }
+  ],
+  "schema": "pie_v2_constraint_pile_registry_v0_1"
+}

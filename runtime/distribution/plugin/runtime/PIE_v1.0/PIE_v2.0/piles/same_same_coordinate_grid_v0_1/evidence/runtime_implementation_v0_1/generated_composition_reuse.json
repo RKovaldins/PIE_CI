@@ -1,0 +1,13 @@
+{
+  "phase": "generated_composition_reuse",
+  "cache": "FORCING_CACHE_HIT",
+  "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+  "survivors": [
+    "pilot::constructed_composition"
+  ],
+  "cell": "pie-cell::838945ef4df88ec1b0ad5782",
+  "actual": null,
+  "domain_memory_head": "9c395639dc3f6f1cd6226f2945e864cb2b0b15b250915eb7fa0c45c49b537ed5",
+  "qwen_faces_generated": false,
+  "activity_source": "typed branch explicitly bypasses CPU; no old transaction receipt is opened"
+}

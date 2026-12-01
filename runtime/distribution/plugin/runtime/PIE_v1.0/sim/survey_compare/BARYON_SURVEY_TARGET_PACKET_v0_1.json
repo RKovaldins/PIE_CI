@@ -1,0 +1,26 @@
+{
+  "schema": "pie_v1_0_baryon_survey_target_packet_v0_1",
+  "source_paths": {
+    "atlas_contract": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\80_cycle_9\\10_generated_dab_atlas\\generated_dab_atlas_contract_packet_v0_1.json",
+    "archive_baryon": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\80_cycle_9\\10_generated_dab_atlas\\generated_dab_baryon_native_column_replay_packet_v0_1.json"
+  },
+  "column_basis_heritage": {
+    "axial_parent": "D_{ab}=C_L\\,\\ell_a\\ell_b+C_T\\,T_{ab}+C_+\\,\\Pi^+_{ab}+C_\\times\\,\\Pi^\\times_{ab}+C_\\nabla\\,G_{ab}+C_{\\rm col}\\,B_{ab}",
+    "mixed_gradient_basis": "G_{ab}=\\frac12(\\ell_a e^\\theta_b+e^\\theta_a\\ell_b)",
+    "mixed_column_basis": "B_{ab}=\\frac12(\\ell_a e^\\phi_b+e^\\phi_a\\ell_b)",
+    "mixed_gradient_readout": "C_\\nabla=G^{ab}D_{ab}",
+    "mixed_column_readout": "C_{\\rm col}=B^{ab}D_{ab}"
+  },
+  "frb_column_rule": {
+    "total_consistency": "\\Delta\\Omega_b^{\\rm gen,cons}=\\langle C_{\\rm col}-C_\\nabla\\rangle",
+    "los_scatter": "\\Delta{\\rm DM}_{\\rm LOS}^{\\rm gen,shape}=\\sigma(C_{\\rm col}+C_\\nabla)",
+    "halo_sign_candidate": "\\Delta_{\\rm halo}^{\\rm sign,cand}=-\\langle C_{\\rm col}+C_\\nabla+C_\\times\\rangle"
+  },
+  "observed_target": {
+    "delta_Omega_b_target": -0.00627,
+    "delta_halo_target": -0.8235,
+    "expected_total_sign": "near 0",
+    "expected_halo_sign": "-"
+  },
+  "typed_statement": "Baryon pressure is admitted as a split object: near-zero FRB total consistency, nonzero line-of-sight scatter, and separate negative halo-retention residue."
+}

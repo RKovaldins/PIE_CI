@@ -1,0 +1,58 @@
+{
+  "schema": "pie_v1_0_h0_survey_target_packet_v0_1",
+  "source_family": "generated_dab_h0_bridge_plus_numeric_export",
+  "bridge": {
+    "pair_residue_parent": "\\mathcal T^{H_0}_{3\\to2}: R_{H_0}\\to(R^-_{H_0},R^+_{H_0})\\to(B_j,G_j)",
+    "plus_minus": "R^\\pm_{H_0}(x,z,\\ell)=\\frac{1\\pm \\widetilde A(x,z,\\ell)D_\\theta(x,z,\\ell)}{f_{\\rm pulse}(x,z,\\ell)}",
+    "pair_face": "B_{H_0}(x,z,\\ell)=\\operatorname{Pair}_2(R^-_{H_0},R^+_{H_0})=\\frac{1}{f_{\\rm pulse}(x,z,\\ell)}",
+    "residue_face": "G_{H_0}(x,z,\\ell)=\\operatorname{Residue}_2(R^-_{H_0},R^+_{H_0})=\\frac{\\widetilde A(x,z,\\ell)D_\\theta(x,z,\\ell)}{f_{\\rm pulse}(x,z,\\ell)}",
+    "atlas_readout": "Z_{H_0}^{\\rm atlas}(z_j)=\\alpha_z^{\\rm gen}B_j+\\beta_z^{\\rm gen}G_j",
+    "alpha_z_generated": 0.0004213365944984257,
+    "beta_z_generated": 0.00013340561746042577
+  },
+  "targets": {
+    "z_seeds": [
+      0.000857142857143,
+      0.0252,
+      0.0495428571429
+    ],
+    "weight_share": [
+      0.2702835074136089,
+      0.5313598817533705,
+      0.1983566108330595
+    ],
+    "B_target": [
+      0.20861577188,
+      0.153518268403,
+      0.08474982287
+    ],
+    "G_target": [
+      2.096342711211,
+      1.999606985954,
+      1.899215348487
+    ],
+    "Z_target": [
+      0.00036756135268016694,
+      0.00033144166904147004,
+      0.00028907419800773185
+    ],
+    "Z_atlas_mean": 0.00033280035585819974,
+    "J_H0_eff_current": 235853.41347998686,
+    "O_H0_CF4_local": 78.49209993650844,
+    "H0_BAO_hom": 67.93855417318196
+  },
+  "typed_pressure": {
+    "delta_CF4_Planck": 0.16457121567519928,
+    "delta_CF4_BAO": 0.15533956958260364,
+    "delta_Planck_BAO": -0.007927077338283128,
+    "typed_statement": "Hubble tension is admitted as a typed gradient-descendant pressure, not a bare scalar carry."
+  },
+  "structural_predicates": {
+    "P1_three_shell_support": "three shell atlas support exists",
+    "P2_pair_residue_separable": "B_j and G_j are independently readable",
+    "P3_B_descends_outward": "B_1 > B_2 > B_3",
+    "P4_G_descends_slower_than_B": "G branch decays more slowly than B branch",
+    "P5_Z_local_uplift": "Z_1 > Z_2 > Z_3 and local shell support exceeds homogeneous shell support",
+    "P6_gradient_pressure_typed": "mismatch is carried as gradient-descendant pressure rather than scalar patch"
+  }
+}

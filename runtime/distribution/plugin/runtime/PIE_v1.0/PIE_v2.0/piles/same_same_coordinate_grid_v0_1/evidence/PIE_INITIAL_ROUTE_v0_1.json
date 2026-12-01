@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"current_scope\": {\n    \"label\": \"same_same_coordinate_pile\",\n    \"authority\": \"CALLER_DECLARED_HOST_SCOPE\",\n    \"active_cell_identity\": \"pie-cell::77e9049f2f032acddd9d7ca0\"\n  },\n  \"active_obstruction\": {\n    \"selected\": \"under_specified\",\n    \"selection_authority\": \"PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION\"\n  },\n  \"routed_action\": {\n    \"action_class\": \"operator_refinement\",\n    \"routed_surface\": \"CoreMechanismPullUp\",\n    \"primitive\": \"CoreMechanismPullUp::dispatch_request\",\n    \"verdict\": \"ACTUATION_REFUSED\",\n    \"certificate_scope\": \"PIE_TOOL_ROUTE_ONLY\"\n  },\n  \"admitted_files\": [\n    \"tools/run_constraint_pile_factory_v0_1.py\",\n    \"Fin/pie_runtime/lemma_cache.py\",\n    \"Fin/pie_runtime/derivation_atlas.py\",\n    \"CODEX_CARRY_v0_1.md\",\n    \"HANDOFF_CODEX_foreign_convergence_v0_1.md\"\n  ],\n  \"affected_interfaces\": [],\n  \"stopping_condition\": {\n    \"text\": \"perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization\",\n    \"authority\": \"CODEX_HOST_POLICY_NOT_PIE_INVARIANT\",\n    \"enforced\": false\n  },\n  \"carried_residue\": {\n    \"items\": [\n      \"operator_refinement_awaiting_CoreMechanismPullUp_run\"\n    ],\n    \"closure_law\": \"RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT\",\n    \"warden_verdict\": \"ROUTE_ONLY_NOT_WORLD_TESTED\",\n    \"lemma_cache_verdict\": \"NOT_CONSULTED_FOR_EDIT_AUTHORITY\"\n  }\n}"
+    }
+  ],
+  "isError": false
+}

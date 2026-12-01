@@ -1,0 +1,133 @@
+{
+  "schema": "pie-research-discovery-case-v0.1",
+  "request_source": {
+    "path": "./request.json",
+    "sha256": "27b44bd76ce36a7a8930f4b1ae0726afc0a5f439fdf9af884d9ec09cc8ed69e6"
+  },
+  "owner_sources": [
+    {
+      "path": "./internal_closure_only.json",
+      "sha256": "b6e0fece5379efc720efeba0001901c0d3e4a5a4d4cc5a537727bbff14f45a35"
+    },
+    {
+      "path": "./physical_scalars_only.json",
+      "sha256": "3a08fae478ed5b918daac3d25fccd056d7819e90bb87a928a740d7af6b09d65f"
+    },
+    {
+      "path": "./coupled_K_phys.json",
+      "sha256": "1409999891113b30f88235a1d6d255d4bb5af36dd027f9f519fbc1eb640d1729"
+    }
+  ],
+  "decision_face": {
+    "decision_variable": "admitted",
+    "terms": [
+      {
+        "id": "support",
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "support"
+            },
+            true
+          ]
+        }
+      },
+      {
+        "id": "residue",
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "residue"
+            },
+            true
+          ]
+        }
+      },
+      {
+        "id": "physical",
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "physical"
+            },
+            true
+          ]
+        }
+      },
+      {
+        "id": "provenance",
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "provenance"
+            },
+            true
+          ]
+        }
+      }
+    ]
+  },
+  "authority_source": {
+    "path": "./authority.json",
+    "sha256": "9c0f01924c0307f7c5b0d432bca6bcae122ec28cf8bc3bbcbf34988cd279b2a3"
+  },
+  "term_residents": {
+    "support": [
+      "K_rank_cut",
+      "K_omega_admissibility"
+    ],
+    "residue": [
+      "K_doodle_carrier",
+      "K_formal_open_boundary"
+    ],
+    "physical": [
+      "K_joint_mass_transport",
+      "K_em_gravity_scaling"
+    ],
+    "provenance": [
+      "K_collision_receipt",
+      "K_separated_reference"
+    ]
+  },
+  "observation_adapter": "bundled_k_phys",
+  "observation_inputs": {
+    "path": "./k_phys_inputs.json",
+    "sha256": "0b8318717df7fc398ceee69c7f553365e84df7477a0ebd07c3355235013b13c4"
+  },
+  "observation_producer": {
+    "path": "./k_phys_producer.py",
+    "sha256": "32938062939de6bbc2583884ae299ab499fb31e3efe0e84f7dc7b20684dbd898"
+  },
+  "observation_groups": {
+    "support": [
+      "rank_carrier",
+      "support_beta",
+      "retained_integer_route",
+      "orbit_closure"
+    ],
+    "residue": [
+      "whole_and_residue",
+      "retained_domain"
+    ],
+    "physical": [
+      "fine_structure_route",
+      "same_alpha_readout",
+      "same_force_readout"
+    ],
+    "provenance": [
+      "fixed_comparator",
+      "no_bridge_retuning",
+      "mass_branch_generated"
+    ]
+  },
+  "carried_residue": [
+    "Baseline physical mismatch is retained, not fitted.",
+    "External mass bridge and q_Q producer ancestry remain open.",
+    "Numeric R^a_i/action realization is not supplied by this finite readout case.",
+    "Temporal inversion requires a separately bound causal-history face."
+  ]
+}

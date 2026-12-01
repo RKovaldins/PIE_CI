@@ -1,0 +1,684 @@
+{
+  "zoo": {
+    "axes": [
+      "projection_bridge",
+      "constraint_admissibility",
+      "readout_surface",
+      "carry_residue",
+      "quotient_label_control",
+      "boundary_preservation",
+      "exact_recovery_bridge",
+      "ancestry_preservation"
+    ],
+    "units": "dimensionless structural count-response conventions",
+    "field_paths": {
+      "projection_bridge": [
+        [
+          "Pi_k",
+          "projection_route"
+        ],
+        [
+          "Pi_k",
+          "measurement_route"
+        ]
+      ],
+      "constraint_admissibility": [
+        [
+          "C_k",
+          "closure_rule"
+        ],
+        [
+          "C_k",
+          "admissibility_rule"
+        ],
+        [
+          "C_k",
+          "selection_rule"
+        ]
+      ],
+      "readout_surface": [
+        [
+          "Pi_k",
+          "readout_route"
+        ],
+        [
+          "O_k",
+          "structural_observables"
+        ],
+        [
+          "O_k",
+          "empirical_observables"
+        ],
+        [
+          "O_k",
+          "surrogate_observables"
+        ]
+      ],
+      "carry_residue": [
+        [
+          "rho_k",
+          "residue_rule"
+        ],
+        [
+          "rho_k",
+          "mismatch_rule"
+        ],
+        [
+          "rho_k",
+          "unresolved_structure_rule"
+        ],
+        [
+          "I_k",
+          "import_residue"
+        ]
+      ],
+      "quotient_label_control": [
+        [
+          "G_k",
+          "symmetries"
+        ],
+        [
+          "G_k",
+          "gauge_freedoms"
+        ],
+        [
+          "G_k",
+          "quotient_structure"
+        ],
+        [
+          "lambda_k",
+          "scope_label"
+        ],
+        [
+          "lambda_k",
+          "story_label"
+        ]
+      ],
+      "boundary_preservation": [
+        [
+          "B_k",
+          "validity_domain"
+        ],
+        [
+          "B_k",
+          "limits"
+        ],
+        [
+          "B_k",
+          "boundary_conditions"
+        ],
+        [
+          "B_k",
+          "low_energy_recovery"
+        ]
+      ],
+      "exact_recovery_bridge": [
+        [
+          "I_k",
+          "recovery_map"
+        ],
+        [
+          "W_k",
+          "agreement_witnesses"
+        ]
+      ],
+      "ancestry_preservation": [
+        [
+          "Prov_k",
+          "ancestry_notes"
+        ],
+        [
+          "W_k",
+          "scope_witnesses"
+        ],
+        [
+          "W_k",
+          "agreement_witnesses"
+        ]
+      ]
+    }
+  },
+  "cross_lane": {
+    "axes": [
+      "epoch",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "scales": [
+      3.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      2.0,
+      2.0,
+      1.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      10.0
+    ],
+    "sector_indices": {
+      "admission": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "identity_transport": [
+        6,
+        7,
+        11,
+        10
+      ],
+      "survey_witness": [
+        2
+      ],
+      "core_ancestry": [
+        0,
+        12,
+        14,
+        13,
+        15
+      ]
+    },
+    "step": 0.05
+  },
+  "packet_response": {
+    "coordinate_spec_lcdm": {
+      "projection_bridge": [
+        [
+          "Pi_k",
+          "projection_route"
+        ],
+        [
+          "Pi_k",
+          "measurement_route"
+        ]
+      ],
+      "constraint_admissibility": [
+        [
+          "C_k",
+          "closure_rule"
+        ],
+        [
+          "C_k",
+          "admissibility_rule"
+        ],
+        [
+          "C_k",
+          "selection_rule"
+        ]
+      ],
+      "readout_surface": [
+        [
+          "Pi_k",
+          "readout_route"
+        ],
+        [
+          "O_k",
+          "structural_observables"
+        ],
+        [
+          "O_k",
+          "empirical_observables"
+        ]
+      ],
+      "carry_residue": [
+        [
+          "rho_k",
+          "residue_rule"
+        ],
+        [
+          "rho_k",
+          "mismatch_rule"
+        ],
+        [
+          "rho_k",
+          "unresolved_structure_rule"
+        ],
+        [
+          "I_k",
+          "import_residue"
+        ]
+      ],
+      "quotient_label_control": [
+        [
+          "G_k",
+          "quotient_structure"
+        ],
+        [
+          "G_k",
+          "symmetries"
+        ]
+      ],
+      "boundary_preservation": [
+        [
+          "B_k",
+          "validity_domain"
+        ],
+        [
+          "B_k",
+          "limits"
+        ],
+        [
+          "B_k",
+          "boundary_conditions"
+        ]
+      ],
+      "scoped_matter_radiation_bridge": [
+        [
+          "A_k",
+          "starting_objects"
+        ],
+        [
+          "X_k",
+          "state_space"
+        ],
+        [
+          "O_k",
+          "empirical_observables"
+        ],
+        [
+          "X_k",
+          "degrees_of_freedom"
+        ]
+      ]
+    },
+    "coordinate_spec_sm": {
+      "projection_bridge": [
+        [
+          "Pi_k",
+          "projection_route"
+        ],
+        [
+          "Pi_k",
+          "measurement_route"
+        ]
+      ],
+      "constraint_admissibility": [
+        [
+          "C_k",
+          "closure_rule"
+        ],
+        [
+          "C_k",
+          "admissibility_rule"
+        ],
+        [
+          "C_k",
+          "selection_rule"
+        ]
+      ],
+      "readout_surface": [
+        [
+          "Pi_k",
+          "readout_route"
+        ],
+        [
+          "O_k",
+          "structural_observables"
+        ],
+        [
+          "O_k",
+          "empirical_observables"
+        ]
+      ],
+      "carry_residue": [
+        [
+          "rho_k",
+          "residue_rule"
+        ],
+        [
+          "rho_k",
+          "mismatch_rule"
+        ],
+        [
+          "rho_k",
+          "unresolved_structure_rule"
+        ],
+        [
+          "I_k",
+          "import_residue"
+        ]
+      ],
+      "quotient_label_control": [
+        [
+          "G_k",
+          "quotient_structure"
+        ],
+        [
+          "G_k",
+          "symmetries"
+        ],
+        [
+          "G_k",
+          "gauge_freedoms"
+        ]
+      ],
+      "boundary_preservation": [
+        [
+          "B_k",
+          "validity_domain"
+        ],
+        [
+          "B_k",
+          "limits"
+        ],
+        [
+          "B_k",
+          "boundary_conditions"
+        ]
+      ],
+      "scoped_matter_radiation_bridge": [
+        [
+          "A_k",
+          "starting_objects"
+        ],
+        [
+          "X_k",
+          "state_space"
+        ],
+        [
+          "O_k",
+          "empirical_observables"
+        ],
+        [
+          "X_k",
+          "degrees_of_freedom"
+        ]
+      ]
+    },
+    "groups": {
+      "foundation": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "quotient_label_control",
+        "boundary_preservation"
+      ],
+      "readout": [
+        "readout_surface",
+        "scoped_matter_radiation_bridge"
+      ],
+      "residue": [
+        "carry_residue"
+      ]
+    }
+  },
+  "derivation_incidence": {
+    "coordinate_kinds": [
+      "ancestor",
+      "code-symbol",
+      "equation-line",
+      "equation-symbol",
+      "exact-content",
+      "residue",
+      "same-operation",
+      "structural-value",
+      "transform-orbit"
+    ],
+    "bounded_labels": [
+      {
+        "coordinate_id": "coord::code-symbol::a4b6654874bd109052f13dc6",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "resolve"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::a84448d08d9850843f49d73d",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "pathlib"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::b54ba2711dbae23c6a41dcbe",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "status"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::b90a5bcbacb8ca9cab5879e5",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "json"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::c1bd56bc15e0897994a1dcdc",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "str"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::d32e6ae582fed88ce05448b0",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "__future__"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::e590a35d3b9d51536acaee66",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "dumps"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::f2df66296af0668423a9d451",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "Path"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::f89d0952ba39255deb9d5b82",
+        "count": 4,
+        "kind": "code-symbol",
+        "label": "len"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::0249eeba79acc1be116d2f7f",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "upper"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::1622c020c3629e6ae7503c66",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "read_text"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::1c27d2ff9093fabffe735b8b",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "dataclasses"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::2c5af2af6aa301aa6c8b23ac",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "now"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::3598e33a4a3a4e443f922ad4",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "datetime"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::3a61f6b34fdfd2d6daac40a0",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "items"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::4df1a36de15dc99f2760cd5e",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "list"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::4fd9970d43f8e77d09efae63",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "hexdigest"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::514da15941098d9715009ccf",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "is_file"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::5baff9db889409d7eb74b13a",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "_iso"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::5e595febb3dab2dcf31aeaf6",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "sha256"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::6131ca6833745d2f3da985e0",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "isoformat"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::62d2072fc2bf1785590cbb98",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "bool"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::78d9befcfc8a002934ae16b8",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "replace"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::80094986ebb45c1949714e52",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "PIEDerivationAtlas"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::851f18daf6e79ebd42698d7e",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "strip"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::87bc938850a4c3093f6be9c1",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "typing"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::97f837133265d0c38260c6c5",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "get"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::9e9d8ed0d54a52878cb5b954",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "mkdir"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::9fdd493a4a8b9a2b6a021936",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "isinstance"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::a6d0acb90d5e9f73c699f4ec",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "loads"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::abcbc7fa1a575d045b9cdc16",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "dict"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::c70a89be28fea537c1ba4286",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "sorted"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::dcf84d0fe1ed33dc1cb91546",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "with_suffix"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::de5f4d5c8f33c288c09974ab",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "hashlib"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::e01da1f93e4c0d44fb9fc66a",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "encode"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::f3171ec0c355bb86d3f037c1",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "__init__"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::f74ab3c5b20a21764b011b8d",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "neighborhood"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::f8eef6e1fa5b8658e6ea02a9",
+        "count": 3,
+        "kind": "code-symbol",
+        "label": "ValueError"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::023eeb2bdf79c7b87ebb86f0",
+        "count": 2,
+        "kind": "code-symbol",
+        "label": "_atomic_json"
+      },
+      {
+        "coordinate_id": "coord::code-symbol::074d59702c9a219b552e2ea8",
+        "count": 2,
+        "kind": "code-symbol",
+        "label": "as_posix"
+      }
+    ],
+    "basis_policy": "sparse witnessed incidence; no fixed global dimension specified here"
+  },
+  "boundary": "These are recovered charts. This intake does not assert an unimplemented transition between them."
+}

@@ -1,0 +1,180 @@
+name: PIE authorized work
+'on':
+  issues:
+    types: [opened, labeled]
+  issue_comment:
+    types: [created]
+  pull_request_target:
+    types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Explicit operation
+        required: true
+        type: choice
+        options: [run, review, dream, cancel, recover]
+      kind:
+        description: Target kind
+        required: true
+        type: choice
+        options: [issue, pr, repository]
+      number:
+        description: Issue or PR number (0 for repository)
+        required: true
+        type: string
+        default: '0'
+      event_key:
+        description: Exact prior event key (cancel/recover only)
+        required: false
+        type: string
+  schedule:
+    # UTC, change by a reviewed default-branch workflow edit.
+    - cron: '17 2 * * *'
+permissions: {}
+env:
+  GIT_CONFIG_COUNT: '1'
+  GIT_CONFIG_KEY_0: core.longpaths
+  GIT_CONFIG_VALUE_0: 'true'
+jobs:
+  gate:
+    # Do not execute workflow code or checkout a non-default manual/base ref.
+    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && vars.PIE_AUTOMATION_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    outputs:
+      accepted: ${{ steps.gate.outputs.accepted }}
+      event_key: ${{ steps.gate.outputs.event_key }}
+      kind: ${{ steps.gate.outputs.kind }}
+      number: ${{ steps.gate.outputs.number }}
+      operation: ${{ steps.gate.outputs.operation }}
+      trusted_sha: ${{ steps.gate.outputs.trusted_sha }}
+      request_digest: ${{ steps.gate.outputs.request_digest }}
+      intake_id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Authorize current GitHub event
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIE_REPOSITORY_ID: ${{ vars.PIE_REPOSITORY_ID }}
+          PIE_TRIGGERING_ACTOR: ${{ github.triggering_actor }}
+          PIE_AUTOMATION_ENABLED: ${{ vars.PIE_AUTOMATION_ENABLED }}
+          PIE_DREAM_ENABLED: ${{ vars.PIE_DREAM_ENABLED }}
+          PIE_AGENT_LOGINS: ${{ vars.PIE_AGENT_LOGINS }}
+          PIE_MAX_SECONDS: ${{ vars.PIE_MAX_SECONDS }}
+          PIE_MAX_MODEL_TOKENS: ${{ vars.PIE_MAX_MODEL_TOKENS }}
+          PIE_MAX_TOOL_STEPS: ${{ vars.PIE_MAX_TOOL_STEPS }}
+          PIE_MAX_CANDIDATES: ${{ vars.PIE_MAX_CANDIDATES }}
+        run: python .github/PIE/adapter.py gate --out "$RUNNER_TEMP/pie-intake"
+      - name: Retain accepted event input
+        id: upload
+        if: ${{ steps.gate.outputs.accepted == 'true' }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: pie-intake-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pie-intake/
+          if-no-files-found: error
+          retention-days: 7
+  runtime:
+    needs: gate
+    if: ${{ needs.gate.outputs.accepted == 'true' && vars.PIE_RUNTIME_BOUND == 'true' }}
+    # Exact pre-registered host; keep it stopped outside admitted jobs.
+    # The job uses the immutable trusted checkout and host-pinned native policy.
+    runs-on: [pie-local-trusted, pie-runtime, windows-x64]
+    environment: pie-runtime
+    permissions:
+      contents: read
+    timeout-minutes: 22
+    outputs:
+      report_id: ${{ steps.report.outputs.artifact-id }}
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ needs.gate.outputs.trusted_sha }}
+          persist-credentials: false
+      - name: Prepare isolated run paths
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($kind in @('input','output')) {
+            $p = Join-Path $env:RUNNER_TEMP ('pie-' + $kind + '-' + $env:GITHUB_RUN_ID + '-' + $env:GITHUB_RUN_ATTEMPT)
+            if (Test-Path -LiteralPath $p) { throw 'Existing temporary run path; inspect before reuse' }
+            New-Item -ItemType Directory -Path $p | Out-Null
+            Add-Content -LiteralPath $env:GITHUB_ENV -Value ('PIE_' + $kind.ToUpper() + '_DIR=' + $p)
+          }
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          artifact-ids: ${{ needs.gate.outputs.intake_id }}
+          path: ${{ env.PIE_INPUT_DIR }}
+      - name: Invoke bound runtime lane and retain actual result
+        id: execute
+        env:
+          PIE_REQUEST_DIGEST: ${{ needs.gate.outputs.request_digest }}
+          # These are host-owned absolute paths supplied by the runner service environment.
+          # No GitHub publication token is exported to the runtime command.
+        run: python .github/PIE/adapter.py run --input "$env:PIE_INPUT_DIR" --out "$env:PIE_OUTPUT_DIR"
+      - name: Retain bounded status report
+        id: report
+        if: ${{ always() && env.PIE_OUTPUT_DIR != '' }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: pie-report-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PIE_OUTPUT_DIR }}/report.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Retain reviewable patches (never apply them)
+        if: ${{ always() && env.PIE_OUTPUT_DIR != '' }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: pie-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.PIE_OUTPUT_DIR }}/patches/
+          if-no-files-found: ignore
+          retention-days: 30
+  publish:
+    needs: [gate, runtime]
+    if: ${{ always() && !cancelled() && needs.gate.outputs.accepted == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: pie-report-${{ needs.gate.outputs.event_key }}
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: ${{ needs.gate.outputs.trusted_sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Retrieve status data only
+        if: ${{ needs.runtime.outputs.report_id != '' }}
+        continue-on-error: true
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          artifact-ids: ${{ needs.runtime.outputs.report_id }}
+          path: ${{ runner.temp }}/pie-report
+      - name: Report observed result or incomplete job
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PIE_REPOSITORY_ID: ${{ vars.PIE_REPOSITORY_ID }}
+          PIE_EVENT_KEY: ${{ needs.gate.outputs.event_key }}
+          PIE_TARGET_KIND: ${{ needs.gate.outputs.kind }}
+          PIE_TARGET_NUMBER: ${{ needs.gate.outputs.number }}
+          PIE_JOB_RESULT: ${{ needs.runtime.result }}
+        run: python .github/PIE/adapter.py publish --report "$RUNNER_TEMP/pie-report/report.json"

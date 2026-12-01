@@ -1,0 +1,154 @@
+{
+  "schema": "pie_v2_runtime_bridge_proof_receipt_v0_1",
+  "generated_at": "2026-09-06T22:23:56.987793+00:00",
+  "status": "CAUSAL_PULLBACK_INSTANTIATED",
+  "checks": {
+    "first_step_has_no_surface_action": true,
+    "first_residue_remains_open": true,
+    "second_step_preserves_explicit_mode_change": true,
+    "prior_residue_adds_compare": true,
+    "both_lanes_admit_successor": true,
+    "prior_residue_changes_selection": true,
+    "campaign_residue_ancestry_persisted": true,
+    "root_question_preserved": true
+  },
+  "failed": [],
+  "first": {
+    "campaign_id": "campaign_21f7a07e8d108e49",
+    "step_id": "step_0001",
+    "action_types": [],
+    "carried_residue": [
+      {
+        "field_id": "consequence_comparison_scale",
+        "diagnostic_class": "UNDER_SPECIFIED",
+        "disposition": "REFINE",
+        "status": "OPEN_CARRIED",
+        "residue_key": "rho_dadf54ec64cb15ed"
+      }
+    ]
+  },
+  "second": {
+    "step_id": "step_0002",
+    "action_types": [
+      "set_mode",
+      "compare_routes"
+    ],
+    "pie_v2_cycle": {
+      "schema": "pie_v2_runtime_construction_audit_bridge_v0_1",
+      "status": "PULLBACK_INSTANTIATED_ACTIVE",
+      "operator_cycle": [
+        "GenerateSeparator",
+        "SortIdentify",
+        "PullbackInstantiate"
+      ],
+      "mode": "constants",
+      "provenance": {
+        "geometry_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\geometry\\backward_symbolic_synthesis_v0_1.json",
+        "geometry_hash": "12a1249de49107a9eaa26d8942b1c0fb6322ed68f60f712ee784a53724892b78",
+        "residue_registry_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\natural_constants\\residues\\residue_registry_v0_1.json",
+        "residue_registry_hash": "75e9e6aef474c466c0d03d1277b1c722ebb54c7340e4e5456540d2458401e765",
+        "lane_binding_hash": "5335767ab5a387173d1591a1bdc323ed109cc20c519430775f956a7fbc89262e"
+      },
+      "declared_observable": {
+        "current_residue_keys": [],
+        "prior_residue_keys": [
+          "rho_dadf54ec64cb15ed"
+        ],
+        "readout": "change in executable surface action support"
+      },
+      "candidates": [
+        {
+          "candidate_id": "SortIdentify:compare_routes",
+          "motion": "SortIdentify",
+          "action": {
+            "type": "compare_routes",
+            "reason": "PIE v2 SortIdentify pulled through constants from typed residue",
+            "pie_v2_origin": "PullbackInstantiate",
+            "operator_motion": "SortIdentify",
+            "source_residue_keys": [
+              "rho_dadf54ec64cb15ed"
+            ]
+          },
+          "source_residue_keys": [
+            "rho_dadf54ec64cb15ed"
+          ],
+          "source_kinds": [
+            "prior"
+          ],
+          "priority": 1,
+          "cost": 1,
+          "matched_second_order_response": {
+            "lane_a": 0.4098360655737705,
+            "lane_b": 0.5901639344262295,
+            "contrast": 0.18032786885245902,
+            "normalization": 61.0,
+            "scope": "ACTION_SELECTION_CHART_NOT_WORLD_DYNAMICS"
+          },
+          "lane_a_score": 999.5801639344262,
+          "lane_b_score": 1000.5801639344262
+        }
+      ],
+      "lane_a": {
+        "policy": "minimal lawful return",
+        "selected_candidate_id": "SortIdentify:compare_routes"
+      },
+      "lane_b": {
+        "policy": "maximum admitted interface response",
+        "selected_candidate_id": "SortIdentify:compare_routes"
+      },
+      "collision": {
+        "status": "HESSIAN_COMPARE_ADMITTED",
+        "same_successor": true,
+        "selected_candidate_id": "SortIdentify:compare_routes",
+        "world_hessian_status": "PENDING_EXECUTED_MATCHED_PERTURBATIONS"
+      },
+      "pullback": {
+        "successor": {
+          "type": "compare_routes",
+          "reason": "PIE v2 SortIdentify pulled through constants from typed residue",
+          "pie_v2_origin": "PullbackInstantiate",
+          "operator_motion": "SortIdentify",
+          "source_residue_keys": [
+            "rho_dadf54ec64cb15ed"
+          ]
+        },
+        "successor_added": true,
+        "source_residue_keys": [
+          "rho_dadf54ec64cb15ed"
+        ],
+        "prior_residue_changed_selection": true
+      },
+      "bounded_active_influence": {
+        "baseline_action_keys": [
+          "{\"mode\":\"constants\",\"type\":\"set_mode\"}"
+        ],
+        "influenced_action_keys": [
+          "{\"mode\":\"constants\",\"type\":\"set_mode\"}",
+          "{\"type\":\"compare_routes\"}"
+        ],
+        "selection_changed": true,
+        "prior_residue_causal": true
+      },
+      "actions": [
+        {
+          "type": "set_mode",
+          "reason": "constants domain admitted by translated demand",
+          "mode": "constants"
+        },
+        {
+          "type": "compare_routes",
+          "reason": "PIE v2 SortIdentify pulled through constants from typed residue",
+          "pie_v2_origin": "PullbackInstantiate",
+          "operator_motion": "SortIdentify",
+          "source_residue_keys": [
+            "rho_dadf54ec64cb15ed"
+          ]
+        }
+      ]
+    }
+  },
+  "scope": {
+    "proved": "prior typed residue changes later executable action support through both-lane plan collision",
+    "not_proved": "executed matched world perturbations or physical Hessian dynamics"
+  }
+}

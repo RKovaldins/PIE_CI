@@ -1,0 +1,40 @@
+{
+  "schema": "epoch_5_root_self_check_runtime_v0_10",
+  "name": "root_self_check",
+  "round_trip_equation": "C\\xrightarrow{\\operatorname{Generate}}\\mathcal D\\xrightarrow{\\operatorname{RecoverParent}}[C]",
+  "fixed_point_equation": "C_{n+1}=\\operatorname{RecoverParent}\\left(\\operatorname{GenerateDescendants}(C_n)\\right)",
+  "seat_condition": "[C_{n+1}]=[C_n]",
+  "runtime_gate_status": {
+    "ForwardRecoverySeededOK": true,
+    "BroadReplayCoverageOK": true,
+    "ExactConstraintRouteSeededOK": true,
+    "BackwardRecoveryOK": true,
+    "CausalNecessityOK": true,
+    "NontrivialityOK": true,
+    "NoPrivateCheatingOK": true,
+    "SelfAuditRecoveryOK": true,
+    "RoundTripSeatOK": true,
+    "AncestralIdentifiabilityOK": true,
+    "SingularRouteDiscoveryOK": true,
+    "AncestorCandidateFormalizedOK": true,
+    "TheoryLabelAuditOK": true,
+    "RealityAuditOK": true,
+    "AllPacketsAdmittedToCommonFurnace": true,
+    "AllPacketsHaveDynamicDescendants": true,
+    "NoLocalEventAsGlobalBoundaryOK": true,
+    "HingeTypeSeatedOK": true,
+    "ProjectionMismatchAuditOK": true,
+    "ConstraintAttractorAuditOK": true,
+    "CatProjectionWitnessOK": true
+  },
+  "counts": {
+    "replay_pass": 32,
+    "replay_partial_or_fail": 0,
+    "needs_common_furnace_dynamic_descendant": 0,
+    "blocked_at_ancestry_admission": 0
+  },
+  "status_interpretation": {
+    "seeded": "the runtime now separates theory admission, label admission, hinge motion, boundary witness, projection mismatch, and attractor selection as distinct lawful checks",
+    "not_yet_closed": "hinge and projection laws are seated, but they still need to be exercised against live comparator/Hessian/tournament pressure instead of being promoted from local events by narration"
+  }
+}

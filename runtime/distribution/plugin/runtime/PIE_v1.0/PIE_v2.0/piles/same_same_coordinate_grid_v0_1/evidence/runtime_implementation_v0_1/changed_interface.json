@@ -1,0 +1,11 @@
+{
+  "phase": "changed_interface",
+  "cache": "FORCING_CACHE_COLD",
+  "recovery": "MISSING_TRACE_OR_INTERFACE",
+  "survivors": [],
+  "cell": "pie-cell::7267c168779e2b3926d74769",
+  "actual": null,
+  "domain_memory_head": "643f2781afe97f19c8c5582ba04beebb654bdf47c1bcd8e42ff3337d3f673573",
+  "qwen_faces_generated": false,
+  "activity_source": "typed branch explicitly bypasses CPU; no old transaction receipt is opened"
+}

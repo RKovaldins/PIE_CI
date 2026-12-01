@@ -1,0 +1,12 @@
+{
+  "schema": "epoch_5_theoretical_cabbage_runtime_v0_7",
+  "name": "theoretical_cabbage",
+  "epoch_phase": "second_phase_identifiability_seeded",
+  "parent_object_equation": "\\mathfrak C_{\\rm th}=\\left(T_\\star,X_{\\rm common},\\{\\beta_k\\},\\{\\rho_k\\},\\{\\Pi_k\\},\\{R_k\\}\\right)",
+  "ancestral_dynamic_route": "P_k\\xrightarrow{\\iota_k}O_k\\xrightarrow{T_\\star\\mid \\beta_k}E_k\\xrightarrow{\\operatorname{Field}}\\mathcal F_k\\xrightarrow{R_k,\\rho_k}P_k",
+  "t_star_equation": "T_\\star=\\operatorname{Compare}\\rightarrow\\operatorname{Distinguish}\\rightarrow\\operatorname{Audit}\\rightarrow\\operatorname{Select}\\rightarrow\\operatorname{Project}\\rightarrow\\operatorname{Close/Carry}",
+  "backward_parent_recovery_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_backward_parent_recovery_v0_1\\epoch_5_backward_parent_recovery_v0_1.json",
+  "status": "RUNTIME_PARENT_OBJECT_SEATED_WITH_IDENTIFIABILITY_GATE",
+  "causal_necessity_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_causal_necessity_delete_parent_stress_v0_1\\epoch_5_causal_necessity_delete_parent_stress_v0_1.json",
+  "ancestral_identifiability_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_blinded_ancestral_identifiability_audit_v0_1\\epoch_5_blinded_ancestral_identifiability_audit_v0_1.json"
+}

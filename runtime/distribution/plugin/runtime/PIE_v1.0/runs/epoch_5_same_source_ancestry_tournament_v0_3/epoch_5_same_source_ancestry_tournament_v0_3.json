@@ -1,0 +1,443 @@
+{
+  "schema": "epoch_5_same_source_ancestry_tournament_v0_1",
+  "core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE.txt",
+  "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7",
+  "intake_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\run_2026_07_02_correct_intake_typed_engine_v0_2\\CORRECT_INTAKE_TYPED_ENGINE_v0_2.json",
+  "intake_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+  "packet_index_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\THEORY_IMPORT_PACKET_INDEX_v0_13.json",
+  "packet_index_sha256": "568c6fae2392a3ade53115840cd8b09f760c3d1bee8f16133193f0621618760c",
+  "packet_count": 35,
+  "admitted_count": 35,
+  "blocked_count": 0,
+  "explicit_action_count": 35,
+  "partial_action_count": 0,
+  "generic_completion_count": 0,
+  "common_furnace": {
+    "schema": "epoch_5_same_source_common_furnace_v0_1",
+    "core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE.txt",
+    "core_sha256": "e1e5db187d24dbca22b4a319c12e8eaa1feae769fc6a38824565056c31175cf7",
+    "intake_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\run_2026_07_02_correct_intake_typed_engine_v0_2\\CORRECT_INTAKE_TYPED_ENGINE_v0_2.json",
+    "intake_sha256": "643e18bbe436621c5e7d3e26922b46b97b15afdf702e3e6768f107b0a7688410",
+    "packet_index_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\THEORY_IMPORT_PACKET_INDEX_v0_13.json",
+    "packet_index_sha256": "568c6fae2392a3ade53115840cd8b09f760c3d1bee8f16133193f0621618760c",
+    "generic_invariants": [
+      {
+        "label": "I_cov",
+        "equation": "E[X] = 0 <=> E[T(X)] = 0"
+      },
+      {
+        "label": "I_act",
+        "equation": "delta S = 0"
+      },
+      {
+        "label": "I_stab",
+        "equation": "delta^2 S classifies stable, unstable, and neutral modes"
+      },
+      {
+        "label": "I_cons",
+        "equation": "partial_mu J^mu = 0"
+      },
+      {
+        "label": "I_ent",
+        "equation": "Delta S_tot >= 0"
+      },
+      {
+        "label": "I_relax",
+        "equation": "dF/dt <= 0"
+      },
+      {
+        "label": "I_loc",
+        "equation": "|v_signal| <= c"
+      },
+      {
+        "label": "I_obs",
+        "equation": "H_int = 0 => no readout"
+      },
+      {
+        "label": "I_erase",
+        "equation": "E_erase >= k_B T ln 2"
+      }
+    ],
+    "generic_engine_equations": [
+      "X = Pi X Pi + I_X + QXQ",
+      "I_X = Pi X Q + Q X Pi",
+      "Cat(X) subseteq D(X)",
+      "Pi_star = mu(Cat(X)) = argmin_{Pi in Cat(X)} E_face[Pi]",
+      "P_pack(X) = Pi_star X Pi_star",
+      "d2(P_pack(X)) = (Y_minus, Y_plus)",
+      "Fer(Y_minus, Y_plus) = Y_rec",
+      "Close_one(X) = Close(Fer(d2(P_pack(X))))",
+      "Render_face(S_exact, F_face) = I_F",
+      "T_cont(S_iter_t) = o_next",
+      "Audit_min(Y) = (Extract(Y), WrongFace(Y), DeleteStress(Y), Carry_iter(Y), rho(Y))",
+      "WrongFace(Y) = 1 iff a candidate face survives only by misbinding role, state, or witness",
+      "DeleteStress(S_any) = {x in S_any : del(x) => rho_x}",
+      "Carry_iter(r) = 1 iff residue r changes the next legal operation",
+      "rho(Y) = typed residue surviving test pressure",
+      "Cov_bind(X,T):  T(X) in Cat(X) => parent(T(X)) = parent(X)",
+      "Canon_cov(X,T):  mu(Cat(T(X))) = mu(Cat(X)) under lawful transport T",
+      "J_carry = J(S_iter_t, I_X)",
+      "partial_mu J_carry^mu = 0",
+      "v_signal = v(T_cont, I_X)",
+      "|v_signal| <= c",
+      "S_route(X) = S(P_pack(X), I_X, T_cont(S_iter_t))",
+      "delta S_route(X) = 0",
+      "delta^2 S_route(X) classifies Mode(P_pack(X), I_X, QXQ)",
+      "Delta S_tot(P_pack(X), I_X, QXQ) >= 0",
+      "dF(S_iter_t, QXQ)/dt <= 0"
+    ],
+    "common_derivation_route": [
+      "P_k -> Slot_k(D,A,L,X,Pi,O,G,U,B,C,rho,W,Prov)",
+      "Slot_k -> O_k^(common_source)",
+      "O_k^(common_source) -> E_k^(generic_furnace)",
+      "E_k^(generic_furnace) -> S_k^(stationary)",
+      "S_k^(stationary) -> F_k^(field_family)",
+      "F_k^(field_family) -> Compare_common -> D_ij^(ancestry,residue,noncomparability)"
+    ],
+    "null_readout_constraints": [
+      "H_int=0\\Rightarrow \\text{no readout}",
+      "E_erase\\ge k_B T\\ln 2",
+      "|v_signal|\\le c",
+      "\\partial_\\mu J_carry^\\mu=0",
+      "\\Delta S_tot\\ge 0",
+      "\\frac{dF}{dt}\\le 0"
+    ],
+    "ancestry_laws": {
+      "same_source_law": "P_i\\sim_{\\rm ancestry}P_j\\iff\\mathcal I_i=\\mathcal I_j=\\mathcal I_{\\rm generic}\\land\\mathcal R_i=\\mathcal R_j=\\mathcal R_{\\rm common}\\land\\operatorname{Admit}_{\\rm furnace}(P_i)=\\operatorname{Admit}_{\\rm furnace}(P_j)=1",
+      "residue_law": "\\rho_i^{\\rm source}=\\text{underfilled slots}+\\text{theory-specific commitments}+\\text{unresolved mechanism depth}",
+      "noncomparability_law": "\\nu_{ij}^{\\rm source}=\\text{illegal same-source claim after slot admission failure}"
+    },
+    "ancestry_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0"
+  },
+  "main_same_source_class": [
+    "P_runner",
+    "P_standard_model",
+    "P_general_relativity",
+    "P_lambdacdm",
+    "P_seiberg_electric",
+    "P_seiberg_magnetic",
+    "P_tduality_radius",
+    "P_tduality_dual",
+    "P_minreal_A",
+    "P_minreal_B",
+    "P_systems_theory",
+    "P_structured_cospans",
+    "P_warped_brane_sms",
+    "P_eft_inflation",
+    "P_rg_relative_entropy",
+    "P_petz_recoverability",
+    "P_quantum_fisher_canonical_energy",
+    "P_ryu_takayanagi",
+    "P_jacobson_thermodynamic_gr",
+    "P_fR_gravity",
+    "P_teves_mond",
+    "P_reconciler_stress_family",
+    "P_anomaly_matching",
+    "P_generalized_symmetry",
+    "P_topology_invariant_matching",
+    "P_quantum_gravity_generic",
+    "P_loop_quantum_gravity",
+    "P_causal_sets",
+    "P_string_theory",
+    "P_asymptotic_safety_gravity",
+    "P_cdt",
+    "P_ads_cft_holography",
+    "P_holographic_dictionary",
+    "P_null_readability_operator",
+    "P_same_same_comparator"
+  ],
+  "blocked_packets": [],
+  "explicit_action_packets": [
+    "P_runner",
+    "P_standard_model",
+    "P_general_relativity",
+    "P_lambdacdm",
+    "P_seiberg_electric",
+    "P_seiberg_magnetic",
+    "P_tduality_radius",
+    "P_tduality_dual",
+    "P_minreal_A",
+    "P_minreal_B",
+    "P_systems_theory",
+    "P_structured_cospans",
+    "P_warped_brane_sms",
+    "P_eft_inflation",
+    "P_rg_relative_entropy",
+    "P_petz_recoverability",
+    "P_quantum_fisher_canonical_energy",
+    "P_ryu_takayanagi",
+    "P_jacobson_thermodynamic_gr",
+    "P_fR_gravity",
+    "P_teves_mond",
+    "P_reconciler_stress_family",
+    "P_anomaly_matching",
+    "P_generalized_symmetry",
+    "P_topology_invariant_matching",
+    "P_quantum_gravity_generic",
+    "P_loop_quantum_gravity",
+    "P_causal_sets",
+    "P_string_theory",
+    "P_asymptotic_safety_gravity",
+    "P_cdt",
+    "P_ads_cft_holography",
+    "P_holographic_dictionary",
+    "P_null_readability_operator",
+    "P_same_same_comparator"
+  ],
+  "partial_action_packets": [],
+  "generic_completion_packets": [],
+  "packet_receipts": [
+    {
+      "theory_id": "P_runner",
+      "label": "PIE Runner",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_runner_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_standard_model",
+      "label": "Standard Model",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_standard_model_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "label": "General Relativity",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_general_relativity_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "label": "LambdaCDM",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_lambdacdm_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_seiberg_electric",
+      "label": "Seiberg electric SQCD",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_seiberg_electric_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "label": "Seiberg magnetic SQCD",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_seiberg_magnetic_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_tduality_radius",
+      "label": "T-duality radius presentation",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_tduality_radius_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "label": "T-duality dual-radius presentation",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_tduality_dual_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_minreal_A",
+      "label": "Minimal realization A",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_minreal_A_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "label": "Minimal realization B",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_minreal_B_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_systems_theory",
+      "label": "Behavioral Systems Theory",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_systems_theory_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "label": "Structured Cospans",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_structured_cospans_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "label": "Warped Brane / SMS Effective Equation",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_warped_brane_sms_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "label": "EFT of Inflation",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_eft_inflation_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_rg_relative_entropy",
+      "label": "RG Flow / Relative Entropy",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_rg_relative_entropy_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "label": "Petz / Approximate Recoverability",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_petz_recoverability_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_quantum_fisher_canonical_energy",
+      "label": "Quantum Fisher / Canonical Energy",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_quantum_fisher_canonical_energy_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_ryu_takayanagi",
+      "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_ryu_takayanagi_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_jacobson_thermodynamic_gr",
+      "label": "Jacobson Thermodynamic GR",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_jacobson_thermodynamic_gr_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_fR_gravity",
+      "label": "f(R) Gravity",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_fR_gravity_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "label": "TeVeS / MOND",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_teves_mond_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "label": "Reconciler Stress Family (f(R) / TeVeS)",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_reconciler_stress_family_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_anomaly_matching",
+      "label": "'t Hooft Anomaly Matching",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_anomaly_matching_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_generalized_symmetry",
+      "label": "Generalized Global Symmetries",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_generalized_symmetry_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_topology_invariant_matching",
+      "label": "Topology / Invariant Matching",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_topology_invariant_matching_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_quantum_gravity_generic",
+      "label": "Quantum Gravity (generic)",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_quantum_gravity_generic_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_loop_quantum_gravity",
+      "label": "Loop Quantum Gravity",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_loop_quantum_gravity_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "label": "Causal Sets",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_causal_sets_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_string_theory",
+      "label": "String Theory",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_string_theory_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_asymptotic_safety_gravity",
+      "label": "Asymptotic Safety Gravity",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_asymptotic_safety_gravity_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_cdt",
+      "label": "Causal Dynamical Triangulations",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_cdt_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_ads_cft_holography",
+      "label": "AdS/CFT Holography",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_ads_cft_holography_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "label": "Holographic Dictionary / GKP-W",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_holographic_dictionary_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_null_readability_operator",
+      "label": "Null Readability Operator",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_null_readability_operator_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "label": "Same-Same Comparator Apparatus",
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\packet_receipts\\P_same_same_comparator_same_source_receipt_v0_1.json",
+      "admitted_to_common_furnace": true,
+      "action_mode": "packet_explicit"
+    }
+  ],
+  "pair_matrix_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_same_source_ancestry_tournament_v0_3\\same_source_pair_matrix_v0_3.json",
+  "verdict": "SAME_SOURCE_ANCESTRY_CLASS_EXPLICITLY_SEATED",
+  "next_pressure": [
+    "upgrade common-furnace descendants from ancestry equivalence to explicit engine equivalence where source depth allows",
+    "derive field equations from the same furnace rather than by theory-private reconciliation routes",
+    "treat remaining differences as lawful residue or true non-comparability, not as separate origin myths"
+  ]
+}

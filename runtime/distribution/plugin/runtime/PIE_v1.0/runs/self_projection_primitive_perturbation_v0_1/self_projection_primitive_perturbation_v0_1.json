@@ -1,0 +1,257 @@
+{
+  "schema": "pie_self_projection_primitive_perturbation_v0_1",
+  "candidate_name": "self_projection_primitive",
+  "checks": {
+    "core_audit_passed": true,
+    "all_perturbations_match_expectation": true,
+    "load_bearing_deletions_fail_complete_owner": true,
+    "live_replay_has_no_false_residue": true
+  },
+  "scenarios": [
+    {
+      "name": "full_composition",
+      "expectation": "all four layers produce a calibrated executable self-projection owner",
+      "observed": {
+        "calibrated": true,
+        "cut_replacement_available": true,
+        "oriented": true,
+        "executable": true,
+        "complete": true
+      },
+      "satisfied": true
+    },
+    {
+      "name": "delete_anchors",
+      "expectation": "wobble survives but the aperture/interface/arity read loses calibration",
+      "observed": {
+        "calibrated": false,
+        "cut_replacement_available": true,
+        "oriented": true,
+        "executable": true,
+        "complete": false
+      },
+      "satisfied": true
+    },
+    {
+      "name": "delete_wobble",
+      "expectation": "static role plan cannot re-place its cut",
+      "observed": {
+        "calibrated": true,
+        "cut_replacement_available": false,
+        "oriented": true,
+        "executable": true,
+        "complete": false
+      },
+      "satisfied": true
+    },
+    {
+      "name": "delete_tau_split",
+      "expectation": "faces remain but no oriented typing survives",
+      "observed": {
+        "calibrated": true,
+        "cut_replacement_available": true,
+        "oriented": false,
+        "executable": true,
+        "complete": false
+      },
+      "satisfied": true
+    },
+    {
+      "name": "delete_role_map",
+      "expectation": "geometry remains but cannot dispatch Identify/Generate/DescribeRecover",
+      "observed": {
+        "calibrated": true,
+        "cut_replacement_available": true,
+        "oriented": true,
+        "executable": false,
+        "complete": false
+      },
+      "satisfied": true
+    },
+    {
+      "name": "swap_selected_reservoir_sign",
+      "expectation": "the swap is a visible conjugate read, never silent equality",
+      "observed": {
+        "1": {
+          "block": "reservoir",
+          "operator": "DescribeRecover"
+        },
+        "0": {
+          "block": "interface",
+          "operator": "Generate"
+        },
+        "-1": {
+          "block": "selected",
+          "operator": "Identify"
+        }
+      },
+      "satisfied": true
+    },
+    {
+      "name": "permute_pressure_records",
+      "expectation": "Sort-derived role partition is order invariant",
+      "observed": {
+        "recovered": [
+          "conserved_names",
+          "law_id",
+          "pack_id",
+          "shared_support"
+        ],
+        "monotone": [
+          "age_ticks",
+          "carried_residue"
+        ],
+        "free": [
+          "conserved_values",
+          "occupancy"
+        ],
+        "sort_residue": []
+      },
+      "satisfied": true
+    },
+    {
+      "name": "duplicate_pressure_records",
+      "expectation": "duplicate receipts do not invent a new distinction",
+      "observed": {
+        "recovered": [
+          "conserved_names",
+          "law_id",
+          "pack_id",
+          "shared_support"
+        ],
+        "monotone": [
+          "age_ticks",
+          "carried_residue"
+        ],
+        "free": [
+          "conserved_values",
+          "occupancy"
+        ],
+        "sort_residue": []
+      },
+      "satisfied": true
+    },
+    {
+      "name": "corrupt_recovered_field",
+      "expectation": "a broken recovered field moves into explicit sort residue",
+      "observed": [
+        {
+          "field": "law_id",
+          "cause": "recoverability_violation",
+          "details": [
+            "recovered_domain_broken_law_id"
+          ]
+        }
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "decrease_monotone_field",
+      "expectation": "a decreasing monotone field remains residue rather than being retyped free",
+      "observed": [
+        {
+          "field": "age_ticks",
+          "cause": "unclassified_relation",
+          "details": [
+            "decreased",
+            "monotone"
+          ]
+        }
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "conjugate_lane_wobble",
+      "expectation": "k=5 and k=6 swap selected/reservoir while preserving interface 60",
+      "observed": {
+        "lane_a": {
+          "rank": 5,
+          "selected": 25,
+          "interface": 60,
+          "reservoir": 36,
+          "matrix": [
+            [
+              25,
+              30
+            ],
+            [
+              30,
+              36
+            ]
+          ],
+          "spectrum": [
+            61,
+            0
+          ]
+        },
+        "lane_b": {
+          "rank": 6,
+          "selected": 36,
+          "interface": 60,
+          "reservoir": 25,
+          "matrix": [
+            [
+              36,
+              30
+            ],
+            [
+              30,
+              25
+            ]
+          ],
+          "spectrum": [
+            61,
+            0
+          ]
+        }
+      },
+      "satisfied": true
+    },
+    {
+      "name": "live_aperture_replay",
+      "expectation": "existing pressure history generates the expected complete cut without residue",
+      "observed": {
+        "recovered": [
+          "conserved_names",
+          "law_id",
+          "pack_id",
+          "shared_support"
+        ],
+        "monotone": [
+          "age_ticks",
+          "carried_residue"
+        ],
+        "free": [
+          "conserved_values",
+          "occupancy"
+        ],
+        "sort_residue": []
+      },
+      "satisfied": true
+    },
+    {
+      "name": "rehydrate_generated_cut",
+      "expectation": "rehydration preserves the generated owner instead of restoring the declaration",
+      "observed": "generated_from_pressure_records",
+      "satisfied": true
+    },
+    {
+      "name": "rehydrate_legacy_declaration",
+      "expectation": "a source-less historical declaration migrates to generated ownership",
+      "observed": "generated_from_pressure_records",
+      "satisfied": true
+    },
+    {
+      "name": "delete_child_owner",
+      "expectation": "v0.31 survives while self-projection ownership returns to residue",
+      "observed": "TYPED_OPERATOR_RING_v0_31_EPOCH_13_CONJUGATE_OPERATIONAL_LANES_CANDIDATE",
+      "satisfied": true
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "verdict": "SELF_PROJECTION_PRIMITIVE_PERTURBATION_SATISFIED",
+  "direct_read": "all four layers are load-bearing; record ordering and duplication are quotient-stable; corruption and monotone reversal become residue; live replay derives a clean active cut",
+  "intuitive_read": "Remove the ruler, wobble, signs, or verbs and the ornament loses a different ability. Leave them together and it mounts, moves, and reads itself.",
+  "carried_residue": []
+}

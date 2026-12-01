@@ -1,0 +1,275 @@
+{
+  "schema": "pie_failure_reintegrate_receipt_v0_1",
+  "date": "2026-09-06",
+  "input_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\failure_reintegrate_v0_1\\demo_language_residue_packet_v0_1.json",
+  "residue_id": "rho_lang_operator_gap",
+  "source_domain": "language",
+  "legacy_residue": "rho_choice",
+  "obstruction_classes": [
+    "label_bias",
+    "missing_operator",
+    "missing_separator",
+    "new_invariant_family_candidate"
+  ],
+  "primary_obstruction": "missing_operator",
+  "next_action_class": "operator_derivation",
+  "compiled_next_pressure": {
+    "forced_roles": [
+      "carrier",
+      "distinction",
+      "witness",
+      "comparison"
+    ],
+    "unclosed_residue": "generic request maps to several surviving classes and no seated operator closes them",
+    "next_legality_pressure": "recover the lawful separator or operator without naming the expected ontology",
+    "no_target_label": true,
+    "prompt_seed": "Start from forced roles: carrier, distinction, witness, comparison. Current residue: generic request maps to several surviving classes and no seated operator closes them. Pressure: recover the lawful separator or operator without naming the expected ontology. Do not name the expected target object.",
+    "construction_witness": {
+      "witness_id": "witness::rho_lang_operator_gap::Gamma::operator_derivation",
+      "route_id": "Gamma::operator_derivation",
+      "action_class": "operator_derivation",
+      "realization_state": "BOUND_OPERATIONAL_WITNESS",
+      "trajectory": [
+        "generate",
+        "admit",
+        "intersect",
+        "compile",
+        "bind",
+        "perturb"
+      ],
+      "bound_to": "rho_lang_operator_gap",
+      "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+      "preserves_parent": true,
+      "receipt_id": "ratio_construendi::rho_lang_operator_gap",
+      "provenance": [
+        "typed_failure_packet",
+        "failure_reintegrate",
+        "PIEMainOperatorV23"
+      ]
+    },
+    "minimal_sufficient_pile": [
+      "diagnostic_fit",
+      "invariant_preservation",
+      "trajectory_accounting",
+      "witness_realization",
+      "provenance_binding"
+    ],
+    "valentia": [
+      "conflict_location",
+      "conserved_carry",
+      "future_affordance",
+      "minimal_basis",
+      "next_pressure",
+      "parent_recovery",
+      "readout_after_work",
+      "resource_account",
+      "state_binding"
+    ]
+  },
+  "ratio_construendi_receipt": {
+    "schema": "pie_ratio_construendi_receipt_v0_1",
+    "owner": "PIEMainOperatorV23.ratio_construendi",
+    "pressure_id": "rho_lang_operator_gap",
+    "diagnostic": "missing_operator",
+    "expected_action_class": "operator_derivation",
+    "ancestral_pressures": {
+      "Noether-pressure": "variation -> invariant carry",
+      "Wolfram-pressure": "generator + invariants does not erase trajectory cost"
+    },
+    "active_invariants": [
+      "I_cov",
+      "I_cons",
+      "I_erase",
+      "I_obs"
+    ],
+    "admissible_transforms": [
+      "representation_change",
+      "parent_projection",
+      "deletion_replay"
+    ],
+    "active_constraints": [
+      "diagnostic_fit",
+      "invariant_preservation",
+      "trajectory_accounting",
+      "witness_realization",
+      "provenance_binding"
+    ],
+    "disabled_constraints": [],
+    "candidate_count": 20,
+    "survivor_routes": [
+      "Gamma::operator_derivation"
+    ],
+    "selected_route": {
+      "preserves_invariants": true,
+      "recoverable_after_transform": true,
+      "preserves_parent": true,
+      "trajectory": [
+        "generate",
+        "admit",
+        "intersect",
+        "compile",
+        "bind",
+        "perturb"
+      ],
+      "shortcut_claim": false,
+      "executable": true,
+      "binds_state": true,
+      "receipt_id": "ratio_construendi::rho_lang_operator_gap",
+      "provenance": [
+        "typed_failure_packet",
+        "failure_reintegrate",
+        "PIEMainOperatorV23"
+      ],
+      "route_id": "Gamma::operator_derivation",
+      "action_class": "operator_derivation"
+    },
+    "minimal_sufficient_pile": [
+      "diagnostic_fit",
+      "invariant_preservation",
+      "trajectory_accounting",
+      "witness_realization",
+      "provenance_binding"
+    ],
+    "constraint_valere": {
+      "diagnostic_fit": {
+        "survivors_without_constraint": [
+          "Gamma::bridge_recovery",
+          "Gamma::carry_external_pressure",
+          "Gamma::inline_fix",
+          "Gamma::invariant_family_audit",
+          "Gamma::ledger_recovery",
+          "Gamma::metric_repair",
+          "Gamma::observation_contract_repair",
+          "Gamma::operator_compile_audit",
+          "Gamma::operator_derivation",
+          "Gamma::operator_rebinding",
+          "Gamma::operator_refinement",
+          "Gamma::seat_recovery",
+          "Gamma::separator_generation",
+          "Gamma::symbol_scrub_rerun",
+          "Gamma::witness_search",
+          "Gamma::zero_event_residue_test"
+        ],
+        "load_bearing": true,
+        "valere_eliminated_routes": 15
+      },
+      "invariant_preservation": {
+        "survivors_without_constraint": [
+          "Gamma::operator_derivation",
+          "Gamma::invariant_break"
+        ],
+        "load_bearing": true,
+        "valere_eliminated_routes": 1
+      },
+      "trajectory_accounting": {
+        "survivors_without_constraint": [
+          "Gamma::operator_derivation",
+          "Gamma::shortcut"
+        ],
+        "load_bearing": true,
+        "valere_eliminated_routes": 1
+      },
+      "witness_realization": {
+        "survivors_without_constraint": [
+          "Gamma::operator_derivation",
+          "Gamma::description_only"
+        ],
+        "load_bearing": true,
+        "valere_eliminated_routes": 1
+      },
+      "provenance_binding": {
+        "survivors_without_constraint": [
+          "Gamma::operator_derivation",
+          "Gamma::unreceipted"
+        ],
+        "load_bearing": true,
+        "valere_eliminated_routes": 1
+      }
+    },
+    "witness": {
+      "witness_id": "witness::rho_lang_operator_gap::Gamma::operator_derivation",
+      "route_id": "Gamma::operator_derivation",
+      "action_class": "operator_derivation",
+      "realization_state": "BOUND_OPERATIONAL_WITNESS",
+      "trajectory": [
+        "generate",
+        "admit",
+        "intersect",
+        "compile",
+        "bind",
+        "perturb"
+      ],
+      "bound_to": "rho_lang_operator_gap",
+      "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+      "preserves_parent": true,
+      "receipt_id": "ratio_construendi::rho_lang_operator_gap",
+      "provenance": [
+        "typed_failure_packet",
+        "failure_reintegrate",
+        "PIEMainOperatorV23"
+      ]
+    },
+    "valentia": {
+      "member_valences": {
+        "Noether-pressure": [
+          "invariant_transport",
+          "conserved_carry",
+          "parent_recovery"
+        ],
+        "Wolfram-pressure": [
+          "trajectory_execution",
+          "resource_account",
+          "readout_after_work"
+        ],
+        "constraint_intersection": [
+          "survivor_fiber",
+          "minimal_basis",
+          "conflict_location"
+        ],
+        "witness_realization": [
+          "compiled_witness",
+          "state_binding",
+          "future_affordance"
+        ],
+        "residue_recursion": [
+          "next_pressure"
+        ]
+      },
+      "internally_consumed_ports": [
+        "compiled_witness",
+        "invariant_transport",
+        "survivor_fiber",
+        "trajectory_execution"
+      ],
+      "outward_ports": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ]
+    },
+    "carried_residue": [
+      "generic request maps to several surviving classes and no seated operator closes them"
+    ],
+    "closure": "CONSTRUCTION_WITNESS_BOUND",
+    "parent_projection": "Pi_parent(K_v0_33)=K_v0_32",
+    "input_forced_roles": [
+      "carrier",
+      "distinction",
+      "witness",
+      "comparison"
+    ],
+    "input_indicators": {
+      "missing_separator": true,
+      "missing_operator": true,
+      "label_bias": true
+    }
+  },
+  "direct_read": "typed failure / residue -> minimal construction pile -> bound operational witness -> next pressure, carry, or successor obligation",
+  "verdict": "REINTEGRATED_PRESSURE_EMITTED"
+}

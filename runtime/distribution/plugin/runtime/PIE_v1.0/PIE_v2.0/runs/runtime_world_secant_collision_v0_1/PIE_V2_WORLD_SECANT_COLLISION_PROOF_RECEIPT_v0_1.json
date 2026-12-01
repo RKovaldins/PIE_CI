@@ -1,0 +1,158 @@
+{
+  "schema": "pie_v2_world_secant_collision_proof_receipt_v0_1",
+  "generated_at": "2026-09-06T22:23:57.235868+00:00",
+  "status": "EXECUTED_WORLD_SECANT_COLLISION_INSTANTIATED",
+  "checks": {
+    "wound_direction_witnessed": true,
+    "heal_direction_witnessed": true,
+    "two_perturbations_persisted": true,
+    "interface_invariant_both_directions": true,
+    "collision_executed": true,
+    "curvature_distinguished": true,
+    "physical_hessian_not_overclaimed": true,
+    "root_question_preserved": true
+  },
+  "failed": [],
+  "declared_observable": "world_tri_face=(closure,carriedResidue,wound)",
+  "projection_law": "R_lane(deltaW)=(SEL*dclosure+INT*dcarry+RES*dwound)/N^2",
+  "collision": {
+    "schema": "pie_v2_executed_world_secant_collision_v0_1",
+    "declared_observable": "world_tri_face=(closure,carriedResidue,wound)",
+    "scope": "EXECUTED_BIDIRECTIONAL_SECANT_NOT_CONTINUOUS_PHYSICAL_HESSIAN",
+    "physical_hessian_status": "OPEN_REPEATABILITY_AND_LOCAL_LIMIT_REQUIRED",
+    "status": "EXECUTED_BIDIRECTIONAL_SECANT_COLLISION",
+    "perturbation_family": "world_wound_axis_v0_1",
+    "preset_id": "plasma-bloom",
+    "minus_step": "step_0002",
+    "plus_step": "step_0001",
+    "amplitude_span": 0.4600000000000001,
+    "lane_a_secant_curvature": 0.21317066771612278,
+    "lane_b_secant_curvature": 0.242971784473761,
+    "curvature_gap_b_minus_a": 0.02980111675763822,
+    "second_order_equal": false,
+    "classification": "MATCHED_WORLD_SECANT_DISTINCT_CURVATURE",
+    "invariant_interface_preserved": true,
+    "ancestry": [
+      "step_0002",
+      "step_0001"
+    ]
+  },
+  "perturbations": [
+    {
+      "schema": "pie_v2_executed_world_perturbation_v0_1",
+      "step_id": "step_0001",
+      "declared_observable": "world_tri_face=(closure,carriedResidue,wound)",
+      "projection_law": "R_lane(deltaW)=(SEL*dclosure+INT*dcarry+RES*dwound)/N^2",
+      "scope": "EXECUTED_WORLD_TRANSITION_LANE_READOUT",
+      "action_types": [
+        "wound_world"
+      ],
+      "action_reads": [
+        "wound world"
+      ],
+      "valid": true,
+      "status": "EXECUTED_WORLD_PERTURBATION_WITNESSED",
+      "perturbation_family": "world_wound_axis_v0_1",
+      "action_type": "wound_world",
+      "direction": 1,
+      "preset_id": "plasma-bloom",
+      "world_before_hash": "467943a562278630edbf3f4e4f97956c3b3167b31894149498f80da7a2a270fa",
+      "world_after_hash": "d13c28085c278fb20c639a2714aa5abbb2a208d8f9be9abcf89d8e6ba3dd81f8",
+      "metrics_before": {
+        "closure": 0.5,
+        "carriedResidue": 0.2,
+        "wound": 0.0
+      },
+      "metrics_after": {
+        "closure": 0.35,
+        "carriedResidue": 0.25,
+        "wound": 0.28
+      },
+      "delta": {
+        "closure": -0.15000000000000002,
+        "carriedResidue": 0.04999999999999999,
+        "wound": 0.28
+      },
+      "amplitude": 0.28,
+      "normalization": 121.0,
+      "lane_a": {
+        "selected_delta": -0.030991735537190087,
+        "interface_delta": 0.02479338842975206,
+        "reservoir_delta": 0.08330578512396696,
+        "response_delta": 0.07710743801652893,
+        "response_per_wound": 0.27538370720188904,
+        "interface_per_wound": 0.08854781582054307
+      },
+      "lane_b": {
+        "selected_delta": -0.044628099173553724,
+        "interface_delta": 0.02479338842975206,
+        "reservoir_delta": 0.057851239669421496,
+        "response_delta": 0.03801652892561983,
+        "response_per_wound": 0.13577331759149938,
+        "interface_per_wound": 0.08854781582054307
+      },
+      "invariant_interface_equal": true,
+      "oriented_response_gap": -0.0390909090909091
+    },
+    {
+      "schema": "pie_v2_executed_world_perturbation_v0_1",
+      "step_id": "step_0002",
+      "declared_observable": "world_tri_face=(closure,carriedResidue,wound)",
+      "projection_law": "R_lane(deltaW)=(SEL*dclosure+INT*dcarry+RES*dwound)/N^2",
+      "scope": "EXECUTED_WORLD_TRANSITION_LANE_READOUT",
+      "action_types": [
+        "heal_world"
+      ],
+      "action_reads": [
+        "heal world"
+      ],
+      "valid": true,
+      "status": "EXECUTED_WORLD_PERTURBATION_WITNESSED",
+      "perturbation_family": "world_wound_axis_v0_1",
+      "action_type": "heal_world",
+      "direction": -1,
+      "preset_id": "plasma-bloom",
+      "world_before_hash": "d13c28085c278fb20c639a2714aa5abbb2a208d8f9be9abcf89d8e6ba3dd81f8",
+      "world_after_hash": "181e0747fe148863f0dfe21f51d4522bf3bf58b0e45fce9ff64c7f5f6eeaae87",
+      "metrics_before": {
+        "closure": 0.35,
+        "carriedResidue": 0.25,
+        "wound": 0.28
+      },
+      "metrics_after": {
+        "closure": 0.46,
+        "carriedResidue": 0.23,
+        "wound": 0.1
+      },
+      "delta": {
+        "closure": 0.11000000000000004,
+        "carriedResidue": -0.01999999999999999,
+        "wound": -0.18000000000000002
+      },
+      "amplitude": -0.18000000000000002,
+      "normalization": 121.0,
+      "lane_a": {
+        "selected_delta": 0.022727272727272735,
+        "interface_delta": -0.00991735537190082,
+        "reservoir_delta": -0.053553719008264465,
+        "response_delta": -0.04074380165289255,
+        "response_per_wound": 0.2263544536271808,
+        "interface_per_wound": 0.05509641873278233
+      },
+      "lane_b": {
+        "selected_delta": 0.032727272727272744,
+        "interface_delta": -0.00991735537190082,
+        "reservoir_delta": -0.03719008264462811,
+        "response_delta": -0.014380165289256182,
+        "response_per_wound": 0.07988980716253434,
+        "interface_per_wound": 0.05509641873278233
+      },
+      "invariant_interface_equal": true,
+      "oriented_response_gap": 0.026363636363636367
+    }
+  ],
+  "boundary": {
+    "seated": "executed bidirectional secant collision on the world tri-face",
+    "open": "repeatability, shrinking-amplitude local limit, and continuous physical Hessian dynamics"
+  }
+}

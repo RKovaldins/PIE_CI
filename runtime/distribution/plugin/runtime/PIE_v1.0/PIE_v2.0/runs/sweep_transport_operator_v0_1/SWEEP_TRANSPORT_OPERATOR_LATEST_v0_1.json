@@ -1,0 +1,230 @@
+{
+  "carried_child_residue": [
+    "no lawful typed route from 60 and 4 to a carrier period 64",
+    "10^3 scale displacement owner remains unresolved",
+    "no period 64 was selected or observed",
+    "J_LambdaCDM remains an unconstructed downstream readout intertwiner",
+    "15.625 Hz remains a downstream experimental comparison surface"
+  ],
+  "closes_this_layer": [
+    "left-regular D_inf carrier executes in PIE v2",
+    "inverse sweep recovers the exact finite-support film",
+    "fixed-aperture and induced moving-aperture exposures agree",
+    "transport preserves frame content",
+    "projector wobble preserves rank while complement exchanges 5 and 6",
+    "four relation-breaking perturbations are detected",
+    "law survives changed path and changed film content"
+  ],
+  "compile_and_audit": {
+    "complement_exchanges_rank_5_6": true,
+    "complement_is_involution": true,
+    "fixed_aperture_equals_induced_aperture": true,
+    "group_associative_on_audit_basis": true,
+    "group_identity_and_inverse": true,
+    "interface_cardinality_60_is_complement_invariant": true,
+    "inverse_sweep_recovers_exact_film": true,
+    "iota_squared_and_iota_a_iota_equals_a_inverse": true,
+    "left_regular_action_composes": true,
+    "similarity_wobble_preserves_rank": true,
+    "transport_is_nonerasing": true
+  },
+  "experiment": {
+    "all_exposures_conjugate": true,
+    "exposures": [
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::03::0:0",
+        "induced_aperture": "0:0",
+        "moving_aperture_exposure": "frame::03::0:0",
+        "presentation": "0:0",
+        "step": 0
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::01::-1:0",
+        "induced_aperture": "-1:0",
+        "moving_aperture_exposure": "frame::01::-1:0",
+        "presentation": "1:0",
+        "step": 1
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::00::-2:0",
+        "induced_aperture": "-2:0",
+        "moving_aperture_exposure": "frame::00::-2:0",
+        "presentation": "2:0",
+        "step": 2
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::08::2:1",
+        "induced_aperture": "2:1",
+        "moving_aperture_exposure": "frame::08::2:1",
+        "presentation": "2:1",
+        "step": 3
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::06::1:1",
+        "induced_aperture": "1:1",
+        "moving_aperture_exposure": "frame::06::1:1",
+        "presentation": "1:1",
+        "step": 4
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::04::0:1",
+        "induced_aperture": "0:1",
+        "moving_aperture_exposure": "frame::04::0:1",
+        "presentation": "0:1",
+        "step": 5
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::02::-1:1",
+        "induced_aperture": "-1:1",
+        "moving_aperture_exposure": "frame::02::-1:1",
+        "presentation": "-1:1",
+        "step": 6
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::05::1:0",
+        "induced_aperture": "1:0",
+        "moving_aperture_exposure": "frame::05::1:0",
+        "presentation": "-1:0",
+        "step": 7
+      },
+      {
+        "equal": true,
+        "fixed_aperture_exposure": "frame::07::2:0",
+        "induced_aperture": "2:0",
+        "moving_aperture_exposure": "frame::07::2:0",
+        "presentation": "-2:0",
+        "step": 8
+      }
+    ],
+    "film": [
+      [
+        "-1:0",
+        "frame::01::-1:0"
+      ],
+      [
+        "-1:1",
+        "frame::02::-1:1"
+      ],
+      [
+        "-2:0",
+        "frame::00::-2:0"
+      ],
+      [
+        "0:0",
+        "frame::03::0:0"
+      ],
+      [
+        "0:1",
+        "frame::04::0:1"
+      ],
+      [
+        "1:0",
+        "frame::05::1:0"
+      ],
+      [
+        "1:1",
+        "frame::06::1:1"
+      ],
+      [
+        "2:0",
+        "frame::07::2:0"
+      ],
+      [
+        "2:1",
+        "frame::08::2:1"
+      ]
+    ],
+    "frame_multiset_preserved": true,
+    "inverse_recovers_exact_film": true,
+    "observed_period": null,
+    "path": [
+      "0:0",
+      "1:0",
+      "2:0",
+      "2:1",
+      "1:1",
+      "0:1",
+      "-1:1",
+      "-1:0",
+      "-2:0"
+    ],
+    "period_64_status": "NOT_SELECTED_OR_OBSERVED",
+    "word": [
+      "1:0",
+      "1:0",
+      "0:1",
+      "1:0",
+      "1:0",
+      "1:0",
+      "0:1",
+      "-1:0"
+    ]
+  },
+  "generated_at": "2026-09-24T16:32:32.101880+00:00",
+  "generation": 1,
+  "monitor_under_change": {
+    "change": {
+      "baseline_path_length": 9,
+      "changed_content_coordinate": "-1:0",
+      "changed_path_length": 6,
+      "type": "FILM_CONTENT_AND_PATH_CHANGE"
+    },
+    "changed_readout_positions": [
+      1,
+      5
+    ],
+    "law_survives_change": true,
+    "lcdm_intertwiner_status": "REMAINS_OPEN_UNDER_CHANGE",
+    "local_change_is_observable": true,
+    "numeric_owner_status": "REMAINS_OPEN_UNDER_CHANGE",
+    "period_64_status": "REMAINS_OPEN_UNDER_CHANGE",
+    "unchanged_content_is_not_globally_rewritten": true
+  },
+  "parent_pile_closure": "CONSTRAINT_PILE_STRUCTURAL_G_CONSTRUCTED_REALIZATION_OPEN",
+  "parent_pile_generation": 1,
+  "perturbations": [
+    {
+      "attacks": "K_transform_group",
+      "detected": true,
+      "id": "P_wrong_semidirect_sign",
+      "mutated_claim": "iota a iota = a",
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "attacks": "K_ring_cycle",
+      "detected": true,
+      "id": "P_erase_one_carried_frame",
+      "mutated_claim": "transport may delete a frame",
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "attacks": "K_projection_conjugacy",
+      "detected": true,
+      "id": "P_wrong_aperture_orientation",
+      "mutated_claim": "R_e L_g = R_g",
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "attacks": "K_conjugate_rank",
+      "detected": true,
+      "id": "P_similarity_changes_rank",
+      "mutated_claim": "U Pi U^-1 maps rank 5 to rank 6",
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    }
+  ],
+  "realization_pass": true,
+  "schema": "pie_v2_sweep_transport_operator_sequence_receipt_v0_1",
+  "source_hashes": {
+    "pile_receipt": "db329ef9b6ea533537ca175a95a804f2fd07bba9de65d851c13fb81346d65524",
+    "runtime": "0db49e475fa0b7c9fc93a6917ec3c613cb5eb6f12200b0ded7b1b3dc8ac55114"
+  },
+  "status": "SWEEP_RUNTIME_WITNESSED_NUMERICAL_AND_DOMAIN_READOUTS_OPEN"
+}

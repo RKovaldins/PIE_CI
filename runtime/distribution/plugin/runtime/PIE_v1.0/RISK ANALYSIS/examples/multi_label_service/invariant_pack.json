@@ -1,0 +1,146 @@
+{
+  "schema": "pie-risk-operational-invariant-pack-v0.6",
+  "pack_id": "multi_label_service_v0_1",
+  "domain_binding": {
+    "domain_id": "multi_label_service_example",
+    "domain_label": "generic multi-label service continuity",
+    "binding_note": "Finite-set replay domain for Cycle 0006."
+  },
+  "operational_invariants": [
+    {
+      "invariant_id": "required_channels_available",
+      "statement": "Every required communication channel must remain available.",
+      "scope": "communication_coverage",
+      "metric": "available_channels",
+      "unit": "channel_label_set",
+      "predicate": {
+        "value_type": "set[string]",
+        "operator": "contains_all",
+        "target_labels": ["text", "voice"]
+      },
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "second"},
+      "consequence": {
+        "end_state_id": "required_channel_coverage_loss",
+        "description": "At least one required communication channel is unavailable.",
+        "severity_ordinal": 4
+      },
+      "observables": ["verified_available_channel_labels"]
+    },
+    {
+      "invariant_id": "one_recovery_route_available",
+      "statement": "At least one admitted recovery route must remain available.",
+      "scope": "recovery_route_coverage",
+      "metric": "available_recovery_routes",
+      "unit": "route_label_set",
+      "predicate": {
+        "value_type": "set[string]",
+        "operator": "contains_any",
+        "target_labels": ["backup", "primary"]
+      },
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "second"},
+      "consequence": {
+        "end_state_id": "recovery_route_isolation",
+        "description": "No admitted recovery route remains available.",
+        "severity_ordinal": 5
+      },
+      "observables": ["verified_recovery_route_labels"]
+    },
+    {
+      "invariant_id": "active_regions_allowed",
+      "statement": "Every active region must belong to the allowed operating-region set.",
+      "scope": "regional_operation",
+      "metric": "active_regions",
+      "unit": "region_label_set",
+      "predicate": {
+        "value_type": "set[string]",
+        "operator": "subset_of",
+        "target_labels": ["central", "north"]
+      },
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "second"},
+      "consequence": {
+        "end_state_id": "operation_outside_allowed_region",
+        "description": "An active operation exists outside the allowed region set.",
+        "severity_ordinal": 4
+      },
+      "observables": ["verified_active_region_labels"]
+    }
+  ],
+  "admitted_pressures": [
+    {
+      "pressure_id": "required_channel_loss",
+      "kind": "set_member_removal",
+      "target_metric": "available_channels",
+      "affected_invariants": ["required_channels_available"],
+      "description": "A required channel label disappears from the available set."
+    },
+    {
+      "pressure_id": "recovery_route_isolation",
+      "kind": "set_disjointing_pressure",
+      "target_metric": "available_recovery_routes",
+      "affected_invariants": ["one_recovery_route_available"],
+      "description": "All admitted recovery route labels disappear."
+    },
+    {
+      "pressure_id": "outside_region_activation",
+      "kind": "set_member_addition",
+      "target_metric": "active_regions",
+      "affected_invariants": ["active_regions_allowed"],
+      "description": "An active region outside the allowed set appears."
+    }
+  ],
+  "dependency_links": [],
+  "compound_pressures": [],
+  "risk_categories": [],
+  "likelihood_models": [],
+  "evidence_contract": {
+    "assessment_time": "2026-08-11T13:00:00+03:00",
+    "default_max_age_seconds": 900
+  },
+  "evidence_records": [
+    {
+      "evidence_id": "channel_labels_missing_text",
+      "invariant_id": "required_channels_available",
+      "observable_id": "verified_available_channel_labels",
+      "observed_at": "2026-08-11T12:59:00+03:00",
+      "value": ["voice"],
+      "unit": "channel_label_set",
+      "observation_scope": "communication_coverage",
+      "source": {
+        "source_id": "channel_inventory_monitor",
+        "original_record_id": "channels-125900",
+        "capture_method": "verified_inventory_read",
+        "transformation_chain": ["normalize_channel_labels"]
+      }
+    },
+    {
+      "evidence_id": "backup_route_available",
+      "invariant_id": "one_recovery_route_available",
+      "observable_id": "verified_recovery_route_labels",
+      "observed_at": "2026-08-11T12:58:30+03:00",
+      "value": ["backup"],
+      "unit": "route_label_set",
+      "observation_scope": "recovery_route_coverage",
+      "source": {
+        "source_id": "recovery_route_monitor",
+        "original_record_id": "routes-125830",
+        "capture_method": "verified_route_probe",
+        "transformation_chain": ["normalize_route_labels"]
+      }
+    },
+    {
+      "evidence_id": "outside_region_active",
+      "invariant_id": "active_regions_allowed",
+      "observable_id": "verified_active_region_labels",
+      "observed_at": "2026-08-11T12:58:00+03:00",
+      "value": ["external", "north"],
+      "unit": "region_label_set",
+      "observation_scope": "regional_operation",
+      "source": {
+        "source_id": "region_activity_monitor",
+        "original_record_id": "regions-125800",
+        "capture_method": "verified_activity_read",
+        "transformation_chain": ["normalize_region_labels"]
+      }
+    }
+  ]
+}

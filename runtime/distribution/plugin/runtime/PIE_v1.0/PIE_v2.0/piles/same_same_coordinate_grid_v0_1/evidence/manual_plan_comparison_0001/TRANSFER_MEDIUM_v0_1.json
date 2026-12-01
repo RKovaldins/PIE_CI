@@ -1,0 +1,99 @@
+{
+  "schema": "cross_lane_transfer_layer_medium_v0_1",
+  "object": "transported_susceptibility_guidance",
+  "order": 2,
+  "carrier": "sector-projected transported probe delta",
+  "dominant_sector": "E_reuse",
+  "alignment_quotient": {
+    "quotient_features": [
+      "document_kind"
+    ],
+    "delta": {
+      "document_kind": 1.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "sector_blocks_substantive": {
+    "E_grid": {
+      "K_history": 8.0,
+      "K_zoo": 0.0,
+      "K_lineage": 18.0,
+      "K_comparison": 8.0
+    },
+    "E_curvature": {
+      "K_zoo": 0.0,
+      "K_hessian": -1.0,
+      "K_comparison": 8.0
+    },
+    "E_reuse": {
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_comparison": 8.0,
+      "K_forcing": 32.0
+    },
+    "E_pressure": {
+      "K_history": 8.0,
+      "K_cache": 20.0
+    },
+    "E_force": {
+      "K_forcing": 32.0,
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_comparison": 8.0
+    },
+    "E_composition": {
+      "K_forcing": 32.0,
+      "K_lineage": 18.0,
+      "K_history": 8.0
+    }
+  },
+  "user_only_features": [
+    "plan_interface::I_request_field",
+    "plan_interface::I_admission_effect",
+    "plan_interface::I_coordinate_trace",
+    "plan_interface::I_part_glue",
+    "plan_interface::I_system_domain",
+    "plan_interface::I_gap_generation",
+    "plan_interface::I_chart_curvature",
+    "plan_interface::I_return_schedule",
+    "plan_interface::I_change_restart",
+    "plan_interface::I_install_witness"
+  ],
+  "no_user_only_features": [
+    "pile_constituent::C_request",
+    "pile_constituent::C_ratio",
+    "pile_constituent::C_gauge",
+    "pile_constituent::C_zoo_packet",
+    "pile_constituent::C_zoo_comparator",
+    "pile_constituent::C_zoo_index",
+    "pile_constituent::C_zoo_pile",
+    "pile_constituent::C_zoo_ledger",
+    "pile_constituent::C_staged_atlas",
+    "pile_constituent::C_staged_receipt",
+    "pile_constituent::C_runtime_atlas",
+    "pile_constituent::C_atlas_cli",
+    "pile_constituent::C_sort2",
+    "pile_constituent::C_sort_exact",
+    "pile_constituent::C_cache",
+    "pile_constituent::C_assistant",
+    "pile_constituent::C_cache_readme",
+    "pile_constituent::C_cache_tests",
+    "pile_constituent::C_cross_tool",
+    "pile_constituent::C_cross_comparator",
+    "pile_constituent::C_cross_receipt",
+    "pile_constituent::C_response_tool",
+    "pile_constituent::C_lane_arity",
+    "pile_constituent::C_rank_atlas",
+    "pile_constituent::C_physics_atlas",
+    "pile_constituent::C_sector_atlas",
+    "pile_constituent::C_field_atlas",
+    "pile_constituent::C_inventory",
+    "pile_constituent::C_runtime_status",
+    "pile_constituent::C_forcing_request",
+    "pile_constituent::C_forcing_spec"
+  ],
+  "descent_question": {
+    "prompt": "Which predecessor/admission-class discrepancy could generate this sector geometry without handing over the direct lower-order answer?",
+    "preferred_sector": "E_reuse"
+  }
+}

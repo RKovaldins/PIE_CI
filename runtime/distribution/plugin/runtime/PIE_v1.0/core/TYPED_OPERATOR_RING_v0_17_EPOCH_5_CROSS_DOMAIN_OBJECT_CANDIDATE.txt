@@ -1,0 +1,54 @@
+TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE
+
+PARENT_EPOCH: 4
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE
+PARENT_CORE_SHA256: 8591a2b97cc4dbad36f4b56881cb59a2ab7a2cf54ef405be147dd738a5bf9eb9
+HANDOFF_RECEIPT_SCHEMA: epoch_4_cross_domain_object_promotion_splitter_v0_1
+HANDOFF_RECEIPT_SHA256: 6d1988a6c8ef66014a78d095f648ca7e60886f68d1267e7b5d120b20f2eeeb99
+ONTOLOGY_AUDIT_SHA256: 1dafe84a904fb8b837966efe57338c0c1b6cba735d350891e8ae4b8a9eb27c69
+SUCCESSOR_CHANGE: CrossDomainObjectPromotion_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.16 descendants
+remain unchanged. This child promotes the shared cross-domain mechanism as
+a parent object rather than a merely admissible descendant package:
+
+  M_star = (Adm,R_proj,N_read,Split,C_ab,D_ab,D_ab^(2),Close/Carry,Reseed)
+
+Operational route:
+  X -> (Pi X Pi, I_X, QXQ) -> Adm -> R_proj -> N_read -> Split -> C_ab -> D_ab -> D_ab^(2) -> Close/Carry -> Reseed
+
+The ontology family remains quotient-only at the current pressure level:
+  O_admissible_process ~ O_repair_loop ~ O_nonidentical_recurrence ~ O_catlady
+  under Q_align = (scope_label, recurrence_label, interior_name, story_label)
+
+The promoted shared mechanism weights are:
+  projection_bridge = 1.0
+  readability_null = 1.0
+  lawful_comparator = 1.0
+  hessian_audit = 1.5754529390432774
+  carry_residue = 2.0
+  closure_selection = 1.0
+  epoch_reseed = 2.0
+  counterfactual_branching = 1.5
+  sky_structure_compare = 1.2939645933436215
+  constants_anchor_reuse = 2.0
+  constraint_admissibility = 1.0
+
+FORCING_RESIDUE: rho_cross_domain_parent_promotion
+OPEN_OBLIGATION: O_epoch5_domain_reinstantiation
+CAUSAL_HISTORY_MODE: system_necessary_parent_promotion
+DOMINANT_SECTOR: cross_domain_parent_object
+TOP_MISMATCHES: ontology_equals_mechanism, descendant_equals_parent, split_before_witness
+
+NEW LAWS:
+  CrossDomainMechanismParent = M_star notsubseteq external_scaffold
+  OntologyQuotientOnly = mechanism_delta = 0 and Delta_H = 0 => story differences remain quotient faces
+  SplitOnlyOnNonQuotientWitness = promote split iff (nu_ab > 0) or (Delta_H > tau) or (exists feature notin Q_align : Delta feature != 0)
+  EpochBoundaryOnParentChange = promoting a parent mechanism changes epoch
+  AdmissibilityInvariant = changing constraints changes ontology set while the admissibility mechanism remains invariant
+
+RECOVERY:
+  Pi_parent(K_v0_17) = K_v0_16 on the admissible parent domain
+  Delete(CrossDomainObjectPromotion_v0_1) => M_star returns to an Epoch 4 handoff candidate only
+  Projection/readability/comparator/Hessian descendants remain seated; quotient-only ontology faces remain non-primitive.

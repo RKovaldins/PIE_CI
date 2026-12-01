@@ -1,0 +1,571 @@
+Lightest 0 −+ Glueball as Dominant Constituent ofX(2370)
+BESIII Collaboration∗
+With 10 billionJ/ψevents collected at BESIII, the decay ofX(2370)→K ∗(892)0 ¯K 0 + c.c.is
+searched for via theJ/ψ→γK 0
+SK 0
+Sπ0 process. No evidence of this decay mode is found, with
+B[J/ψ→γX(2370)]×B[X(2370)→K ∗(892)0 ¯K 0 + c.c.→K 0
+SK 0
+Sπ0]<2.7×10 −6 at the 90%
+confidence level. The suppression of theK ∗(892) ¯Kmode indicates theX(2370) as a flavor-singlet
+state. It is the first flavor-singlet light hadron observed above 1 GeV/c 2. All BESIII measurements
+on theX(2370) are summarized. A dominant component of the lightest 0 −+ glueball is essential
+for a natural and complete explanation of the properties of theX(2370) — the mass, spin-parity,
+high production rate inJ/ψradiative decays, decay pattern similarities to that ofη c, flavor-singlet
+property, narrow partial decay width, and suppression of radiative decays toωandϕ, since these
+properties are all consistent with the features of the lightest 0−+ glueball while other interpretations
+at present are disfavored. This supports that the lightest 0 −+ glueball is the dominant constituent
+of theX(2370).
+In the Standard Model, the strong interaction is medi-
+ated by gluons and is described by the non-Abelian SU(3)
+gauge theory, which is known as the Quantum Chromo-
+dynamics (QCD). The non-Abelian gauge property pre-
+dicts self-interactions among gluons, which allow gluons
+to form bound states — glueballs. As a unique type of
+matter made of gauge bosons — force carriers, the ex-
+istence of glueballs is an important prediction of QCD
+at low energy. The search for glueballs is a direct test of
+the non-Abelian nature of the strong interaction. For the
+0−+ ground state glueball, lattice QCD (LQCD) predicts
+its mass to be between 2.3 and 3.0 GeV/c 2 [1–6].
+Glueballs are expected to be copiously produced in
+gluon-rich environments, andJ/ψradiative decays are
+believed to be an ideal place to search for glueballs [7–
+9]. The LQCD calculation predicts that the produc-
+tion rate ofJ/ψradiative decays to 0 −+ glueball is
+(2.31±0.90)×10 −4 [5]. A mixing mechanism between
+the 0−+ glueball andc¯c, which is also predicted by LQCD
+[10], can significantly increase the production rate of the
+mixture particle inJ/ψradiative decays to (2–20)×10 −3,
+even with a tiny mixing angle 2 ◦–5◦ between the glue-
+ball and thec¯ccomponent [11]. Such a mixing mech-
+anism means that 0−+ glueball might only be found in
+the 0−+ glueball andc¯cmixture, i.e., identification of
+the 0−+ glueball dominant mixture particle should be an
+unambiguous proof of the existence of the 0 −+ glueball.
+The decay properties of this mixture particle will keep
+almost all those of the 0 −+ glueball due to the tininess
+of the mixing and similar decay patterns of the glue-
+ball to those of ac¯ccharmonium with the sameJ PC ,
+since both of them predominantly decay via gluons [12–
+15]. In particular, according to the Okubo–Zweig–Iizuka
+(OZI) rule, both 0−+ glueball decays andη c decays are
+suppressed [16], therefore, they have no dominant decay
+modes and the partial decay widths of each decay mode
+∗ Full author list given at the end of the Letter.
+should be small. Glueballs are flavor-singlet states, i.e.,
+they contain no quark flavor content, so they are ex-
+pected to decay flavor symmetrically into light hadron
+final states. The radiative decays of mesons toωandϕ
+are believed as important tags ofu¯u+d ¯dands¯scon-
+tents inside them [17–19]. Thus, strong suppressions of
+such decays are expected for glueballs, since they contain
+no quarks, and have no direct interaction with photons.
+Although no single criterion could unambiguously dis-
+tinguish the glueballs from other kinds of hadrons, and
+glueballs may also have other properties, all above pro-
+duction and decay properties are the most important sig-
+natures of glueballs. Synthesized experimental studies on
+all these properties are necessary and will enable to iden-
+tify whether a particle is a glueball or not because other
+kinds of hadrons can hardly satisfy all of these criteria.
+TheX(2370) particle has been regarded as a good can-
+didate for the lightest 0−+ glueball since it was first ob-
+served in the processJ/ψ→γπ +π−η′ at BESIII experi-
+ment in 2011 [20]. In this Letter, we summarize compre-
+hensive studies on theX(2370) performed by the BESIII,
+including the first determination on theX(2370) flavor-
+singlet property, and examine whether all measured prop-
+erties of theX(2370) are consistent with the above fea-
+tures of glueballs or with other interpretations [21–25].
+With 225 millionJ/ψevents collected at BESIII,
+theX(2370) was observed in the processJ/ψ→
+γπ+π−η′ with a statistical significance greater than
+6.4σ. Its mass and width were measured to
+be 2376.3±8.7(stat) +3.2
+−4.3(syst) MeV/c 2 and 83±
+17(stat)+44
+−6 (syst) MeV [20], respectively. Its mass is con-
+sistent with the LQCD prediction for the lightest pseu-
+doscalar glueball [1–6]. TheX(2370) was confirmed in
+the decaysJ/ψ→γK +K−η′ andJ/ψ→γK 0
+SK0
+Sη′
+with a statistical significance of 8.3σ[26]. Based on 10
+billionJ/ψevents, the spin-parity quantum numbers of
+theX(2370) were determined to be 0 −+ for the first
+time via theJ/ψ→γK 0
+SK0
+Sη′ process with a statisti-
+cal significance greater than 9.8σ[27]. Recently, new
+arXiv:2607.20366v1  [hep-ex]  22 Jul 2026
+2
+decay modes ofX(2370)→K 0
+SK0
+Sπ0,X(2370)→π 0π0η
+anda 0(980)0π0 were observed in the processesJ/ψ→
+γK 0
+SK0
+Sπ0 andJ/ψ→γπ 0π0η[28]. The observed decay
+modes of theX(2370) show decay pattern similarities to
+that ofη c. In addition, theX(2370) decays intoγωor
+γϕare strongly suppressed in the processesJ/ψ→γγω
+andJ/ψ→γγϕ[29, 30]. All the above BESIII measure-
+ments are consistent with the expected properties of the
+lightest 0−+ glueball.
+Flavor-singlet property is one of the most impor-
+tant properties of glueballs. The flavor symmetric
+decays of hadrons are usually examined by compar-
+ing branching fractions (BFs) of different decay pro-
+cesses. However, for such comparisons, definite conclu-
+sions can hardly be drawn due to large uncertainties,
+e.g.,B[J/ψ→γX(2370)]×B[X(2370)→f 0(980)η′]×
+B[f0(980)→K 0
+SK0
+S] = (1.31±0.22(stat) +2.85
+−0.84(syst))×
+10−5 [27]. Fortunately, theK ∗(892)0 ¯K0 mode sup-
+pression is an unambiguous signature for a 0 −+ flavor-
+singlet, since a 0−+ flavor-singlet meson is forbidden to
+decay intoK ∗(892)0 ¯K0 mode due to the generalizedG-
+parity conservation [31–33]. Therefore, searching for the
+X(2370)→K ∗(892)0 ¯K0 would be a crucial test whether
+it is a flavor-singlet, as expected for a glueball.
+The decay ofX(2370)→K ∗(892)0 ¯K0+c.c.is searched
+for via theJ/ψ→γK 0
+SK0
+Sπ0 process, based on (10087±
+44)×10 6 J/ψevents [34] collected by the BESIII. A de-
+tailed description of the BESIII detector can be found in
+Ref. [35]. Candidates for the processJ/ψ→γK 0
+SK0
+Sπ0
+are selected using the criteria described in Ref. [28]
+and the corresponding background contributions are esti-
+mated to be negligible. After applying the selection crite-
+ria, a clear signature of theX(2370) around 2.3 GeV/c 2,
+along with theη c peak, is observed in theK 0
+SK0
+Sπ0 in-
+variant mass spectrum, as shown in Fig. 1(a) as well as
+a clearK ∗(892)0 peak is observed in theK 0
+Sπ0 invariant
+mass spectrum, shown in Fig. 1(b). The two-dimensional
+(2D) distribution ofM K0
+Sπ0 versusM K0
+SK0
+Sπ0 is shown in
+Fig. 1(c). To select theK ∗(892)0 signal, each event is
+further required to have at least oneK 0
+Sπ0 combination
+in theK ∗(892)0 mass region (|M K0
+Sπ0−m K∗(892)0| ≤
+50 MeV/c2, wherem K∗(892)0 is the nominal mass of the
+K∗(892)0 [36]). In the resultingK 0
+SK0
+Sπ0 invariant mass
+spectrum, there are clear mass peaks around 1.4 GeV/c 2
+and 1.9 GeV/c2, but no evidentX(2370) peak, as shown
+in Fig. 1(d).
+An unbinned maximum-likelihood fit is performed
+to theK 0
+SK0
+Sπ0 invariant mass spectrum after the
+K∗(892)0 mass requirement to obtain the product BF
+B[J/ψ→γX(2370)]×B[X(2370)→K ∗(892)0 ¯K0 +
+c.c.→K 0
+SK0
+Sπ0] (denoted asBK∗ ¯K). TheX(2370) signal
+is described by an efficiency-corrected and phase space
+(PHSP) weighted Breit–Wigner function convolved with
+a Gassian resolution function, where the efficiency and
+resolution are determined from Monte Carlo (MC) simu-
+lations. A third-order polynomial is used to describe the
+contributions from the remaining processes. The mass
+1.4
+1.8 2.2 2.6 3 )
+2   cGeV/( 0   π0 S  K0 S  KM2
+6
+10
+14
+18
+22
+3
+10×)
+2    c E vents / (0.030 GeV/D
+ataPHSP MC
+0
+   π0 S  K0 S  Kγ →
+ ψ
+/J
+(a)
+0.8
+1.2 1.6 2 2.4 )
+2   cGeV/( 0   π0 S  KM0
+5
+10
+15
+20
+25
+30
+3
+10×)
+2    c E ntries / (0.015 GeV/D
+ataPHSP MC
+0
+   π0 S  K0 S  Kγ →
+ ψ
+J/ (b)
+1.8
+2.2 2.6 3 )
+2   cGeV/( 0   π0 S  K0 S  KM0.6
+1
+1.4
+1.8
+2.2
+) 2    c GeV/ (  0    π 0  S K M 0
+100
+200
+300
+400
+500
+600
+700
+800
+0   π0 S  K0 S  Kγ →
+ ψ
+/J
+(c)
+1.4
+1.8 2.2 2.6 )
+2   cGeV/( 0   π0 S  K0 S  KM0
+4
+8
+12
+16
+20
+3
+10×)
+2    c E vents / (0.030 GeV/D
+ata0
+   π0 S  K0 S  Kγ →
+ ψ
+/Js
+ignal region 0 (892)*   K
+(d)
+FIG. 1. The (a)K 0
+SK 0
+Sπ0 and (b)K 0
+Sπ0 (two entries per
+event) invariant mass spectra. The points with error bars are
+data and the solid red histograms are the PHSP simulated
+samples with arbitrary normalization. (c) The 2D distribu-
+tion ofM K0
+Sπ0 (two entries per event) versusM K0
+SK0
+Sπ0. (d)
+TheK 0
+SK 0
+Sπ0 invariant mass spectrum for selected events in
+theK ∗(892)0 mass region.
+and width of theX(2370) are fixed to the combined re-
+sults of 2359 MeV/c 2 and 170 MeV, respectively [28].
+The fit is shown in Fig. 2, and the statistical signifi-
+cance of theX(2370) is 0.1σ, andB K∗ ¯K is determined
+to be (0.1±1.2(stat))×10 −6. To obtain the BF ratio
+R= B[X(2370)→K∗(892)0 ¯K0+c.c.→K 0
+SK0
+Sπ0]
+B[X(2370)→K 0
+SK0
+Sπ0] , an unbinned
+maximum-likelihood fit is performed to theK 0
+SK0
+Sπ0 in-
+variant mass spectrum without applying theK ∗(892)0
+requirement. The description for theX(2370) is analo-
+gous to that for obtainingB K∗ ¯K, and its resonance pa-
+rameters are fixed to the combined values [28], with the
+efficiency curve and PHSP being changed accordingly.
+Considering only the statistical uncertainty ofB K∗ ¯K,R
+is determined to be 0.003±0.040(stat).
+The systematic uncertainties onB K∗ ¯K andRare
+evaluated by varying theX(2370) parametrization, the
+PHSP parametrization, the background model, and pos-
+sible additional resonances. The uncertainty from the
+event selection efficiency is additionally included for
+BK∗ ¯K. With systematic uncertainties,B K∗ ¯K is deter-
+mined to be (0.1±1.2(stat)±1.1(syst))×10 −6, andRis
+determined to be 0.003±0.040(stat)±0.026(syst). The
+BK∗ ¯K <2.7×10 −6 is obtained at the 90% confidence
+level (C.L.) andR<0.081 at the 90% C.L. The suppres-
+sion of theX(2370) decay intoK ∗(892) ¯Ksupports that
+theX(2370) is a flavor-singlet. TheX(2370) is the first
+flavor-singlet light hadron observed above 1 GeV/c2 [36],
+and it is consistent with the glueball interpretation.
+3
+2
+2.2 2.4 2.6 )
+2   cGeV/( 0   π0 S  K0 S  KM0
+100
+200
+300
+400
+)
+2    c E vents / (0.0050 GeV/D
+ataF
+it result(2370)
+XP
+olynomial0
+   π0 S  K0 S  Kγ →
+ ψ
+/Js
+ignal region 0 (892)*   K
+FIG. 2. The fit result of theK 0
+SK 0
+Sπ0 invariant mass spec-
+trum for selected events in theK ∗(892)0 signal region. The
+dashed red line is theX(2370) signal component, the dashed
+green line is the remaining processes described by a third-
+order polynomial function, and the blue line is the total fit
+result.
+TABLE I. Summary of measured product BFs for the
+X(2370). The first uncertainties are statistical and the second
+are systematic. The results forK ¯Kπ,ππη, andππη ′ are ob-
+tained from fits to the corresponding reconstructed invariant
+mass spectra, with isospin factors of 12, 3, and 1.5 applied,
+respectively. The result forK ¯Kη′ is obtained by combining
+theK 0
+SK 0
+Sη′ (with isospin factor of 4) andK +K−η′ (with
+isospin factor of 2) modes.
+Decay channelB(×10 −4)
+J/ψ→γX(2370)→γK ¯Kπ3.25±0.25 +0.73
+−0.75
+J/ψ→γX(2370)→γππη3.2±0.1 +0.9
+−1.0
+J/ψ→γX(2370)→γππη ′ 1.94±0.04 +0.33
+−0.88
+J/ψ→γX(2370)→γK ¯Kη′ 0.39±0.05±0.10
+In theK 0
+SK0
+Sπ0 andπ 0π0ηinvariant mass spectra in
+J/ψ→γK 0
+SK0
+Sπ0 andγπ 0π0η[28], theX(2370) is the
+unique mass peak observed between 2.3 GeV/c 2 and
+ηc mass peak, which indicates that other possible 0 −+
+mesons in this mass range are either with much lower pro-
+duction rates or with much more broad widths than the
+X(2370). To obtain product BFs forJ/ψ→γX(2370)
+withX(2370)→K ¯Kπ,ππη, andππη ′, fits are performed
+to theK 0
+SK0
+Sπ0,π 0π0η, andπ +π−η′ invariant mass spec-
+tra, with the mass and width of theX(2370) fixed to
+the combined results [28]. The systematic uncertainties
+from the detection efficiency, background model, PHSP
+parametrization, and additional resonance are consid-
+ered. The resulting product BFs, together with the result
+forJ/ψ→γX(2370),X(2370)→K ¯Kη′ from Ref. [26],
+are summarized in Table I. As a reasonable estimate, the
+B[J/ψ→γX(2370)] should be greater than 1×10 −3,
+which means theX(2370) has high production rate in
+J/ψradiative decays.
+It is noticed that some phenomenological study cal-
+culated the production rate ofJ/ψ→γX(2370) to be
+greater than 2.87×10−3 [21], but their calculation yielded
+that the decay BF of theX(2370) toK ¯Kπmode is more
+than 50 times greater than that of theK ¯Kη′ mode, which
+is inconsistent with the above BESIII BF measurements
+of theX(2370). Nevertheless, the high production rate
+of theX(2370) inJ/ψradiative decays is favored by the
+0−+ glueball interpretation [10, 11, 37].
+It should be noted that although theX(2370) is a
+flavor-singlet and its decay modes should be similar to
+those ofη c, it is hard to directly compare the corre-
+sponding BF ratios of different decay modes between the
+X(2370) and theη c, sinceη c has much larger PHSP than
+theX(2370) in all decay final states. For example, the
+2D mass plot ofM K0
+SK0
+S
+versusM K0
+SK0
+Sη′ in the anal-
+ysis ofJ/ψ→γK 0
+SK0
+Sη′ [27] shows thatη c may dom-
+inantly decay intof 0(1710)η′→K 0
+SK0
+Sη′, but there is
+no PHSP for theX(2370) decaying tof 0(1710)η′. An-
+other example is that some multi-pion modes such as
+ηc→f 2(1270)f2(1270) are allowed for theη c decays [36],
+but they may be suppressed for theX(2370) decays also
+due to PHSP limitations.
+Given the upper limit onB[J/ψ→γX(2370)]×
+B[X(2370)→K ∗(892)0 ¯K0 + c.c.→K 0
+SK0
+Sπ0]<2.7×
+10−6 at the 90% C.L., andB[J/ψ→γX(2370)] should be
+larger than 1×10−3, we haveB[X(2370)→K ∗(892) ¯K]<
+1.6%. Then, the partial width of theX(2370) to
+K∗(892) ¯Kshould be smaller than 2 MeV. The sup-
+pression of theK ∗(892) ¯Kdecay mode indicates that the
+X(2370) is inconsistent with theη-η ′ excitation inter-
+pretation, for which the partial width toK ∗(892) ¯Kis
+expected to be 15–200 MeV [22, 38]. This expectation
+is also consistent with a na¨ ıve extrapolation from the
+η(1405)/η(1475) partial width toK ∗(892) ¯K, by com-
+paring the PHSP contributions forη(1405)/η(1475)→
+K∗(892) ¯KandX(2370)→K ∗(892) ¯K. SinceK ∗(892) ¯K
+is one of the major decay modes of theη(1405)/η(1475),
+the corresponding partial width is expected to be larger
+than 10 MeV. Moreover, theP-wave PHSP for anη-
+η′ excitation around 2.37 GeV/c 2 toK ∗(892) ¯Kis more
+than 30 times larger than that for theη(1405)/η(1475).
+Therefore, from this simple extrapolation, the partial
+width of anη-η′ excitation around 2.37 GeV/c2 decaying
+toK ∗(892) ¯Kwould also be expected to be much larger
+than 20 MeV.
+In addition, the flavor-singlet property of theX(2370)
+disfavorsq¯qinterpretation, because no flavor-singlet state
+formed viau¯u+d ¯dands¯smixing has been predicted
+around 2 GeV/c 2 by the LQCD calculations [39]. From
+experimental data [36], except for theX(2370), no
+other flavor-singlet light meson has been observed above
+1 GeV/c2, which also supports the LQCD calculation.
+Theq¯qinterpretation is also disfavored by the strong
+suppressions of theX(2370) decays intoγωorγϕ. Com-
+pared with radiative decays of other 0−+ mesons, such as
+theη(1405) andX(1835), as shown in Table II, the strong
+suppressions ofX(2370)→γϕ,γω, indicate that boths¯s
+andu¯u+d ¯dcontents inside theX(2370) should be very
+4
+TABLE II. BFs or their upper limits at 90% C.L. of the inter-
+mediate resonances measured inJ/ψ→γγωandJ/ψ→γγϕ.
+The first uncertainties are statistical and the second are sys-
+tematic.
+ResonanceR J/ψ→γR→γγω
+(×10−6) [29]
+J/ψ→γR→γγϕ
+(×10−6) [30]
+η(1405) 3.54±0.20 +0.65
+−0.24 3.57±0.18 +0.59
+−0.61
+X(1835)<0.11 3.37±0.19 +0.78
+−1.10
+X(2370)<0.04<0.11
+small. The upper limits on theX(2370) in Table II are
+consistent with the theoretical expectations of the pseu-
+doscalar glueball [19].
+Furthermore, the flavor-singlet property of the
+X(2370) means that theX(2370) should decay flavor
+symmetrically to manyS-wave quasi-two-body modes in
+ππη′,K ¯Kη′,ππηandK ¯Kπprocesses, such asf 0(980)η′,
+a0(980)π0,K ∗
+0(1430) ¯K,f 0(1500)η(as indicated in the
+2D mass plots inJ/ψ→γK 0
+SK0
+Sη′,J/ψ→γK 0
+SK0
+Sπ0
+andJ/ψ→γπ 0π0η[28]). Therefore, the BF of each
+quasi-two-body modes is expected to be only of order
+1%–10%, which is also indicated by the similarities to
+ηc decays, i.e., their partial widths are of the order of
+a few MeV or even smaller, which is much smaller than
+typical OZI allowed decay partial width (∼100 MeV).
+Such small partial widths strongly disfavor the interpre-
+tation of normalq¯qstates, multi-quark states or hybrid
+decays [21–25], since all these hadrons have light quark
+content in the initial states, so that their decays are
+expected to be dominated by OZI allowed modes [38].
+In contrast, the narrow partial widths are expected by
+conventional understanding of glueballs, since their de-
+cays toq¯qstates are OZI suppressed and the suppres-
+sion only acts at one vertex because of the absence of
+initialq¯qannihilation for a glueball decay [16]. For ex-
+ample, from the so called
+√
+OZI rule [16], it can be
+na¨ ıvely estimated that the partial decay width Γ(G0−+→
+ππη) is about
+p
+Γ(OZI allowed)×Γ(η c→ππη)∼p
+(100−200) MeV×0.5 MeV, i.e., of the order of a
+few MeV. Therefore, the narrow partial widths of the
+X(2370) are also consistent with the glueball interpreta-
+tion.
+It is noticed that theX(2370) mass is close to the
+Σ¯Σ mass threshold and it might be conjectured as a Σ ¯Σ
+baryonium state. However, the production rate of the
+X(2370) disfavors this interpretation given that the BFs
+ofJ/ψradiative decays to baryon pairs, such asp¯pand
+Λ¯Λ, are only of the order 10−4 or even smaller [36]. Also
+there is no distortion observed at the Σ ¯Σ mass thresh-
+old on theX(2370) line shape, which indicates that the
+X(2370) has no strong coupling with Σ ¯Σ. In addition,
+such a baryonium state is not a flavor-singlet as it should
+be for theX(2370).
+The upper limits of strong suppressions ofX(2370)→
+K∗K,γω,γϕmay help to constrain theq¯qcontribu-
+tions inside theX(2370). However, to obtain the pre-
+cise fractions of theq¯qcomponents, more studies are
+needed on the decay BFs of theX(2370), including par-
+tial wave analyses on the possible interferences between
+theX(2370) and nearby resonances such asX(2120),
+X(2260) andX(2600) in various final states with consid-
+erations on possible threshold effects in this mass region.
+In addition, searching forωω,ϕϕ,ωϕandK ∗(1410) ¯K
+modes may provide further confirmations on the flavor-
+singlet property of theX(2370), since for a flavor-singlet
+state, it is expected to decay flavor symmetrically toωω
+andϕϕ, whileωϕmode should be suppressed by OZI rule
+andK∗(1410) ¯Kmode is also forbidden by generalizedG-
+parity conservation.
+With 10 billionJ/ψevents collected at BESIII, the
+X(2370) properties have been systematically studied. A
+dominant 0−+ glueball component is essential for a nat-
+ural and complete explanation of the properties of the
+X(2370) — the mass, spin-parity, high production rate
+inJ/ψradiative decays, decay property similarities to
+those ofη c, flavor-singlet property, narrow partial decay
+width, and suppression of radiative decays toωandϕ,
+since these properties are all consistent with the features
+of a 0−+ glueball while other interpretations at present
+can hardly explain them simultaneously, especially on the
+flavor-singlet property, narrow partial decay widths and
+suppressions of radiative decays toωandϕ. This sup-
+ports that the lightest 0−+ glueball is the dominant con-
+stituent of theX(2370).
+We would like to thank Profs. K.T. Chao, Y. Chen,
+F.-K. Guo, T. Huang, X.Liu, J.-P. Ma, C.-F. Qiao, J.-J.
+Wu, Y.-B. Yang, Q. Zhao for their helpful discussions.
+The BESIII Collaboration thanks the staff of BEPCII
+(https://cstr.cn/31109.02.BEPC) and the IHEP com-
+puting center for their strong support. This work
+is supported in part by National Key R&D Program
+of China under Contracts Nos. 2025YFA1613900,
+2023YFA1606000, 2023YFA1606704; National Natu-
+ral Science Foundation of China (NSFC) under Con-
+tracts Nos. 11635010, 11935015, 11935016, 11935018,
+12025502, 12035009, 12035013, 12061131003, 12192260,
+12192261, 12192262, 12192263, 12192264, 12192265,
+12221005, 12225509, 12235017, 12342502, 12361141819,
+12535005; the Chinese Academy of Sciences (CAS)
+Large-Scale Scientific Facility Program; the Strategic Pri-
+ority Research Program of Chinese Academy of Sciences
+under Contract No. XDA0480600; CAS under Contract
+No. YSBR-101; 100 Talents Program of CAS; The Insti-
+tute of Nuclear and Particle Physics (INPAC) and Shang-
+hai Key Laboratory for Particle Physics and Cosmol-
+ogy; Agencia Nacional de Investigaci´ on y Desarrollo de
+Chile (ANID), Chile under Contract No. ANID CCTVal
+CIA250027; Istituto Nazionale di Fisica Nucleare, Italy;
+Knut and Alice Wallenberg Foundation under Contracts
+Nos. 2021.0174, 2021.0299, 2023.0315; Ministry of De-
+velopment of Turkey under Contract No. DPT2006K-
+120470; National Research Foundation of Korea un-
+der Contract No. RS-2026-25486791; National Science

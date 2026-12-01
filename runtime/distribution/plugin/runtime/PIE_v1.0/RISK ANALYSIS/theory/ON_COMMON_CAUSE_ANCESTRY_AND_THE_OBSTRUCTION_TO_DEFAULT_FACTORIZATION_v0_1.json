@@ -1,0 +1,40 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1",
+  "parent_theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+  "status": "CYCLE_0007_EXECUTABLE_VALIDATION_PASSED",
+  "domain_scope": "domain_neutral_common_cause_graph_with_domain_bound_ancestry",
+  "claims": [
+    "common_cause_bundle_recoverability",
+    "descendant_risk_non_erasure",
+    "default_factorization_obstruction",
+    "shared_control_independence_obstruction",
+    "observation_blindness_conservation",
+    "descendant_multiplicity_obstruction",
+    "bundle_representation_invariance"
+  ],
+  "nonclaims": [
+    "universal_joint_probability_model",
+    "statistical_dependence_from_ancestry_alone",
+    "control_effectiveness",
+    "causal_completeness",
+    "universal_common_cause_taxonomy"
+  ],
+  "required_controls": [
+    "multi_descendant_bundle",
+    "joint_factorization_withheld",
+    "shared_control_non_independence",
+    "unaffected_evidence_source_preserved",
+    "cause_deletion_non_erasure",
+    "descendant_permutation_invariance",
+    "unknown_descendant_rejection",
+    "duplicate_descendant_rejection",
+    "false_control_independence_rejection"
+  ],
+  "validation_artifacts": {
+    "runner": "runner/run_risk_analysis_cycle_0007_v0_1.py",
+    "summary": "runs/cycle_0007/cycle_summary.json",
+    "receipt": "runs/cycle_0007/clean/validation_receipt.json",
+    "result": "PASS"
+  }
+}

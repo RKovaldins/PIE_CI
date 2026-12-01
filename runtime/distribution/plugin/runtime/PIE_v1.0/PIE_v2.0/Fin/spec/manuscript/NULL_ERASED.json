@@ -1,0 +1,241 @@
+{
+  "contract_identity": "ReadoutTransport::f6196837e0dd3665ac94",
+  "request_digest": "93cb5223cb226b3b57a6a13c209fb03ea4942cb3403cead0d12791b06c7a4786",
+  "input_paths": [],
+  "actual_results": [
+    {
+      "port": "ReadoutTransportResult",
+      "transport_processed": true,
+      "status": "TRANSPORT_EXECUTED",
+      "scope": {
+        "domain": "Actual two-member clean response family",
+        "basis": "g diagonal and signed determinant measured before metric-only export",
+        "units": "g entries: scale squared; det_R: scale cubed; declared dimensionless source coordinates"
+      },
+      "composite": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "visible_map": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "residue_map": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "visible_rank": 3,
+      "joint_rank": 3,
+      "joint_recoverable": false,
+      "visible_kernel_basis": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      ],
+      "joint_recovery_map": null,
+      "states": [
+        {
+          "id": "producer_0",
+          "source": [
+            [
+              "121/32"
+            ],
+            [
+              "121/32"
+            ],
+            [
+              "121/16"
+            ],
+            [
+              "-1331/128"
+            ]
+          ],
+          "visible": [
+            [
+              "121/32"
+            ],
+            [
+              "121/32"
+            ],
+            [
+              "121/16"
+            ]
+          ],
+          "residue": [
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "id": "producer_1",
+          "source": [
+            [
+              "121/32"
+            ],
+            [
+              "121/32"
+            ],
+            [
+              "121/16"
+            ],
+            [
+              "1331/128"
+            ]
+          ],
+          "visible": [
+            [
+              "121/32"
+            ],
+            [
+              "121/32"
+            ],
+            [
+              "121/16"
+            ]
+          ],
+          "residue": [
+            [
+              "0"
+            ]
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "left": "producer_0",
+          "right": "producer_1",
+          "source_equal": false,
+          "visible_equal": true,
+          "residue_equal": true,
+          "difference": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "1331/64"
+            ]
+          ],
+          "visible_difference": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ],
+          "residue_difference": [
+            [
+              "0"
+            ]
+          ],
+          "status": "LOCALLY_NULL_JOINTLY_LOST"
+        }
+      ],
+      "probes": [
+        {
+          "id": "signed_source_determinant",
+          "on": "source",
+          "availability": "REQUIRES_SOURCE_OR_RESIDUE_ACCESS",
+          "values": {
+            "producer_0": "-1331/128",
+            "producer_1": "1331/128"
+          }
+        },
+        {
+          "id": "metric_volume_squared",
+          "on": "visible",
+          "availability": "VISIBLE_DOWNSTREAM",
+          "values": {
+            "producer_0": "1771561/16384",
+            "producer_1": "1771561/16384"
+          }
+        }
+      ],
+      "order_test": null,
+      "next_construction": {
+        "requirements": [
+          "Bind a carrier for the lost joint-kernel coordinates if recoverability is required."
+        ],
+        "execution_authorized": false
+      },
+      "case_source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\codex_plugin_pie_host_v0_1\\skills\\pie-null\\references\\erased.json",
+        "sha256": "8270b42a51059e3c716c7aadac5745a0b645a39fcf6169b95a4d4cfd88325fb7"
+      },
+      "certificate_scope": "SOURCE_BOUND_OBSERVER_CONSTRUCTION_NOT_PHYSICAL_CERTIFICATION",
+      "residue": []
+    }
+  ],
+  "executed_step_count": 1,
+  "unaffected_history_preserved": true,
+  "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+  "produced_artifacts": [],
+  "observed_values": {
+    "transport_processed": true
+  },
+  "passed": true,
+  "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+}

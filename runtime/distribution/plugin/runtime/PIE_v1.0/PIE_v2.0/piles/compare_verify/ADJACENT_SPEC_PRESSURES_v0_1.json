@@ -1,0 +1,269 @@
+{
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "pile_id": "compare_verify_adjacent_plugin_pressures_v0_1",
+  "unknown": "Which nontrivial laws from adjacent plugin-specification piles can distinguish a superficially complete PIE plugin from a runtime realization that preserves recovery, authority, transport, applicability, composition, stopping, restart continuity, and typed results?",
+  "historical_parent_epoch": {
+    "parent_comparison_pile": {
+      "path": "PIE_v2.0/piles/compare_verify/PILE_SPEC_v0_2.json",
+      "sha256": "d9026c3f792831acc4702eb84319de2c7dfb8b506a03b84d947cd6eb14284958"
+    },
+    "mechanism_chart": {
+      "path": "PIE_v2.0/piles/compare_verify/ELEVEN_PRESSURE_CHART_v0_1.json",
+      "sha256": "14b79294be1cf3d974e9ad3ac98ce4f00bd2501fcb73a6dc9d896e70211c146f"
+    },
+    "selection_law": "Admit a fragment only when two plausible surface-equivalent implementations can differ at runtime with respect to that fragment. Exclude literal plumbing whose conformance is completely decided by a direct presence, schema, path, or call check.",
+    "preservation_law": "The nine result residents and eleven-coordinate mechanism remain unchanged. These residents form a separate adjacent-specification pressure chart and do not pre-classify the plugin comparison."
+  },
+  "construction_triad": {
+    "actor": "a source-bound extraction across adjacent plugin-specification piles",
+    "action": "retain only implementation-discriminating laws, preserve historical authority boundaries, and compose them into a collision-ready pressure chart",
+    "actionable_surface": "continuity, cross-projection recovery, authority asymmetry, executable binding, intake compilation, forcing recovery, composition interfaces, hook gates, and certificate/result separation"
+  },
+  "residents": [
+    {
+      "id": "P01_ordered_recoverable_transaction",
+      "relation": "ORDERED_WORLD_RETURN_AND_PARENT_SUCCESSOR_RECOVERY_NOT_COMPONENT_COPRESENCE",
+      "scope": "ENGINE dispatch, world return, commit, and six-seat continuity",
+      "independence_family": "transactional_continuity",
+      "aptitudo": "distinguish a continuing transaction from unrelated tools and stores that merely coexist",
+      "valentia": "NORMATIVE_ADJACENT_THEOREM",
+      "obligations": [
+        "Begin_Xi precedes dispatch, which precedes world return, which precedes Commit_Xi.",
+        "The parent and successor are recoverable.",
+        "Every participating seat names one transaction and projects to its parent; unchanged seats use identity projection.",
+        "Terminal closure requires a decision, coherent commit, and receipt rather than specification seating alone."
+      ],
+      "source_ids": ["S_continuity"]
+    },
+    {
+      "id": "P02_one_xi_cross_projection_recovery",
+      "relation": "ONE_LOGICAL_CONTINUITY_COORDINATE_MUST_SURVIVE_STORAGE_AND_RESTART_PROJECTIONS",
+      "scope": "Codex, Claude, portable, repository, restart, and compaction cuts",
+      "independence_family": "recovery_transport",
+      "aptitudo": "distinguish durable recovery of one logical Xi from resolving only the currently visible storage root",
+      "valentia": "DERIVED_FROM_PARENT_PILE_AND_CONTINUITY_LAW",
+      "obligations": [
+        "A storage root is a projection of Xi, not Xi itself.",
+        "ENGINE identity, transaction, parent, content hash, and residue remain recoverable across registered projections.",
+        "A null read through one projection locates a recovery obligation until absence or deletion is separately proved.",
+        "Restart recovery and changed-dependency invalidation are runtime witnesses, not file-presence claims."
+      ],
+      "source_ids": ["S_compare_v02", "S_continuity", "S_modular_repair"]
+    },
+    {
+      "id": "P03_authority_asymmetry_and_promotion",
+      "relation": "INVARIANT_YOKED_AND_FREE_VARIATION_ROLES_MUST_NOT_COLLAPSE",
+      "scope": "plugin BRAIN, solver projections, domain variation, and promotion",
+      "independence_family": "state_authority",
+      "aptitudo": "detect implementations that expose all named state faces while granting the wrong face independent write or promotion authority",
+      "valentia": "HISTORICAL_SPEC_PRESSURE_WITH_EXPLICIT_UNSETTLED_BINDING",
+      "obligations": [
+        "The invariant-bearing, yoked, and free-variation roles remain distinguishable.",
+        "A domain or research mutation cannot promote itself into the invariant core.",
+        "Promotion re-establishes the yoked relation and preserves independent domain residue.",
+        "The exact historical mapping of Zp, Zsolver, Zsys, and Zdomain to current plugin owners and six continuity seats must be resolved against newer authority before it is treated as normative."
+      ],
+      "source_ids": ["S_state_model", "S_continuity"]
+    },
+    {
+      "id": "P04_executable_binding_not_declaration",
+      "relation": "DECLARATION_LABEL_OR_FILE_PRESENCE_IS_NOT_EXECUTABLE_CONJUGACY",
+      "scope": "operator registry, modular operations, callable routes, and exact contract identity",
+      "independence_family": "execution_authority",
+      "aptitudo": "distinguish a named operation from a callable source-bound route that preserves its contract",
+      "valentia": "NORMATIVE_ADJACENT_THEOREM_AND_IMPLEMENTATION_RETURN",
+      "obligations": [
+        "A registry resolves a named callable route carrying the exact contract identity.",
+        "Source declarations retain predicates, ports, ordered components, witnessed glue, readout, and ancestry.",
+        "Free labels remain advisory and cannot confer applicability, execution, or evidence."
+      ],
+      "source_ids": ["S_continuity", "S_modular_repair"]
+    },
+    {
+      "id": "P05_intake_compiles_obligation",
+      "relation": "DEMAND_AND_BOUND_FORM_VALUES_COMPILE_TO_OBLIGATION_AND_CAPABILITY",
+      "scope": "fresh-chat intake through exact executable next action",
+      "independence_family": "intake_translation",
+      "aptitudo": "detect a front door that exposes forms yet still makes the LLM invent predicates, context.obligation, expected consequences, or ordered compositions",
+      "valentia": "IMPLEMENTED_ADJACENT_CONTRACT_REQUIRING_COLLISION",
+      "obligations": [
+        "The caller supplies requested source/domain values, not the routing predicate or expected consequence.",
+        "Translation and obligation compilation produce a source-bound capability packet.",
+        "Executable next_action identity and arguments survive proxy and hook transport.",
+        "Missing inputs return targeted bindings and wait; they do not create a stop/re-prompt loop."
+      ],
+      "source_ids": ["S_intake_transport", "S_modular_repair"]
+    },
+    {
+      "id": "P06_forcing_recovers_applicability",
+      "relation": "CURRENT_OBSTRUCTION_RECOVERS_WHY_A_CACHED_OPERATION_OR_COMPOSITION_IS_FORCED",
+      "scope": "atlas, lemma cache, alternative fiber, dependency state, and scoped necessity",
+      "independence_family": "applicability_recovery",
+      "aptitudo": "distinguish reusable forcing evidence from nearest-name routing, past success, byte identity, or a hard-coded trace check",
+      "valentia": "SOURCE_BOUND_CONTRACT_NOT_GLOBAL_CERTIFICATION",
+      "obligations": [
+        "Recover the current premise set, obligation, declared alternative fiber, dependencies, scope, and transport.",
+        "TraceCheck recovers excluded alternatives and survivors; it cannot be hard-coded true.",
+        "Several survivors retain an OR unless a demanded separator is recovered.",
+        "A cache miss is not impossibility, and recording a gap does not authorize child execution."
+      ],
+      "source_ids": ["S_forcing_map", "S_modular_repair"]
+    },
+    {
+      "id": "P07_composition_carries_typed_glue",
+      "relation": "COMPOSITION_IS_ORDERED_TYPED_TRANSPORT_NOT_TOOL_LABEL_CONCATENATION",
+      "scope": "multi-operation execution and intermediate transport",
+      "independence_family": "composition_interface",
+      "aptitudo": "detect compositions whose component names are correct but whose intermediate values, gauges, invariants, or witnesses do not transport",
+      "valentia": "NORMATIVE_ADJACENT_CONTRACT",
+      "obligations": [
+        "Each ordered component has typed input/output ports and a witnessed interface to its successor.",
+        "Intermediate outputs are actually transported, not reconstructed from labels.",
+        "Known components with missing glue produce an interface obligation rather than defaulting to generation of new primitives.",
+        "The proxy returns the actual final output or an exact witness pointer."
+      ],
+      "source_ids": ["S_forcing_map", "S_modular_repair"]
+    },
+    {
+      "id": "P08_hooks_are_boundary_gates",
+      "relation": "HOOKS_ENFORCE_CUTS_AND_CONTINUATION_WITHOUT_REIMPLEMENTING_STAGES",
+      "scope": "intake, route, aperture, return, continuation, compaction, and stop boundaries",
+      "independence_family": "orchestration_boundary",
+      "aptitudo": "distinguish lawful stage transitions from hooks that impersonate users, perform stage logic, or advance on untyped labels",
+      "valentia": "HISTORICAL_SPEC_PRESSURE_REQUIRING_CURRENT_IMPLEMENTATION_COLLISION",
+      "obligations": [
+        "Hooks enforce route-before-assert, admitted aperture, residue carry, and close-before-advance.",
+        "Stages and seated tools do the work; hooks act as boundary comparators and continuation gates.",
+        "Generated outputs are admitted at the return boundary instead of bouncing solely because they were not in the source aperture.",
+        "Session and compaction recovery preserve the active thread without converting absent work into fake user prompts."
+      ],
+      "source_ids": ["S_hook_threads", "S_intake_transport"]
+    },
+    {
+      "id": "P09_certificates_and_results_remain_typed",
+      "relation": "ROUTE_APPLICABILITY_EXECUTION_WORLD_RETURN_AND_PROMOTION_ARE_DISTINCT_CLAIMS",
+      "scope": "PIE statuses, receipts, residue, close, and plugin-to-LLM delivery",
+      "independence_family": "result_semantics",
+      "aptitudo": "detect error-shaped or success-shaped labels that erase whether PIE located an open seat, certified a route, executed an action, observed the world, or promoted a successor",
+      "valentia": "NORMATIVE_ADJACENT_CONTRACT_PLUS_OBSERVED_FAILURE_PRESSURE",
+      "obligations": [
+        "A route certificate does not certify applicability or execution.",
+        "Applicability does not certify a world consequence.",
+        "A valid close may carry exterior residue without authorizing it.",
+        "Typed results preserve their role, scope, next required relation, and authority across the LLM boundary."
+      ],
+      "source_ids": ["S_forcing_map", "S_continuity", "S_compare_v02"]
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "H_recovery_across_cuts",
+      "members": ["P01_ordered_recoverable_transaction", "P02_one_xi_cross_projection_recovery", "P08_hooks_are_boundary_gates", "P09_certificates_and_results_remain_typed"],
+      "joint_obligations": [
+        "A returned result remains typed and recoverable across process, storage, restart, compaction, and client boundaries.",
+        "A missing projection or binding names the exact recovery seat instead of selecting a destructive replacement."
+      ]
+    },
+    {
+      "id": "H_authority_to_execution",
+      "members": ["P03_authority_asymmetry_and_promotion", "P04_executable_binding_not_declaration", "P05_intake_compiles_obligation"],
+      "joint_obligations": [
+        "Intake compiles the demand into an exact capability without transferring authority to an arbitrary label or to the receiving LLM.",
+        "Execution and promotion remain separate authorities."
+      ]
+    },
+    {
+      "id": "H_applicability_to_composition",
+      "members": ["P04_executable_binding_not_declaration", "P06_forcing_recovers_applicability", "P07_composition_carries_typed_glue", "P09_certificates_and_results_remain_typed"],
+      "joint_obligations": [
+        "The selected route is justified within a declared alternative fiber and its ordered interfaces execute with witnessed transport.",
+        "The resulting certificate states exactly which layer was established."
+      ]
+    },
+    {
+      "id": "H_eleven_coordinate_projection",
+      "members": ["P05_intake_compiles_obligation", "P06_forcing_recovers_applicability", "P07_composition_carries_typed_glue", "P08_hooks_are_boundary_gates", "P09_certificates_and_results_remain_typed"],
+      "joint_obligations": [
+        "The adjacent pressure chart projects onto the existing eleven-coordinate mechanism without replacing the nine result residents.",
+        "Coordinates 4 through 7 test construction/recovery; coordinates 9 through 11 test comparison, carry, and return."
+      ]
+    }
+  ],
+  "constituents": [
+    {
+      "id": "C_parent_compare_verify",
+      "label": "Existing comparison result face and mechanism",
+      "provenance_class": "SOURCE_BOUND_PARENT_PILE",
+      "reference": ["piles/compare_verify/PILE_SPEC_v0_2.json", "piles/compare_verify/ELEVEN_PRESSURE_CHART_v0_1.json"],
+      "source_contribution": "Preserves the nine recovered distinctions and eleven-coordinate construction/comparison mechanism.",
+      "pie_inference": "Adjacent fragments are a pressure chart over the existing objects, not replacement residents or comparison verdicts.",
+      "user_cross_connection": "The user requested adjacent plugin-specification fragments after the exact observed failures and intended-law hypothesis were seated.",
+      "attribution_boundary": "Does not certify the current plugin or resolve the pseudo-pile.",
+      "maps_to_residents": ["P02_one_xi_cross_projection_recovery", "P09_certificates_and_results_remain_typed"],
+      "maps_to_hyperedges": ["H_recovery_across_cuts", "H_eleven_coordinate_projection"],
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_continuity_theorem",
+      "label": "First-order continuity before second-order realization",
+      "provenance_class": "REPOSITORY_NORMATIVE_THEOREM",
+      "reference": "piles/pie_plugin_continuity_v0_1/THEOREM_FIRST_ORDER_SPECIFICATION_BEFORE_SECOND_ORDER_REALIZATION_v0_1.md",
+      "source_contribution": "Supplies ordered dispatch/return/commit, parent and successor recovery, coherent commit, executable conjugacy, and terminal close laws.",
+      "pie_inference": "Selects only laws with plausible surface-correct but runtime-wrong realizations.",
+      "user_cross_connection": "Directly addresses the ENGINE reachability and status-role failures already seated.",
+      "attribution_boundary": "Historical implementation-state counters in this theorem are not treated as facts about the current plugin.",
+      "maps_to_residents": ["P01_ordered_recoverable_transaction", "P02_one_xi_cross_projection_recovery", "P03_authority_asymmetry_and_promotion", "P04_executable_binding_not_declaration", "P09_certificates_and_results_remain_typed"],
+      "maps_to_hyperedges": ["H_recovery_across_cuts", "H_authority_to_execution", "H_applicability_to_composition"],
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_state_and_hook_specs",
+      "label": "Historical state-model and hook-boundary specifications",
+      "provenance_class": "REPOSITORY_HISTORICAL_SPECIFICATION",
+      "reference": ["piles/pie_plugin_state_model_v0_1/STATE_MODEL_SPEC_v0_1.md", "piles/pie_plugin_state_model_v0_1/HOOK_THREADS_SPEC_v0_1.md"],
+      "source_contribution": "Supplies invariant/yoked/free role pressure, transactional promotion, hook-as-gate semantics, aperture lifecycle, continuation, and generated-output return pressure.",
+      "pie_inference": "Retains the role distinctions and boundary laws while marking exact Z-model ownership and six-seat mapping as unresolved against newer authority.",
+      "user_cross_connection": "These are adjacent piles that attempted to specify how the plugin behaves across clients and stages.",
+      "attribution_boundary": "Literal tool tables, client labels, and older Z3 ownership assignments are not promoted to current truth.",
+      "maps_to_residents": ["P03_authority_asymmetry_and_promotion", "P08_hooks_are_boundary_gates"],
+      "maps_to_hyperedges": ["H_recovery_across_cuts", "H_authority_to_execution", "H_eleven_coordinate_projection"],
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_forcing_map",
+      "label": "Forcing-map contract",
+      "provenance_class": "REPOSITORY_DERIVED_CONTRACT",
+      "reference": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+      "source_contribution": "Supplies alternative fibers, current dependencies, executable TraceCheck, scoped necessity, typed chart coordinates, composition glue, cache branching, and certificate separation.",
+      "pie_inference": "Treats cache and atlas as applicability recovery, not a catalogue or name matcher.",
+      "user_cross_connection": "Explains why a fresh LLM seeing labels still cannot lawfully recover the required operation.",
+      "attribution_boundary": "The contract explicitly does not certify that a live forcing map is fully implemented.",
+      "maps_to_residents": ["P06_forcing_recovers_applicability", "P07_composition_carries_typed_glue", "P09_certificates_and_results_remain_typed"],
+      "maps_to_hyperedges": ["H_applicability_to_composition", "H_eleven_coordinate_projection"],
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_intake_and_modular_return",
+      "label": "Intake transport and modular-runtime implementation return",
+      "provenance_class": "REPOSITORY_IMPLEMENTATION_SPEC_AND_SCOPED_WITNESS",
+      "reference": ["piles/same_same_coordinate_grid_v0_1/INTAKE_TRANSPORT_IMPLEMENTATION_v0_1.md", "piles/same_same_coordinate_grid_v0_1/MODULAR_RUNTIME_CONNECTION_REPAIR_v0_1.md"],
+      "source_contribution": "Supplies form-to-obligation compilation, exact executable next actions, transport survival, source declaration closure, cache invalidation, actual output return, and bounded cold/warm/restart witnesses.",
+      "pie_inference": "Separates the intended transport contract from its scoped pilot evidence and from unrestricted plugin conformance.",
+      "user_cross_connection": "Targets the recurring fresh-chat behavior in which the LLM tries to reconstruct or grep for an operation instead of receiving an executable composition.",
+      "attribution_boundary": "A process pilot is not proof of unrestricted use by another model, user, or task.",
+      "maps_to_residents": ["P02_one_xi_cross_projection_recovery", "P04_executable_binding_not_declaration", "P05_intake_compiles_obligation", "P06_forcing_recovers_applicability", "P07_composition_carries_typed_glue", "P08_hooks_are_boundary_gates"],
+      "maps_to_hyperedges": ["H_recovery_across_cuts", "H_authority_to_execution", "H_applicability_to_composition", "H_eleven_coordinate_projection"],
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    }
+  ],
+  "candidate_contract": {
+    "required_parts": ["construction_procedure", "dynamics", "readout_maps", "residue"]
+  },
+  "execution_order": ["intake", "admit", "attach", "intersect", "classify_fiber", "recover_minimal_basis", "compile", "execute", "bind", "perturb", "carry"],
+  "initial_residue": [
+    "Actual plugin comparison remains deliberately deferred.",
+    "Exact current ownership of the historical Zp/Zsolver/Zsys/Zdomain names must be recovered from newer authority during collision.",
+    "The fresh-LLM pseudo-pile artifact remains separately unbound.",
+    "The discriminability filter excludes literal tool lists, file placement, event-name enumeration, test filenames, JSON spelling, and direct call plumbing unless later evidence makes one semantically load-bearing."
+  ]
+}

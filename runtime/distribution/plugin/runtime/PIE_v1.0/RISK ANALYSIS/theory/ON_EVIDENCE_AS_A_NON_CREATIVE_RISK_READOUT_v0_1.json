@@ -1,0 +1,30 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+  "parent_theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+  "status": "CYCLE_0003_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral_evidence_admission_with_domain_bound_freshness",
+  "claims": [
+    "risk_identity_conservation_under_evidence_annotation",
+    "current_breach_soundness",
+    "stale_non_authority",
+    "conflict_conservation",
+    "evidence_permutation_invariance",
+    "possibility_likelihood_separation"
+  ],
+  "nonclaims": [
+    "universal_sensor_trust",
+    "universal_freshness_window",
+    "causal_attribution_from_observation",
+    "probability_from_record_count",
+    "global_pressure_completeness"
+  ],
+  "required_controls": [
+    "cycle_0002_structural_preservation",
+    "boolean_and_categorical_evidence_admission",
+    "stale_breach_withholding",
+    "evidence_permutation_invariance",
+    "provenance_corruption_rejection",
+    "likelihood_non_invention"
+  ]
+}

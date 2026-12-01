@@ -1,0 +1,83 @@
+{
+  "scope": "synthetic_recognition_premise",
+  "gauge": "declared_boolean_model",
+  "invariant": "working observation retained",
+  "variables": {
+    "works": "Bool",
+    "recognizable": "Bool",
+    "short_name": "Bool"
+  },
+  "field": [
+    {
+      "id": "observed_working",
+      "role": "evidence",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "works"
+          },
+          true
+        ]
+      },
+      "source": {
+        "path": "./premise_axioms.json",
+        "sha256": "e93022cfa2216bf23b615f66de143166ee12e5905cbc4cb8bd1a61f6e273c324",
+        "pointer": "/observed_working"
+      }
+    }
+  ],
+  "formal": [
+    {
+      "id": "recognition_rule",
+      "role": "descriptive_choice",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "recognizable"
+          },
+          {
+            "var": "works"
+          }
+        ]
+      },
+      "source": {
+        "path": "./premise_axioms.json",
+        "sha256": "e93022cfa2216bf23b615f66de143166ee12e5905cbc4cb8bd1a61f6e273c324",
+        "pointer": "/recognition_rule"
+      }
+    },
+    {
+      "id": "display_rule",
+      "role": "descriptive_choice",
+      "expression": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "short_name"
+          },
+          true
+        ]
+      },
+      "source": {
+        "path": "./premise_axioms.json",
+        "sha256": "e93022cfa2216bf23b615f66de143166ee12e5905cbc4cb8bd1a61f6e273c324",
+        "pointer": "/display_rule"
+      }
+    }
+  ],
+  "goal": {
+    "op": "eq",
+    "args": [
+      {
+        "var": "recognizable"
+      },
+      true
+    ]
+  },
+  "alternative_ids": [
+    "recognizable_follows"
+  ],
+  "unencoded_residue": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "fin-dual-qwen-pair-validation-v0.1",
+  "status": "PAIR_BOOTSTRAP_SEPARATE_NOT_WORLD_QUALIFIED",
+  "root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_5",
+  "guards": [
+    {
+      "role": "Q_sys",
+      "adapter_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_5\\Q_sys\\adapter_model.safetensors",
+      "adapter_sha256": "4ad9d8df7991e5ab232465ab177ce92946fdb8f71e3053b7819d44acad3a016e",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_4\\Q_sys\\face_manifest.json",
+      "manifest_sha256": "934b79b4b09303f7a36e31a71016a3cf34514194a4f99562e633191a14763545",
+      "base_model": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\base\\Qwen3-0.6B",
+      "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+      "run_kind": "TRAIN",
+      "deployment_eligible": false,
+      "trainable_parameters": 5046272,
+      "adapter_before_sha256": "02dbb00d5f2b8a964599aeed4471cdfabaef17497a4942beac7bd8b1bcdfba5f",
+      "adapter_after_sha256": "015bdc9d1f4681478fe2067057c036f165f926c3dbb0f86e29a81a509e379599"
+    },
+    {
+      "role": "Q_dom",
+      "adapter_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_5\\Q_dom\\adapter_model.safetensors",
+      "adapter_sha256": "1a84ba369328032649e38013a1dab3de2f484c3c7c664065cafaacc2324d98c4",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_4\\Q_dom\\face_manifest.json",
+      "manifest_sha256": "ae8c06420bc6f4eb75703dfde0a00faf5716a5fd8f048819b7ef03fd04aa72f8",
+      "base_model": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\base\\Qwen3-0.6B",
+      "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+      "run_kind": "TRAIN",
+      "deployment_eligible": false,
+      "trainable_parameters": 5046272,
+      "adapter_before_sha256": "143ab54954ba1a09c68fdfada38722d3d512d359ac3a43ea3bb4f1741c769ded",
+      "adapter_after_sha256": "eb9d3fcec4beb6a5e24a239255579baad38a826b2f165b1209de4e4032d05783"
+    }
+  ],
+  "checks": {
+    "roles_present": true,
+    "distinct_adapter_weights": true,
+    "distinct_training_manifests": true,
+    "same_declared_base": true,
+    "same_exact_base_weights": true,
+    "both_weights_changed": true,
+    "different_learned_descendants": true
+  },
+  "structurally_separate": true,
+  "deployment_eligible": false,
+  "next_gate": "typed-face qualification then closed Factorio world-cut qualification"
+}

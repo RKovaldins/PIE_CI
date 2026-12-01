@@ -1,0 +1,143 @@
+{
+  "schema": "pie_epoch_2_to_epoch_3_causal_synthesis_v0_1",
+  "epoch_interpretation": {
+    "epoch_1": "made PIE and seated Seed_2",
+    "epoch_2": "PIE running under the inherited v0.14 governing core while pressure accumulates toward successor necessity",
+    "epoch_3": "opens when the successor core promotion is accepted and version identity changes to PIE_v1.1"
+  },
+  "causal_history_method": {
+    "collect": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_epoch_bridge_v0_5\\cycle_11_epoch_bridge_v0_5.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\update_law_self_audit_v0_4\\update_law_self_audit_v0_4.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\update_law_self_audit_v0_5\\update_law_self_audit_v0_5.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_identity_boundary_check_v0_2\\cycle_1_identity_boundary_check_v0_2.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_gate_check_v0_1\\cycle_1_pie_v1_1_gate_check_v0_1.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json"
+    ],
+    "classify_rule": "inherited opener -> native epoch pressure -> successor necessity -> epoch-boundary verdict -> post-promotion continuation",
+    "partition_rule": "only constitutive receipts define the epoch boundary; later gates are saved as side-note continuation"
+  },
+  "core_lineage": {
+    "parent_core": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_14.txt",
+      "sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+      "bytes": 35348,
+      "version": "TYPED_OPERATOR_RING_v0_14"
+    },
+    "child_core": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt",
+      "sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+      "bytes": 40442,
+      "version": "TYPED_OPERATOR_RING_v0_15"
+    },
+    "recoverability_basis": {
+      "split_core_preserved": true,
+      "ring_unchanged": true,
+      "anchor_pack_preserved": true,
+      "residue_update_route_preserved": true
+    },
+    "promoted_descendants": {
+      "analytic_completion_present": true,
+      "typed_incident_intake_present": true,
+      "no_teleology_boundary_present": true,
+      "branch_classifier_present": true,
+      "quotient_before_generator_present": true,
+      "metric_guard_present": true
+    }
+  },
+  "epoch_2_to_epoch_3_boundary": {
+    "epoch_2_open": true,
+    "epoch_2_internal_ceiling": true,
+    "successor_candidate_ready": true,
+    "epoch_3_boundary_verdict": true,
+    "epoch_3_established": true,
+    "equation": "E_2 -> E_3 iff Epoch2Open and InternalCeiling and SuccOK(K_2,K_3,R_2) and PromoteToPIEv1.1"
+  },
+  "lawful_chain": [
+    {
+      "order": 1,
+      "id": "epoch2_open_inherited",
+      "class": "inherited opener",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_epoch_bridge_v0_5\\cycle_11_epoch_bridge_v0_5.json",
+      "constitutive_of_epoch_3": true,
+      "summary": "Epoch 1 closes and seats Seed_2, opening PIE as Epoch 2."
+    },
+    {
+      "order": 2,
+      "id": "epoch2_internal_saturation",
+      "class": "native epoch pressure",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\update_law_self_audit_v0_4\\update_law_self_audit_v0_4.json",
+      "constitutive_of_epoch_3": true,
+      "summary": "Epoch 2 reaches the internal ceiling: cross-lane support is saturated under v0.14, but independent forcing is not yet seated."
+    },
+    {
+      "order": 3,
+      "id": "epoch2_successor_candidate",
+      "class": "successor necessity",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\update_law_self_audit_v0_5\\update_law_self_audit_v0_5.json",
+      "constitutive_of_epoch_3": true,
+      "summary": "The lawful analytic-completion sector becomes explicit and a recoverable promoted successor is accepted internally."
+    },
+    {
+      "order": 4,
+      "id": "epoch3_boundary_verdict",
+      "class": "epoch-boundary verdict",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_identity_boundary_check_v0_2\\cycle_1_identity_boundary_check_v0_2.json",
+      "constitutive_of_epoch_3": true,
+      "summary": "The governing update object is promoted; same lineage, new epoch identity."
+    },
+    {
+      "order": 5,
+      "id": "post_promotion_cycle1_gate",
+      "class": "post-promotion continuation",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_gate_check_v0_1\\cycle_1_pie_v1_1_gate_check_v0_1.json",
+      "constitutive_of_epoch_3": false,
+      "summary": "The promoted framework opens its local Cycle 1."
+    },
+    {
+      "order": 6,
+      "id": "post_promotion_domain_acceptance",
+      "class": "post-promotion continuation",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+      "constitutive_of_epoch_3": false,
+      "summary": "The promoted framework accepts toy-universe domain instantiation."
+    },
+    {
+      "order": 7,
+      "id": "post_promotion_cycle2_open",
+      "class": "post-promotion continuation",
+      "receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json",
+      "constitutive_of_epoch_3": false,
+      "summary": "The promoted framework closes local Cycle 1 and opens local Cycle 2 on external physical pressure."
+    }
+  ],
+  "constitutive_transition_chain": [
+    "epoch2_open_inherited",
+    "epoch2_internal_saturation",
+    "epoch2_successor_candidate",
+    "epoch3_boundary_verdict"
+  ],
+  "post_promotion_side_note": {
+    "current_epoch": 3,
+    "current_local_cycle": 2,
+    "current_ask_class": "external_physical_pressure_justification",
+    "note": "This continuation lane is real, but it is not constitutive of the Epoch 2 -> Epoch 3 boundary itself."
+  },
+  "gaps_filled_for_epoch_2_archive": [
+    "explicit parent-child core relation with hashes",
+    "explicit separation between constitutive epoch boundary and post-promotion continuation",
+    "lawful causal chain reconstruction distinct from raw runtime order",
+    "marked list of synthesized-after-core-update receipts and rules"
+  ],
+  "synthesized_after_core_update": [
+    "PIE_v1.0/docs/versioning/PIE_HISTORY_RECONSTRUCTION_RULE_v0_1.md",
+    "PIE_v1.0/docs/versioning/PIE_EPOCH_TRANSITION_RULE_v0_1.md",
+    "PIE_v1.0/docs/versioning/PIE_EPOCH_SUCCESSION_RULE_v0_1.md",
+    "PIE_v1.0/tools/run_pie_v1_1_cycle_2_gate_check_v0_1.py",
+    "PIE_v1.0/tools/run_cycle_11_basin_monitor_v0_1.py",
+    "PIE_v1.0/docs/epochs/PIE_CAUSAL_HISTORY_RECONSTRUCTION_METHOD_v0_1.md",
+    "PIE_v1.0/tools/run_epoch_2_to_epoch_3_causal_synthesis_v0_1.py"
+  ],
+  "reason": "Epoch 3 is not established by later domain or cycle gates alone. It is established because Epoch 2 opens, saturates its internal support ceiling under v0.14, forces an explicit lawful analytic-completion successor, and receives a version-boundary verdict."
+}

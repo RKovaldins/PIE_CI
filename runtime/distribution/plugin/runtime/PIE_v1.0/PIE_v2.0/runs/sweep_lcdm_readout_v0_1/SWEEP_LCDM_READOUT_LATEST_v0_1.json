@@ -1,0 +1,493 @@
+{
+  "baseline_chart": {
+    "carrier_domain": "orientation-preserving advance subgroup {(n,0): n>=0}",
+    "chart": "EINSTEIN_DE_SITTER_TOP_HAT_DUST",
+    "equations": [
+      "continuity",
+      "pressureless Euler with expansion",
+      "Poisson"
+    ],
+    "field_residuals": [
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 0.0,
+        "n": 0,
+        "poisson": 0.0
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 1,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 2,
+        "poisson": 6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 1.3877787807814457e-17,
+        "n": 3,
+        "poisson": -1.3877787807814457e-17
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 6.938893903907228e-18,
+        "n": 4,
+        "poisson": 6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 5,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 2.0816681711721685e-17,
+        "n": 6,
+        "poisson": 2.0816681711721685e-17
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": -3.469446951953614e-18,
+        "max_abs": 3.469446951953614e-18,
+        "n": 7,
+        "poisson": 0.0
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 8,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 0.0,
+        "n": 9,
+        "poisson": 0.0
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 1.3877787807814457e-17,
+        "n": 10,
+        "poisson": -1.3877787807814457e-17
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": -1.734723475976807e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 11,
+        "poisson": 6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 3.469446951953614e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 12,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 1.734723475976807e-18,
+        "max_abs": 6.938893903907228e-18,
+        "n": 13,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 1.3877787807814457e-17,
+        "n": 14,
+        "poisson": -1.3877787807814457e-17
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 6.938893903907228e-18,
+        "n": 15,
+        "poisson": -6.938893903907228e-18
+      },
+      {
+        "continuity": 0.0,
+        "euler_coefficient": 0.0,
+        "max_abs": 6.938893903907228e-18,
+        "n": 16,
+        "poisson": -6.938893903907228e-18
+      }
+    ],
+    "initial": {
+      "b": -0.015,
+      "delta": 0.08,
+      "t": 1.0
+    },
+    "intertwining_residuals": [
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 0,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 1,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 2,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 3,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 4,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 5,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 6,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 7,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 8,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 9,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 10,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 11,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 12,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 13,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 14,
+        "t_error": 0.0
+      },
+      {
+        "b_error": 0.0,
+        "delta_error": 0.0,
+        "n": 15,
+        "t_error": 0.0
+      }
+    ],
+    "max_field_residue": 2.0816681711721685e-17,
+    "max_intertwining_residue": 0.0,
+    "nonconstant": true,
+    "parameters": {
+      "G": 1.0,
+      "dt": 0.02
+    },
+    "readouts": [
+      {
+        "H": 0.6666666666666666,
+        "a": 1.0,
+        "carrier_coordinate": 0,
+        "delta_c": 0.08,
+        "potential_coefficient_phi": 0.017777777777777778,
+        "rho_bar": 0.05305164769729845,
+        "t": 1.0,
+        "velocity_gradient_b": -0.015
+      },
+      {
+        "H": 0.6535947712418301,
+        "a": 1.0132892794021435,
+        "carrier_coordinate": 1,
+        "delta_c": 0.0809711332827895,
+        "potential_coefficient_phi": 0.017757599473044578,
+        "rho_bar": 0.05099158755987932,
+        "t": 1.02,
+        "velocity_gradient_b": -0.015158453879890933
+      },
+      {
+        "H": 0.641025641025641,
+        "a": 1.026491977549257,
+        "carrier_coordinate": 2,
+        "delta_c": 0.08194049660329704,
+        "potential_coefficient_phi": 0.01773905655712087,
+        "rho_bar": 0.049049230489366165,
+        "t": 1.04,
+        "velocity_gradient_b": -0.015313812552899903
+      },
+      {
+        "H": 0.6289308176100629,
+        "a": 1.039610307647798,
+        "carrier_coordinate": 3,
+        "delta_c": 0.08290804176246264,
+        "potential_coefficient_phi": 0.0177220340593131,
+        "rho_bar": 0.04721577758748526,
+        "t": 1.06,
+        "velocity_gradient_b": -0.015466229332752737
+      },
+      {
+        "H": 0.6172839506172839,
+        "a": 1.0526463857566317,
+        "carrier_coordinate": 4,
+        "delta_c": 0.08387372852792242,
+        "potential_coefficient_phi": 0.017706426955659063,
+        "rho_bar": 0.045483237051867666,
+        "t": 1.08,
+        "velocity_gradient_b": -0.015615846543764344
+      },
+      {
+        "H": 0.606060606060606,
+        "a": 1.0656022367666107,
+        "carrier_coordinate": 5,
+        "delta_c": 0.08483752371639201,
+        "potential_coefficient_phi": 0.01769213914686655,
+        "rho_bar": 0.043844336939916066,
+        "t": 1.1,
+        "velocity_gradient_b": -0.01576279652178398
+      },
+      {
+        "H": 0.5952380952380952,
+        "a": 1.0784797999103402,
+        "carrier_coordinate": 6,
+        "delta_c": 0.08579940038625347,
+        "potential_coefficient_phi": 0.017679082557459626,
+        "rho_bar": 0.04229244873828001,
+        "t": 1.12,
+        "velocity_gradient_b": -0.01590720250625623
+      },
+      {
+        "H": 0.5847953216374269,
+        "a": 1.091280933846754,
+        "carrier_coordinate": 7,
+        "delta_c": 0.08675933712587865,
+        "potential_coefficient_phi": 0.017667176339898484,
+        "rho_bar": 0.04082152023491723,
+        "t": 1.1400000000000001,
+        "velocity_gradient_b": -0.01604917943704443
+      },
+      {
+        "H": 0.5747126436781609,
+        "a": 1.1040074213601796,
+        "carrier_coordinate": 8,
+        "delta_c": 0.08771731742530593,
+        "potential_coefficient_phi": 0.017656346169854304,
+        "rho_bar": 0.03942601642189241,
+        "t": 1.1600000000000001,
+        "velocity_gradient_b": -0.016188834667738794
+      },
+      {
+        "H": 0.5649717514124293,
+        "a": 1.1166609737092503,
+        "carrier_coordinate": 9,
+        "delta_c": 0.08867332912064403,
+        "potential_coefficient_phi": 0.01764652362084137,
+        "rho_bar": 0.0381008673493956,
+        "t": 1.1800000000000002,
+        "velocity_gradient_b": -0.016326268605547433
+      },
+      {
+        "H": 0.5555555555555555,
+        "a": 1.1292432346572343,
+        "carrier_coordinate": 10,
+        "delta_c": 0.08962736390206086,
+        "potential_coefficient_phi": 0.017637645608106142,
+        "rho_bar": 0.0368414220120128,
+        "t": 1.2000000000000002,
+        "velocity_gradient_b": -0.016461575286493068
+      },
+      {
+        "H": 0.5464480874316939,
+        "a": 1.141755784212031,
+        "carrier_coordinate": 11,
+        "delta_c": 0.09057941687747405,
+        "potential_coefficient_phi": 0.01762965389310199,
+        "rho_bar": 0.03564340748273208,
+        "t": 1.2200000000000002,
+        "velocity_gradient_b": -0.016594842893470643
+      },
+      {
+        "H": 0.5376344086021504,
+        "a": 1.1542001421011516,
+        "carrier_coordinate": 12,
+        "delta_c": 0.09152948618512871,
+        "potential_coefficient_phi": 0.017622494641085347,
+        "rho_bar": 0.03450289262311292,
+        "t": 1.2400000000000002,
+        "velocity_gradient_b": -0.01672615422372619
+      },
+      {
+        "H": 0.529100529100529,
+        "a": 1.166577771004431,
+        "carrier_coordinate": 13,
+        "delta_c": 0.09247757264915932,
+        "potential_coefficient_phi": 0.01761611802539234,
+        "rho_bar": 0.033416255793208886,
+        "t": 1.2600000000000002,
+        "velocity_gradient_b": -0.01685558711146783
+      },
+      {
+        "H": 0.5208333333333333,
+        "a": 1.1788900795649238,
+        "carrier_coordinate": 14,
+        "delta_c": 0.09342367947301083,
+        "potential_coefficient_phi": 0.017610477872823365,
+        "rho_bar": 0.03238015606524562,
+        "t": 1.2800000000000002,
+        "velocity_gradient_b": -0.01698321481059213
+      },
+      {
+        "H": 0.5128205128205127,
+        "a": 1.1911384251964328,
+        "carrier_coordinate": 15,
+        "delta_c": 0.09436781196626082,
+        "potential_coefficient_phi": 0.017605531345303536,
+        "rho_bar": 0.03139150751319433,
+        "t": 1.3000000000000003,
+        "velocity_gradient_b": -0.017109106341884246
+      },
+      {
+        "H": 0.505050505050505,
+        "a": 1.2033241167043116,
+        "carrier_coordinate": 16,
+        "delta_c": 0.0953099773009562,
+        "potential_coefficient_phi": 0.017601238653619143,
+        "rho_bar": 0.030447456208275034,
+        "t": 1.3200000000000003,
+        "velocity_gradient_b": -0.017233326808512285
+      }
+    ],
+    "recoverable_carrier_coordinate": true
+  },
+  "carried_residue": [
+    "this top-hat chart does not establish full structure formation or halo phenomenology",
+    "the reflection branch is not identified with physical cosmological time reversal",
+    "period 64 and the 10^3 scale owner remain unresolved",
+    "15.625 Hz remains downstream pending apparatus and readout provenance"
+  ],
+  "claim_boundary": {
+    "claim": "one PIE sweep instantiation admits a nonconstant dynamics-preserving readout of the continuity-Euler-Poisson dark-matter grammar",
+    "does_not_claim": [
+      "PIE uniquely derives LambdaCDM",
+      "the chart is the unique ontology of dark matter",
+      "the sweep generator contains LambdaCDM equations",
+      "the chart predicts the 15.625 Hz experimental face"
+    ]
+  },
+  "equivalence_class": {
+    "open_chart_freedom": [
+      "initial conditions",
+      "time gauge",
+      "spatial ansatz",
+      "recoverable field reparameterization"
+    ],
+    "seated_object": "[J_LambdaCDM]_~I"
+  },
+  "generated_at": "2026-09-24T16:37:04.280413+00:00",
+  "generation": 1,
+  "intertwining": "J(n+1)=Phi_dt(J(n)) on the forward advance subgroup",
+  "monitor_under_change": {
+    "changed_dt": 0.01,
+    "changed_initial_conditions": {
+      "b": -0.01,
+      "delta": 0.04,
+      "t": 1.0
+    },
+    "max_field_residue": 6.938893903907228e-18,
+    "max_intertwining_residue": 0.0,
+    "nonconstant": true,
+    "pass": true
+  },
+  "parent_sweep_generation": 1,
+  "pass": true,
+  "perturbations": [
+    {
+      "attacks": "continuity",
+      "detected": true,
+      "id": "P_freeze_density_under_nonzero_convergence",
+      "residue": -0.048600000000000004,
+      "verdict": "EXPECTED_READOUT_FAILURE"
+    },
+    {
+      "attacks": "Euler/Hubble term",
+      "detected": true,
+      "id": "P_remove_expansion_drag",
+      "residue": -0.009999999999999998,
+      "verdict": "EXPECTED_READOUT_FAILURE"
+    },
+    {
+      "attacks": "Poisson closure",
+      "detected": true,
+      "id": "P_remove_poisson_potential",
+      "residue": -0.05333333333333333,
+      "verdict": "EXPECTED_READOUT_FAILURE"
+    },
+    {
+      "attacks": "non-triviality",
+      "detected": true,
+      "id": "P_collapse_readout_to_constant_label",
+      "residue": 1.0,
+      "verdict": "EXPECTED_READOUT_FAILURE"
+    }
+  ],
+  "schema": "pie_v2_sweep_lcdm_readout_receipt_v0_1",
+  "source_hashes": {
+    "readout_runtime": "a05c0543add516af95187308f4aff65e0bb370117cc9a89063c2c6003fca509a",
+    "sweep_receipt": "3401beb1d7efce9137b6f96782f43884fe2286ed85b233bca703d0dbe2a919d3",
+    "sweep_runtime": "0db49e475fa0b7c9fc93a6917ec3c613cb5eb6f12200b0ded7b1b3dc8ac55114"
+  },
+  "status": "NONTRIVIAL_LCDM_READOUT_INTERTWINER_WITNESSED_NONUNIQUE"
+}

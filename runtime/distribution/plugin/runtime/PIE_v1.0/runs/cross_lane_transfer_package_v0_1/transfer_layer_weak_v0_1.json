@@ -1,0 +1,48 @@
+{
+  "schema": "cross_lane_transfer_layer_weak_v0_1",
+  "object": "transported_susceptibility_guidance",
+  "order": 2,
+  "carrier": "transported probe-space delta",
+  "dominant_sector": "admission_externalization",
+  "core_relation": {
+    "same_parent": true,
+    "same_child": false
+  },
+  "alignment_quotient": {
+    "quotient_features": [
+      "cycle_index"
+    ],
+    "delta": {
+      "cycle_index": -13.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "group_norms_substantive": {
+    "admission": 3.4641016151377544,
+    "identity_transport": 2.0,
+    "stabilization": 0.0,
+    "survey_witness": 0.0,
+    "core_ancestry": 0.0
+  },
+  "top_mismatch_names_substantive": [
+    "external_pressure_count",
+    "next_seed_count",
+    "typed_residue_count",
+    "survey_compare_open",
+    "domain_accepted"
+  ],
+  "user_only_feature_count": 2,
+  "no_user_only_feature_count": 7,
+  "instruction": {
+    "do": [
+      "treat this as Hessian-level guidance, not a first-order answer",
+      "search predecessor/admission ancestry before searching literal files",
+      "if descent is non-unique, carry typed order residue"
+    ],
+    "dont": [
+      "do not collapse this into a missing flag hunt",
+      "do not treat sky-survey witness as the parent question",
+      "do not interpret local phase mismatch as the substantive admission delta"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "fin-factorio-blueprint-collision-probe-v0.1",
+  "proposal_id": "63bfbbf26568c73a46f5518ea328a95d",
+  "candidate_id": "13c1c08bdb0150574e3a0df3",
+  "world_reason": "__fin_universe__/scripts/protocol.lua:79: blueprint conflicts with current world",
+  "facets": [
+    {
+      "index": 1,
+      "cell": {
+        "direction": 8,
+        "entity_name": "electric-mining-drill",
+        "position": {
+          "x": -84,
+          "y": 4.5
+        }
+      },
+      "tile": "red-desert-1",
+      "normal": false,
+      "manual_ghost": false,
+      "blueprint_ghost": false,
+      "nearby": [
+        {
+          "name": "inserter",
+          "type": "inserter",
+          "position": {
+            "y": 3.5,
+            "x": -86.5
+          },
+          "force": "player"
+        },
+        {
+          "name": "item-on-ground",
+          "type": "item-entity",
+          "position": {
+            "y": 5.5,
+            "x": -84.30078125
+          },
+          "force": "neutral"
+        },
+        {
+          "name": "small-electric-pole",
+          "type": "electric-pole",
+          "position": {
+            "y": 6.5,
+            "x": -85.5
+          },
+          "force": "player"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "cell": {
+        "direction": 4,
+        "entity_name": "lab",
+        "position": {
+          "x": -83,
+          "y": 1.5
+        }
+      },
+      "tile": "red-desert-1",
+      "normal": true,
+      "manual_ghost": true,
+      "blueprint_ghost": true,
+      "nearby": {}
+    }
+  ],
+  "summary": {
+    "cells": 2,
+    "normal_admitted": 1,
+    "manual_ghost_admitted": 1,
+    "blueprint_ghost_admitted": 1
+  },
+  "authority": "read-only Factorio LuaSurface.can_place_entity collision oracle"
+}

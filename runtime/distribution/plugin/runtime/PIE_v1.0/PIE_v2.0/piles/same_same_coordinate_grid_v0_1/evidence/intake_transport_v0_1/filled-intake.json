@@ -1,0 +1,25 @@
+{
+  "intake": {
+    "schema_id": "pie.intake.incremental_atlas",
+    "values": {
+      "changed_artifacts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\intake_transport_v0_1\\interface.json"
+      ],
+      "ancestry_bindings": [
+        {
+          "child": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\intake_transport_v0_1\\interface.json",
+            "sha256": "1ed0feeb4b26eab97cf4757c65028104a8e24277e0117a9bca38cd76874cc7f1"
+          },
+          "parents": [
+            {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_pie_intake_pilot_v0_1.py",
+              "sha256": "cf2e55726697ccfb68a4f3c9dde2022af222cdc40d60b38e1afdee55f633bfe5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "execution_authorized": true
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+runtime.local.json
+runtime-state/
+host-state/
+.runner
+.credentials*
+_work/
+*.log

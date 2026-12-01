@@ -1,0 +1,23 @@
+{
+  "schema": "epoch_5_theoretical_cabbage_runtime_v0_10",
+  "name": "theoretical_cabbage",
+  "epoch_phase": "second_phase_hinge_boundary_projection_internalized",
+  "parent_object_equation": "\\mathfrak C_{\\rm th}=\\left(T_\\star,X_{\\rm common},\\{\\beta_k\\},\\{\\rho_k\\},\\{\\Pi_k\\},\\{R_k\\}\\right)",
+  "ancestral_dynamic_route": "P_k\\xrightarrow{\\iota_k}O_k\\xrightarrow{T_\\star\\mid \\beta_k}E_k\\xrightarrow{\\operatorname{Field}}\\mathcal F_k\\xrightarrow{R_k,\\rho_k}P_k",
+  "t_star_equation": "T_\\star=\\operatorname{Compare}\\rightarrow\\operatorname{Distinguish}\\rightarrow\\operatorname{Audit}\\rightarrow\\operatorname{Select}\\rightarrow\\operatorname{Project}\\rightarrow\\operatorname{Close/Carry}",
+  "backward_parent_recovery_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_backward_parent_recovery_v0_1\\epoch_5_backward_parent_recovery_v0_1.json",
+  "status": "RUNTIME_PARENT_OBJECT_SEATED_WITH_HINGE_BOUNDARY_PROJECTION_AUDIT",
+  "causal_necessity_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_causal_necessity_delete_parent_stress_v0_1\\epoch_5_causal_necessity_delete_parent_stress_v0_1.json",
+  "ancestral_identifiability_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_blinded_ancestral_identifiability_audit_v0_1\\epoch_5_blinded_ancestral_identifiability_audit_v0_1.json",
+  "singular_route_discovery_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\runtime_singular_route_discovery_v0_1\\runtime_singular_route_discovery_v0_1.json",
+  "ancestor_candidate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\runtime_ancestor_candidate_formalizer_v0_1\\runtime_ancestor_candidate_formalizer_v0_1.json",
+  "ancestor_candidate_equation": "\\mathfrak M_\\star=\\operatorname{LocalizeRecoverableDistinction}\\circ T_\\star",
+  "localization_law": "\\operatorname{LocalizeRecoverableDistinction}(C,\\mathcal D)=1\\iff\\operatorname{AncestralIdentifiabilityOK}=1",
+  "theory_label_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_label_reality_audit_v0_1\\epoch_5_theory_label_reality_audit_v0_1.json",
+  "hinge_projection_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_hinge_projection_audit_v0_1\\epoch_5_hinge_projection_audit_v0_1.json",
+  "boundary_law": "\\operatorname{PermittedWithin}(e,a)\\land\\operatorname{ObjectiveLive}(G(a))\\Rightarrow\\bigl(e\\not\\Rightarrow\\operatorname{Terminate}(a)\\bigr)",
+  "hinge_type_law": "\\operatorname{Hinge}(A,B)=\\operatorname{PreservedCoupling}(A,B)+\\operatorname{RestrictedTransformation}(A,B)+\\operatorname{RecoverableRelation}(A,B)",
+  "projection_law": "\\pi_d(X)\\neq\\pi_{d+1}(X)\\not\\Rightarrow X\\text{ contradictory}",
+  "constraint_attractor_law": "\\text{meta-constraints}\\to\\text{admissible forms}\\to\\text{candidate attractors}",
+  "cat_projection_witness": "\\text{the cat is not paradoxical; the audit interface is under-dimensioned}"
+}

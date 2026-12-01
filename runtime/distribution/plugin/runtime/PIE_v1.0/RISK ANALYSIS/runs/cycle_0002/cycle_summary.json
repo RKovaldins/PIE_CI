@@ -1,0 +1,28 @@
+{
+  "category_non_erasure": true,
+  "corrupted_closure": "REJECTED",
+  "cycle_id": "risk_analysis_cycle_0002",
+  "dependency_parent_corruption_rejected": true,
+  "domain_replays": {
+    "community_water_service": "ACCEPTED_WITH_RESIDUE",
+    "monthly_payment_viability": "ACCEPTED_WITH_RESIDUE"
+  },
+  "next_routes": [
+    "seat_observation_and_evidence_contract",
+    "seat_likelihood_calibration_adapter",
+    "test_non_numeric_and_multi_label_invariants",
+    "expand_dependency_cycle_and_common_cause_controls"
+  ],
+  "parent_theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+  "pressure_expansion_monotonicity": true,
+  "promotion_state": "CROSS_DOMAIN_PORTABILITY_VALIDATED_FOR_TWO_EXECUTED_PACKS_GLOBAL_PROMOTION_OPEN",
+  "schema": "pie-risk-analysis-cycle-summary-v0.2",
+  "status": "PASS",
+  "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+  "water_route_inventory": {
+    "compound": 1,
+    "dependency": 2,
+    "direct": 4,
+    "explicit_seed": 0
+  }
+}

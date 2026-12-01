@@ -1,0 +1,28 @@
+{
+  "schema": "pie-transfer-calibration-evidence-v0.1",
+  "historical_sources": [
+    {
+      "path": "historical-reference/runs/pie_all_tools_cold_proof_v0_1.json",
+      "sha256": "99634578e2e27573c02379ce716e44942129807bf8bc82b127cce2f9480ccad9"
+    },
+    {
+      "path": "historical-reference/piles/same_same_coordinate_grid_v0_1/ALL_TOOLS_EXPOSURE_UPDATE_v0_1.json",
+      "sha256": "698b9eef5c9a485679d17464089e76a74f4dace9ba5bf81615c9c0d9d1979863"
+    }
+  ],
+  "historical_checks": {
+    "all_tool_pile_engine_update_forms": true,
+    "unimplemented_surface_is_located_not_fabricated": true,
+    "declared_operator_actual_return": true,
+    "pile_factory_actual_return": true,
+    "own_targeted_form": true,
+    "cold_three_step_execution_and_return": true,
+    "warm_reuse": true,
+    "restart_recovery": true,
+    "changed_dependency_rejected": true
+  },
+  "historical_fixture_disposition": "isolated fixture storage is removed after testing; observed witness is retained here",
+  "recovery_boundary": "The historical proof retains embedded returns. Deleted temporary fixture files are not recreated, relabeled or aliased. Follow the embedded pile_actual_return.output and factory_return records; retain missing external ancestry as residue.",
+  "new_receiver_proof": "Run the supplied initial prompt after installation. Historical proof is not acceptance of this receiver.",
+  "mutable_sender_state_copied": false
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "pie_cross_lane_state_packet_v0_1",
+  "lane": "user_influenced",
+  "compare_state": "epoch3_cycle2_externalization_open",
+  "core_state": {
+    "active_core_version": "TYPED_OPERATOR_RING_v0_15",
+    "active_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt",
+    "active_core_sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+    "parent_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_14.txt",
+    "parent_core_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+    "parent_frozen": true,
+    "core_mutated_in_place": false,
+    "candidate_core_used": true
+  },
+  "invariant_basis": [
+    {
+      "label": "I_cov",
+      "equation": "E[X] = 0 iff E[T(X)] = 0 for admissible frame change T",
+      "meaning": "representation-stable law"
+    },
+    {
+      "label": "I_act",
+      "equation": "delta S = 0",
+      "meaning": "stationary-action reversible route"
+    },
+    {
+      "label": "I_stab",
+      "equation": "delta^2 S determines stable / unstable / neutral modes",
+      "meaning": "stability classifier"
+    },
+    {
+      "label": "I_cons",
+      "equation": "partial_mu J^mu = 0",
+      "meaning": "continuity / conservation"
+    },
+    {
+      "label": "I_caus",
+      "equation": "|v_signal| <= c",
+      "meaning": "finite lawful propagation"
+    },
+    {
+      "label": "I_prob",
+      "equation": "U_dagger U = I, sum_i p_i = 1",
+      "meaning": "probability accounting"
+    },
+    {
+      "label": "I_ent",
+      "equation": "dot S_tot >= 0",
+      "meaning": "entropy arrow"
+    },
+    {
+      "label": "I_diss",
+      "equation": "dot F <= 0",
+      "meaning": "dissipative descent"
+    },
+    {
+      "label": "I_erase",
+      "equation": "E_erase >= k_B T ln 2",
+      "meaning": "erasure cost"
+    },
+    {
+      "label": "I_obs",
+      "equation": "H_int = 0 => no transferred readout",
+      "meaning": "observation requires coupling"
+    }
+  ],
+  "input_payload": {
+    "typed_incident": {
+      "source_condition": "late-family recurrence attached to survey witness",
+      "payload_exact": "representative epoch selected under promoted recurrence and current-reality class placement strengthened",
+      "transport_route": "carried CA lane -> recurrent epoch family -> survey witness placement",
+      "witness": "PROMOTE_CURRENT_REALITY_CLASS_STRONG && late_family_recurrence && survey_witness_live",
+      "residue": ""
+    },
+    "selection": {
+      "host_signature": {
+        "resident_tokens": [
+          "analytic_completion",
+          "recurrence_family",
+          "survey_witness",
+          "representative_epoch"
+        ],
+        "cached_routes": [
+          "ca_lane",
+          "recurrent_family",
+          "current_reality_placement"
+        ],
+        "blocked_guarantees": []
+      },
+      "selection_key": [
+        "late-family recurrence attached to survey witness",
+        "carried CA lane -> recurrent epoch family -> survey witness placement",
+        "representative epoch selected under promoted recurrence and current-reality class placement strengthened"
+      ],
+      "teleology_free": true
+    },
+    "external_pressure": [
+      "direct_survey_numeric_identity",
+      "survey_topology_vs_real_sky_structure"
+    ],
+    "next_seed": [
+      "direct_sky_structure_compare",
+      "added_anomaly_pressure_on_recurrence_family"
+    ],
+    "domain_question": "PIE_v1.1 opens Cycle 1 on top of a carried prior epoch and lawfully accepts toy-universe domain instantiation because the promoted self-interaction core, carried bridge, and nontrivial runtime lanes now coexist.",
+    "current_question": "PIE_v1.1 has now advanced beyond bootstrap work. Local Cycle 2 is the external physical pressure/justification lane."
+  },
+  "state_diagnostics": {
+    "epoch": 3,
+    "cycle": 2,
+    "ask_class": "external_physical_pressure_justification",
+    "domain_accepted": true,
+    "domain_gate_status": "PROMOTE_DOMAIN",
+    "cycle_1_can_close": true,
+    "cycle_2_can_open": true,
+    "faithful_transport_ok": true,
+    "no_teleology": true,
+    "survey_witness_live": true,
+    "survey_compare_open": true,
+    "placement_status": "PROMOTE_CURRENT_REALITY_CLASS_STRONG",
+    "placement_loss": 1.0,
+    "representative_epoch": 9,
+    "late_observable_band": 0.0002699163678117622,
+    "late_q_q_band": 0.006060063627949641,
+    "launch_ready": true
+  },
+  "residue_state": {
+    "internal_open": [],
+    "external_pressure": [
+      "direct_survey_numeric_identity",
+      "survey_topology_vs_real_sky_structure"
+    ],
+    "next_seed": [
+      "direct_sky_structure_compare",
+      "added_anomaly_pressure_on_recurrence_family"
+    ],
+    "typed_residue_remaining": []
+  },
+  "core_markers": {
+    "governing_update_promoted": true,
+    "cycle_11_basin_confirmed": false,
+    "entry_score": 1.0,
+    "support_score": 1.0,
+    "introspection_score": 1.0,
+    "bridge_score": 0.3333333333333333,
+    "externalization_score": 1.0
+  },
+  "ancestry": {
+    "epoch_interpretation": {
+      "epoch_1": "made PIE and seated Seed_2",
+      "epoch_2": "PIE running under the inherited v0.14 governing core while pressure accumulates toward successor necessity",
+      "epoch_3": "opens when the successor core promotion is accepted and version identity changes to PIE_v1.1"
+    },
+    "constitutive_transition_chain": [
+      "epoch2_open_inherited",
+      "epoch2_internal_saturation",
+      "epoch2_successor_candidate",
+      "epoch3_boundary_verdict"
+    ],
+    "recoverability_basis": {
+      "split_core_preserved": true,
+      "ring_unchanged": true,
+      "anchor_pack_preserved": true,
+      "residue_update_route_preserved": true
+    },
+    "promoted_descendants": {
+      "analytic_completion_present": true,
+      "typed_incident_intake_present": true,
+      "no_teleology_boundary_present": true,
+      "branch_classifier_present": true,
+      "quotient_before_generator_present": true,
+      "metric_guard_present": true
+    }
+  },
+  "witness_artifacts": {
+    "live_sources": {
+      "recurrence": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_recurrent_epoch_family_v1_1_v0_1\\cycle_1_recurrent_epoch_family_v1_1_v0_1.json",
+      "placement": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_current_reality_placement_v1_1_v0_1\\cycle_1_current_reality_placement_v1_1_v0_1.json",
+      "live0001": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0001_v0_1\\cycle_1_pie_v1_1_live_iteration_0001_v0_1.json"
+    },
+    "cycle2_sources": {
+      "cycle1_gate": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_gate_check_v0_1\\cycle_1_pie_v1_1_gate_check_v0_1.json",
+      "domain_probe": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+      "live_iteration": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0002_v0_1\\cycle_1_pie_v1_1_live_iteration_0002_v0_1.json"
+    }
+  },
+  "source_paths": {
+    "cycle2": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json",
+    "live": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0002_v0_1\\cycle_1_pie_v1_1_live_iteration_0002_v0_1.json",
+    "domain": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+    "cycle11_monitor": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_basin_monitor_v0_1\\cycle_11_basin_monitor_v0_1.json",
+    "epoch_synthesis": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_2_to_epoch_3_causal_synthesis_v0_1\\epoch_2_to_epoch_3_causal_synthesis_v0_1.json"
+  }
+}

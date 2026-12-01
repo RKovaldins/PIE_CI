@@ -1,0 +1,52 @@
+{
+  "schema": "source_recovered_generation_side_v0_1",
+  "status": "GEN2_PARENT_PILE_IDENTIFIED_BY_AUTHOR_PLUGIN_REALIZATION_PENDING",
+  "generation_pile": {
+    "path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+    "readouts": ["/candidate_question", "/candidate_contract", "/construction_triad", "/execution_order"],
+    "meaning": "The existing retrospective Gen_2 construction pile explaining the genesis of the EPOCH 5 theory zoo. Its physics residents remain admitted constituents with their own obligations; they do not limit the encompassing construction question, which also constrains the constructor."
+  },
+  "author_identification": {
+    "authority": "DIRECT_AUTHOR_CLARIFICATION_THIS_CONVERSATION",
+    "original_theory_zoo": "../EPOCH 5",
+    "pile_role": "Retrospective account of why and how the original theory zoo was constructed; the Gen_2 parent pile for this plugin development.",
+    "encompassing_question": "What can be constructed, remain distinguishable, and be recovered when all admitted constraints act together, including on the constructor?",
+    "construction_grammar": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+    "K_G": "The existing identified parent pile, not another pile to create.",
+    "P_G_plugin": "The plugin implementation plan and callable realization to recover and derive from that parent under the current toolage demand.",
+    "target_relation": "(K_G, Gamma_Ratio, d_toolage) -> P_G_plugin -> callable tool realization",
+    "target_relation_executed": false
+  },
+  "generation_construction_plan": {
+    "grammar": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+    "grammar_sections": ["13: Ratio Construendi developmental recursion", "18: ordered workspace construction", "21: intake/compiler faces", "22: forced G architecture and open realization"],
+    "machine_contract": "architecture/ratio_construendi_workspace_contract_v0_1.json",
+    "execution_order_pointer": "/execution_order",
+    "instantiation": "The same eleven-step construction order is present in the existing generation pile's /execution_order. This is a plan object; no separate filename containing PLAN was located for it."
+  },
+  "existing_executables": [
+    {"path":"tools/construct_forced_generator_g_v0_1.py","relation":"Explicit PILE_SPEC_PATH binds the generation pile; load_ratio_operator binds its compilation to Ratio Construendi."},
+    {"path":"tools/run_constraint_pile_factory_v0_1.py","relation":"Processes the typed construction specification and produces pile receipts."},
+    {"path":"tools/build_constraint_pile_workspace_v0_1.py","relation":"Builds the source/constraint workspace used by the factory."},
+    {"path":"piles/same_same_coordinate_grid_v0_1/build_pile.py","relation":"This pile's recorded genesis: source rows -> residents/hyperedges -> Ratio Construendi receipt -> registered generation."}
+  ],
+  "sort_side": {
+    "pile":"piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+    "plan":"piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+    "relationship":"The plan assumes its input pile already exists. Generation of that parent happened before P0; runtime recovery is normal reuse, while a located missing construction returns to the upstream generation face."
+  },
+  "generation_to_sort_seam": {
+    "output":"Source-linked typed constituents, residents, joint obligations, candidate contract, ordered construction ancestry and residue.",
+    "input":"An admitted construction object whose conditions, interfaces and generating ancestry can be sorted/recovered into a current method/composition contract.",
+    "required_transport":"Recover the active demand's admissible face of the upstream construction; preserve source identity, scope, gauge, ports, independence and residue.",
+    "remaining_work":"Recover and derive the plugin implementation plan for this identified Gen_2 parent under the actual toolage demand, then trace its callable realization and its Sort_2 interfaces. Parent identification does not establish identity between the existing G executable, the pile factory and the plugin tool-recovery map. No replacement parent pile is required."
+  },
+  "holonomy_and_gauge": {
+    "source":"Fin/spec/FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+    "gauge_source":"architecture/GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+    "rule":"Recover each account through the same declared chart and R. The multi-part interface product, provenance, omissions and alternative accounts survive beside any scalar projection.",
+    "direction":"Action and information/recovery are opposite directions; witnessing byte recovery or incidence curvature does not certify forward runtime behavior.",
+    "manual_comparison_gauge":"A relation-fixed source-declaration chart, not a claim to have measured the world-fixed Fin holonomy or a seat-free global metric."
+  },
+  "authority":"SOURCE_RECOVERY_AND_MANUAL_INTERFACE_SPECIFICATION; no new generation pile, plugin implementation, historical G rerun or promotion"
+}

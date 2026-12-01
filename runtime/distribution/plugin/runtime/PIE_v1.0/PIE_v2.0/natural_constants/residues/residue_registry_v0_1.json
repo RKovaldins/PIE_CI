@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "id": "rho_N_2640",
+      "status": "SEATED_NONZERO",
+      "type": "FINITE_CARRIED_RESIDUE",
+      "value": 0.0003786444528587656
+    },
+    {
+      "id": "Z0_orbit_to_Z0_SI_gap",
+      "remaining": "mu0_SI/mu0_legacy must be receipted under current SI",
+      "route": [
+        "Z0_orbit",
+        "multiply c/c0",
+        "legacy_mu0*c",
+        "multiply mu0_SI/mu0_legacy",
+        "Z0_SI"
+      ],
+      "status": "OPEN_CARRIED_AFTER_LEGACY_C_TRANSPORT",
+      "type": "PARTIAL_TWO_STAGE_UNIT_MORPHISM",
+      "value": 0.2608050187751587
+    },
+    {
+      "id": "m_4_unreadability",
+      "readable_when": "Cat(X) is carried, the joint map is injective, or a higher-order descendant preserves the distinction",
+      "status": "SELF_NULL_IFF_CAT_X_NOT_CARRIED",
+      "type": "CONDITIONAL_SELECTION_CONTEXT_CARRY"
+    },
+    {
+      "id": "witness_independence",
+      "route_ids": [
+        "R_Z0_FROM_TRIAD",
+        "R_ALPHA_INV_CLEAN",
+        "R_P_OVER_E_LIVE",
+        "R_SIN2_THETA_W_CLEAN",
+        "R_ALPHA_S_CLEAN",
+        "R_LAMBDA_OBS_CORE",
+        "R_LAMBDA_OBS_INTEGER",
+        "R_G_CANDIDATE_ARCHIVED"
+      ],
+      "status": "OPEN_CARRIED",
+      "type": "ANCESTRY_DEBT"
+    },
+    {
+      "id": "K_physics",
+      "status": "OPEN_CARRIED",
+      "type": "UNEXECUTED_FIELD_EQUATION"
+    },
+    {
+      "id": "lambda_odd_runtime_morphism",
+      "status": "OPEN_CARRIED",
+      "type": "UNEXECUTED_PARITY_MORPHISM"
+    },
+    {
+      "id": "constant_readout_ancestry",
+      "status": "OPEN_CARRIED",
+      "type": "PRE_REGISTRATION_AND_INDEPENDENCE_DEBT"
+    }
+  ],
+  "rule": "compact by type; recall by relevance; never erase or globally contaminate later questions",
+  "schema": "pie_v2_residue_registry_v0_1"
+}

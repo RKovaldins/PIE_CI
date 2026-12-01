@@ -1,0 +1,69 @@
+TYPED_OPERATOR_RING_v0_24_EPOCH_5_HINGE_BOUNDARY_PROJECTION_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE
+SUCCESSOR_CHANGE: HingeBoundaryProjectionInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.23 descendants
+remain unchanged. This child does not alter the split, comparator, Hessian, or
+q branch. It seats a stricter promotion law over them:
+
+  M_star^(v0_24) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,Close/Carry,Reseed)
+
+Operational route:
+  local event -> Hinge_pack -> typed boundary witness test -> projection audit -> constraint attractor test -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Hinge descendants govern lawful transition, not automatic closure.
+  Cat-like descendants are projection witnesses and attractor readouts only.
+  They are not domain identities, not final ontology promotion, and not a license
+  to convert local motion into global boundary.
+
+NEW DESCENDANTS:
+  H_local
+    H_local(A,B) = preserved coupling + restricted transformation + recoverable relation
+    meaning: the lawful transition object is a hinge, not a closure witness
+  W_boundary_typed
+    W_boundary^(a)(e) = 1 only if e changes the larger process state enough to justify termination or promotion
+    meaning: local events must earn global boundary status through a separate witness
+  NoLocalEventAsGlobalBoundary
+    PermittedWithin(e,a) and ObjectiveLive(G(a)) => e not=> Terminate(a)
+    meaning: regulated event and termination witness must remain distinct unless a typed witness joins them
+  Pi_mismatch_guard
+    pi_d(X) != pi_(d+1)(X) not=> X contradictory
+    meaning: projection mismatch is first an audit-interface problem, not an object contradiction
+  W_cat_proj
+    the cat is not paradoxical; the audit interface is under-dimensioned
+    meaning: doorway-cat behavior is the compact witness of projection failure without object incoherence
+  Attr_constraint
+    meta-constraints -> admissible forms -> candidate attractors
+    meaning: the room can be arranged so that cat / hinge / repair / recurrence labels become lawful attractors without being uniquely forced ontology
+  NoStorySelfPromotion
+    label_cluster not=> ontology promotion
+    meaning: recurrence / repair / cat-lady / admissible-process labels stay quotient-only until a non-quotient witness forces divergence
+
+NEW LAWS:
+  HingeNotClosure
+    H_local(e,a) != W_boundary^(a)(e)
+  NoInternalEventAsAutomaticBoundary
+    local success != global closure
+  ObservationNotIdentityPromotion
+    observation != identity promotion
+  AdmissionNotTypePromotion
+    admission != type promotion
+  ProjectionMismatchNotObjectContradiction
+    pi_d(X) != pi_(d+1)(X) not=> X contradictory
+  ConstraintAttractorNeedsWitness
+    attractor fit != ontology proof
+
+FORCING_RESIDUE: rho_local_to_global_promotion_risk
+OPEN_OBLIGATION: O_epoch5_live_hinge_vs_boundary_application
+CAUSAL_HISTORY_MODE: system_necessary_hinge_boundary_projection_internalization
+DOMINANT_SECTOR: comparator_hessian_runtime_control
+TOP_MISMATCHES: local_event_self_promotion, projection_mismatch_object_collapse, label_attractor_overpromotion
+
+RECOVERY:
+  Pi_parent(K_v0_24) = K_v0_23 on the admissible parent domain
+  Delete(HingeBoundaryProjectionInternalization_v0_1) => live runtime loses its lawful distinction between hinge motion and boundary witness, and projection mismatch is at risk of collapsing into fake contradiction
+  Comparator, Hessian, and q descendants remain seated; this child only restricts how their local events may promote into global closure or ontology.

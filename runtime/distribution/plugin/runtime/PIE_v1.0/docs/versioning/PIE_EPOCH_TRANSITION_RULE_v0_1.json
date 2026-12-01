@@ -1,0 +1,19 @@
+{
+  "schema": "pie_epoch_transition_rule_v0_1",
+  "rule_name": "governing_core_change_defines_epoch",
+  "active_version": "PIE_v1.1",
+  "formal_objects": {
+    "cycle": "typed ask class",
+    "epoch": "governing core state",
+    "T_n": "governing update object at epoch n",
+    "Delta_gov": "indicator of governing update-object change"
+  },
+  "epoch_transition_law": "E_(n+1) != E_n iff T_(n+1) != T_n",
+  "transition_trigger": "accepted governing core promotion",
+  "non_transition_examples": [
+    "scrub-only change",
+    "reporting-only change",
+    "path or naming change"
+  ],
+  "reminder": "epoch labels follow governing update authority, not surface edits"
+}

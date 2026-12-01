@@ -1,0 +1,17 @@
+{
+  "schema": "fin-qwen-derivation-atlas-sft-manifest-v0.1",
+  "guard_role": "Q_dom",
+  "source_authority": "PIE_DERIVATION_ATLAS_WITNESSED_EDGE",
+  "coordinate_authority": "PIE DAG, exact structural incidence, and ancestry pullback; no semantic embedding labels",
+  "domain_manifest": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_4\\Q_dom\\manifest.json",
+  "domain_manifest_sha256": "89e1a85c2fdf30940310b10245540d63e0586c5c5cb98342a786464e8abf4a2f",
+  "parent_domain_manifest": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_3\\Q_dom\\manifest.json",
+  "parent_domain_manifest_sha256": "89e1a85c2fdf30940310b10245540d63e0586c5c5cb98342a786464e8abf4a2f",
+  "records": {
+    "train": 240,
+    "eval": 22,
+    "total": 262
+  },
+  "train_sha256": "1bc1cca12eec16732acef051fbbc11e34c3092695e8adbed926ec6097ff0e1e4",
+  "eval_sha256": "b8e1423feb6c044d85efdb1bcf0063fd895aa2bc05dbb6b4b9237c4aba4d46ba"
+}

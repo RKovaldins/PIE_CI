@@ -1,0 +1,60 @@
+{
+  "schema": "epoch_4_readability_causal_stack_core_update_audit_v0_1",
+  "parent_epoch": 3,
+  "child_epoch": 4,
+  "parent_core_sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+  "candidate_core_sha256": "8591a2b97cc4dbad36f4b56881cb59a2ab7a2cf54ef405be147dd738a5bf9eb9",
+  "update_package_sha256": "c187342a221b4460ddf3f5d548a7840be7da601cb621b301eed2ecc2bac9c55f",
+  "prior_audit_sha256": "4be129f613492bbf3b7067eef54bef924b9ca1c17af2053dc703a644d181a088",
+  "self_audit_sha256": "f3c7db4b7ae02dae180c47487b30bfee7febb0555c5b08331e5bdb28ae0df69a",
+  "inter_audit_hessian_sha256": "49f450620ca169143beb36e5e7a0d957381eb8e1b2322fdfc62f49e3aef383d9",
+  "frobenius_delta_h": 0.3535533905932738,
+  "package_checks": {
+    "package_schema_ok": true,
+    "prior_core_version_ok": true,
+    "causal_history_mode_ok": true,
+    "no_primitive_promotion_rule_present": true,
+    "transport_before_subtraction_rule_present": true,
+    "hessian_after_admission_rule_present": true
+  },
+  "core_update_checks": {
+    "parent_hash_preserved": true,
+    "package_hash_preserved": true,
+    "prior_audit_hash_preserved": true,
+    "self_audit_hash_preserved": true,
+    "inter_audit_hash_preserved": true,
+    "causal_stack_present": true,
+    "projection_law_present": true,
+    "readability_law_present": true,
+    "comparator_law_present": true,
+    "hessian_law_present": true,
+    "primitive_promotion_blocked": true,
+    "recovery_clause_present": true,
+    "delta_gov_present": true,
+    "minimal_change_identified": true
+  },
+  "inter_audit_checks": {
+    "prior_verdict_passed": true,
+    "self_verdict_passed": true,
+    "frobenius_delta_positive": true,
+    "comparability_row_active": true,
+    "curvature_row_active": true,
+    "residue_row_active": true,
+    "projection_row_stable": true,
+    "readability_row_stable": true
+  },
+  "epoch_checks": {
+    "parent_frozen": true,
+    "pressure_receipt_present": true,
+    "prior_epoch_bridge_carried": true,
+    "audited_child": true,
+    "recoverable_promotion": true,
+    "governing_update_changed": true,
+    "history_rule_applied": true,
+    "transition_rule_applied": true,
+    "succession_rule_applied": true
+  },
+  "epoch_transition_ok": true,
+  "authority": "machine-computed readability causal stack gate",
+  "interpretation": "The child lawfully promotes explicit admissibility of the readability causal stack. Projection and readability stay structurally stable, while comparability, curvature, and carried residue become internally seated rather than merely compatible descendants."
+}

@@ -1,0 +1,1386 @@
+{
+  "schema": "pie_theorem_triadic_hessian_collision_v0_2",
+  "triple": {
+    "t4_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+    "t10_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+    "t11_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_11_OVERARCHING_RECOVERABLE_FIXED_POINT_CLOSURE_v0_1.pdf"
+  },
+  "text_sources": {
+    "t4_sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9",
+    "t10_sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+    "t11_pdf_extracted_sha256": "3b1c3cac8c36e3b09dcce85d5952f9e6508985ff2a5521821b8a7f619f9da8ba"
+  },
+  "same_same_basis": [
+    "null_aperture",
+    "readability_kernel",
+    "delete_boundary",
+    "joint_composition",
+    "higher_order",
+    "residue_carry",
+    "provenance_order",
+    "role_trace",
+    "law_recovery",
+    "closure_fixed_point"
+  ],
+  "sector_map": {
+    "aperture": [
+      "null_aperture",
+      "readability_kernel",
+      "delete_boundary"
+    ],
+    "recovery": [
+      "joint_composition",
+      "higher_order",
+      "residue_carry",
+      "law_recovery"
+    ],
+    "lineage": [
+      "provenance_order",
+      "role_trace",
+      "closure_fixed_point"
+    ]
+  },
+  "raw_feature_counts": {
+    "theorem_4": {
+      "null_aperture": {
+        "patterns": [
+          "\\bnull\\b",
+          "\\baperture\\b"
+        ],
+        "pattern_counts": {
+          "\\bnull\\b": 26,
+          "\\baperture\\b": 31
+        },
+        "count": 57
+      },
+      "readability_kernel": {
+        "patterns": [
+          "\\bread(?:ability|out)?\\b",
+          "\\bkernel\\b"
+        ],
+        "pattern_counts": {
+          "\\bread(?:ability|out)?\\b": 20,
+          "\\bkernel\\b": 12
+        },
+        "count": 32
+      },
+      "delete_boundary": {
+        "patterns": [
+          "\\bdelete(?:d|ion)?\\b",
+          "\\babsence\\b",
+          "\\bannihilat(?:e|ing|ion)\\b"
+        ],
+        "pattern_counts": {
+          "\\bdelete(?:d|ion)?\\b": 15,
+          "\\babsence\\b": 3,
+          "\\bannihilat(?:e|ing|ion)\\b": 1
+        },
+        "count": 19
+      },
+      "joint_composition": {
+        "patterns": [
+          "\\bjoint\\b",
+          "\\bcompositional?\\b",
+          "\\bcomposition\\b",
+          "\\bshared\\b"
+        ],
+        "pattern_counts": {
+          "\\bjoint\\b": 16,
+          "\\bcompositional?\\b": 5,
+          "\\bcomposition\\b": 4,
+          "\\bshared\\b": 2
+        },
+        "count": 27
+      },
+      "higher_order": {
+        "patterns": [
+          "\\bhigher-order\\b",
+          "\\bsecond-order\\b",
+          "\\bhessian\\b",
+          "\\bcorrelation\\b"
+        ],
+        "pattern_counts": {
+          "\\bhigher-order\\b": 11,
+          "\\bsecond-order\\b": 0,
+          "\\bhessian\\b": 1,
+          "\\bcorrelation\\b": 4
+        },
+        "count": 16
+      },
+      "residue_carry": {
+        "patterns": [
+          "\\bresidue\\b",
+          "\\bcarry\\b",
+          "\\bunresolved\\b",
+          "\\bghost\\b",
+          "\\bstationary boundary\\b"
+        ],
+        "pattern_counts": {
+          "\\bresidue\\b": 2,
+          "\\bcarry\\b": 1,
+          "\\bunresolved\\b": 2,
+          "\\bghost\\b": 7,
+          "\\bstationary boundary\\b": 0
+        },
+        "count": 12
+      },
+      "provenance_order": {
+        "patterns": [
+          "\\bprovenance\\b",
+          "\\bdescent\\b",
+          "\\border\\b",
+          "\\bledger\\b",
+          "\\bsuccessor\\b",
+          "\\bpredecessor\\b"
+        ],
+        "pattern_counts": {
+          "\\bprovenance\\b": 0,
+          "\\bdescent\\b": 0,
+          "\\border\\b": 19,
+          "\\bledger\\b": 0,
+          "\\bsuccessor\\b": 0,
+          "\\bpredecessor\\b": 0
+        },
+        "count": 19
+      },
+      "role_trace": {
+        "patterns": [
+          "\\brole\\b",
+          "\\bessential\\b",
+          "\\btrace map\\b",
+          "\\bdecomposition\\b",
+          "\\bmatrix\\b"
+        ],
+        "pattern_counts": {
+          "\\brole\\b": 1,
+          "\\bessential\\b": 10,
+          "\\btrace map\\b": 0,
+          "\\bdecomposition\\b": 0,
+          "\\bmatrix\\b": 0
+        },
+        "count": 11
+      },
+      "law_recovery": {
+        "patterns": [
+          "\\bgenerative law\\b",
+          "\\brecovery law\\b",
+          "\\brecover(?:y|able|ed)\\b"
+        ],
+        "pattern_counts": {
+          "\\bgenerative law\\b": 0,
+          "\\brecovery law\\b": 0,
+          "\\brecover(?:y|able|ed)\\b": 25
+        },
+        "count": 25
+      },
+      "closure_fixed_point": {
+        "patterns": [
+          "\\bclosure\\b",
+          "\\bfixed-point\\b",
+          "\\bclosed\\b",
+          "\\bcontractive\\b",
+          "\\breturn\\b"
+        ],
+        "pattern_counts": {
+          "\\bclosure\\b": 1,
+          "\\bfixed-point\\b": 0,
+          "\\bclosed\\b": 0,
+          "\\bcontractive\\b": 0,
+          "\\breturn\\b": 0
+        },
+        "count": 1
+      }
+    },
+    "theorem_10": {
+      "null_aperture": {
+        "patterns": [
+          "\\bnull\\b",
+          "\\baperture\\b"
+        ],
+        "pattern_counts": {
+          "\\bnull\\b": 1,
+          "\\baperture\\b": 3
+        },
+        "count": 4
+      },
+      "readability_kernel": {
+        "patterns": [
+          "\\bread(?:ability|out)?\\b",
+          "\\bkernel\\b"
+        ],
+        "pattern_counts": {
+          "\\bread(?:ability|out)?\\b": 0,
+          "\\bkernel\\b": 0
+        },
+        "count": 0
+      },
+      "delete_boundary": {
+        "patterns": [
+          "\\bdelete(?:d|ion)?\\b",
+          "\\babsence\\b",
+          "\\bannihilat(?:e|ing|ion)\\b"
+        ],
+        "pattern_counts": {
+          "\\bdelete(?:d|ion)?\\b": 0,
+          "\\babsence\\b": 0,
+          "\\bannihilat(?:e|ing|ion)\\b": 0
+        },
+        "count": 0
+      },
+      "joint_composition": {
+        "patterns": [
+          "\\bjoint\\b",
+          "\\bcompositional?\\b",
+          "\\bcomposition\\b",
+          "\\bshared\\b"
+        ],
+        "pattern_counts": {
+          "\\bjoint\\b": 2,
+          "\\bcompositional?\\b": 1,
+          "\\bcomposition\\b": 7,
+          "\\bshared\\b": 0
+        },
+        "count": 10
+      },
+      "higher_order": {
+        "patterns": [
+          "\\bhigher-order\\b",
+          "\\bsecond-order\\b",
+          "\\bhessian\\b",
+          "\\bcorrelation\\b"
+        ],
+        "pattern_counts": {
+          "\\bhigher-order\\b": 2,
+          "\\bsecond-order\\b": 10,
+          "\\bhessian\\b": 0,
+          "\\bcorrelation\\b": 0
+        },
+        "count": 12
+      },
+      "residue_carry": {
+        "patterns": [
+          "\\bresidue\\b",
+          "\\bcarry\\b",
+          "\\bunresolved\\b",
+          "\\bghost\\b",
+          "\\bstationary boundary\\b"
+        ],
+        "pattern_counts": {
+          "\\bresidue\\b": 11,
+          "\\bcarry\\b": 1,
+          "\\bunresolved\\b": 4,
+          "\\bghost\\b": 0,
+          "\\bstationary boundary\\b": 0
+        },
+        "count": 16
+      },
+      "provenance_order": {
+        "patterns": [
+          "\\bprovenance\\b",
+          "\\bdescent\\b",
+          "\\border\\b",
+          "\\bledger\\b",
+          "\\bsuccessor\\b",
+          "\\bpredecessor\\b"
+        ],
+        "pattern_counts": {
+          "\\bprovenance\\b": 4,
+          "\\bdescent\\b": 5,
+          "\\border\\b": 17,
+          "\\bledger\\b": 3,
+          "\\bsuccessor\\b": 3,
+          "\\bpredecessor\\b": 1
+        },
+        "count": 33
+      },
+      "role_trace": {
+        "patterns": [
+          "\\brole\\b",
+          "\\bessential\\b",
+          "\\btrace map\\b",
+          "\\bdecomposition\\b",
+          "\\bmatrix\\b"
+        ],
+        "pattern_counts": {
+          "\\brole\\b": 14,
+          "\\bessential\\b": 12,
+          "\\btrace map\\b": 3,
+          "\\bdecomposition\\b": 1,
+          "\\bmatrix\\b": 0
+        },
+        "count": 30
+      },
+      "law_recovery": {
+        "patterns": [
+          "\\bgenerative law\\b",
+          "\\brecovery law\\b",
+          "\\brecover(?:y|able|ed)\\b"
+        ],
+        "pattern_counts": {
+          "\\bgenerative law\\b": 1,
+          "\\brecovery law\\b": 4,
+          "\\brecover(?:y|able|ed)\\b": 27
+        },
+        "count": 32
+      },
+      "closure_fixed_point": {
+        "patterns": [
+          "\\bclosure\\b",
+          "\\bfixed-point\\b",
+          "\\bclosed\\b",
+          "\\bcontractive\\b",
+          "\\breturn\\b"
+        ],
+        "pattern_counts": {
+          "\\bclosure\\b": 3,
+          "\\bfixed-point\\b": 1,
+          "\\bclosed\\b": 3,
+          "\\bcontractive\\b": 1,
+          "\\breturn\\b": 1
+        },
+        "count": 9
+      }
+    },
+    "theorem_11": {
+      "null_aperture": {
+        "patterns": [
+          "\\bnull\\b",
+          "\\baperture\\b"
+        ],
+        "pattern_counts": {
+          "\\bnull\\b": 4,
+          "\\baperture\\b": 10
+        },
+        "count": 14
+      },
+      "readability_kernel": {
+        "patterns": [
+          "\\bread(?:ability|out)?\\b",
+          "\\bkernel\\b"
+        ],
+        "pattern_counts": {
+          "\\bread(?:ability|out)?\\b": 0,
+          "\\bkernel\\b": 0
+        },
+        "count": 0
+      },
+      "delete_boundary": {
+        "patterns": [
+          "\\bdelete(?:d|ion)?\\b",
+          "\\babsence\\b",
+          "\\bannihilat(?:e|ing|ion)\\b"
+        ],
+        "pattern_counts": {
+          "\\bdelete(?:d|ion)?\\b": 0,
+          "\\babsence\\b": 0,
+          "\\bannihilat(?:e|ing|ion)\\b": 0
+        },
+        "count": 0
+      },
+      "joint_composition": {
+        "patterns": [
+          "\\bjoint\\b",
+          "\\bcompositional?\\b",
+          "\\bcomposition\\b",
+          "\\bshared\\b"
+        ],
+        "pattern_counts": {
+          "\\bjoint\\b": 2,
+          "\\bcompositional?\\b": 3,
+          "\\bcomposition\\b": 9,
+          "\\bshared\\b": 0
+        },
+        "count": 14
+      },
+      "higher_order": {
+        "patterns": [
+          "\\bhigher-order\\b",
+          "\\bsecond-order\\b",
+          "\\bhessian\\b",
+          "\\bcorrelation\\b"
+        ],
+        "pattern_counts": {
+          "\\bhigher-order\\b": 2,
+          "\\bsecond-order\\b": 6,
+          "\\bhessian\\b": 0,
+          "\\bcorrelation\\b": 0
+        },
+        "count": 8
+      },
+      "residue_carry": {
+        "patterns": [
+          "\\bresidue\\b",
+          "\\bcarry\\b",
+          "\\bunresolved\\b",
+          "\\bghost\\b",
+          "\\bstationary boundary\\b"
+        ],
+        "pattern_counts": {
+          "\\bresidue\\b": 23,
+          "\\bcarry\\b": 2,
+          "\\bunresolved\\b": 5,
+          "\\bghost\\b": 3,
+          "\\bstationary boundary\\b": 1
+        },
+        "count": 34
+      },
+      "provenance_order": {
+        "patterns": [
+          "\\bprovenance\\b",
+          "\\bdescent\\b",
+          "\\border\\b",
+          "\\bledger\\b",
+          "\\bsuccessor\\b",
+          "\\bpredecessor\\b"
+        ],
+        "pattern_counts": {
+          "\\bprovenance\\b": 7,
+          "\\bdescent\\b": 4,
+          "\\border\\b": 13,
+          "\\bledger\\b": 3,
+          "\\bsuccessor\\b": 1,
+          "\\bpredecessor\\b": 1
+        },
+        "count": 29
+      },
+      "role_trace": {
+        "patterns": [
+          "\\brole\\b",
+          "\\bessential\\b",
+          "\\btrace map\\b",
+          "\\bdecomposition\\b",
+          "\\bmatrix\\b"
+        ],
+        "pattern_counts": {
+          "\\brole\\b": 9,
+          "\\bessential\\b": 14,
+          "\\btrace map\\b": 0,
+          "\\bdecomposition\\b": 0,
+          "\\bmatrix\\b": 2
+        },
+        "count": 25
+      },
+      "law_recovery": {
+        "patterns": [
+          "\\bgenerative law\\b",
+          "\\brecovery law\\b",
+          "\\brecover(?:y|able|ed)\\b"
+        ],
+        "pattern_counts": {
+          "\\bgenerative law\\b": 1,
+          "\\brecovery law\\b": 4,
+          "\\brecover(?:y|able|ed)\\b": 73
+        },
+        "count": 78
+      },
+      "closure_fixed_point": {
+        "patterns": [
+          "\\bclosure\\b",
+          "\\bfixed-point\\b",
+          "\\bclosed\\b",
+          "\\bcontractive\\b",
+          "\\breturn\\b"
+        ],
+        "pattern_counts": {
+          "\\bclosure\\b": 36,
+          "\\bfixed-point\\b": 19,
+          "\\bclosed\\b": 2,
+          "\\bcontractive\\b": 0,
+          "\\breturn\\b": 5
+        },
+        "count": 62
+      }
+    }
+  },
+  "raw_vectors": {
+    "theorem_4": [
+      4.060443010546419,
+      3.4965075614664802,
+      2.995732273553991,
+      3.332204510175204,
+      2.833213344056216,
+      2.5649493574615367,
+      2.995732273553991,
+      2.4849066497880004,
+      3.258096538021482,
+      0.6931471805599453
+    ],
+    "theorem_10": [
+      1.6094379124341003,
+      0.0,
+      0.0,
+      2.3978952727983707,
+      2.5649493574615367,
+      2.833213344056216,
+      3.5263605246161616,
+      3.4339872044851463,
+      3.4965075614664802,
+      2.302585092994046
+    ],
+    "theorem_11": [
+      2.70805020110221,
+      0.0,
+      0.0,
+      2.70805020110221,
+      2.1972245773362196,
+      3.5553480614894135,
+      3.4011973816621555,
+      3.258096538021482,
+      4.3694478524670215,
+      4.143134726391533
+    ]
+  },
+  "normalization_scales": [
+    4.060443010546419,
+    3.4965075614664802,
+    2.995732273553991,
+    3.332204510175204,
+    2.833213344056216,
+    3.5553480614894135,
+    3.5263605246161616,
+    3.4339872044851463,
+    4.3694478524670215,
+    4.143134726391533
+  ],
+  "normalized_vectors": {
+    "theorem_4": {
+      "null_aperture": 1.0,
+      "readability_kernel": 1.0,
+      "delete_boundary": 1.0,
+      "joint_composition": 1.0,
+      "higher_order": 1.0,
+      "residue_carry": 0.7214341080257056,
+      "provenance_order": 0.8495252407239533,
+      "role_trace": 0.7236214062016458,
+      "law_recovery": 0.745654061572548,
+      "closure_fixed_point": 0.16730017881017414
+    },
+    "theorem_10": {
+      "null_aperture": 0.3963700286529859,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0,
+      "joint_composition": 0.7196122763402334,
+      "higher_order": 0.9053145831190337,
+      "residue_carry": 0.796887757557363,
+      "provenance_order": 1.0,
+      "role_trace": 1.0,
+      "law_recovery": 0.8002172538785025,
+      "closure_fixed_point": 0.5557591642691969
+    },
+    "theorem_11": {
+      "null_aperture": 0.6669346655201015,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0,
+      "joint_composition": 0.8126902754116444,
+      "higher_order": 0.7755238700769802,
+      "residue_carry": 1.0,
+      "provenance_order": 0.9645064246606975,
+      "role_trace": 0.9487794636410023,
+      "law_recovery": 1.0,
+      "closure_fixed_point": 1.0
+    }
+  },
+  "sector_biases": {
+    "theorem_4": {
+      "aperture": 3.5175609485222967,
+      "recovery": 2.99711593742861,
+      "lineage": 2.0579287013006455
+    },
+    "theorem_10": {
+      "aperture": 0.5364793041447001,
+      "recovery": 2.823141383945651,
+      "lineage": 3.087644274031785
+    },
+    "theorem_11": {
+      "aperture": 0.9026834003674034,
+      "recovery": 3.207517673098716,
+      "lineage": 3.6008095486917235
+    }
+  },
+  "sector_weights": {
+    "theorem_4": {
+      "aperture": 5.517560948522297,
+      "recovery": 4.863887979828173,
+      "lineage": 3.63807764321257
+    },
+    "theorem_10": {
+      "aperture": 1.668602647029029,
+      "recovery": 4.628649351669434,
+      "lineage": 4.939563995454851
+    },
+    "theorem_11": {
+      "aperture": 2.1249949555407706,
+      "recovery": 5.104571209470873,
+      "lineage": 5.57190484479229
+    }
+  },
+  "pairwise_overlap": {
+    "t4_t11": {
+      "null_aperture": 0.6669346655201015,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0,
+      "joint_composition": 0.8126902754116444,
+      "higher_order": 0.7755238700769802,
+      "residue_carry": 0.7214341080257056,
+      "provenance_order": 0.8495252407239533,
+      "role_trace": 0.7236214062016458,
+      "law_recovery": 0.745654061572548,
+      "closure_fixed_point": 0.16730017881017414
+    },
+    "t10_t11": {
+      "null_aperture": 0.3963700286529859,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0,
+      "joint_composition": 0.7196122763402334,
+      "higher_order": 0.7755238700769802,
+      "residue_carry": 0.796887757557363,
+      "provenance_order": 0.9645064246606975,
+      "role_trace": 0.9487794636410023,
+      "law_recovery": 0.8002172538785025,
+      "closure_fixed_point": 0.5557591642691969
+    },
+    "t4_t10": {
+      "null_aperture": 0.3963700286529859,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0,
+      "joint_composition": 0.7196122763402334,
+      "higher_order": 0.9053145831190337,
+      "residue_carry": 0.7214341080257056,
+      "provenance_order": 0.8495252407239533,
+      "role_trace": 0.7236214062016458,
+      "law_recovery": 0.745654061572548,
+      "closure_fixed_point": 0.16730017881017414
+    }
+  },
+  "gates": {
+    "t11_explicitly_imports_t4_null_aperture": true,
+    "t11_explicitly_imports_t10_second_order_sorting": true,
+    "t11_reseats_residue_as_stationary_boundary": true,
+    "t11_requires_class_and_residue_return": true,
+    "t11_runs_fixed_point_return_step": true
+  },
+  "inheritance_baseline": {
+    "mean_vector_4_10": {
+      "null_aperture": 0.6981850143264929,
+      "readability_kernel": 0.5,
+      "delete_boundary": 0.5,
+      "joint_composition": 0.8598061381701168,
+      "higher_order": 0.9526572915595168,
+      "residue_carry": 0.7591609327915343,
+      "provenance_order": 0.9247626203619767,
+      "role_trace": 0.8618107031008229,
+      "law_recovery": 0.7729356577255253,
+      "closure_fixed_point": 0.3615296715396855
+    },
+    "residual_vector_11_minus_mean_4_10": {
+      "null_aperture": -0.03125034880639144,
+      "readability_kernel": -0.5,
+      "delete_boundary": -0.5,
+      "joint_composition": -0.04711586275847235,
+      "higher_order": -0.17713342148253663,
+      "residue_carry": 0.2408390672084657,
+      "provenance_order": 0.03974380429872082,
+      "role_trace": 0.08696876054017944,
+      "law_recovery": 0.2270643422744747,
+      "closure_fixed_point": 0.6384703284603145
+    },
+    "mean_hessian_4_10": [
+      [
+        5.2912668121021555,
+        3.593081797775663,
+        3.593081797775663,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.593081797775663,
+        5.093081797775663,
+        3.593081797775663,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.593081797775663,
+        3.593081797775663,
+        5.093081797775663,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        6.60607480391892,
+        4.746268665748804,
+        4.746268665748804,
+        0.0,
+        0.0,
+        4.746268665748804,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.746268665748804,
+        6.698925957308321,
+        4.746268665748804,
+        0.0,
+        0.0,
+        4.746268665748804,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.746268665748804,
+        4.746268665748804,
+        6.505429598540338,
+        0.0,
+        0.0,
+        4.746268665748804,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.213583439695687,
+        4.2888208193337105,
+        0.0,
+        4.2888208193337105
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.2888208193337105,
+        6.150631522434534,
+        0.0,
+        4.28882081933371
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.746268665748804,
+        4.746268665748804,
+        4.746268665748804,
+        0.0,
+        0.0,
+        6.519204323474328,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.2888208193337105,
+        4.28882081933371,
+        0.0,
+        5.650350490873397
+      ]
+    ]
+  },
+  "hessians": {
+    "H_theorem_4": [
+      [
+        7.517560948522297,
+        5.517560948522297,
+        5.517560948522297,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.517560948522297,
+        7.517560948522297,
+        5.517560948522297,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        5.517560948522297,
+        5.517560948522297,
+        7.517560948522297,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        6.863887979828173,
+        4.863887979828173,
+        4.863887979828173,
+        0.0,
+        0.0,
+        4.863887979828173,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.863887979828173,
+        6.863887979828173,
+        4.863887979828173,
+        0.0,
+        0.0,
+        4.863887979828173,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.863887979828173,
+        4.863887979828173,
+        6.5853220878538785,
+        0.0,
+        0.0,
+        4.863887979828173,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.487602883936523,
+        3.63807764321257,
+        0.0,
+        3.63807764321257
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.63807764321257,
+        5.361699049414216,
+        0.0,
+        3.6380776432125694
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.863887979828173,
+        4.863887979828173,
+        4.863887979828173,
+        0.0,
+        0.0,
+        6.609542041400721,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.63807764321257,
+        3.6380776432125694,
+        0.0,
+        4.805377822022744
+      ]
+    ],
+    "H_theorem_10": [
+      [
+        3.064972675682015,
+        1.6686026470290292,
+        1.6686026470290292,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.6686026470290292,
+        2.668602647029029,
+        1.668602647029029,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.6686026470290292,
+        1.668602647029029,
+        2.668602647029029,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        6.348261628009668,
+        4.628649351669434,
+        4.628649351669434,
+        0.0,
+        0.0,
+        4.628649351669434,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.628649351669434,
+        6.533963934788468,
+        4.628649351669434,
+        0.0,
+        0.0,
+        4.628649351669434,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.628649351669434,
+        4.628649351669434,
+        6.425537109226797,
+        0.0,
+        0.0,
+        4.628649351669434,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.939563995454851,
+        4.939563995454851,
+        0.0,
+        4.939563995454851
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.939563995454851,
+        6.939563995454851,
+        0.0,
+        4.939563995454851
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.628649351669434,
+        4.628649351669434,
+        4.628649351669434,
+        0.0,
+        0.0,
+        6.428866605547936,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.939563995454851,
+        4.939563995454851,
+        0.0,
+        6.495323159724048
+      ]
+    ],
+    "H_theorem_11": [
+      [
+        3.791929621060872,
+        2.12499495554077,
+        2.12499495554077,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.12499495554077,
+        3.1249949555407706,
+        2.1249949555407706,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.12499495554077,
+        2.1249949555407706,
+        3.1249949555407706,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        6.917261484882517,
+        5.104571209470873,
+        5.104571209470873,
+        0.0,
+        0.0,
+        5.104571209470873,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        5.104571209470873,
+        6.880095079547853,
+        5.104571209470873,
+        0.0,
+        0.0,
+        5.104571209470873,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        5.104571209470873,
+        5.104571209470873,
+        7.104571209470873,
+        0.0,
+        0.0,
+        5.104571209470873,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.536411269452987,
+        5.57190484479229,
+        0.0,
+        5.57190484479229
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.57190484479229,
+        7.520684308433292,
+        0.0,
+        5.57190484479229
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        5.104571209470873,
+        5.104571209470873,
+        5.104571209470873,
+        0.0,
+        0.0,
+        7.104571209470873,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.57190484479229,
+        5.57190484479229,
+        0.0,
+        7.57190484479229
+      ]
+    ],
+    "Delta_H_11_minus_mean_4_10": [
+      [
+        -1.4993371910412834,
+        -1.468086842234893,
+        -1.468086842234893,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.468086842234893,
+        -1.9680868422348925,
+        -1.4680868422348925,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -1.468086842234893,
+        -1.4680868422348925,
+        -1.9680868422348925,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.3111866809635968,
+        0.3583025437220684,
+        0.3583025437220684,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.18116912223953197,
+        0.3583025437220684,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.3583025437220684,
+        0.599141610930535,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.3228278297573004,
+        1.2830840254585798,
+        0.0,
+        1.2830840254585798
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.2830840254585798,
+        1.3700527859987588,
+        0.0,
+        1.2830840254585807
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.3583025437220684,
+        0.3583025437220684,
+        0.3583025437220684,
+        0.0,
+        0.0,
+        0.5853668859965442,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.2830840254585798,
+        1.2830840254585807,
+        0.0,
+        1.9215543539188937
+      ]
+    ],
+    "delta_h_11_minus_mean_4_10_frobenius": 6.518848630021214,
+    "dominant_rows_11_vs_mean_4_10": [
+      {
+        "feature": "readability_kernel",
+        "row_norm": 2.860755804200098
+      },
+      {
+        "feature": "delete_boundary",
+        "row_norm": 2.860755804200098
+      },
+      {
+        "feature": "closure_fixed_point",
+        "row_norm": 2.6429113431665936
+      },
+      {
+        "feature": "null_aperture",
+        "row_norm": 2.5609705123499578
+      },
+      {
+        "feature": "role_trace",
+        "row_norm": 2.2736872848298533
+      },
+      {
+        "feature": "provenance_order",
+        "row_norm": 2.24554730521412
+      },
+      {
+        "feature": "residue_carry",
+        "row_norm": 0.8626197357245837
+      },
+      {
+        "feature": "law_recovery",
+        "row_norm": 0.8531099165608177
+      },
+      {
+        "feature": "joint_composition",
+        "row_norm": 0.6942472822577367
+      },
+      {
+        "feature": "higher_order",
+        "row_norm": 0.6465016545734099
+      }
+    ]
+  },
+  "bundle_means": {
+    "theorem_11_null_kernel_bundle": 0.4884917071194163,
+    "theorem_11_closure_bundle": 0.9451952327426689
+  },
+  "triadic_read": {
+    "inherits_null_closure_signature": true,
+    "distinct_second_order_null_kernel_signature": false,
+    "overlap_11_4": {
+      "null_aperture": 0.6669346655201015,
+      "readability_kernel": 0.0,
+      "delete_boundary": 0.0
+    },
+    "overlap_11_10": {
+      "higher_order": 0.7755238700769802,
+      "law_recovery": 0.8002172538785025,
+      "closure_fixed_point": 0.5557591642691969,
+      "joint_composition": 0.7196122763402334
+    },
+    "t11_null_bundle_mean": 0.4884917071194163,
+    "t11_closure_bundle_mean": 0.9451952327426689,
+    "verdict": "THEOREM_11_CARRIES_INHERITED_NULL_CLOSURE_SIGNATURE_BUT_NOT_INDEPENDENT_NULL_KERNEL_BASIS",
+    "reason": "Theorem 11 carries the T4 null-aperture inheritance and the T10 second-order recovery inheritance into family closure, while leaving readability-kernel and delete-boundary structure compressed rather than independently expanded."
+  },
+  "direct": {
+    "verdict": "THEOREM_11_CARRIES_INHERITED_NULL_CLOSURE_SIGNATURE_BUT_NOT_INDEPENDENT_NULL_KERNEL_BASIS",
+    "read": "T4 contributes the null/readability rule that local zeros do not erase structure. T10 contributes the second-order route that recovers a law from role traces, higher-order descendants, and residue order. T11 then pulls both into one family-level return step: same law class back, same residue back, same closure boundary back.",
+    "distinctness": "This pass separates three cases: umbrella-only closure, inherited null-closure carry, and independent null-kernel signature. The current receipt lands in the middle case if T11 carries the null face into closure while keeping kernel/delete structure compressed.",
+    "dominant_coordinates_11_vs_mean_4_10": [
+      "readability_kernel",
+      "delete_boundary",
+      "closure_fixed_point",
+      "null_aperture",
+      "role_trace"
+    ]
+  },
+  "intuitive": {
+    "read": "T11 does not reopen T4's kernel mechanics in full. It inherits them, then uses them as part of the family stopping rule. So the null face survives into closure, but mostly as carried boundary rather than newly expanded operator machinery."
+  },
+  "limits": {
+    "theorem_11_is_pdf_extracted_text_not_manual_symbol_parse": true,
+    "same_same_space_is_text_operative_basis_not_physical_ontology_claim": true,
+    "distinct_signature_means_family_scale_null_closure_signature_not_new_null_primitive": true
+  }
+}

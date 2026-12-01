@@ -1,0 +1,22 @@
+{
+  "schema": "pie_external_authority_seat_v0_1",
+  "date": "2026-08-18",
+  "operator_surface": "PIEMainOperatorV20",
+  "promotion_source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_update_sequence_v0_1\\aperture_owner_external_seat_core_update_audit_v0_1.json",
+  "seat_id": "seat__domain__competent_authority",
+  "field_id": "competent_authority",
+  "seat_state": "EXTERNALLY_SEATED",
+  "accountable_organization": "declared cut parent carried through runtime closure ownership",
+  "competent_authorities": [
+    "declared_cut_parent",
+    "PIEMainOperatorV18_runtime_owner"
+  ],
+  "lineage_claim": "external children remain claimed by ancestry and do not become ownerless descendants",
+  "typed_read": "the authority seat is filled by an external accountable owner that remains claimed by ancestry; the system does not forge internal authority to close the hole",
+  "provenance": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_update_sequence_v0_1\\aperture_owner_external_seat_core_update_audit_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_aperture_state_v0_1.py",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py"
+  ],
+  "verdict": "EXTERNAL_AUTHORITY_SEAT_PROMOTED"
+}

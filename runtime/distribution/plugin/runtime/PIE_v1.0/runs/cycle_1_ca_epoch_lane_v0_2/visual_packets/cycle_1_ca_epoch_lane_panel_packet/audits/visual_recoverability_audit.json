@@ -1,0 +1,14 @@
+{
+  "deleting_png_preserves_state_predicate": true,
+  "exact_state_exists_before_render": true,
+  "packet_id": "cycle_1_ca_epoch_lane_panel_packet",
+  "payload_selfcheck": true,
+  "png_is_not_state": true,
+  "question_explicit": true,
+  "render_roundtrip_hash": true,
+  "representative_rule_explicit": true,
+  "schema": "pie_v1_0_visual_recoverability_audit_v0_1",
+  "source_refs_exist": true,
+  "verdict": "PASS",
+  "wrong_faces_declared": true
+}

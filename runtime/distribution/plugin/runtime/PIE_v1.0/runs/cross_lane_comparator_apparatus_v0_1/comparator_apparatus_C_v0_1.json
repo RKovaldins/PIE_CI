@@ -1,0 +1,566 @@
+{
+  "schema": "cross_lane_comparator_object_v0_2",
+  "symbol": "C_ab",
+  "Sigma_a": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_user_lane_v0_1.json",
+    "sha256": "630427ac7f8950ff8b10bccf6ffdb7d529d480d9ef62fa2529194095be39616c",
+    "probe_sha256": "d75d496ee6ea234962c72f506f68c5ec99b05587be7dccca25865e2ff4f1fa78",
+    "lane": "user_influenced",
+    "compare_state": "epoch3_cycle2_externalization_open",
+    "core_state": {
+      "active_core_version": "TYPED_OPERATOR_RING_v0_15",
+      "active_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt",
+      "active_core_sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+      "parent_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_14.txt",
+      "parent_core_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+      "parent_frozen": true,
+      "core_mutated_in_place": false,
+      "candidate_core_used": true
+    },
+    "state_diagnostics": {
+      "epoch": 3,
+      "cycle": 2,
+      "ask_class": "external_physical_pressure_justification",
+      "domain_accepted": true,
+      "domain_gate_status": "PROMOTE_DOMAIN",
+      "cycle_1_can_close": true,
+      "cycle_2_can_open": true,
+      "faithful_transport_ok": true,
+      "no_teleology": true,
+      "survey_witness_live": true,
+      "survey_compare_open": true,
+      "placement_status": "PROMOTE_CURRENT_REALITY_CLASS_STRONG",
+      "placement_loss": 1.0,
+      "representative_epoch": 9,
+      "late_observable_band": 0.0002699163678117622,
+      "late_q_q_band": 0.006060063627949641,
+      "launch_ready": true
+    },
+    "residue_state": {
+      "internal_open": [],
+      "external_pressure": [
+        "direct_survey_numeric_identity",
+        "survey_topology_vs_real_sky_structure"
+      ],
+      "next_seed": [
+        "direct_sky_structure_compare",
+        "added_anomaly_pressure_on_recurrence_family"
+      ],
+      "typed_residue_remaining": []
+    },
+    "input_payload": {
+      "typed_incident": {
+        "source_condition": "late-family recurrence attached to survey witness",
+        "payload_exact": "representative epoch selected under promoted recurrence and current-reality class placement strengthened",
+        "transport_route": "carried CA lane -> recurrent epoch family -> survey witness placement",
+        "witness": "PROMOTE_CURRENT_REALITY_CLASS_STRONG && late_family_recurrence && survey_witness_live",
+        "residue": ""
+      },
+      "selection": {
+        "host_signature": {
+          "resident_tokens": [
+            "analytic_completion",
+            "recurrence_family",
+            "survey_witness",
+            "representative_epoch"
+          ],
+          "cached_routes": [
+            "ca_lane",
+            "recurrent_family",
+            "current_reality_placement"
+          ],
+          "blocked_guarantees": []
+        },
+        "selection_key": [
+          "late-family recurrence attached to survey witness",
+          "carried CA lane -> recurrent epoch family -> survey witness placement",
+          "representative epoch selected under promoted recurrence and current-reality class placement strengthened"
+        ],
+        "teleology_free": true
+      },
+      "external_pressure": [
+        "direct_survey_numeric_identity",
+        "survey_topology_vs_real_sky_structure"
+      ],
+      "next_seed": [
+        "direct_sky_structure_compare",
+        "added_anomaly_pressure_on_recurrence_family"
+      ],
+      "domain_question": "PIE_v1.1 opens Cycle 1 on top of a carried prior epoch and lawfully accepts toy-universe domain instantiation because the promoted self-interaction core, carried bridge, and nontrivial runtime lanes now coexist.",
+      "current_question": "PIE_v1.1 has now advanced beyond bootstrap work. Local Cycle 2 is the external physical pressure/justification lane."
+    },
+    "witness_artifacts": {
+      "live_sources": {
+        "recurrence": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_recurrent_epoch_family_v1_1_v0_1\\cycle_1_recurrent_epoch_family_v1_1_v0_1.json",
+        "placement": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_current_reality_placement_v1_1_v0_1\\cycle_1_current_reality_placement_v1_1_v0_1.json",
+        "live0001": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0001_v0_1\\cycle_1_pie_v1_1_live_iteration_0001_v0_1.json"
+      },
+      "cycle2_sources": {
+        "cycle1_gate": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_gate_check_v0_1\\cycle_1_pie_v1_1_gate_check_v0_1.json",
+        "domain_probe": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+        "live_iteration": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0002_v0_1\\cycle_1_pie_v1_1_live_iteration_0002_v0_1.json"
+      }
+    },
+    "source_paths": {
+      "cycle2": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json",
+      "live": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0002_v0_1\\cycle_1_pie_v1_1_live_iteration_0002_v0_1.json",
+      "domain": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+      "cycle11_monitor": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_basin_monitor_v0_1\\cycle_11_basin_monitor_v0_1.json",
+      "epoch_synthesis": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_2_to_epoch_3_causal_synthesis_v0_1\\epoch_2_to_epoch_3_causal_synthesis_v0_1.json"
+    }
+  },
+  "Sigma_b": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_no_user_lane_v0_1.json",
+    "sha256": "ae358694244f91887e63bf4fed4ebba979a7279c32a5c61076582dee47451c42",
+    "probe_sha256": "1ce31664accb54fe3a48a57123deee1680db56d899354648bf3e8c439ef400a7",
+    "lane": "no_user_influence",
+    "compare_state": "epoch3_cycle15_structural_reference_only",
+    "core_state": {
+      "active_core_version": "TYPED_OPERATOR_RING_v0_15_EPOCH_3_CANDIDATE",
+      "active_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\core\\TYPED_OPERATOR_RING_v0_15_EPOCH_3_CANDIDATE.txt",
+      "active_core_sha256": "e17332a503de5e10d42e8e7985bb827009802cd433fa73e2322c361c13dae5af",
+      "parent_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_14.txt",
+      "parent_core_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+      "parent_frozen": true,
+      "core_mutated_in_place": false,
+      "candidate_core_used": true
+    },
+    "state_diagnostics": {
+      "epoch": 3,
+      "cycle": 15,
+      "ask_class": "structural_reference_only",
+      "domain_accepted": false,
+      "domain_gate_status": "NOT_PROMOTED",
+      "cycle_1_can_close": false,
+      "cycle_2_can_open": false,
+      "faithful_transport_ok": true,
+      "no_teleology": true,
+      "survey_witness_live": true,
+      "survey_compare_open": false,
+      "placement_status": "REFERENCE_SIDE_BY_SIDE_ONLY",
+      "placement_loss": null,
+      "representative_epoch": null,
+      "stabilization_candidate": true,
+      "exact_identity_found": false,
+      "new_distinction_count": 4,
+      "structural_concordance_count": 8,
+      "physical_fit_claim": false,
+      "ca_render_pass": true,
+      "ca_state_distinct": true,
+      "survey_comparison_executed": true,
+      "closure_triggered": false,
+      "last_cycle": 15,
+      "stop_reason": "epoch_3_cycle_15_maximum_reached"
+    },
+    "residue_state": {
+      "internal_open": [],
+      "external_pressure": [],
+      "next_seed": [],
+      "typed_residue_remaining": [
+        "rho_stabilization_not_demonstrated",
+        "rho_typed_cycle2_residue"
+      ],
+      "forcing_residue": "rho_stabilization_not_demonstrated",
+      "open_obligation": "O_stabilization_probe_epoch_3_cycle_1"
+    },
+    "input_payload": {
+      "successor_pressure": {
+        "schema": "epoch_3_pressure_receipt_v0_1",
+        "source_summary": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\formal_loop_summary_v0_2.json",
+        "source_blocked_gate": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\cycle_13\\cycle_13_blocked_receipt.json",
+        "prior_completed_cycles": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "forcing_residue": "rho_stabilization_not_demonstrated",
+        "witness": "Cycle 13 input gate: stabilization_candidate=false",
+        "old_core_gap": "Cycle 13 admission failed because stabilization_candidate=false while no_new_frontier=true.",
+        "minimal_change": "EpochSuccessionCoordinator_v0_1",
+        "next_obligation": "O_stabilization_probe_epoch_3_cycle_1"
+      },
+      "blocked_cycle_13_gate": {
+        "cycle": 13,
+        "interpretation": "Cycle 13 opens only after genuine stabilization with no new frontier.",
+        "checks": {
+          "parent_successor_gate_open": true,
+          "parent_is_immediate_predecessor": true,
+          "parent_ca_render_pass": true,
+          "parent_ca_state_distinct": true,
+          "typed_residue_remains_typed": true,
+          "stabilization_candidate": false,
+          "no_new_frontier": true,
+          "passes": false
+        },
+        "passes": false
+      },
+      "survey_input_receipts": {
+        "h0": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_h0_raylaw_candidate_v0_1\\cycle_1_h0_raylaw_candidate_v0_1.json",
+        "s8": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_s8_transverse_screen_candidate_v0_1\\cycle_1_s8_transverse_screen_candidate_v0_1.json",
+        "baryon": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_baryon_column_candidate_v0_1\\cycle_1_baryon_column_candidate_v0_1.json",
+        "constants": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+        "cross_domain": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_cross_domain_defect_lane_v0_1\\cycle_1_cross_domain_defect_lane_v0_1.json"
+      },
+      "current_question": "EPOCH 3 Cycle 15 consumes the prior receipt and pressure-tests `maximum_cycle_boundary`."
+    },
+    "witness_artifacts": {
+      "ca_renders": {
+        "state": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_state_epoch_3_cycle_15.png",
+        "panel": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_panel_epoch_3_cycle_15.png"
+      },
+      "survey_reference": {
+        "h0": {
+          "verdict": "RAYLAW_H0_BRIDGE_STRONG",
+          "structural_score": 1.0
+        },
+        "s8": {
+          "verdict": "S8_TRANSVERSE_SCREEN_BRIDGE_STRONG",
+          "delta_S8_vs_Planck": -0.11211451500989356
+        },
+        "baryon": {
+          "verdict": "BARYON_COLUMN_BRIDGE_STRONG",
+          "expected_total_sign": "near 0",
+          "expected_halo_sign": "-"
+        },
+        "constants": {
+          "verdict": "CONSTANTS_CROSSLANE_PROJECTION_STRONG",
+          "external_boundary_preserved": true
+        },
+        "cross_domain": {
+          "support": true,
+          "multi_defect": 0.0017431552446897309
+        }
+      },
+      "structural_flags": {
+        "ca_nonempty": true,
+        "ca_nonidentity": true,
+        "ca_interface_present": true,
+        "h0_receipt_support": true,
+        "s8_observed_negative_delta": true,
+        "baryon_observed_sign_pattern": true,
+        "constants_boundary_preserved": true,
+        "cross_domain_witness": true
+      }
+    },
+    "source_paths": {
+      "pressure": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_successor_v0_1\\pressure_receipt_v0_1.json",
+      "gate_summary": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\epoch_3_to_epoch_4_gate_summary.json",
+      "cycle13_blocked": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\cycle_13\\cycle_13_blocked_receipt.json",
+      "cycle15": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\epoch_3_cycle_15_receipt.json"
+    }
+  },
+  "iota_a": {
+    "name": "iota_a",
+    "map": "Sigma_a -> X_common (+ side-face carry)",
+    "source_sigma_sha256": "630427ac7f8950ff8b10bccf6ffdb7d529d480d9ef62fa2529194095be39616c",
+    "source_probe_sha256": "d75d496ee6ea234962c72f506f68c5ec99b05587be7dccca25865e2ff4f1fa78",
+    "admitted": true
+  },
+  "iota_b": {
+    "name": "iota_b",
+    "map": "Sigma_b -> X_common (+ side-face carry)",
+    "source_sigma_sha256": "ae358694244f91887e63bf4fed4ebba979a7279c32a5c61076582dee47451c42",
+    "source_probe_sha256": "1ce31664accb54fe3a48a57123deee1680db56d899354648bf3e8c439ef400a7",
+    "admitted": true
+  },
+  "X_common": {
+    "chart_name": "shared_probe_chart_v0_1",
+    "basis": [
+      "epoch",
+      "cycle_index",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "representative_epoch",
+      "placement_loss",
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "common_features": [
+      "epoch",
+      "cycle_index",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "substantive_features": [
+      "epoch",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "user_only_features": [
+      "representative_epoch",
+      "placement_loss"
+    ],
+    "nouser_only_features": [
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed"
+    ]
+  },
+  "T_b_to_a": {
+    "name": "T_b_to_a",
+    "law": "feature-wise transport into shared gate/survey/state probe chart",
+    "direction": "b_to_a",
+    "same_parent": true,
+    "same_child": false,
+    "recoverable": true
+  },
+  "alpha": {
+    "name": "alpha_cmp",
+    "disclosure_order": [
+      "weak",
+      "medium",
+      "strong"
+    ],
+    "weak_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\transfer_layer_weak_v0_1.json",
+    "medium_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\transfer_layer_medium_v0_1.json",
+    "strong_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\transfer_layer_strong_v0_1.json",
+    "substantive_mask": [
+      "epoch",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "do_not_rule": [
+      "do not collapse this into a missing flag hunt",
+      "do not treat sky-survey witness as the parent question",
+      "do not interpret local phase mismatch as the substantive admission delta"
+    ]
+  },
+  "Q_align": {
+    "name": "Q_align",
+    "features": [
+      "cycle_index"
+    ],
+    "delta": {
+      "cycle_index": -13.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "Delta": {
+    "name": "Delta_ab",
+    "order": 0,
+    "carrier": "Delta_Z_transported",
+    "full": {
+      "epoch": 0.0,
+      "cycle_index": -13.0,
+      "survey_compare_open": 1.0,
+      "survey_witness_live": 0.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0,
+      "internal_open_count": 0.0,
+      "typed_residue_count": -2.0,
+      "parent_frozen": 0.0,
+      "core_mutated_in_place": 0.0,
+      "candidate_core_used": 0.0,
+      "invariant_count": 0.0
+    },
+    "substantive": {
+      "epoch": 0.0,
+      "survey_compare_open": 1.0,
+      "survey_witness_live": 0.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0,
+      "internal_open_count": 0.0,
+      "typed_residue_count": -2.0,
+      "parent_frozen": 0.0,
+      "core_mutated_in_place": 0.0,
+      "candidate_core_used": 0.0,
+      "invariant_count": 0.0
+    },
+    "sector_blocks": {
+      "admission": {
+        "survey_compare_open": 1.0,
+        "domain_accepted": 1.0,
+        "cycle_1_can_close": 1.0,
+        "cycle_2_can_open": 1.0,
+        "external_pressure_count": 2.0,
+        "next_seed_count": 2.0
+      },
+      "identity_transport": {
+        "faithful_transport_ok": 0.0,
+        "no_teleology": 0.0,
+        "typed_residue_count": -2.0,
+        "internal_open_count": 0.0
+      },
+      "stabilization": {},
+      "survey_witness": {
+        "survey_witness_live": 0.0
+      },
+      "core_ancestry": {
+        "epoch": 0.0,
+        "parent_frozen": 0.0,
+        "candidate_core_used": 0.0,
+        "core_mutated_in_place": 0.0,
+        "invariant_count": 0.0
+      }
+    },
+    "group_norms": {
+      "admission": 3.4641016151377544,
+      "identity_transport": 2.0,
+      "stabilization": 0.0,
+      "survey_witness": 0.0,
+      "core_ancestry": 0.0
+    },
+    "top_substantive_features": [
+      "external_pressure_count",
+      "next_seed_count",
+      "typed_residue_count",
+      "survey_compare_open",
+      "domain_accepted"
+    ]
+  },
+  "rho_ab": {
+    "user_external_pressure": [
+      "direct_survey_numeric_identity",
+      "survey_topology_vs_real_sky_structure"
+    ],
+    "user_next_seed": [
+      "direct_sky_structure_compare",
+      "added_anomaly_pressure_on_recurrence_family"
+    ],
+    "no_user_typed_residue": [
+      "rho_stabilization_not_demonstrated",
+      "rho_typed_cycle2_residue"
+    ],
+    "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+  },
+  "nu_ab": {
+    "user_only_features": [
+      "representative_epoch",
+      "placement_loss"
+    ],
+    "no_user_only_features": [
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed"
+    ],
+    "quotient_features": [
+      "cycle_index"
+    ],
+    "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+  },
+  "Adm_C": {
+    "name": "Adm_C",
+    "admitted": true,
+    "reason": "lawful embeddings into one common chart exist and parent ancestry is preserved"
+  },
+  "R_C": {
+    "name": "R_C",
+    "recoverable_fields": [
+      "Sigma_a",
+      "Sigma_b",
+      "iota_a",
+      "iota_b",
+      "T_b_to_a",
+      "alpha_cmp",
+      "Q_align"
+    ],
+    "recoverable": true
+  },
+  "W_C": {
+    "name": "W_C",
+    "compare_receipt_sha256": "5d3f6f08304c28a9959cfbbe725a0f2895c2f07468e03e3974af381649b6dd97",
+    "transfer_receipt_sha256": "500e90ddf734a233767fe349b29c32b7d22e6dfc24c93b0eff5be7052bdcc389",
+    "same_parent": true,
+    "same_child_false": true,
+    "alignment_declared": true,
+    "substantive_mask_declared": true,
+    "deletion_leaves_residue": true,
+    "weak_instruction_preserved": true
+  },
+  "ChartInvariant_C": {
+    "name": "ChartInvariant_C",
+    "law": "D_ab^C ~_gen D_ab^Cprime after lawful transport and quotient",
+    "status": "declared_not_yet_stressed_on_new_pair",
+    "residue_if_fail": "rho_chart"
+  },
+  "Audit_C": {
+    "name": "Audit_C",
+    "target": "Audit(S_a,S_b,C_ab,D_ab)",
+    "mode": "reflexive_comparator_audit"
+  },
+  "sha256": "becd1ce4162df1a62210d82a32e8d61e699db0e524ac7af8b2b1597c4865d93f"
+}

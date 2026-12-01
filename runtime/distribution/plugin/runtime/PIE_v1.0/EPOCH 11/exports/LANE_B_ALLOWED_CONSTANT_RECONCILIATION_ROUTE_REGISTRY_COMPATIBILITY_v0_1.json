@@ -1,0 +1,440 @@
+{
+  "anchor_binding_rule": "EVERY_DECLARED_ROUTE_CONSUMES_COMPLETE_TRIAD",
+  "authoritative_replacement_slot": "B_constants_allowed_reconciliation_route_registry",
+  "binding_mode": "SCOPED_COMPATIBILITY_REPLAY_PENDING_AUTHORITATIVE_ALL_ROUTE_EXPORT",
+  "completeness": "ALL_ALLOWED_ROUTES_KNOWN_FOR_DECLARED_SCOPE",
+  "cycle": 14,
+  "declared_scope": "CURRENT_SEATED_CONSTANTS_COMPATIBILITY_ROUTES",
+  "object": "LANE_B_ALLOWED_CONSTANT_RECONCILIATION_ROUTE_REGISTRY",
+  "registry_id": "CONSTANTS_ROUTE_REGISTRY_CURRENT_SEATED_COMPATIBILITY_v0_1",
+  "route_rule": "every known route consumes the complete Lam/Beta/Zeta anchor pack; unknown routes are rejected; known routes are monitored, never optimized",
+  "routes": [
+    {
+      "constant_id": "Z0_read",
+      "external_witness": {
+        "boundary": "EXTERNAL_COMPARISON_ONLY",
+        "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\tamagotchi\\exports\\constants_layer_import_v0_1\\constants_layer_import_v0_1.json",
+        "value": 376.9911184307752,
+        "witness_id": "W_Z0_EPOCH6_SEAT"
+      },
+      "legacy_route_ids": [
+        "R_Z0_FROM_BETA"
+      ],
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 376.9911184307752,
+          "output_id": "Z0_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_Z0_FROM_BETA"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1e-06,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1e-06
+      },
+      "route_admission": "ACTIVE_MONITOR_ROUTE",
+      "route_group_id": "RG_Z0_READ",
+      "route_id": "R_Z0_FROM_TRIAD",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "alpha_inv",
+      "external_witness": {
+        "boundary": "EXTERNAL_COMPARISON_ONLY",
+        "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+        "value": 137.035999177,
+        "witness_id": "W_ALPHA_INV_COMPARISON"
+      },
+      "normalization": {
+        "factor_id": "C_constants",
+        "factor_value": 0.9999977401554454,
+        "orientation": "divide"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 0.0006631455962162305,
+          "output_id": "Eps_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_EPS_READ"
+        },
+        {
+          "expected_value": 376.9911184307752,
+          "output_id": "Z0_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_Z0_READ"
+        },
+        {
+          "expected_value": 1.000378787878788,
+          "output_id": "gJ_gate",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_GJ_GATE"
+        },
+        {
+          "expected_value": 2.75,
+          "output_id": "Lam_obs_alpha",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_LAM_ALPHA_CLEAN"
+        },
+        {
+          "expected_value": 137.03577194000158,
+          "output_id": "I_alpha_inv",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+          "step_id": "S_ALPHA_INV_RAW"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1.0,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1.0
+      },
+      "route_admission": "ACTIVE_MONITOR_ROUTE",
+      "route_group_id": "RG_ALPHA_INV",
+      "route_id": "R_ALPHA_INV_CLEAN",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "proton_electron_ratio",
+      "external_witness": {
+        "boundary": "EXTERNAL_COMPARISON_ONLY",
+        "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+        "value": 1836.152673426,
+        "witness_id": "W_P_OVER_E_COMPARISON"
+      },
+      "normalization": {
+        "factor_id": "C_constants",
+        "factor_value": 0.9999977401554454,
+        "orientation": "multiply"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 0.0006631455962162305,
+          "output_id": "Eps_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_EPS_READ"
+        },
+        {
+          "expected_value": 1.2124998920863397,
+          "output_id": "Om_obs",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_OM_OBS_LIVE"
+        },
+        {
+          "expected_value": 0.18700344626421092,
+          "output_id": "s0_obs",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_S0_OBS_LIVE"
+        },
+        {
+          "expected_value": 1836.1551773425178,
+          "output_id": "I_pe_face",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+          "step_id": "S_P_OVER_E_RAW"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1.0,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1.0
+      },
+      "route_admission": "ACTIVE_MONITOR_ROUTE",
+      "route_group_id": "RG_P_OVER_E",
+      "route_id": "R_P_OVER_E_LIVE",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "sin2_theta_W",
+      "external_witness": null,
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 0.0006631455962162305,
+          "output_id": "Eps_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_EPS_READ"
+        },
+        {
+          "expected_value": 0.2312190760706717,
+          "output_id": "I_thetaW",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+          "step_id": "S_SIN2_THETA_W"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1.0,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1.0
+      },
+      "route_admission": "DERIVED_WITHOUT_EXTERNAL_COMPARATOR",
+      "route_group_id": "RG_SIN2_THETA_W",
+      "route_id": "R_SIN2_THETA_W_CLEAN",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "alpha_s",
+      "external_witness": null,
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 0.21200344626421092,
+          "output_id": "K0_face",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_K0_FACE"
+        },
+        {
+          "expected_value": 0.118002929022819,
+          "output_id": "I_alpha_s",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+          "step_id": "S_ALPHA_S"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1.0,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1.0
+      },
+      "route_admission": "DERIVED_WITHOUT_EXTERNAL_COMPARATOR",
+      "route_group_id": "RG_ALPHA_S",
+      "route_id": "R_ALPHA_S_CLEAN",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "Lambda_obs_m_minus2",
+      "external_witness": {
+        "boundary": "EXTERNAL_COMPARISON_ONLY",
+        "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+        "value": 1.0891388337006832e-52,
+        "witness_id": "W_LAMBDA_OBS_BRIDGE"
+      },
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_BETA_ANCHOR"
+        },
+        {
+          "expected_value": 60.0,
+          "output_id": "Beta_inverse",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_BETA_INVERSE"
+        },
+        {
+          "expected_value": 60.0,
+          "output_id": "counted_recovery",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_COUNTED_RECOVERY"
+        },
+        {
+          "expected_value": 376.9911184307752,
+          "output_id": "Z0_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_Z0_FROM_BETA"
+        },
+        {
+          "expected_value": 0.999621355547141,
+          "output_id": "Omega",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_OMEGA_EMPIRICAL"
+        },
+        {
+          "expected_value": 376.8483728350043,
+          "output_id": "K_model",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_K_MODEL_CORE"
+        },
+        {
+          "expected_value": 1.0891388337006832e-52,
+          "output_id": "Lambda_obs",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_LAMBDA_EXPORT_CORE"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1e-06,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1e-06
+      },
+      "route_admission": "ACTIVE_MONITOR_ROUTE",
+      "route_group_id": "RG_LAMBDA_OBS",
+      "route_id": "R_LAMBDA_OBS_CORE",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "Lambda_obs_m_minus2",
+      "external_witness": {
+        "boundary": "EXTERNAL_COMPARISON_ONLY",
+        "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+        "value": 1.0891388337006832e-52,
+        "witness_id": "W_LAMBDA_OBS_BRIDGE"
+      },
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_BETA_ANCHOR"
+        },
+        {
+          "expected_value": 2640.0,
+          "output_id": "N_integer",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\tamagotchi\\exports\\constants_layer_import_v0_1\\constants_layer_import_v0_1.json",
+          "step_id": "S_INTEGER_FAMILY"
+        },
+        {
+          "expected_value": 0.9996213555471413,
+          "output_id": "Omega_N",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_OMEGA_INTEGER"
+        },
+        {
+          "expected_value": 376.8483728350044,
+          "output_id": "K_model",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_K_MODEL_INTEGER"
+        },
+        {
+          "expected_value": 1.0891388337006836e-52,
+          "output_id": "Lambda_obs",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_core_to_constants_bridge_v0_1\\epoch_6_core_to_constants_bridge_v0_1.json",
+          "step_id": "S_LAMBDA_EXPORT_INTEGER"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1e-06,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1e-06
+      },
+      "route_admission": "ACTIVE_MONITOR_ROUTE",
+      "route_group_id": "RG_LAMBDA_OBS",
+      "route_id": "R_LAMBDA_OBS_INTEGER",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    },
+    {
+      "constant_id": "G_candidate",
+      "external_witness": null,
+      "normalization": {
+        "factor_id": "IDENTITY_NORMALIZATION",
+        "factor_value": 1.0,
+        "orientation": "identity"
+      },
+      "ordered_steps": [
+        {
+          "expected_value": 0.016666666666666666,
+          "output_id": "Beta_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_BETA_READ"
+        },
+        {
+          "expected_value": 0.0006631455962162305,
+          "output_id": "Eps_read",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+          "step_id": "S_EPS_READ"
+        },
+        {
+          "expected_value": 6.674286873107611e-11,
+          "output_id": "G_candidate",
+          "source_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LANE_B_UNIVERSE_TELEMETRY_DESCRIPTOR_v0_1.json",
+          "step_id": "S_G_CANDIDATE"
+        }
+      ],
+      "reconciliation": {
+        "carry_tolerance_ppm": 1.0,
+        "exact_tolerance_ppm": 1e-09,
+        "route_agreement_tolerance_ppm": 1.0
+      },
+      "route_admission": "CARRIED_CANDIDATE_NOT_EXECUTABLE",
+      "route_group_id": "RG_G_CANDIDATE",
+      "route_id": "R_G_CANDIDATE_ARCHIVED",
+      "source_member_ids": [
+        "Lam_act",
+        "Beta_act",
+        "Zeta_act"
+      ]
+    }
+  ],
+  "schema": "epoch-11-lane-b-allowed-constant-reconciliation-route-registry-v0.1",
+  "shared_ancestor_law": "11R = Omega",
+  "source_triad_id": "CORE_SEATED_ID_TRIAD_LAM_BETA_ZETA_v0_1"
+}

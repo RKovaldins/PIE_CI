@@ -1,0 +1,3271 @@
+{
+  "schema": "epoch_10_theory_zoo_parent_hessian_v0_1",
+  "date": "2026-08-07",
+  "status": "accept-internal-tool",
+  "source_family": "theory_zoo_parent_obstruction_hessian",
+  "theory_count": 36,
+  "pair_count": 630,
+  "coordinate_basis": [
+    "scope_locality",
+    "admissibility_gate",
+    "closure_gate",
+    "boundary_condition",
+    "recovery_bridge",
+    "quotient_control",
+    "residue_carry",
+    "unresolved_completion",
+    "projection_bridge",
+    "readout_face",
+    "transfer_bridge",
+    "higher_order_face",
+    "external_witness_discipline"
+  ],
+  "profiles": [
+    {
+      "theory_id": "P_ads_cft_holography",
+      "label": "AdS/CFT Holography",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_ads_cft_holography_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "primitive_challenger",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.3333333333333333,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "different-dimensional descriptions sharing one generating-functional face",
+        "admissibility": [
+          "generating-functional face is compare face"
+        ],
+        "closure": [
+          "dictionary must be explicit"
+        ],
+        "limits": [
+          "shared generating-functional face under declared duality regime"
+        ],
+        "residue": [
+          "dimensional presentations differ"
+        ],
+        "unresolved": [
+          "shared generating functional"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_anomaly_matching",
+      "label": "'t Hooft Anomaly Matching",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_anomaly_matching_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "ancestry_guardian",
+      "regime": "ancestry_guard",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "UV/IR ancestry conservation for promoted same-same classes",
+        "admissibility": [
+          "ancestry face is compare face"
+        ],
+        "closure": [
+          "mismatch is veto"
+        ],
+        "limits": [
+          "lawful promotion only after anomaly agreement"
+        ],
+        "residue": [
+          "aligned response can still be fake"
+        ],
+        "unresolved": [
+          "anomaly agreement"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_asymptotic_safety_gravity",
+      "label": "Asymptotic Safety Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_asymptotic_safety_gravity_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "uv_completion_candidate",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "UV completion candidate where gravity flows to a nontrivial fixed point and recovers GR in the IR",
+        "admissibility": [
+          "UV fixed-point claims are illegal without a readable IR recovery bridge"
+        ],
+        "closure": [
+          "promotion requires both fixed-point support and lawful GR recovery"
+        ],
+        "limits": [
+          "fixed-point evidence can shift under truncation"
+        ],
+        "residue": [
+          "truncation and high-operator burden remain carried"
+        ],
+        "unresolved": [
+          "full microscopic completion is not exhausted by low-dimensional truncations"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "label": "Causal Sets",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_causal_sets_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "primitive_challenger",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.3333333333333333,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "causal order plus counting as primitive substrate",
+        "admissibility": [
+          "order-count face is compare face"
+        ],
+        "closure": [
+          "counting/order primitive must be explicit"
+        ],
+        "limits": [
+          "continuum witness only in appropriate limit"
+        ],
+        "residue": [
+          "order and metric are not identical"
+        ],
+        "unresolved": [
+          "causal structure witness"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_cdt",
+      "label": "Causal Dynamical Triangulations",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_cdt_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "uv_completion_candidate",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.4,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "causal triangulated path-sum candidate for recovering continuum spacetime and GR-like behavior",
+        "admissibility": [
+          "raw discrete-histories compare is illegal without the continuum witness map"
+        ],
+        "closure": [
+          "promotion requires continuum witness plus lawful GR-like large-scale behavior"
+        ],
+        "limits": [
+          "phase changes can destroy continuum recovery"
+        ],
+        "residue": [
+          "microscopic triangulation burden remains carried"
+        ],
+        "unresolved": [
+          "full continuum identity is not primitive to the triangulation substrate"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_eddington_affine_gravity",
+      "label": "Eddington Affine Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_eddington_affine_gravity_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "metric_bridge",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 1.0,
+        "boundary_condition": 0.8333333333333333,
+        "recovery_bridge": 0.45,
+        "quotient_control": 0.8,
+        "residue_carry": 1.0,
+        "unresolved_completion": 0.5833333333333333,
+        "projection_bridge": 0.8666666666666667,
+        "readout_face": 1.0,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.2833333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "purely affine vacuum / cosmological-constant bridge from Ricci-determinant connection dynamics to emergent metric compatibility",
+        "admissibility": [
+          "compare only on the affine-to-metric bridge face",
+          "do not collapse the affine primitive into full GR matter-geometry reconciliation"
+        ],
+        "closure": [
+          "promote only when affine stationarity yields a nondegenerate compatibility witness",
+          "read the vacuum Einstein-cosmological face only after metric compatibility is admitted"
+        ],
+        "limits": [
+          "bare Eddington gravity is vacuum / cosmological-constant only",
+          "matter coupling is not furnished by the primitive affine action alone",
+          "full GR matter export and empirical occupied matter content remain downstream"
+        ],
+        "residue": [
+          "matter coupling remains carried residue",
+          "microscopic matter ontology remains external to the primitive affine action"
+        ],
+        "unresolved": [
+          "how matter should enter the affine primitive remains open",
+          "whether the affine primitive closes beyond the vacuum / cosmological-constant face remains open"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "label": "EFT of Inflation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_eft_inflation_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.3333333333333333,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "declared-scope common fluctuation grammar around cosmological background",
+        "admissibility": [
+          "effective operator face is compare face"
+        ],
+        "closure": [
+          "scoped truncation must be explicit"
+        ],
+        "limits": [
+          "shared fluctuation surface across models"
+        ],
+        "residue": [
+          "distinct microscopic completions remain open"
+        ],
+        "unresolved": [
+          "common fluctuation grammar"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_fR_gravity",
+      "label": "f(R) Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_fR_gravity_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "reconciler_stress_test",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.21666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "metric gravity with curvature self-interaction deformation of the GR reconciler law",
+        "admissibility": [
+          "raw deformed field equations are illegal without the GR-limit witness"
+        ],
+        "closure": [
+          "promotion requires explicit GR recovery and declared screening success"
+        ],
+        "limits": [
+          "not every curvature deformation preserves solar-system admissibility"
+        ],
+        "residue": [
+          "unscreened scalaron burden remains carried"
+        ],
+        "unresolved": [
+          "full dark-sector replacement is not exhausted by curvature deformation alone"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "label": "General Relativity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_general_relativity_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "successful_reconciler_anchor",
+      "regime": "near_observable",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 1.0,
+        "boundary_condition": 1.0,
+        "recovery_bridge": 0.45,
+        "quotient_control": 0.8,
+        "residue_carry": 1.0,
+        "unresolved_completion": 0.5833333333333333,
+        "projection_bridge": 0.8666666666666667,
+        "readout_face": 1.0,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.5666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "content-agnostic matter-geometry reconciliation on the empirically occupied classical relativistic face",
+        "admissibility": [
+          "a candidate matter packet is geometry-facing only after lawful T_munu export",
+          "classical regime and covariance must remain explicit"
+        ],
+        "closure": [
+          "solve coupled metric-matter reconciliation under admissible boundary and symmetry data",
+          "promote only geometry responses that preserve covariant consistency"
+        ],
+        "limits": [
+          "does not determine microscopic matter content",
+          "does not by itself settle dark matter or dark energy ontology",
+          "must reduce from deeper proposals in the classical tested domain"
+        ],
+        "residue": [
+          "UV completion and quantum corrections remain carried residue",
+          "dark-sector content can remain external to bare GR while the reconciliation law stays active"
+        ],
+        "unresolved": [
+          "deeper correction tensor Delta_munu^(deeper) remains open until a successor reduces to GR on the tested face",
+          "global singularity and topology residues can remain active outside the local reconciler role"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_generalized_symmetry",
+      "label": "Generalized Global Symmetries",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_generalized_symmetry_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "ancestry_guardian",
+      "regime": "ancestry_guard",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.3333333333333333,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "charged lines/surfaces and higher-form ancestry constraints",
+        "admissibility": [
+          "ancestry face is compare face"
+        ],
+        "closure": [
+          "mismatch is veto"
+        ],
+        "limits": [
+          "lawful promotion only after extended ancestry agreement"
+        ],
+        "residue": [
+          "aligned low-order response can still be fake"
+        ],
+        "unresolved": [
+          "extended ancestry agreement"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "label": "Holographic Dictionary / GKP-W",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_holographic_dictionary_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "cross-dimensional reconciliation operator that aligns bulk and boundary descriptions through one shared generating-functional face",
+        "admissibility": [
+          "cross-dimensional class promotion is illegal without explicit dictionary and quotient control"
+        ],
+        "closure": [
+          "promotion requires a lawful shared generating-functional face with residue carried"
+        ],
+        "limits": [
+          "shared generating-functional behavior does not automatically fix primitive ontology"
+        ],
+        "residue": [
+          "unmapped bulk/boundary structure remains active dictionary residue"
+        ],
+        "unresolved": [
+          "cross-dimensional recovery may remain partial even when response alignment is strong"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_jacobson_thermodynamic_gr",
+      "label": "Jacobson Thermodynamic GR",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_jacobson_thermodynamic_gr_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "metric_bridge",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "local horizon thermodynamics acting as a matter-geometry reconciliation bridge",
+        "admissibility": [
+          "compare only after local horizon and equilibrium regime are matched"
+        ],
+        "closure": [
+          "promotion requires admitted matter-flux and entropy transport through the same local horizon face"
+        ],
+        "limits": [
+          "not a full nonequilibrium or microscopic completion"
+        ],
+        "residue": [
+          "microscopic entropy mechanism remains carried"
+        ],
+        "unresolved": [
+          "microscopic completion is not exhausted by the thermodynamic bridge"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "label": "LambdaCDM",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_lambdacdm_v0_4.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "cosmological_readout_product",
+      "regime": "near_observable",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 1.0,
+        "boundary_condition": 1.0,
+        "recovery_bridge": 0.8166666666666667,
+        "quotient_control": 0.6,
+        "residue_carry": 0.625,
+        "unresolved_completion": 0.8833333333333333,
+        "projection_bridge": 0.8666666666666667,
+        "readout_face": 1.0,
+        "transfer_bridge": 0.6999999999999998,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.9333333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "standard cosmological model for background expansion and structure growth",
+        "admissibility": [
+          "parameter choices are admitted through likelihood-constrained comparison with observed sky structure",
+          "admissible states are scored through executable likelihood-package structure rather than raw narrative fit claims"
+        ],
+        "closure": [
+          "fit cosmological parameters against CMB and related data products",
+          "compose likelihood subsets across temperature, polarization, and lensing packages"
+        ],
+        "limits": [
+          "model is an effective cosmological closure, not a full microphysical completion",
+          "depends on GR as the underlying matter-geometry reconciler"
+        ],
+        "residue": [
+          "typed cosmological residuals remain when local and homogeneous readouts do not fully reconcile"
+        ],
+        "unresolved": [
+          "dark-sector interpretation remains effective rather than fully constructive at this stage",
+          "foreground/nuisance microstructure is not yet fully packetized locally",
+          "depends on GR reduction and declared cosmic inventory; dark-sector ontology remains additional residue"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_loop_quantum_gravity",
+      "label": "Loop Quantum Gravity",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_loop_quantum_gravity_v0_3.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "primitive_challenger",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.6000000000000001,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.13333333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "canonical nonperturbative quantum gravity using holonomy-flux data and spin-network states whose admitted semiclassical face must recover GR-like geometry",
+        "admissibility": [
+          "raw graph/discreteness compare is illegal without a continuum-recovery bridge"
+        ],
+        "closure": [
+          "promotion requires constraint closure plus lawful semiclassical GR recovery"
+        ],
+        "limits": [
+          "kinematical discreteness is not identical to full continuum recovery"
+        ],
+        "residue": [
+          "graph choice and microscopic dynamics burden remain carried"
+        ],
+        "unresolved": [
+          "Hamiltonian dynamics and continuum limit remain theory-family sensitive"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_minreal_A",
+      "label": "Minimal realization A",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_minreal_A_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.4,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "minimal linear realization, first coordinate presentation",
+        "admissibility": [
+          "minimality and invertible transport required"
+        ],
+        "closure": [
+          "compare on G(s) and manifest behavior"
+        ],
+        "limits": [
+          "not arbitrary nonminimal embeddings"
+        ],
+        "residue": [
+          "internal coordinate labels differ"
+        ],
+        "unresolved": [
+          "internal state names are presentation residue"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "label": "Minimal realization B",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_minreal_B_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.4,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "minimal linear realization, transported coordinate presentation",
+        "admissibility": [
+          "minimality and invertible transport required"
+        ],
+        "closure": [
+          "compare on G(s) and manifest behavior"
+        ],
+        "limits": [
+          "not arbitrary nonminimal embeddings"
+        ],
+        "residue": [
+          "internal coordinate labels differ"
+        ],
+        "unresolved": [
+          "internal state names are presentation residue"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_null_readability_operator",
+      "label": "Null Readability Operator",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_null_readability_operator_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "aperture-relative readability operator: decides what structure is visible, hidden, or null on the admitted compare face without collapsing hidden structure to zero",
+        "admissibility": [
+          "treating null as zero before transport or quotient is illegal"
+        ],
+        "closure": [
+          "class promotion requires null/readable distinction to remain explicit and recoverable"
+        ],
+        "limits": [
+          "different apertures can promote different readable residues without contradiction"
+        ],
+        "residue": [
+          "unreadable but extant structure remains carried null residue"
+        ],
+        "unresolved": [
+          "null/readable split may remain aperture-dependent even after a successful compare"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "label": "Petz / Approximate Recoverability",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_petz_recoverability_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face"
+      ],
+      "parent_read": {
+        "scope": "projection judged by recoverability rather than by story comfort",
+        "admissibility": [
+          "recoverability face is compare face"
+        ],
+        "closure": [
+          "projection must carry recovery map"
+        ],
+        "limits": [
+          "admissible loss under recovery bound"
+        ],
+        "residue": [
+          "different channels need not be equivalent"
+        ],
+        "unresolved": [
+          "recoverability bound satisfied"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_quantum_fisher_canonical_energy",
+      "label": "Quantum Fisher / Canonical Energy",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_quantum_fisher_canonical_energy_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "metric_bridge",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 1.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face"
+      ],
+      "parent_read": {
+        "scope": "second-order information geometry already acting as a gravity-facing readable face",
+        "admissibility": [
+          "subtraction before reference-state alignment is illegal"
+        ],
+        "closure": [
+          "promotion requires admitted transport from information curvature to canonical energy"
+        ],
+        "limits": [
+          "not a full nonlinear finite-amplitude regime"
+        ],
+        "residue": [
+          "nonlinear corrections remain carried"
+        ],
+        "unresolved": [
+          "bulk completion is not exhausted by local Hessian data"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_quantum_gravity_generic",
+      "label": "Quantum Gravity (generic)",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_quantum_gravity_generic_v0_3.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "primitive_challenger",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.13333333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "microscopic gravity candidate whose admitted low-energy face must recover GR-like response while remaining quantum-consistent",
+        "admissibility": [
+          "raw UV-completion claims are illegal without a readable IR recovery bridge"
+        ],
+        "closure": [
+          "promotion requires lawful IR gravity recovery plus a declared quantum-consistency route"
+        ],
+        "limits": [
+          "low-energy recovery alone does not uniquely fix the microscopic theory"
+        ],
+        "residue": [
+          "microscopic ontology remains underdetermined by shared IR recovery"
+        ],
+        "unresolved": [
+          "exact microscopic state law and observable transport remain family-dependent"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "label": "Reconciler Stress Family (f(R) / TeVeS)",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_9\\P_reconciler_stress_family_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "reconciler_stress_test",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.75,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.7,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.5166666666666666
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "shared family where the gravity face stays empirical while unresolved burden is relocated into a deformation of the reconciler law",
+        "admissibility": [
+          "raw law deformation is illegal without declared GR recovery and admissibility face"
+        ],
+        "closure": [
+          "promotion requires the shared family to preserve the GR face while carrying the same admissibility wound"
+        ],
+        "limits": [
+          "family members can still split outside their admitted regime"
+        ],
+        "residue": [
+          "constraint admissibility remains carried at the LambdaCDM-facing anchor",
+          "quotient-label control remains carried at the GR-facing anchor"
+        ],
+        "unresolved": [
+          "family membership does not yet imply exact same-same closure with deep bridge or substrate clusters"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_rg_relative_entropy",
+      "label": "RG Flow / Relative Entropy",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_rg_relative_entropy_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face"
+      ],
+      "parent_read": {
+        "scope": "equivalence as a scale tube rather than a point",
+        "admissibility": [
+          "scale-local face is compare face"
+        ],
+        "closure": [
+          "scale window must be explicit"
+        ],
+        "limits": [
+          "overlap can be local in scale"
+        ],
+        "residue": [
+          "same theory can diverge outside a scope window"
+        ],
+        "unresolved": [
+          "scale-window overlap"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_runner",
+      "label": "PIE Runner",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_3\\P_runner_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "control",
+      "regime": "control_reference",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.6666666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.5,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.35,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.4,
+        "transfer_bridge": 0.2333333333333333,
+        "higher_order_face": 0.5,
+        "external_witness_discipline": 0.35000000000000003
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "PIE self-model/control packet for lawful comparison, hint-package generation, counter-lane reconciliation, and toy-instantiated update grammar",
+        "admissibility": [
+          "a candidate enters tournament control only if its comparison machinery is recoverable and its residues are not silently erased"
+        ],
+        "closure": [
+          "close only after lawful compare, carried residue, and witness-preserving promotion"
+        ],
+        "limits": [
+          "runner packet is not itself an imported physical theory",
+          "runner packet does not uniquely decide ontology without non-quotient witness"
+        ],
+        "residue": [
+          "non-comparable structure is carried as nu_ab and comparable disagreement is carried as rho_ab"
+        ],
+        "unresolved": [
+          "final non-quotient ontology split remains open until the imported-theory tournament forces it"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_ryu_takayanagi",
+      "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_7\\P_ryu_takayanagi_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "metric_bridge",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "entanglement readout surface linking boundary information to bulk geometric witness",
+        "admissibility": [
+          "compare only after boundary region and wedge selection are matched"
+        ],
+        "closure": [
+          "promotion requires the same readout surface under admitted region transport"
+        ],
+        "limits": [
+          "surface area alone is not full bulk identity"
+        ],
+        "residue": [
+          "bulk quantum correction remains carried"
+        ],
+        "unresolved": [
+          "bulk identity is not exhausted by area term alone"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "label": "Same-Same Comparator Apparatus",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_11\\P_same_same_comparator_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.75,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face"
+      ],
+      "parent_read": {
+        "scope": "lawful comparison apparatus that embeds two packets into one common readable chart, transports them, quotients them, extracts residue, and only then permits first- and second-order compare",
+        "admissibility": [
+          "numeric distance without lawful compare admission is illegal"
+        ],
+        "closure": [
+          "promotion requires admitted comparison, carried residue, and no surviving non-quotient separator"
+        ],
+        "limits": [
+          "high same-same score can still hide noncomparability or unresolved residue"
+        ],
+        "residue": [
+          "lawful disagreement persists as rho_ab rather than being erased"
+        ],
+        "unresolved": [
+          "nu_ab remains active when the common language is insufficient"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_seiberg_electric",
+      "label": "Seiberg electric SQCD",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_seiberg_electric_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.5,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "IR-equivalent supersymmetric non-Abelian gauge theory, electric description",
+        "admissibility": [
+          "operator and anomaly matching required"
+        ],
+        "closure": [
+          "same-IR equivalence only inside declared duality regime"
+        ],
+        "limits": [
+          "not exact UV identity"
+        ],
+        "residue": [
+          "UV presentation difference remains carried"
+        ],
+        "unresolved": [
+          "electric UV ontology is not magnetic UV ontology"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "label": "Seiberg magnetic SQCD",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_seiberg_magnetic_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.5,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "IR-equivalent supersymmetric non-Abelian gauge theory, magnetic description",
+        "admissibility": [
+          "operator and anomaly matching required"
+        ],
+        "closure": [
+          "same-IR equivalence only inside declared duality regime"
+        ],
+        "limits": [
+          "not exact UV identity"
+        ],
+        "residue": [
+          "UV presentation difference remains carried"
+        ],
+        "unresolved": [
+          "magnetic UV ontology is not electric UV ontology"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_standard_model",
+      "label": "Standard Model",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_standard_model_v0_5.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "content_anchor",
+      "regime": "near_observable",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.8333333333333333,
+        "recovery_bridge": 0.6333333333333333,
+        "quotient_control": 0.6000000000000001,
+        "residue_carry": 0.625,
+        "unresolved_completion": 0.35,
+        "projection_bridge": 0.6666666666666666,
+        "readout_face": 0.9000000000000001,
+        "transfer_bridge": 0.6999999999999998,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.6333333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "standard particle-physics interaction sectors and related review surfaces",
+        "admissibility": [
+          "claims must remain scoped to reviewed sectors and observables"
+        ],
+        "closure": [
+          "sector-specific reviews and measurements constrain the admitted interaction picture"
+        ],
+        "limits": [
+          "full detailed mathematical law remains to be grounded from sector-specific sources",
+          "full field equations and running-law details remain outside the currently archived local review extracts"
+        ],
+        "residue": [
+          "missing sector detail and inter-sector unification remain typed import residue"
+        ],
+        "unresolved": [
+          "gravity and deeper unification are out of scope for the current packet"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_string_theory",
+      "label": "String Theory",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_string_theory_v0_3.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "primitive_challenger",
+      "regime": "high_speculation",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.5,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.8,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.2833333333333333
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "extended-object quantum theory whose admitted low-energy face yields gravity and gauge sectors through compactification and readout",
+        "admissibility": [
+          "raw higher-dimensional compare is illegal without a compactification/readout bridge"
+        ],
+        "closure": [
+          "promotion requires conformal consistency plus lawful low-energy sector recovery"
+        ],
+        "limits": [
+          "low-energy equivalence does not uniquely fix the higher-dimensional vacuum"
+        ],
+        "residue": [
+          "vacuum selection and compactification burden remain carried"
+        ],
+        "unresolved": [
+          "vacuum selection and nonperturbative completion remain underdetermined at the imported face"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "label": "Structured Cospans",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_10\\P_structured_cospans_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.4,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.21666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "open-system composition operator that compares and composes lawful pair debts through shared boundaries rather than replacing either ontology",
+        "admissibility": [
+          "subtracting or hybridizing packets before boundary typing is illegal"
+        ],
+        "closure": [
+          "promotion requires one reusable reconciliation object, not just a high similarity score"
+        ],
+        "limits": [
+          "composition can fail even when both packets separately compare well to the anchor"
+        ],
+        "residue": [
+          "unmatched interface structure remains active pair residue"
+        ],
+        "unresolved": [
+          "some pair structure may remain non-comparable even after boundary typing"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_systems_theory",
+      "label": "Behavioral Systems Theory",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_systems_theory_v0_3.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "manifest behavior with latent completion and admissible trajectory grammar",
+        "admissibility": [
+          "latent elimination must be lawful"
+        ],
+        "closure": [
+          "compare on manifest behavior, not raw presentation"
+        ],
+        "limits": [
+          "not all latent completions are comparable"
+        ],
+        "residue": [
+          "latent completion remains carried"
+        ],
+        "unresolved": [
+          "latent structure not exhausted by manifest readout"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "label": "T-duality dual-radius presentation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_tduality_dual_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "compact string coordinate, dual-radius presentation",
+        "admissibility": [
+          "n<->w exchange must preserve spectrum"
+        ],
+        "closure": [
+          "compare on the physical spectrum, not literal radius name alone"
+        ],
+        "limits": [
+          "spectrum face only"
+        ],
+        "residue": [
+          "literal geometry description differs"
+        ],
+        "unresolved": [
+          "presentation-level geometry is not primitive at compare face"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_tduality_radius",
+      "label": "T-duality radius presentation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_4\\P_tduality_radius_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "exact_equivalence_control",
+      "regime": "equivalence_control",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "compact string coordinate, radius presentation",
+        "admissibility": [
+          "n<->w exchange must preserve spectrum"
+        ],
+        "closure": [
+          "compare on the physical spectrum, not literal radius name alone"
+        ],
+        "limits": [
+          "spectrum face only"
+        ],
+        "residue": [
+          "literal geometry description differs"
+        ],
+        "unresolved": [
+          "presentation-level geometry is not primitive at compare face"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "label": "TeVeS / MOND",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_teves_mond_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "reconciler_stress_test",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.5333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.5166666666666666
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "external_witness_discipline"
+      ],
+      "parent_read": {
+        "scope": "low-acceleration gravitational readout deformation that tries to absorb dark-sector burden into the law",
+        "admissibility": [
+          "raw galactic fit alone is insufficient without cosmological/lensing admissibility"
+        ],
+        "closure": [
+          "promotion requires one lawful bridge between galactic success and larger-scale readout"
+        ],
+        "limits": [
+          "cluster and cosmological faces may split from the galactic success face"
+        ],
+        "residue": [
+          "unabsorbed cosmological burden remains carried"
+        ],
+        "unresolved": [
+          "full microphysical or cosmological completion is not exhausted by the MOND face"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_topology_invariant_matching",
+      "label": "Topology / Invariant Matching",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_8\\P_topology_invariant_matching_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "ancestry_guardian",
+      "regime": "ancestry_guard",
+      "vector": {
+        "scope_locality": 1.0,
+        "admissibility_gate": 1.0,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.26666666666666666,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.36666666666666664,
+        "readout_face": 0.6000000000000001,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.25,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge",
+        "higher_order_face"
+      ],
+      "parent_read": {
+        "scope": "nonlocal topology and invariant preservation as a veto against fake same-same promotion",
+        "admissibility": [
+          "response-only promotion is illegal when invariant ancestry is undeclared"
+        ],
+        "closure": [
+          "promotion closes only after topology / invariant witnesses agree"
+        ],
+        "limits": [
+          "local observable alignment can still hide nonlocal mismatch"
+        ],
+        "residue": [
+          "global mismatch remains active veto residue"
+        ],
+        "unresolved": [
+          "global ancestry is not exhausted by local response metrics"
+        ]
+      }
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "label": "Warped Brane / SMS Effective Equation",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_5\\P_warped_brane_sms_v0_1.json",
+      "same_source_signature": "6fb844e1f9fcab55f3593d81337c8972de9569c44dbce3d170de2b00b41639d0",
+      "scope_label": "partial_reconciler",
+      "regime": "structural_bridge",
+      "vector": {
+        "scope_locality": 0.9249999999999999,
+        "admissibility_gate": 0.75,
+        "closure_gate": 0.825,
+        "boundary_condition": 0.5416666666666666,
+        "recovery_bridge": 0.4666666666666667,
+        "quotient_control": 0.4,
+        "residue_carry": 0.5,
+        "unresolved_completion": 0.2333333333333333,
+        "projection_bridge": 0.5666666666666667,
+        "readout_face": 0.6,
+        "transfer_bridge": 0.5333333333333333,
+        "higher_order_face": 0.0,
+        "external_witness_discipline": 0.06666666666666667
+      },
+      "witnessed": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "parent_read": {
+        "scope": "higher-dimensional projection with explicit effective residue on the brane",
+        "admissibility": [
+          "effective brane face is the compare face"
+        ],
+        "closure": [
+          "bulk residue must remain carried"
+        ],
+        "limits": [
+          "effective 4D recovery under projected regime"
+        ],
+        "residue": [
+          "bulk and brane are not identical"
+        ],
+        "unresolved": [
+          "effective 4D law with explicit residue"
+        ]
+      }
+    }
+  ],
+  "top_pairs": [
+    {
+      "pair_id": "P_ads_cft_holography__P_eft_inflation",
+      "left_id": "P_ads_cft_holography",
+      "right_id": "P_eft_inflation",
+      "left_label": "AdS/CFT Holography",
+      "right_label": "EFT of Inflation",
+      "left_scope_label": "primitive_challenger",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_ads_cft_holography__P_generalized_symmetry",
+      "left_id": "P_ads_cft_holography",
+      "right_id": "P_generalized_symmetry",
+      "left_label": "AdS/CFT Holography",
+      "right_label": "Generalized Global Symmetries",
+      "left_scope_label": "primitive_challenger",
+      "right_scope_label": "ancestry_guardian",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_anomaly_matching__P_rg_relative_entropy",
+      "left_id": "P_anomaly_matching",
+      "right_id": "P_rg_relative_entropy",
+      "left_label": "'t Hooft Anomaly Matching",
+      "right_label": "RG Flow / Relative Entropy",
+      "left_scope_label": "ancestry_guardian",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_asymptotic_safety_gravity__P_fR_gravity",
+      "left_id": "P_asymptotic_safety_gravity",
+      "right_id": "P_fR_gravity",
+      "left_label": "Asymptotic Safety Gravity",
+      "right_label": "f(R) Gravity",
+      "left_scope_label": "uv_completion_candidate",
+      "right_scope_label": "reconciler_stress_test",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face",
+        "external_witness_discipline"
+      ],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_cdt__P_structured_cospans",
+      "left_id": "P_cdt",
+      "right_id": "P_structured_cospans",
+      "left_label": "Causal Dynamical Triangulations",
+      "right_label": "Structured Cospans",
+      "left_scope_label": "uv_completion_candidate",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "external_witness_discipline"
+      ],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_eft_inflation__P_generalized_symmetry",
+      "left_id": "P_eft_inflation",
+      "right_id": "P_generalized_symmetry",
+      "left_label": "EFT of Inflation",
+      "right_label": "Generalized Global Symmetries",
+      "left_scope_label": "partial_reconciler",
+      "right_scope_label": "ancestry_guardian",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_holographic_dictionary__P_null_readability_operator",
+      "left_id": "P_holographic_dictionary",
+      "right_id": "P_null_readability_operator",
+      "left_label": "Holographic Dictionary / GKP-W",
+      "right_label": "Null Readability Operator",
+      "left_scope_label": "partial_reconciler",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_holographic_dictionary__P_same_same_comparator",
+      "left_id": "P_holographic_dictionary",
+      "right_id": "P_same_same_comparator",
+      "left_label": "Holographic Dictionary / GKP-W",
+      "right_label": "Same-Same Comparator Apparatus",
+      "left_scope_label": "partial_reconciler",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_minreal_A__P_minreal_B",
+      "left_id": "P_minreal_A",
+      "right_id": "P_minreal_B",
+      "left_label": "Minimal realization A",
+      "right_label": "Minimal realization B",
+      "left_scope_label": "exact_equivalence_control",
+      "right_scope_label": "exact_equivalence_control",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_null_readability_operator__P_same_same_comparator",
+      "left_id": "P_null_readability_operator",
+      "right_id": "P_same_same_comparator",
+      "left_label": "Null Readability Operator",
+      "right_label": "Same-Same Comparator Apparatus",
+      "left_scope_label": "partial_reconciler",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_seiberg_electric__P_seiberg_magnetic",
+      "left_id": "P_seiberg_electric",
+      "right_id": "P_seiberg_magnetic",
+      "left_label": "Seiberg electric SQCD",
+      "right_label": "Seiberg magnetic SQCD",
+      "left_scope_label": "exact_equivalence_control",
+      "right_scope_label": "exact_equivalence_control",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_tduality_dual__P_tduality_radius",
+      "left_id": "P_tduality_dual",
+      "right_id": "P_tduality_radius",
+      "left_label": "T-duality dual-radius presentation",
+      "right_label": "T-duality radius presentation",
+      "left_scope_label": "exact_equivalence_control",
+      "right_scope_label": "exact_equivalence_control",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 1.0,
+      "hessian_gap": 0.0,
+      "pair_score": 1.0,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_ads_cft_holography__P_anomaly_matching",
+      "left_id": "P_ads_cft_holography",
+      "right_id": "P_anomaly_matching",
+      "left_label": "AdS/CFT Holography",
+      "right_label": "'t Hooft Anomaly Matching",
+      "left_scope_label": "primitive_challenger",
+      "right_scope_label": "ancestry_guardian",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_ads_cft_holography__P_rg_relative_entropy",
+      "left_id": "P_ads_cft_holography",
+      "right_id": "P_rg_relative_entropy",
+      "left_label": "AdS/CFT Holography",
+      "right_label": "RG Flow / Relative Entropy",
+      "left_scope_label": "primitive_challenger",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_anomaly_matching__P_eft_inflation",
+      "left_id": "P_anomaly_matching",
+      "right_id": "P_eft_inflation",
+      "left_label": "'t Hooft Anomaly Matching",
+      "right_label": "EFT of Inflation",
+      "left_scope_label": "ancestry_guardian",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": -0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_anomaly_matching__P_generalized_symmetry",
+      "left_id": "P_anomaly_matching",
+      "right_id": "P_generalized_symmetry",
+      "left_label": "'t Hooft Anomaly Matching",
+      "right_label": "Generalized Global Symmetries",
+      "left_scope_label": "ancestry_guardian",
+      "right_scope_label": "ancestry_guardian",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": -0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_eft_inflation__P_rg_relative_entropy",
+      "left_id": "P_eft_inflation",
+      "right_id": "P_rg_relative_entropy",
+      "left_label": "EFT of Inflation",
+      "right_label": "RG Flow / Relative Entropy",
+      "left_scope_label": "partial_reconciler",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_generalized_symmetry__P_rg_relative_entropy",
+      "left_id": "P_generalized_symmetry",
+      "right_id": "P_rg_relative_entropy",
+      "left_label": "Generalized Global Symmetries",
+      "right_label": "RG Flow / Relative Entropy",
+      "left_scope_label": "ancestry_guardian",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "higher_order_face"
+      ],
+      "same_same_score": 0.996969696969697,
+      "hessian_gap": 0.03849001794597504,
+      "pair_score": 0.9911961942778007,
+      "delta0": {
+        "scope_locality": 0.0,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.033333333333333326,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.027216552697590952
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "transfer_bridge",
+          "delta_row_norm": 0.01924500897298746
+        },
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_jacobson_thermodynamic_gr__P_teves_mond",
+      "left_id": "P_jacobson_thermodynamic_gr",
+      "right_id": "P_teves_mond",
+      "left_label": "Jacobson Thermodynamic GR",
+      "right_label": "TeVeS / MOND",
+      "left_scope_label": "metric_bridge",
+      "right_scope_label": "reconciler_stress_test",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [
+        "external_witness_discipline"
+      ],
+      "same_same_score": 0.9931818181818183,
+      "hessian_gap": 0.07500000000000012,
+      "pair_score": 0.9819318181818183,
+      "delta0": {
+        "scope_locality": 0.07500000000000007,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": 0.0,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.053033008588991265
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.053033008588991036
+        },
+        {
+          "coordinate": "admissibility_gate",
+          "delta_row_norm": 0.0
+        },
+        {
+          "coordinate": "closure_gate",
+          "delta_row_norm": 0.0
+        }
+      ]
+    },
+    {
+      "pair_id": "P_ryu_takayanagi__P_warped_brane_sms",
+      "left_id": "P_ryu_takayanagi",
+      "right_id": "P_warped_brane_sms",
+      "left_label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "right_label": "Warped Brane / SMS Effective Equation",
+      "left_scope_label": "metric_bridge",
+      "right_scope_label": "partial_reconciler",
+      "readable_coords": [
+        "scope_locality",
+        "admissibility_gate",
+        "closure_gate",
+        "boundary_condition",
+        "recovery_bridge",
+        "quotient_control",
+        "residue_carry",
+        "unresolved_completion",
+        "projection_bridge",
+        "readout_face",
+        "transfer_bridge"
+      ],
+      "left_only_null": [],
+      "right_only_null": [],
+      "same_same_score": 0.9931818181818183,
+      "hessian_gap": 0.07500000000000012,
+      "pair_score": 0.9819318181818183,
+      "delta0": {
+        "scope_locality": -0.07500000000000007,
+        "admissibility_gate": 0.0,
+        "closure_gate": 0.0,
+        "boundary_condition": 0.0,
+        "recovery_bridge": 0.0,
+        "quotient_control": 0.0,
+        "residue_carry": 0.0,
+        "unresolved_completion": 0.0,
+        "projection_bridge": 0.0,
+        "readout_face": -1.1102230246251565e-16,
+        "transfer_bridge": 0.0
+      },
+      "top_delta_rows": [
+        {
+          "coordinate": "scope_locality",
+          "delta_row_norm": 0.053033008588991265
+        },
+        {
+          "coordinate": "boundary_condition",
+          "delta_row_norm": 0.053033008588991036
+        },
+        {
+          "coordinate": "readout_face",
+          "delta_row_norm": 2.7194799110210365e-16
+        },
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 1.9229626863835638e-16
+        }
+      ]
+    }
+  ],
+  "clusters": [
+    [
+      "P_ads_cft_holography",
+      "P_anomaly_matching",
+      "P_asymptotic_safety_gravity",
+      "P_causal_sets",
+      "P_cdt",
+      "P_eddington_affine_gravity",
+      "P_eft_inflation",
+      "P_fR_gravity",
+      "P_general_relativity",
+      "P_generalized_symmetry",
+      "P_holographic_dictionary",
+      "P_jacobson_thermodynamic_gr",
+      "P_loop_quantum_gravity",
+      "P_minreal_A",
+      "P_minreal_B",
+      "P_null_readability_operator",
+      "P_petz_recoverability",
+      "P_quantum_fisher_canonical_energy",
+      "P_quantum_gravity_generic",
+      "P_reconciler_stress_family",
+      "P_rg_relative_entropy",
+      "P_runner",
+      "P_ryu_takayanagi",
+      "P_same_same_comparator",
+      "P_seiberg_electric",
+      "P_seiberg_magnetic",
+      "P_standard_model",
+      "P_string_theory",
+      "P_structured_cospans",
+      "P_systems_theory",
+      "P_tduality_dual",
+      "P_tduality_radius",
+      "P_teves_mond",
+      "P_topology_invariant_matching",
+      "P_warped_brane_sms"
+    ],
+    [
+      "P_lambdacdm"
+    ]
+  ],
+  "strongest_mean_coords": [
+    {
+      "coordinate": "scope_locality",
+      "mean": 0.9770833333333333
+    },
+    {
+      "coordinate": "admissibility_gate",
+      "mean": 0.8402777777777778
+    },
+    {
+      "coordinate": "closure_gate",
+      "mean": 0.8395833333333332
+    },
+    {
+      "coordinate": "readout_face",
+      "mean": 0.6722222222222223
+    },
+    {
+      "coordinate": "boundary_condition",
+      "mean": 0.5868055555555556
+    },
+    {
+      "coordinate": "residue_carry",
+      "mean": 0.5416666666666666
+    }
+  ],
+  "direct": {
+    "what_is_now_bound": "The theory zoo can be reread in one higher-order space: each packet is profiled by how it types scope, admissibility, closure, recovery, residue, projection, transfer, and unresolved completion.",
+    "what_survives": "A large fraction of the zoo overlaps on the parent-obstruction face even when their ontology stories differ wildly.",
+    "what_is_demoted": "This is a first zoo-wide parent-Hessian pass over typed derived objects, not a full dynamic field-manifold compare.",
+    "deduction": "The zoo is not just same-same because of outputs. Many packets cluster because they are trying to solve the same owner/generator problem under different quotient faces and regime constraints."
+  },
+  "verdict": "THEORY_ZOO_PARENT_HESSIAN_SPACE_SEATED_FIRST_CLUSTERING_PASS_EXECUTED",
+  "next_pressure": [
+    "promote a few top parent-overlap clusters into explicit common-owner candidate tests",
+    "separate physical theory packets from bridge/meta packets and rerun a cleaner physics-only parent Hessian",
+    "upgrade from typed-object metadata to live engine/field descendants where available"
+  ]
+}

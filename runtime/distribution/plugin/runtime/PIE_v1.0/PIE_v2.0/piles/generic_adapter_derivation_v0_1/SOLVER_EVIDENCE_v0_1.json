@@ -1,0 +1,33 @@
+{
+  "schema": "pie-adapter-solver-evidence-v0.1",
+  "solver": "pie-solver (mutable domain solver)",
+  "task": "Task 2 — derive adaptation generically",
+  "probes": [
+    {
+      "id": "C1",
+      "claim": "Every adapter is invertible.",
+      "encoding": "Finite source |S|=3, target |M|=2; adapter a: S->T; check injectivity (pigeonhole).",
+      "expected": "UNSAT",
+      "actual": "unsat",
+      "discriminating_witness": "With |S|=3 > |T|=2, no injective (hence no invertible) adapter exists. Invertibility is NOT forced by the adapter contract.",
+      "status": "COUNTEREXAMPLE_CONFIRMED"
+    },
+    {
+      "id": "C2",
+      "claim": "A constraint-preserving adapter exists when source invariants embed in the target.",
+      "encoding": "P(s) => Q(a(s)) for adapter a: S->T; check satisfiability.",
+      "expected": "SAT",
+      "actual": "sat",
+      "discriminating_witness": "Invariant preservation is satisfiable when the target can host the source invariant image.",
+      "status": "WITNESS_CONFIRMED"
+    }
+  ],
+  "solve_result": {
+    "success": true,
+    "satisfiable": true,
+    "execution_time": 0.14653849601745605,
+    "output": ["C1 invertibility (expect UNSAT): unsat", "C2 invariant preservation (expect SAT): sat", "Solution found."]
+  },
+  "interpretation": "Invertibility is not a forced adapter property; invariant preservation is a forced property when the target admits the source invariant image. These two results discriminate the generic adapter contract.",
+  "certificate_scope": "SOLVER_DISCRIMINATION_NOT_PROOF_OF_GENERAL_ADAPTER"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+  "parent_theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+  "status": "CYCLE_0004_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral_adapter_interface_with_domain_bound_calibration",
+  "allowed_measure_classes": [
+    "empirical_rate",
+    "declared_probability",
+    "scenario_weight",
+    "ordinal_class"
+  ],
+  "claims": [
+    "structural_and_evidential_conservation",
+    "measure_fidelity",
+    "scoped_comparability",
+    "no_free_calibration",
+    "unknown_route_rejection",
+    "adapter_permutation_invariance"
+  ],
+  "nonclaims": [
+    "one_best_likelihood_method",
+    "model_validity_outside_declared_scope",
+    "causal_identification",
+    "ordinal_to_probability_conversion",
+    "scenario_weight_to_frequency_conversion",
+    "universal_cross_domain_ranking"
+  ],
+  "required_controls": [
+    "risk_and_evidence_identity_conservation",
+    "four_route_execution",
+    "positive_exposure_rate_derivation",
+    "ordinal_non_numericity",
+    "cross_measure_noncomparability",
+    "adapter_permutation_invariance",
+    "zero_exposure_rejection",
+    "unknown_route_rejection"
+  ]
+}

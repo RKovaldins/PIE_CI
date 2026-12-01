@@ -1,0 +1,81 @@
+{
+  "schema": "pie_operator_derivation_primitive_generation_v0_1",
+  "date": "2026-08-20",
+  "tool_surface": "PrimitiveGenerator",
+  "symbol": "P_primitive",
+  "generator_settings": {
+    "target_Y": "operator",
+    "parent_family": "P_control_shell",
+    "variant": "operator_target",
+    "sibling_face": "Sigma_star = P|_{Y=separator}"
+  },
+  "path": {
+    "name": "P_control_shell__operator_target",
+    "base_family": "P_control_shell",
+    "variant": "operator_target",
+    "target_role": "derive the least operator that makes the current route executable",
+    "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+    "admissible_domain": "routes whose next action class is operator_derivation under an admitted failure packet with the acting operator absent",
+    "allowed_variation": [
+      "operator inventory",
+      "child turtle count",
+      "scientific content",
+      "lane identities"
+    ],
+    "recovery_contract": "recover a minimal admitted route-executing operator and then dispatch the blocked route on the descendant surface",
+    "minimality_read": "prefer the least admitted executing operator over invented ontology or owner-changing scaffold",
+    "descendants": [
+      "trigger shell",
+      "positive dispatch",
+      "A_in",
+      "A_out",
+      "A_up",
+      "route_executing_operator",
+      "dispatch_closure",
+      "executing_witness"
+    ],
+    "turtle_stable": true,
+    "notes": [
+      "P|_{Y=operator} is the operator face of the seated primitive generator."
+    ]
+  },
+  "evaluation": {
+    "name": "P_control_shell__operator_target",
+    "base_family": "P_control_shell",
+    "variant": "operator_target",
+    "path_admissible": true,
+    "role_scope_typed": true,
+    "domain_typed": true,
+    "recovery_typed": true,
+    "turtle_stable": true,
+    "scaffold_burden": 12,
+    "scores": {
+      "scope": 1.0,
+      "domain": 1.0,
+      "recoverability": 1.0,
+      "turtle_stability": 1.0,
+      "sufficiency": 1.0,
+      "minimality": 0.75,
+      "coverage": 1.0,
+      "composite": 0.958333
+    },
+    "positive_gaps": [],
+    "derived_read": "path remains a lawful primitive-family recovery route"
+  },
+  "primitive_owner_packet": {
+    "path_name": "P_control_shell__operator_target",
+    "base_family": "P_control_shell",
+    "runtime_owner_version": "PIE_SELF_SORT_GENERATIVE_OWNER_v0_1",
+    "recovery_seat": "R|primitive",
+    "operator_relation": "P = Path_O_ring | primitive-family recovery",
+    "admissible_domain": "routes whose next action class is operator_derivation under an admitted failure packet with the acting operator absent",
+    "target_role": "derive the least operator that makes the current route executable",
+    "evaluation": {
+      "path_admissible": true,
+      "positive_gaps": [],
+      "derived_read": "path remains a lawful primitive-family recovery route"
+    },
+    "alias_read": "P|_{Y=operator}",
+    "surface_owner": "PrimitiveGenerator"
+  }
+}

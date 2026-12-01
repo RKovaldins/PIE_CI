@@ -1,0 +1,62 @@
+{
+  "active_inquiry_unit": "TYPED_CONSTRAINT_PILE",
+  "admission_rule": "type + scope + provenance + independence family + at least one typed relation",
+  "completion_rule": "evaluated candidate fiber + demanded resolution + bound witness + survived perturbation",
+  "epoch_association_rule": "associate reconstruction with the Epoch whose machinery it refines; preserve later imports as descendants",
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "forbidden_promotions": [
+    "topic folder to active inquiry",
+    "intersection formula to discovered mechanism",
+    "source hash to scientific witness",
+    "shared readout to shared primitive",
+    "compiled pressure to closure"
+  ],
+  "grammar_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+  "grammar_sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+  "normative": true,
+  "required_coordinates": [
+    "unknown",
+    "historical_parent_epoch",
+    "construction_triad",
+    "constituents",
+    "residents",
+    "hyperedges",
+    "candidate_contract",
+    "execution_order",
+    "provenance",
+    "residue"
+  ],
+  "required_paths": [
+    "piles/registry/constraint_pile_registry_v0_1.json",
+    "piles/<pile_id>/PILE_SPEC_v0_1.json",
+    "piles/<pile_id>/PILE_READ_v0_1.md",
+    "piles/<pile_id>/CONSTITUENT_LEDGER_v0_1.json",
+    "piles/<pile_id>/CONSTITUENT_LEDGER_v0_1.md",
+    "runs/constraint_pile_factory_v0_1/<pile_id>/generation_NNNN_v0_1.json"
+  ],
+  "schema": "pie_v2_ratio_construendi_workspace_contract_v0_1",
+  "workspace_roles": {
+    "architecture": "normative grammars and machine-readable contracts",
+    "core": "compiled operator forms and generator bindings",
+    "geometry": "reusable geometric residents and audited descendants",
+    "hypotheses": "unbound candidate realizations",
+    "natural_constants": "readout residents, routes, witnesses, and residue",
+    "piles": "active inquiries and their typed cross-domain relations",
+    "provenance": "immutable source identities and hashes",
+    "runs": "append-only construction and perturbation history",
+    "runtime": "downstream consumers of compiled forms; not construction authority",
+    "theorems": "admitted law and evidence residents"
+  }
+}

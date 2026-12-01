@@ -1,0 +1,114 @@
+{
+  "candidate_contract": {
+    "required_parts": [
+      "dynamics",
+      "readout_maps",
+      "construction_procedure",
+      "residue"
+    ]
+  },
+  "candidates": [],
+  "constituents": [
+    {
+      "attribution_boundary": "This note specifies the demanded operation and current interpretation; it does not itself witness plugin implementation or trial success.",
+      "id": "C_colosseum_plugin_trial_note",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Verbatim correction: the plugin enters its own specification pile as a Colosseum contestant",
+      "maps_to_hyperedges": [
+        "H_plugin_self_trial"
+      ],
+      "maps_to_residents": [
+        "R_authoritative_specification_field",
+        "R_universal_translation_transport",
+        "R_colosseum_trial"
+      ],
+      "pie_inference": "Construct three load-bearing residents without asserting that the unified Colosseum operation is already implemented.",
+      "provenance_class": "USER_REQUESTED_ASSISTANT_NOTE",
+      "reference": "PIE_v2.0/piles/pie_plugin_colosseum_trial_v0_1/COLOSSEUM_PLUGIN_TRIAL_NOTE_v0_1.md",
+      "source_contribution": "Supplies the corrected pre-commissioning direction, five-stage Colosseum trial, evidence that its fragments already exist, and the missing explicit composition.",
+      "user_cross_connection": "Colosseum needs to be in the plugin."
+    }
+  ],
+  "construction_triad": {
+    "action": "UniversalTranslate -> AdmitIntoPile -> ColosseumTrial",
+    "actionable_surface": "authoritative specification pile",
+    "actor": "PIEPlugin_actual"
+  },
+  "historical_parent_epoch": "compare_verify_precommissioning_translation_correction_2026-10-14",
+  "hyperedges": [
+    {
+      "id": "H_plugin_self_trial",
+      "joint_obligations": [
+        "Translate the actual plugin into the authoritative pile without reversing authority.",
+        "Run the five Colosseum gates on the translated exact state.",
+        "Return survivors, quarantined branches, killed alternatives, unresolved debts, and recoverability residue with ancestry."
+      ],
+      "members": [
+        "R_authoritative_specification_field",
+        "R_universal_translation_transport",
+        "R_colosseum_trial"
+      ]
+    }
+  ],
+  "pile_id": "pie_plugin_colosseum_trial_v0_1",
+  "residents": [
+    {
+      "aptitudo": "Can distinguish authoritative pile constraints from contestant claims.",
+      "id": "R_authoritative_specification_field",
+      "independence_family": "specification_authority",
+      "obligations": [
+        "Do not allow the plugin candidate to author its own comparison coordinates or verdicts."
+      ],
+      "relation": "The specification pile supplies the authority, intake grammar, invariant field, and admissibility boundary; the plugin is a candidate inside it.",
+      "scope": "pre_commissioning_authority",
+      "source_ids": [
+        "S_colosseum_plugin_trial_note"
+      ],
+      "valentia": "Preserve pile authority while admitting an actual plugin realization."
+    },
+    {
+      "aptitudo": "Can construct a source-bound plugin candidate in the pile grammar.",
+      "id": "R_universal_translation_transport",
+      "independence_family": "translation_transport",
+      "obligations": [
+        "Return explicit residue for plugin structure that lacks an admitted translation schema."
+      ],
+      "relation": "Universal translation carries PIEPlugin_actual into the specification pile language using admitted theory-zoo correspondences without granting judgment authority.",
+      "scope": "cross_domain_transport",
+      "source_ids": [
+        "S_colosseum_plugin_trial_note"
+      ],
+      "valentia": "Preserve identity, structure, residue, ancestry, and untranslatable content across the transport."
+    },
+    {
+      "aptitudo": "Can eliminate unlawful branches while preserving survivors, quarantine, debt, and open residue.",
+      "id": "R_colosseum_trial",
+      "independence_family": "adversarial_recoverability",
+      "obligations": [
+        "Seat ColosseumTrial as an explicit executable plugin composition.",
+        "Keep internal coherence distinct from external/world validation."
+      ],
+      "relation": "The admitted plugin contestant undergoes Separation, Normalization, Exact-state construction, Law trial, and Recoverability exit.",
+      "scope": "pre_commissioning_trial",
+      "source_ids": [
+        "S_colosseum_plugin_trial_note"
+      ],
+      "valentia": "Produce a typed survivor registry and recoverability result rather than a hand-written conformance report."
+    }
+  ],
+  "unknown": "How must ColosseumTrial become an explicit plugin operation so the actual PIE plugin can be translated into an authoritative specification pile and tried as a contestant?",
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ]
+}

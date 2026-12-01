@@ -1,0 +1,283 @@
+{
+  "sources": [
+    {
+      "source_id": "coordinate_grid::request",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\USER_PRESSURE_v0_1.md",
+      "sha256": "40b4f7183f18ad31dbd7aa0ceb936d92919bdaefa30715412dd4c93fffea9bac",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "USER_REQUEST",
+      "interpretation_boundary": "User demand and earlier cache/ancestry requirements; not implementation evidence.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::ratio",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Typed pile construction, independence, source/inference separation, and compact-without-erasure.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::gauge",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Three reference charts and recoverable transitions before subtraction.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Typed theory packets, eight profile axes, clause-count response heuristic.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Null/readability and same-same comparator packets imported into the zoo.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::zoo_index",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\THEORY_IMPORT_PACKET_INDEX_v0_24.json",
+      "sha256": "7357422dbf90d030f4618422888c6301d1cf4da02bafaf1688321c88d4e2921c",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Versioned theory packet index; exact declared packet paths and import roles.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::zoo_pile",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Source constituents normalize to residents and joint obligations, not theory names as operators.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::zoo_ledger",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\CONSTITUENT_LEDGER_v0_1.json",
+      "sha256": "59e1647fe91480e2ddac601a7a8a69dfd894be67725c18434c299a56f49a2ee2",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Separates source contribution, PIE inference, and user cross-connection.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "GR admission then LambdaCDM reduction, supported coordinates and carried guard coordinates.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::staged_receipt",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\EPOCH_5_STAGED_THEORY_ATLAS_v0_8.md",
+      "sha256": "d2fa4bd0d38becee51e514a844781b9a70abd7ffac25c789b59fe925eeb01a62",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Records repeated residue as the reason to broaden imports; not new independent physics evidence.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Content-addressed sparse incidence coordinates; explicit ancestry; incremental exact-content Sort_2; bounded neighborhoods.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Executable refresh/status/neighborhood interface.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Existing Sort_2 face; current atlas deliberately takes exact classes, not name/version inference.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Exact SHA classes separate from same-name distinctions and version-name ancestry.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Signature-to-route certificate; twin hex/decoded bytes; dependency-hash invalidation.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Actual caller order: route-only bypass; execute-path cache before CPU/warden; route admission before Qwen validation.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cache_readme",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\README.md",
+      "sha256": "c9c97e2baa355974d725a691d512a86212aec990fb850e19f00cd218561be5e4",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Explicitly narrow route-lemma claim and proof-body erasure intent.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Three executed tests: byte recovery, changed-dependency invalidation, question-independent signature.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Matched perturbations over substantive comparator features, normalized vectors and sector-weight quadratic actions.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cross_comparator",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\comparator_apparatus_C_v0_1.json",
+      "sha256": "83f23b84ebff9391a2985dadac4e528d9a3a6b61e5a51343790631b87262ad3c",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Common substantive basis, embedding/transport/quotient contract and witnesses.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::cross_receipt",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_hessian_upgrade_v0_1\\cross_lane_hessian_upgrade_v0_1.json",
+      "sha256": "3a07a2ddf5dd77613103264e8aa8b99c11ca392b28ed54d325b033b097de7410",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Historical computed H_a,H_b,Delta_H with axis labels and source hashes.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Different seven-coordinate packet-response Hessian; fixed groups and extracted clause/token weights.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::lane_arity",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lane_q_observer_recovery_v0_1\\HANDOFF_WITHIN_LANE_VS_CROSS_LANE_HESSIAN_v0_1.md",
+      "sha256": "756db9e32715ac32e5a0385824bcca517ba2dee1d4d77711381fc2f7f0626b3d",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Within-lane variance has arity one; pair collision requires a common observable and matched response.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::rank_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\How to explore\\toy_universe_operator_sandbox_2026_05_19\\iterative_r11_engine_emergence_tests_2026_05_20\\c11_rank_geometry_atlas_results\\C11_RANK_GEOMETRY_ATLAS.md",
+      "sha256": "cd2832e3ffeafda685e6c8d244992c034990f30616f67f37a62862dfeddc9524",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Explicit original question: why R5 and what geometries the other ranks have.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::physics_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\new stuff\\physics_R11_atlas_2026_05_24\\PHYSICS_R11_ATLAS_MAP.md",
+      "sha256": "ab75d5184636838efc4fd4b9339b59f26f70d78111dedaf41351de303c1a95c3",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Map current R11 assignments into testable slots and stress witnesses, without closing the physics atlas.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::sector_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\30_cycle_4\\96_agent_integration\\sector_specific_q_Q_atlas\\sector_specific_q_Q_atlas_agent_integration_v0_2.md",
+      "sha256": "15d0ca3148d92f11ec3c93c9dc67a136bb0d64e61efa43a252a07ebc49e39fb9",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Seat q_Q effective branch while keeping chooser/projector/averaging policy external.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::field_atlas",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\80_cycle_9\\10_generated_dab_atlas\\GENERATED_DAB_ATLAS_CONTRACT_PACKET_v0_1.md",
+      "sha256": "52a1d687049cf940350d628a402e78a58685da046ec98f92801f129cf0b94623",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "One generated D_ab shared field for projector observables; numeric atlas was still absent in that receipt.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::inventory",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\ATLAS_REFERENCE_MANIFEST_v0_1.json",
+      "sha256": "6b55159e1e1ae17358f3e7f9a048ada7e41b6402feda8bb23d12a87312009e9c",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "All located text hits and atlas-named paths, byte offsets, file hashes, and coverage errors.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::runtime_status",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\PIE_STATUS_v0_1.json",
+      "sha256": "f8555a74e64ffa2d71c6938527c04d278994bd256b5b554e5951a66a34d64a7f",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "Observed active backend: zero lemma entries; atlas and monitor running. This is one timestamped instance, not all historical caches.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::forcing_request",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\USER_PRESSURE_v0_1.md",
+      "sha256": "40b4f7183f18ad31dbd7aa0ceb936d92919bdaefa30715412dd4c93fffea9bac",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "USER_REQUEST",
+      "interpretation_boundary": "User refinement: recover why a known tool/composition is forced here; construction and runtime cache faces remain distinct. Same source as request, not independent evidence.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    },
+    {
+      "source_id": "coordinate_grid::forcing_spec",
+      "absolute_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\FORCING_MAP_SPEC_v0_1.md",
+      "sha256": "39957ea359380c7802680955e23b52a7b31d9880521e784fef4d974fee446c2c",
+      "associated_epoch": "EPOCH 5 comparison ancestry with earlier and later descendants",
+      "source_class": "LOCAL_ARTIFACT",
+      "interpretation_boundary": "PIE inference: typed forcing traces, current applicability, alternative elimination, composition interfaces and coordinate retrieval; specification, not implemented runtime.",
+      "mutation_policy": "READ_ONLY_PROVENANCE"
+    }
+  ]
+}

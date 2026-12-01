@@ -1,0 +1,85 @@
+{
+  "carrier": {
+    "action": "(L_g f)(h)=f(g^-1 h)",
+    "exposure": "R_e(L_g f)=R_(g^-1)(f)",
+    "generators": "a=(1,0), iota=(0,1); iota^2=e; iota a iota=a^-1",
+    "group": "D_inf = Z semidirect Z_2",
+    "product": "(n,e)(m,h)=(n+(-1)^e m,e+h mod 2)",
+    "recovery": "L_(g^-1) o L_g = Id"
+  },
+  "child_residue": [
+    "owner of recurring 10^3 readout displacement",
+    "experimental apparatus and provenance for the 15.625 Hz peak",
+    "role of numerator 11 beyond the already seated carrier",
+    "full structure formation is not established by the top-hat chart"
+  ],
+  "closed_layer": [
+    "recoverable carrier-side motion law",
+    "successive non-erasing exposures",
+    "projector-wobble/complement separator",
+    "one non-unique LambdaCDM field-equation readout",
+    "native numerical orbit versus external scale classification"
+  ],
+  "domain_readout_class": {
+    "intertwining": "J o mathfrak_S = Phi_dt^LambdaCDM o J on one forward-advance chart",
+    "seated": "[J_LambdaCDM]_~I",
+    "uniqueness": "NOT_CLAIMED",
+    "witness": "nonconstant pressureless top-hat continuity-Euler-Poisson readout"
+  },
+  "forbidden_promotions": [
+    "PIE uniquely derives LambdaCDM",
+    "64 is an intrinsic carrier period",
+    "15.625 Hz is explained",
+    "external experimental support exists without apparatus provenance"
+  ],
+  "numeric_classification": {
+    "native": [
+      "(sqrt(2))^12=64",
+      "reciprocal face 1/64"
+    ],
+    "not_intrinsic": [
+      "carrier period 64",
+      "60+4 addition",
+      "10^3 scale owner",
+      "15.625 Hz apparatus"
+    ]
+  },
+  "operator_id": "mathfrak_S_regular_dihedral_carrier",
+  "parent_generator": {
+    "id": "P_self_projection",
+    "path": "core/geometric_generator_binding_v0_1.json",
+    "sha256": "ebbd9b994bd0c38c1ebc006ed598c584c9eeb2f251d3503ff42dc0991aac6b2e"
+  },
+  "projector_separator": {
+    "complement": "C(Pi)=I-Pi maps rank 5 <-> rank 6",
+    "rule": "complement exchange is not similarity conjugation",
+    "shared_interface": "2k(11-k)=60 for k in {5,6}",
+    "wobble": "Pi -> U Pi U^-1 preserves rank within Gr(k,11)"
+  },
+  "runtime_receipts": {
+    "lcdm": {
+      "path": "runs/sweep_lcdm_readout_v0_1/SWEEP_LCDM_READOUT_LATEST_v0_1.json",
+      "sha256": "860488203b58111842ceaeb345c50848001b681d1a777a7078c2ee90d122a733"
+    },
+    "numeric": {
+      "path": "runs/sweep_numeric_residue_audit_v0_1/SWEEP_NUMERIC_RESIDUE_AUDIT_LATEST_v0_1.json",
+      "sha256": "056af0e811d1e21c77b981e6c283e721551723e8a8eb8da27a1478531af3fd82"
+    },
+    "pile": {
+      "path": "runs/constraint_pile_factory_v0_1/SWEEP_TRANSPORT_OPERATOR_LATEST_v0_1.json",
+      "sha256": "a146a016d847f0802f4d6122bd04e77cd56c7db00c9459fe7036e568268be737"
+    },
+    "sweep": {
+      "path": "runs/sweep_transport_operator_v0_1/SWEEP_TRANSPORT_OPERATOR_LATEST_v0_1.json",
+      "sha256": "3401beb1d7efce9137b6f96782f43884fe2286ed85b233bca703d0dbe2a919d3"
+    }
+  },
+  "schema": "pie_v2_sweep_transport_operator_binding_v0_1",
+  "seat": {
+    "return_relation": "Render_face -> Transport_nonerase[mathfrak_S] -> Return -> next Render_face",
+    "ring_parent": "Transport_nonerase",
+    "role": "carrier-side motion between rendered exposures; not an additional serial ring seat"
+  },
+  "status": "SEATED_TYPED_DESCENDANT",
+  "symbol": "mathfrak_S"
+}

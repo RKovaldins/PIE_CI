@@ -1,0 +1,15 @@
+{
+  "schema": "pie_active_root_bindings_v0_1",
+  "bindings": [
+    {
+      "path": "EINSTEIN_RESERVOIR_TO_RECOVERABLE_PROJECTOR_PATHS_HANDOFF_v0_1.md",
+      "role": "root projector handoff contract",
+      "verified_consumers": [
+        "EPOCH 5/specialized tools/run_epoch_5_second_phase_provenance_projector_v0_1.py",
+        "EPOCH 6/specialized tools/run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py",
+        "EPOCH 6/specialized tools/run_epoch_6_toy_moving_projector_doodle_v0_1.py"
+      ],
+      "placement_consequence": "Keep at the PIE root until all exact-path consumers are migrated together."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "pie-toe-conventional-question-map-v0.1",
+  "role": "Expandable research prompts linked to development history and callable capabilities.",
+  "sources": [
+    {
+      "id": "CERN_SM",
+      "title": "CERN: The Standard Model",
+      "url": "https://home.cern/science/physics/standard-model",
+      "consulted": "2026-10-31",
+      "contribution": "The Standard Model describes matter and three fundamental interactions; gravity is outside that framework."
+    },
+    {
+      "id": "DONOGHUE_EFT",
+      "title": "General relativity as an effective field theory: The leading quantum corrections",
+      "url": "https://arxiv.org/abs/gr-qc/9405057",
+      "author": "John F. Donoghue",
+      "consulted": "2026-10-31",
+      "contribution": "A concrete quantum effective-gravity construction separates calculable low-energy behavior from unknown high-energy contributions."
+    }
+  ],
+  "prompts": [
+    {
+      "question": "How do quantum and gravitational descriptions join?",
+      "source_ids": [
+        "CERN_SM",
+        "DONOGHUE_EFT"
+      ],
+      "history": "Xi/R variational producer and geometry/readout chain.",
+      "tools": [
+        "ResponseGeometry",
+        "ResearchDiscovery",
+        "Verify"
+      ],
+      "next_inputs": "One explicitly supplied action/quantum-to-geometric map and its readout; current finite geometry is a reusable component."
+    },
+    {
+      "question": "How do matter and the interaction sectors arise?",
+      "source_ids": [
+        "CERN_SM"
+      ],
+      "history": "Primitive/rank construction and typed constant branches.",
+      "tools": [
+        "ConstructPile",
+        "ProposeConstruction",
+        "ResearchDiscovery"
+      ],
+      "next_inputs": "Recover the actual source equations for each selected sector rather than assigning particle labels to existing seats."
+    },
+    {
+      "question": "What determines couplings, masses and their hierarchy?",
+      "source_ids": [
+        "CERN_SM"
+      ],
+      "history": "Omega admissibility and EM-gravity/K_phys coupled construction.",
+      "tools": [
+        "ResearchDiscoveryExamples",
+        "ResearchDiscovery",
+        "CompareRecoverably"
+      ],
+      "next_inputs": "Retain independent mass/readout ancestry and the source-bound transport remainder."
+    },
+    {
+      "question": "Which established behavior is recovered in an appropriate limit?",
+      "source_ids": [
+        "DONOGHUE_EFT"
+      ],
+      "history": "Child-local core lift, conserved readout and residual-carry mechanisms.",
+      "tools": [
+        "ReadoutTransport",
+        "CompareRecoverably",
+        "Verify"
+      ],
+      "next_inputs": "Explicit limiting map, common coordinates and actual consequence; not a verbal claim of reduction."
+    },
+    {
+      "question": "How do cosmological source states become observations?",
+      "source_ids": [
+        "CERN_SM"
+      ],
+      "history": "Shell transport, redshift/readout and the Fermi measurement-order obstruction.",
+      "tools": [
+        "ResponseGeometry",
+        "ReadoutTransport",
+        "CalibrateReadout"
+      ],
+      "next_inputs": "Bind actual E/T/R and available observer apertures, including same-shell paths."
+    }
+  ],
+  "attribution": "The source contributions are paraphrases; the prompt/history/tool correspondences are Codex working interpretations under the user brief. This list does not assert theoretical closure or impose external validation as an internal construction gate."
+}

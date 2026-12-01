@@ -1,0 +1,51 @@
+{
+  "schema": "theory_import_packet_index_v0_2",
+  "epoch": 5,
+  "parent_object": "M_star",
+  "note": "FOREIGN falsification set: deliberately unrelated domains, scaffold-built (build_packet), not hand-authored. Compare to the theory zoo to test lateral convergence vs method artifact.",
+  "packet_count": 5,
+  "packets": [
+    {
+      "theory_id": "P_movie_making",
+      "label": "Movie Making",
+      "priority": 10,
+      "phase": "structural_bridge",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_foreign_v0_1\\P_movie_making_v0_1.json"
+    },
+    {
+      "theory_id": "P_music_theory",
+      "label": "Music Theory",
+      "priority": 11,
+      "phase": "structural_bridge",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_foreign_v0_1\\P_music_theory_v0_1.json"
+    },
+    {
+      "theory_id": "P_marketing_theory",
+      "label": "Marketing Theory",
+      "priority": 12,
+      "phase": "near_observable",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_foreign_v0_1\\P_marketing_theory_v0_1.json"
+    },
+    {
+      "theory_id": "P_ideal_gas",
+      "label": "Ideal Gas Law",
+      "priority": 13,
+      "phase": "near_observable",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_foreign_v0_1\\P_ideal_gas_v0_1.json"
+    },
+    {
+      "theory_id": "P_factorio",
+      "label": "Factorio",
+      "priority": 14,
+      "phase": "structural_bridge",
+      "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_foreign_v0_1\\P_factorio_v0_1.json"
+    }
+  ],
+  "import_order": [
+    "Movie Making",
+    "Music Theory",
+    "Marketing Theory",
+    "Ideal Gas Law",
+    "Factorio"
+  ]
+}

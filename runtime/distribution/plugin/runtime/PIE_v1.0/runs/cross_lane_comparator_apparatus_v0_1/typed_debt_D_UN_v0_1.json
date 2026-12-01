@@ -1,0 +1,140 @@
+{
+  "schema": "compare_recoverably_debt_v0_2",
+  "symbol": "D_ab",
+  "definition": "CompareRecoverably(S_a,S_b;C_ab)",
+  "order": 0,
+  "Delta_ab": {
+    "name": "Delta_ab",
+    "order": 0,
+    "carrier": "Delta_Z_transported",
+    "full": {
+      "epoch": 0.0,
+      "cycle_index": -13.0,
+      "survey_compare_open": 1.0,
+      "survey_witness_live": 0.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0,
+      "internal_open_count": 0.0,
+      "typed_residue_count": -2.0,
+      "parent_frozen": 0.0,
+      "core_mutated_in_place": 0.0,
+      "candidate_core_used": 0.0,
+      "invariant_count": 0.0
+    },
+    "substantive": {
+      "epoch": 0.0,
+      "survey_compare_open": 1.0,
+      "survey_witness_live": 0.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0,
+      "internal_open_count": 0.0,
+      "typed_residue_count": -2.0,
+      "parent_frozen": 0.0,
+      "core_mutated_in_place": 0.0,
+      "candidate_core_used": 0.0,
+      "invariant_count": 0.0
+    },
+    "sector_blocks": {
+      "admission": {
+        "survey_compare_open": 1.0,
+        "domain_accepted": 1.0,
+        "cycle_1_can_close": 1.0,
+        "cycle_2_can_open": 1.0,
+        "external_pressure_count": 2.0,
+        "next_seed_count": 2.0
+      },
+      "identity_transport": {
+        "faithful_transport_ok": 0.0,
+        "no_teleology": 0.0,
+        "typed_residue_count": -2.0,
+        "internal_open_count": 0.0
+      },
+      "stabilization": {},
+      "survey_witness": {
+        "survey_witness_live": 0.0
+      },
+      "core_ancestry": {
+        "epoch": 0.0,
+        "parent_frozen": 0.0,
+        "candidate_core_used": 0.0,
+        "core_mutated_in_place": 0.0,
+        "invariant_count": 0.0
+      }
+    },
+    "group_norms": {
+      "admission": 3.4641016151377544,
+      "identity_transport": 2.0,
+      "stabilization": 0.0,
+      "survey_witness": 0.0,
+      "core_ancestry": 0.0
+    },
+    "top_substantive_features": [
+      "external_pressure_count",
+      "next_seed_count",
+      "typed_residue_count",
+      "survey_compare_open",
+      "domain_accepted"
+    ]
+  },
+  "rho_ab": {
+    "user_external_pressure": [
+      "direct_survey_numeric_identity",
+      "survey_topology_vs_real_sky_structure"
+    ],
+    "user_next_seed": [
+      "direct_sky_structure_compare",
+      "added_anomaly_pressure_on_recurrence_family"
+    ],
+    "no_user_typed_residue": [
+      "rho_stabilization_not_demonstrated",
+      "rho_typed_cycle2_residue"
+    ],
+    "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+  },
+  "nu_ab": {
+    "user_only_features": [
+      "representative_epoch",
+      "placement_loss"
+    ],
+    "no_user_only_features": [
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed"
+    ],
+    "quotient_features": [
+      "cycle_index"
+    ],
+    "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+  },
+  "W_C": {
+    "name": "W_C",
+    "compare_receipt_sha256": "5d3f6f08304c28a9959cfbbe725a0f2895c2f07468e03e3974af381649b6dd97",
+    "transfer_receipt_sha256": "500e90ddf734a233767fe349b29c32b7d22e6dfc24c93b0eff5be7052bdcc389",
+    "same_parent": true,
+    "same_child_false": true,
+    "alignment_declared": true,
+    "substantive_mask_declared": true,
+    "deletion_leaves_residue": true,
+    "weak_instruction_preserved": true
+  },
+  "descendant_faces": {
+    "D_ab^(1)": "not built",
+    "D_ab^(2)": "cross_lane_hessian_upgrade_v0_1.json"
+  },
+  "interpretation": "recoverable comparison debt at lawful order 0; higher-order faces descend from the same comparator object",
+  "sha256": "677f9f52e5d655c27249d47acc7daeec5bf8c999bd937b0c820f4a8c2a91a7d4"
+}

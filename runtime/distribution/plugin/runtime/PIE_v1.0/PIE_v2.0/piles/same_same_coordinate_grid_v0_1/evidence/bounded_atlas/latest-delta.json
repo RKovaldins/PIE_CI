@@ -1,0 +1,20 @@
+{
+  "added": [
+    "PIE_v2.0/Fin/pie_runtime/derivation_atlas.py",
+    "PIE_v2.0/Fin/pie_runtime/development_assistant.py",
+    "PIE_v2.0/Fin/pie_runtime/lemma_cache.py",
+    "PIE_v2.0/Fin/tools/run_derivation_atlas_v0_1.py"
+  ],
+  "affected_interfaces": [
+    "PIE_v2.0/Fin/pie_runtime/derivation_atlas.py",
+    "PIE_v2.0/Fin/pie_runtime/development_assistant.py",
+    "PIE_v2.0/Fin/pie_runtime/lemma_cache.py",
+    "PIE_v2.0/Fin/tools/run_derivation_atlas_v0_1.py"
+  ],
+  "coordinate_changes": 4,
+  "deleted": [],
+  "generated_at": "2026-10-05T14:22:59.990531+00:00",
+  "modified": [],
+  "schema": "pie-derivation-atlas-delta-v0.1",
+  "sort_policy": "only changed artifacts are queued; exact ancestry from the last seated Sort/Sort_2 receipt remains active until refreshed"
+}

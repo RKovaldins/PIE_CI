@@ -1,0 +1,105 @@
+{
+  "schema": "fin-factorio-runtime-syndrome-v0.1",
+  "state": "WORLD_MATERIALIZATION_PENDING",
+  "world": {
+    "terminal_unit": 164,
+    "tick": 2971561,
+    "generation": 1071,
+    "entity_count": 258,
+    "structure_count": 91,
+    "pending_structures": 1,
+    "last_ferment": {
+      "decision": "SEATED",
+      "action": "DECONSTRUCT",
+      "proposal_id": "2885b2a6fc0009cccc9b9b57ece0ea15",
+      "removed_units": [
+        6422,
+        6423,
+        6424,
+        6425
+      ],
+      "reason": "SELF_CUT_RECOVERED_IN_SHADOW_RETIRE_DESCENDANT",
+      "tick": 2967840
+    },
+    "live_authored_count": 132,
+    "ledger_authored_count": 132
+  },
+  "observer": {
+    "intent": "ESTABLISH_UPSTREAM_PRODUCTION",
+    "pressure_id": "f73339e0fe960b61e9c6fc42340c8b23aec35fb10c1f8731459d50ac2963d773",
+    "requires_yield": false,
+    "next_family": {
+      "family_id": "recipe:inserter",
+      "kind": "RECIPE",
+      "recipe": "inserter",
+      "category": "crafting",
+      "output": "inserter",
+      "output_type": "item",
+      "required_output_rate": 0.016666666666666666,
+      "required_craft_rate": 0.016666666666666666,
+      "machine": "assembling-machine-1",
+      "machine_item": "assembling-machine-1",
+      "unit_craft_rate": 2.0,
+      "machine_count": 1,
+      "current_machine_count": 0,
+      "ingredients": [
+        {
+          "type": "item",
+          "name": "iron-plate",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "iron-gear-wheel",
+          "amount": 1
+        },
+        {
+          "type": "item",
+          "name": "electronic-circuit",
+          "amount": 1
+        }
+      ],
+      "products": [
+        {
+          "type": "item",
+          "name": "inserter",
+          "amount": 1,
+          "probability": 1
+        }
+      ],
+      "layer": 1,
+      "grounds": "ENABLED_FACTORIO_RECIPE",
+      "planned_output_capacity": 2.0,
+      "idle_capacity": 1.9833333333333334,
+      "additional_machine_count": 1,
+      "target_machine_count": 1,
+      "unmet_machine_count": 1,
+      "ancestry_grounded": true,
+      "available_machine_items": 20,
+      "buildable_now": true
+    },
+    "world_pending": true,
+    "metabolic_pending": true,
+    "open_proposal_id": "ba9cfdd47edc449909a8f209dc696d38",
+    "metabolic_proposal_id": "56bdd3b0b8a9db48372c7f0c3ed498da",
+    "checkpoint": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\factorio_factory_v0_1\\factorio-cortex-live.pt",
+    "checkpoint_bytes": 9051658,
+    "checkpoint_mtime_ns": 1789400039224627400
+  },
+  "frame_change": {
+    "world_generation_changed": false,
+    "causal_pressure_changed": true,
+    "rule": "coordinates may be transformed passively; a changed physical frame invalidates old action coordinates but does not refute the action class"
+  },
+  "syndromes": [
+    {
+      "kind": "CAUSAL_PRESSURE_CHANGED_ON_STATIC_WORLD",
+      "action": "GENERATE_FOR_NEW_CUT",
+      "training_authority": "NONE_UNTIL_WORLD_POSTCONDITION"
+    }
+  ],
+  "next_actions": [
+    "GENERATE_FOR_NEW_CUT"
+  ],
+  "observed_at_unix": 1789400056.1076667
+}

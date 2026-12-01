@@ -1,0 +1,4207 @@
+{
+  "analysis_stages": [
+    {
+      "depends_on": [],
+      "order": 1,
+      "stage_id": "EXACT_RISK_DERIVATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION"
+      ],
+      "order": 2,
+      "stage_id": "CURRENT_STATE_OBSERVATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "CURRENT_STATE_OBSERVATION"
+      ],
+      "order": 3,
+      "stage_id": "LIKELIHOOD_CALIBRATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "CURRENT_STATE_OBSERVATION"
+      ],
+      "order": 4,
+      "stage_id": "CONTROL_EFFECTIVENESS"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "LIKELIHOOD_CALIBRATION"
+      ],
+      "order": 5,
+      "stage_id": "CONSEQUENCE_AND_PRIORITY"
+    },
+    {
+      "depends_on": [
+        "CONSEQUENCE_AND_PRIORITY",
+        "CONTROL_EFFECTIVENESS"
+      ],
+      "order": 6,
+      "stage_id": "DECISION_AUTHORIZATION"
+    },
+    {
+      "depends_on": [
+        "CURRENT_STATE_OBSERVATION",
+        "DECISION_AUTHORIZATION"
+      ],
+      "order": 7,
+      "stage_id": "MONITORING_AND_UPDATE"
+    }
+  ],
+  "carried_residue": [
+    {
+      "code": "form_ready_answers_not_supplied"
+    },
+    {
+      "code": "later_analysis_depths_blocked_by_earlier_missing_seats"
+    },
+    {
+      "code": "competent_domain_authority_required"
+    }
+  ],
+  "common_cause_cards": [
+    {
+      "cause_id": "promoter_capacity_and_governance_shortfall",
+      "descendant_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "governance_reporting_or_capacity_failure",
+        "procurement_noncompliance_or_challenge",
+        "stakeholder_opposition_or_rights_harm"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::promoter_capacity_and_governance_shortfall"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_and_descendant_reach",
+          "provenance": null,
+          "question": "For promoter_capacity_and_governance_shortfall, what activates the cause and how does it reach every declared descendant pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "causal_ancestry_record",
+          "seat_id": "seat__common_cause__promoter_capacity_and_governance_shortfall__activation_and_descendant_reach",
+          "source_input_ids": [],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "descendant_pressure_ids": [
+              "cost_inflation_scope_growth_or_estimate_error",
+              "governance_reporting_or_capacity_failure",
+              "procurement_noncompliance_or_challenge",
+              "stakeholder_opposition_or_rights_harm"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::promoter_capacity_and_governance_shortfall"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "joint_likelihood_model",
+          "provenance": null,
+          "question": "For promoter_capacity_and_governance_shortfall, what joint or conditional model, if any, authorizes aggregation across descendants?",
+          "required_by_stage": "LIKELIHOOD_CALIBRATION",
+          "response": null,
+          "response_type": "joint_likelihood_adapter",
+          "seat_id": "seat__common_cause__promoter_capacity_and_governance_shortfall__joint_likelihood_model",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_factorization_state": "WITHHELD_SHARED_ANCESTOR"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::promoter_capacity_and_governance_shortfall"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "shared_dependency_and_blindness",
+          "provenance": null,
+          "question": "For promoter_capacity_and_governance_shortfall, which controls, evidence sources, or resources are jointly exposed?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "shared_dependency_record",
+          "seat_id": "seat__common_cause__promoter_capacity_and_governance_shortfall__shared_dependency_and_blindness",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        }
+      ]
+    },
+    {
+      "cause_id": "weak_front_end_definition_and_due_diligence",
+      "descendant_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "design_coordination_or_change_failure",
+        "finance_contract_condition_failure",
+        "incomplete_site_due_diligence",
+        "permit_or_eia_gate_delay"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::weak_front_end_definition_and_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_and_descendant_reach",
+          "provenance": null,
+          "question": "For weak_front_end_definition_and_due_diligence, what activates the cause and how does it reach every declared descendant pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "causal_ancestry_record",
+          "seat_id": "seat__common_cause__weak_front_end_definition_and_due_diligence__activation_and_descendant_reach",
+          "source_input_ids": [],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "descendant_pressure_ids": [
+              "cost_inflation_scope_growth_or_estimate_error",
+              "design_coordination_or_change_failure",
+              "finance_contract_condition_failure",
+              "incomplete_site_due_diligence",
+              "permit_or_eia_gate_delay"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::weak_front_end_definition_and_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "joint_likelihood_model",
+          "provenance": null,
+          "question": "For weak_front_end_definition_and_due_diligence, what joint or conditional model, if any, authorizes aggregation across descendants?",
+          "required_by_stage": "LIKELIHOOD_CALIBRATION",
+          "response": null,
+          "response_type": "joint_likelihood_adapter",
+          "seat_id": "seat__common_cause__weak_front_end_definition_and_due_diligence__joint_likelihood_model",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_factorization_state": "WITHHELD_SHARED_ANCESTOR"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::weak_front_end_definition_and_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "shared_dependency_and_blindness",
+          "provenance": null,
+          "question": "For weak_front_end_definition_and_due_diligence, which controls, evidence sources, or resources are jointly exposed?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "shared_dependency_record",
+          "seat_id": "seat__common_cause__weak_front_end_definition_and_due_diligence__shared_dependency_and_blindness",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        }
+      ]
+    }
+  ],
+  "completion_rule": {
+    "rule": "structural prefill is context only; it does not answer or authorize the exact instance",
+    "seated_requires": [
+      "response",
+      "accountable_authority",
+      "provenance",
+      "effective_date_or_version"
+    ],
+    "unanswered_states": [
+      "REQUIRED_UNSEATED",
+      "PARTIAL_REQUIRES_CONFIRMATION"
+    ]
+  },
+  "completion_summary": {
+    "common_cause_card_count": 2,
+    "control_card_count": 5,
+    "declared_input_count": 10,
+    "first_incomplete_stage": "EXACT_RISK_DERIVATION",
+    "invariant_card_count": 9,
+    "partial_field_count": 76,
+    "pressure_card_count": 12,
+    "seated_field_count": 0,
+    "unreferenced_declared_input_ids": [],
+    "unseated_field_count": 63
+  },
+  "control_cards": [
+    {
+      "control_id": "eib_compliant_procurement_assurance",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::eib_compliant_procurement_assurance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For eib_compliant_procurement_assurance, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__eib_compliant_procurement_assurance__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "promoter_capacity_and_governance_shortfall"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::eib_compliant_procurement_assurance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For eib_compliant_procurement_assurance, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__eib_compliant_procurement_assurance__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::eib_compliant_procurement_assurance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For eib_compliant_procurement_assurance, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__eib_compliant_procurement_assurance__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "contractor_or_supplier_failure",
+              "procurement_noncompliance_or_challenge"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "contractor_or_supplier_failure",
+        "procurement_noncompliance_or_challenge"
+      ]
+    },
+    {
+      "control_id": "independent_design_review_and_commissioning",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::independent_design_review_and_commissioning"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For independent_design_review_and_commissioning, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__independent_design_review_and_commissioning__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "weak_front_end_definition_and_due_diligence"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::independent_design_review_and_commissioning"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For independent_design_review_and_commissioning, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__independent_design_review_and_commissioning__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::independent_design_review_and_commissioning"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For independent_design_review_and_commissioning, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__independent_design_review_and_commissioning__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "design_coordination_or_change_failure",
+              "energy_or_climate_design_noncompliance"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "design_coordination_or_change_failure",
+        "energy_or_climate_design_noncompliance"
+      ]
+    },
+    {
+      "control_id": "integrated_cost_schedule_risk_and_change_control",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::integrated_cost_schedule_risk_and_change_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For integrated_cost_schedule_risk_and_change_control, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__integrated_cost_schedule_risk_and_change_control__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "promoter_capacity_and_governance_shortfall",
+              "weak_front_end_definition_and_due_diligence"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::integrated_cost_schedule_risk_and_change_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For integrated_cost_schedule_risk_and_change_control, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__integrated_cost_schedule_risk_and_change_control__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::integrated_cost_schedule_risk_and_change_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For integrated_cost_schedule_risk_and_change_control, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__integrated_cost_schedule_risk_and_change_control__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "cost_inflation_scope_growth_or_estimate_error",
+              "design_coordination_or_change_failure"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "design_coordination_or_change_failure"
+      ]
+    },
+    {
+      "control_id": "project_management_unit_and_governance",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::project_management_unit_and_governance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For project_management_unit_and_governance, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__project_management_unit_and_governance__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "promoter_capacity_and_governance_shortfall",
+              "weak_front_end_definition_and_due_diligence"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::project_management_unit_and_governance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For project_management_unit_and_governance, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__project_management_unit_and_governance__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::project_management_unit_and_governance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For project_management_unit_and_governance, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__project_management_unit_and_governance__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "finance_contract_condition_failure",
+              "governance_reporting_or_capacity_failure"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "finance_contract_condition_failure",
+        "governance_reporting_or_capacity_failure"
+      ]
+    },
+    {
+      "control_id": "site_es_and_permit_due_diligence",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::site_es_and_permit_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For site_es_and_permit_due_diligence, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__site_es_and_permit_due_diligence__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "promoter_capacity_and_governance_shortfall",
+              "weak_front_end_definition_and_due_diligence"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::site_es_and_permit_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For site_es_and_permit_due_diligence, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__site_es_and_permit_due_diligence__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::site_es_and_permit_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For site_es_and_permit_due_diligence, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__site_es_and_permit_due_diligence__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "incomplete_site_due_diligence",
+              "permit_or_eia_gate_delay",
+              "stakeholder_opposition_or_rights_harm"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "incomplete_site_due_diligence",
+        "permit_or_eia_gate_delay",
+        "stakeholder_opposition_or_rights_harm"
+      ]
+    }
+  ],
+  "declared_input_cards": [
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "campus_location_and_applicable_law",
+      "provenance": null,
+      "question": "Supply and authorize: Member State, municipality, planning regime, building code, procurement law, environmental law, labour law, and national EPBD transposition",
+      "referencing_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "energy_climate_and_indoor_environment_requirements_met",
+        "environmental_social_and_permit_gates_satisfied",
+        "procurement_remains_lawful_competitive_and_project_eligible"
+      ],
+      "required_for": [
+        "permits",
+        "procurement route",
+        "technical design",
+        "energy compliance"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__campus_location_and_applicable_law",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "cofinancing_and_cashflow_plan",
+      "provenance": null,
+      "question": "Supply and authorize: EIB share, own funds, grants, other lenders, VAT and ineligible cost treatment, drawdown timing, liquidity, interest, and repayment sources",
+      "referencing_invariant_ids": [
+        "funding_and_liquidity_cover_authorized_project"
+      ],
+      "required_for": [
+        "funding sufficiency",
+        "treasury",
+        "debt service"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__cofinancing_and_cashflow_plan",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "eib_product_and_finance_contract",
+      "provenance": null,
+      "question": "Supply and authorize: loan or framework product, approved project definition, eligible expenditure, conditions precedent, covenants, undertakings, drawdown mechanics, events of default, and reporting",
+      "referencing_invariant_ids": [
+        "conditions_for_signature_and_disbursement_satisfied",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project",
+        "project_remains_eib_eligible_and_contract_aligned"
+      ],
+      "required_for": [
+        "disbursement",
+        "use of proceeds",
+        "repayment",
+        "change control"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__eib_product_and_finance_contract",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "environmental_social_and_eia_determination",
+      "provenance": null,
+      "question": "Supply and authorize: competent-authority EIA screening or decision, EIB environmental and social categorization, required assessments, mitigation plans, stakeholder plan, and permits",
+      "referencing_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "energy_climate_and_indoor_environment_requirements_met",
+        "environmental_social_and_permit_gates_satisfied"
+      ],
+      "required_for": [
+        "authorization",
+        "EIB acceptability",
+        "construction start"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__environmental_social_and_eia_determination",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "procurement_strategy_and_plan",
+      "provenance": null,
+      "question": "Supply and authorize: applicable procurement regime, packaging, procedures, notices, selection and award criteria, standstill and complaint route, integrity controls, and timetable",
+      "referencing_invariant_ids": [
+        "procurement_remains_lawful_competitive_and_project_eligible"
+      ],
+      "required_for": [
+        "contract eligibility",
+        "competition",
+        "schedule"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__procurement_strategy_and_plan",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "project_scope_cost_schedule_and_contingency",
+      "provenance": null,
+      "question": "Supply and authorize: campus functional scope, work breakdown, cost baseline, inflation basis, contingency, schedule, phasing, and commissioning milestones",
+      "referencing_invariant_ids": [
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project",
+        "project_remains_eib_eligible_and_contract_aligned"
+      ],
+      "required_for": [
+        "feasibility",
+        "funding sufficiency",
+        "procurement",
+        "delivery control"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__project_scope_cost_schedule_and_contingency",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "promoter_borrower_and_governance",
+      "provenance": null,
+      "question": "Supply and authorize: legal borrower, promoter, university governance, project-management unit, decision rights, reporting, and accountable officers",
+      "referencing_invariant_ids": [
+        "conditions_for_signature_and_disbursement_satisfied",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ],
+      "required_for": [
+        "EIB appraisal",
+        "contract authority",
+        "monitoring"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__promoter_borrower_and_governance",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "site_title_surveys_and_existing_conditions",
+      "provenance": null,
+      "question": "Supply and authorize: land control, easements, utilities, geotechnical survey, contamination, archaeology, ecology, flood and climate exposure, and existing campus interfaces",
+      "referencing_invariant_ids": [
+        "environmental_social_and_permit_gates_satisfied"
+      ],
+      "required_for": [
+        "site feasibility",
+        "design",
+        "environmental screening",
+        "cost and schedule"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__site_title_surveys_and_existing_conditions",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "stakeholder_and_campus_continuity_plan",
+      "provenance": null,
+      "question": "Supply and authorize: students, staff, neighbours, rights-holders, consultation, grievances, construction logistics, noise, dust, access, and continuity of teaching and research",
+      "referencing_invariant_ids": [
+        "campus_operations_and_affected_people_protected"
+      ],
+      "required_for": [
+        "social acceptance",
+        "safe construction",
+        "operational continuity"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__stakeholder_and_campus_continuity_plan",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "technical_brief_and_performance_requirements",
+      "provenance": null,
+      "question": "Supply and authorize: capacity, laboratories, teaching, accessibility, fire and life safety, security, ICT, utilities, energy, indoor environment, maintainability, and commissioning requirements",
+      "referencing_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "energy_climate_and_indoor_environment_requirements_met"
+      ],
+      "required_for": [
+        "design acceptance",
+        "functional campus",
+        "whole-life performance"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__technical_brief_and_performance_requirements",
+      "state": "REQUIRED_UNSEATED"
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "eib_financed_university_campus",
+    "domain_label": "construction of a university campus using European Investment Bank financing",
+    "mission_type": "multi-year public infrastructure financing, design, procurement, construction, commissioning, and repayment"
+  },
+  "domain_fields": [
+    {
+      "accountable_authority": "unknown",
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": "v0",
+      "field_id": "competent_authority",
+      "provenance": null,
+      "question": "Which accountable organization and competent authorities approve the domain binding and invariant family?",
+      "required_by_stage": "EXACT_RISK_DERIVATION",
+      "response": {
+        "answer": "unproven example"
+      },
+      "response_type": "authority_record",
+      "seat_id": "seat__domain__competent_authority",
+      "source_input_ids": [],
+      "state": "SEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "consequence_comparison_scale",
+      "provenance": null,
+      "question": "Which impact dimensions, scales, comparisons, and aggregation rules are authorized?",
+      "required_by_stage": "CONSEQUENCE_AND_PRIORITY",
+      "response": null,
+      "response_type": "comparison_contract",
+      "seat_id": "seat__domain__consequence_comparison_scale",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "decision_and_acceptance_rule",
+      "provenance": null,
+      "question": "Who may accept, reject, escalate, or defer risk, under what appetite and review rule?",
+      "required_by_stage": "DECISION_AUTHORIZATION",
+      "response": null,
+      "response_type": "decision_contract",
+      "seat_id": "seat__domain__decision_and_acceptance_rule",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "exact_domain_boundary",
+      "provenance": null,
+      "question": "What exact operation, assets, people, places, phases, and exclusions define this instance?",
+      "required_by_stage": "EXACT_RISK_DERIVATION",
+      "response": null,
+      "response_type": "structured_text",
+      "seat_id": "seat__domain__exact_domain_boundary",
+      "source_input_ids": [],
+      "state": "PARTIAL_REQUIRES_CONFIRMATION",
+      "structural_prefill": {
+        "declared_boundary": {
+          "completeness": "DECLARED_PROJECT_LIFECYCLE_HAZARDS_ONLY",
+          "finance_boundary": "the executed EIB finance contract and appraisal conditions govern; public EIB material cannot predict project-specific terms",
+          "legal_boundary": "EU directives require national implementation and project-specific screening; competent legal, procurement, technical, and environmental advice remains required",
+          "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before investment or procurement decisions"
+        },
+        "domain_binding": {
+          "domain_id": "eib_financed_university_campus",
+          "domain_label": "construction of a university campus using European Investment Bank financing",
+          "mission_type": "multi-year public infrastructure financing, design, procurement, construction, commissioning, and repayment"
+        }
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "likelihood_measure_model",
+      "provenance": null,
+      "question": "Which likelihood kind, conditioning, horizon, data, assumptions, uncertainty, and validity domain are authorized?",
+      "required_by_stage": "LIKELIHOOD_CALIBRATION",
+      "response": null,
+      "response_type": "likelihood_adapter",
+      "seat_id": "seat__domain__likelihood_measure_model",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": {
+        "global_ranking": "WITHHELD",
+        "rule": "cost and schedule probability, contractor default, and control effectiveness require declared models and project data",
+        "state": "UNSEATED_UNTIL_PROJECT_BASELINE_AND_REFERENCE_DATA"
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "live_evidence_contract",
+      "provenance": null,
+      "question": "Which live records are admitted, with source, method, unit, scope, timestamp, freshness, and transformation chain?",
+      "required_by_stage": "CURRENT_STATE_OBSERVATION",
+      "response": null,
+      "response_type": "evidence_contract",
+      "seat_id": "seat__domain__live_evidence_contract",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": {
+        "required_channels": [
+          "finance contract condition register",
+          "cost and schedule baseline",
+          "procurement plan and audit trail",
+          "permit and EIA register",
+          "environmental and social action plan",
+          "design review and commissioning records",
+          "risk and change register",
+          "stakeholder and grievance log"
+        ],
+        "rule": "actual appraisal, contract, national law, surveys, and project records must replace the unseated inputs",
+        "state": "DESIGN_TIME_NO_PROJECT_SPECIFIC_EVIDENCE"
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "monitoring_and_reanalysis_rule",
+      "provenance": null,
+      "question": "What cadence, trigger, evidence-expiry, change-control, and reanalysis rules keep the instance current?",
+      "required_by_stage": "MONITORING_AND_UPDATE",
+      "response": null,
+      "response_type": "monitor_contract",
+      "seat_id": "seat__domain__monitoring_and_reanalysis_rule",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    }
+  ],
+  "fatal_residue": [],
+  "form_id": "risk_instance_input_form__eib_financed_university_campus_v0_1",
+  "invariant_cards": [
+    {
+      "declared_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__consequence_definition",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "the asset cannot lawfully or effectively support its intended users and activities",
+            "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__governing_authority",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_environmental_social_standards",
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__measurement_semantics",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__observation_contract",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__predicate_target",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": "approved_technical_acceptance_criteria",
+            "target_input_id": "technical_brief_and_performance_requirements"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__scope_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "technical_and_operational_performance"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_function_safety_accessibility_and_quality_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For campus_function_safety_accessibility_and_quality_met, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__campus_function_safety_accessibility_and_quality_met__temporal_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "design_to_operation"
+          }
+        }
+      ],
+      "invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_project_cycle"
+      ],
+      "statement": "The delivered campus meets the authorized educational, research, accessibility, fire and life safety, security, utility, ICT, maintainability, and commissioning requirements."
+    },
+    {
+      "declared_input_ids": [
+        "environmental_social_and_eia_determination",
+        "stakeholder_and_campus_continuity_plan"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__consequence_definition",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "workers or affected people are harmed and project continuity or legitimacy fails",
+            "end_state_id": "injury_disruption_rights_harm_or_social_opposition"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__governing_authority",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eib_environmental_social_standards"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__measurement_semantics",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "within",
+            "value_type": "state_gate"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__observation_contract",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__predicate_target",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "within",
+            "target": "approved_es_management_and_continuity_envelope",
+            "target_input_id": "stakeholder_and_campus_continuity_plan"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__scope_boundary",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "construction_and_social_interface"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::campus_operations_and_affected_people_protected"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For campus_operations_and_affected_people_protected, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__campus_operations_and_affected_people_protected__temporal_boundary",
+          "source_input_ids": [
+            "environmental_social_and_eia_determination",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "during": "construction and transition",
+            "kind": "continuous"
+          }
+        }
+      ],
+      "invariant_id": "campus_operations_and_affected_people_protected",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards"
+      ],
+      "statement": "Construction logistics, labour conditions, access, noise, dust, traffic, safeguarding, grievances, and phasing remain within the approved plan so existing teaching, research, neighbours, workers, and rights-holders are protected."
+    },
+    {
+      "declared_input_ids": [
+        "eib_product_and_finance_contract",
+        "promoter_borrower_and_governance"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__consequence_definition",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "required financing is unavailable when the project needs it",
+            "end_state_id": "signature_or_disbursement_blocked"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__governing_authority",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__measurement_semantics",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__observation_contract",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__predicate_target",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": "contract_specific_conditions",
+            "target_input_id": "eib_product_and_finance_contract"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__scope_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "financing_gates"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::conditions_for_signature_and_disbursement_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For conditions_for_signature_and_disbursement_satisfied, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__conditions_for_signature_and_disbursement_satisfied__temporal_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "before": "signature and each disbursement",
+            "kind": "gate"
+          }
+        }
+      ],
+      "invariant_id": "conditions_for_signature_and_disbursement_satisfied",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Every condition applicable to signature or each requested disbursement is evidenced and satisfied before commitment or drawdown."
+    },
+    {
+      "declared_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__consequence_definition",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+            "end_state_id": "uncontrolled_project_divergence"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__governing_authority",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__measurement_semantics",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "==",
+            "value_type": "boolean"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__observation_contract",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__predicate_target",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "==",
+            "target": true,
+            "target_input_id": "project_scope_cost_schedule_and_contingency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__scope_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "project_controls"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::cost_schedule_scope_and_change_control_remain_coherent"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For cost_schedule_scope_and_change_control_remain_coherent, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__cost_schedule_scope_and_change_control_remain_coherent__temporal_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "continuous",
+            "through": "completion"
+          }
+        }
+      ],
+      "invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Forecast cost, schedule, scope, contingency, procurement, permits, and financing remain mutually coherent, and every material departure is approved and reported through the required routes."
+    },
+    {
+      "declared_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "technical_brief_and_performance_requirements"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__consequence_definition",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "approval, financing acceptability, operating cost, indoor quality, or climate objectives fail",
+            "end_state_id": "energy_or_climate_noncompliant_asset"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__governing_authority",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eu_epbd_2024"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__measurement_semantics",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__observation_contract",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__predicate_target",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": "location_and_project_specific_energy_requirements",
+            "target_input_id": "campus_location_and_applicable_law"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__scope_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "building_energy_and_climate"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::energy_climate_and_indoor_environment_requirements_met"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For energy_climate_and_indoor_environment_requirements_met, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__energy_climate_and_indoor_environment_requirements_met__temporal_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "design_commissioning_and_operation"
+          }
+        }
+      ],
+      "invariant_id": "energy_climate_and_indoor_environment_requirements_met",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eu_epbd_2024"
+      ],
+      "statement": "The design and completed buildings meet applicable national energy-performance, emissions, certification, solar, mobility, and indoor-environment requirements derived from EU and national law and the EIB appraisal."
+    },
+    {
+      "declared_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "site_title_surveys_and_existing_conditions"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__consequence_definition",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+            "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__governing_authority",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eib_environmental_social_standards",
+              "eu_eia_directive"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__measurement_semantics",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__observation_contract",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__predicate_target",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": "project_specific_es_and_permit_gates",
+            "target_input_id": "environmental_social_and_eia_determination"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__scope_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "environmental_social_and_authorization"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::environmental_social_and_permit_gates_satisfied"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For environmental_social_and_permit_gates_satisfied, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__environmental_social_and_permit_gates_satisfied__temporal_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "before": "authorization, disbursement, construction, and operation as applicable",
+            "kind": "gate"
+          }
+        }
+      ],
+      "invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eu_eia_directive"
+      ],
+      "statement": "Required EIA or screening, permits, EIB environmental and social conditions, mitigation plans, consultation, and disclosure are complete before the activity they govern."
+    },
+    {
+      "declared_input_ids": [
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__consequence_definition",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+            "end_state_id": "funding_gap_or_debt_service_failure"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__governing_authority",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__measurement_semantics",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": ">=",
+            "value_type": "number_or_vector"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__observation_contract",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__predicate_target",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": ">=",
+            "target": "authorized_project_cash_requirements",
+            "target_input_id": "cofinancing_and_cashflow_plan"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__scope_boundary",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "financial_viability"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::funding_and_liquidity_cover_authorized_project"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For funding_and_liquidity_cover_authorized_project, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__funding_and_liquidity_cover_authorized_project__temporal_boundary",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "rolling",
+            "through": "construction and repayment"
+          }
+        }
+      ],
+      "invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Committed finance, eligible expenditure, contingency, cashflow, and debt-service capacity remain sufficient for the authorized campus scope and schedule."
+    },
+    {
+      "declared_input_ids": [
+        "campus_location_and_applicable_law",
+        "procurement_strategy_and_plan"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__consequence_definition",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "award is delayed, annulled, challenged, excluded from financing, or exposed to prohibited-conduct remedies",
+            "end_state_id": "procurement_challenge_or_ineligible_contract"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__governing_authority",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_procurement_guide_2024"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__measurement_semantics",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__observation_contract",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__predicate_target",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": [
+              "audit_record",
+              "competition",
+              "complaint_route",
+              "equal_treatment",
+              "integrity",
+              "lawful_procedure",
+              "transparency"
+            ],
+            "target_input_id": null
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__scope_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "procurement"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::procurement_remains_lawful_competitive_and_project_eligible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For procurement_remains_lawful_competitive_and_project_eligible, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__procurement_remains_lawful_competitive_and_project_eligible__temporal_boundary",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "procurement_strategy_and_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "procurement_lifecycle"
+          }
+        }
+      ],
+      "invariant_id": "procurement_remains_lawful_competitive_and_project_eligible",
+      "source_ids": [
+        "eib_procurement_guide_2024"
+      ],
+      "statement": "Every financed works, goods, and services package follows the applicable EU or national law and EIB procurement guide, with transparent competition, integrity, records, and complaint handling."
+    },
+    {
+      "declared_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__consequence_definition",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "costs become ineligible, disbursement is blocked, or contractual remedies become available",
+            "end_state_id": "financing_ineligible_or_contract_breached"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__governing_authority",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__measurement_semantics",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "==",
+            "value_type": "boolean"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "observation_contract",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__observation_contract",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": [
+            "finance contract condition register",
+            "cost and schedule baseline",
+            "procurement plan and audit trail",
+            "permit and EIA register",
+            "environmental and social action plan",
+            "design review and commissioning records",
+            "risk and change register",
+            "stakeholder and grievance log"
+          ]
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__predicate_target",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "==",
+            "target": true,
+            "target_input_id": "eib_product_and_finance_contract"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__scope_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "financing_eligibility_and_contract"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::project_remains_eib_eligible_and_contract_aligned"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For project_remains_eib_eligible_and_contract_aligned, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__project_remains_eib_eligible_and_contract_aligned__temporal_boundary",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "from": "appraisal",
+            "kind": "project_lifecycle",
+            "to": "repayment"
+          }
+        }
+      ],
+      "invariant_id": "project_remains_eib_eligible_and_contract_aligned",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "The campus scope, objectives, expenditures, implementation, and material changes remain within the project approved and contracted for EIB financing."
+    }
+  ],
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "pressure_cards": [
+    {
+      "description": "contractor health and safety, labour, safeguarding, traffic, lifting, excavation, fire, or hazardous-material controls fail",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::construction_safety_or_labour_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For construction_safety_or_labour_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__construction_safety_or_labour_failure__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "contractor health and safety, labour, safeguarding, traffic, lifting, excavation, fire, or hazardous-material controls fail",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::construction_safety_or_labour_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For construction_safety_or_labour_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__construction_safety_or_labour_failure__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_environmental_social_standards"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::construction_safety_or_labour_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For construction_safety_or_labour_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__construction_safety_or_labour_failure__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "injury or fatality",
+              "legal enforcement",
+              "schedule and reputation loss",
+              "social harm"
+            ],
+            "routes": [
+              "labour-rights breach",
+              "public interface",
+              "stop-work order",
+              "unsafe excavation or lifting",
+              "worker injury"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::construction_safety_or_labour_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For construction_safety_or_labour_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__construction_safety_or_labour_failure__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_operations_and_affected_people_protected",
+              "environmental_social_and_permit_gates_satisfied"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "construction_safety_or_labour_failure",
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "environmental_social_and_permit_gates_satisfied"
+      ]
+    },
+    {
+      "description": "a designer, contractor, specialist supplier, utility, or commissioning agent becomes insolvent, unavailable, late, or nonperforming",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::contractor_or_supplier_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For contractor_or_supplier_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__contractor_or_supplier_failure__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "a designer, contractor, specialist supplier, utility, or commissioning agent becomes insolvent, unavailable, late, or nonperforming",
+            "kind": "dependency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::contractor_or_supplier_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For contractor_or_supplier_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__contractor_or_supplier_failure__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_procurement_guide_2024",
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::contractor_or_supplier_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For contractor_or_supplier_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__contractor_or_supplier_failure__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "cost escalation",
+              "defects",
+              "delay",
+              "incomplete commissioning",
+              "work stoppage"
+            ],
+            "routes": [
+              "capacity shortage",
+              "critical equipment delay",
+              "insolvency",
+              "quality failure",
+              "replacement procurement"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::contractor_or_supplier_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For contractor_or_supplier_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__contractor_or_supplier_failure__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_function_safety_accessibility_and_quality_met",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "funding_and_liquidity_cover_authorized_project"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "contractor_or_supplier_failure",
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "price escalation, design development, omitted scope, contingency exhaustion, or estimate error raises the forecast beyond committed funding",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::cost_inflation_scope_growth_or_estimate_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For cost_inflation_scope_growth_or_estimate_error, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__cost_inflation_scope_growth_or_estimate_error__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "price escalation, design development, omitted scope, contingency exhaustion, or estimate error raises the forecast beyond committed funding",
+            "kind": "compound"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::cost_inflation_scope_growth_or_estimate_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For cost_inflation_scope_growth_or_estimate_error, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__cost_inflation_scope_growth_or_estimate_error__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::cost_inflation_scope_growth_or_estimate_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For cost_inflation_scope_growth_or_estimate_error, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__cost_inflation_scope_growth_or_estimate_error__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "additional borrowing",
+              "delayed completion",
+              "funding gap",
+              "unsafe or underperforming scope"
+            ],
+            "routes": [
+              "contingency depletion",
+              "tender prices exceed budget",
+              "value engineering removes required function",
+              "variation accumulation"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::cost_inflation_scope_growth_or_estimate_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For cost_inflation_scope_growth_or_estimate_error, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__cost_inflation_scope_growth_or_estimate_error__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_function_safety_accessibility_and_quality_met",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "funding_and_liquidity_cover_authorized_project"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "cost_inflation_scope_growth_or_estimate_error",
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "requirements, disciplines, interfaces, configuration, approvals, or changes are inconsistent or uncontrolled",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::design_coordination_or_change_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For design_coordination_or_change_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__design_coordination_or_change_failure__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "requirements, disciplines, interfaces, configuration, approvals, or changes are inconsistent or uncontrolled",
+            "kind": "common_cause_descendant"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::design_coordination_or_change_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For design_coordination_or_change_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__design_coordination_or_change_failure__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle",
+              "eu_epbd_2024"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::design_coordination_or_change_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For design_coordination_or_change_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__design_coordination_or_change_failure__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "delay",
+              "energy noncompliance",
+              "operational dysfunction",
+              "rework",
+              "unsafe asset"
+            ],
+            "routes": [
+              "clash",
+              "late redesign",
+              "noncompliant detail",
+              "omitted interface",
+              "unapproved substitution"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::design_coordination_or_change_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For design_coordination_or_change_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__design_coordination_or_change_failure__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_function_safety_accessibility_and_quality_met",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "energy_climate_and_indoor_environment_requirements_met"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "design_coordination_or_change_failure",
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "energy_climate_and_indoor_environment_requirements_met"
+      ]
+    },
+    {
+      "description": "national energy-performance, emissions, certification, indoor-environment, solar, mobility, or EIB climate requirements are missed or change without design response",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::energy_or_climate_design_noncompliance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For energy_or_climate_design_noncompliance, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__energy_or_climate_design_noncompliance__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "national energy-performance, emissions, certification, indoor-environment, solar, mobility, or EIB climate requirements are missed or change without design response",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::energy_or_climate_design_noncompliance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For energy_or_climate_design_noncompliance, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__energy_or_climate_design_noncompliance__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eu_epbd_2024"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::energy_or_climate_design_noncompliance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For energy_or_climate_design_noncompliance, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__energy_or_climate_design_noncompliance__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "high operating cost",
+              "permit or certification failure",
+              "poor indoor environment",
+              "stranded or prematurely obsolete asset"
+            ],
+            "routes": [
+              "failed commissioning",
+              "failed compliance calculation",
+              "transposition change",
+              "unmodeled physical climate risk"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::energy_or_climate_design_noncompliance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For energy_or_climate_design_noncompliance, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__energy_or_climate_design_noncompliance__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "environmental_social_and_eia_determination",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_function_safety_accessibility_and_quality_met",
+              "energy_climate_and_indoor_environment_requirements_met"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "energy_or_climate_design_noncompliance",
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "energy_climate_and_indoor_environment_requirements_met"
+      ]
+    },
+    {
+      "description": "noise, dust, vibration, access closure, utility interruption, traffic, security, or hazardous work disrupts active teaching and research",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::existing_campus_operations_disruption"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For existing_campus_operations_disruption, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__existing_campus_operations_disruption__activation_conditions",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "noise, dust, vibration, access closure, utility interruption, traffic, security, or hazardous work disrupts active teaching and research",
+            "kind": "compound"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::existing_campus_operations_disruption"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For existing_campus_operations_disruption, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__existing_campus_operations_disruption__detection_evidence",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_environmental_social_standards"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::existing_campus_operations_disruption"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For existing_campus_operations_disruption, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__existing_campus_operations_disruption__route_parameters",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "lost teaching or research",
+              "programme delay",
+              "relocation cost",
+              "safety event"
+            ],
+            "routes": [
+              "laboratory interruption",
+              "noise or vibration",
+              "semester conflict",
+              "unsafe access",
+              "utility outage"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::existing_campus_operations_disruption"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For existing_campus_operations_disruption, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__existing_campus_operations_disruption__target_compatibility",
+          "source_input_ids": [
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_operations_and_affected_people_protected",
+              "cost_schedule_scope_and_change_control_remain_coherent"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "existing_campus_operations_disruption",
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "a condition precedent, undertaking, evidence requirement, or approved-project boundary is not satisfied",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::finance_contract_condition_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For finance_contract_condition_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__finance_contract_condition_failure__activation_conditions",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "a condition precedent, undertaking, evidence requirement, or approved-project boundary is not satisfied",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::finance_contract_condition_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For finance_contract_condition_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__finance_contract_condition_failure__detection_evidence",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::finance_contract_condition_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For finance_contract_condition_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__finance_contract_condition_failure__route_parameters",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "cashflow interruption",
+              "refinancing pressure",
+              "scope loss",
+              "works delay"
+            ],
+            "routes": [
+              "contractual remedy",
+              "drawdown refusal or delay",
+              "ineligible expenditure",
+              "signature delay"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::finance_contract_condition_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For finance_contract_condition_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__finance_contract_condition_failure__target_compatibility",
+          "source_input_ids": [
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "conditions_for_signature_and_disbursement_satisfied",
+              "funding_and_liquidity_cover_authorized_project",
+              "project_remains_eib_eligible_and_contract_aligned"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "finance_contract_condition_failure",
+      "target_invariant_ids": [
+        "conditions_for_signature_and_disbursement_satisfied",
+        "funding_and_liquidity_cover_authorized_project",
+        "project_remains_eib_eligible_and_contract_aligned"
+      ]
+    },
+    {
+      "description": "the promoter lacks timely decisions, project controls, competent staffing, records, monitoring, or reporting of significant departures",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::governance_reporting_or_capacity_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For governance_reporting_or_capacity_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__governance_reporting_or_capacity_failure__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "the promoter lacks timely decisions, project controls, competent staffing, records, monitoring, or reporting of significant departures",
+            "kind": "common_cause_descendant"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::governance_reporting_or_capacity_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For governance_reporting_or_capacity_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__governance_reporting_or_capacity_failure__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::governance_reporting_or_capacity_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For governance_reporting_or_capacity_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__governance_reporting_or_capacity_failure__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "financing block",
+              "procurement error",
+              "systemic delay",
+              "uncontrolled change"
+            ],
+            "routes": [
+              "audit failure",
+              "late approval",
+              "missing evidence",
+              "unreported variance",
+              "weak contract administration"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::governance_reporting_or_capacity_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For governance_reporting_or_capacity_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__governance_reporting_or_capacity_failure__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "conditions_for_signature_and_disbursement_satisfied",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "procurement_remains_lawful_competitive_and_project_eligible",
+              "project_remains_eib_eligible_and_contract_aligned"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "target_invariant_ids": [
+        "conditions_for_signature_and_disbursement_satisfied",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "procurement_remains_lawful_competitive_and_project_eligible",
+        "project_remains_eib_eligible_and_contract_aligned"
+      ]
+    },
+    {
+      "description": "title, easement, utility, geotechnical, contamination, archaeology, ecology, flood, or existing-condition information is absent or wrong",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::incomplete_site_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For incomplete_site_due_diligence, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__incomplete_site_due_diligence__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "title, easement, utility, geotechnical, contamination, archaeology, ecology, flood, or existing-condition information is absent or wrong",
+            "kind": "common_cause_descendant"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::incomplete_site_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For incomplete_site_due_diligence, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__incomplete_site_due_diligence__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eib_project_cycle"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::incomplete_site_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For incomplete_site_due_diligence, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__incomplete_site_due_diligence__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "cost overrun",
+              "environmental liability",
+              "multi-contract delay",
+              "scope reduction"
+            ],
+            "routes": [
+              "land dispute",
+              "permit change",
+              "redesign",
+              "remediation",
+              "unforeseen ground condition",
+              "utility relocation"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::incomplete_site_due_diligence"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For incomplete_site_due_diligence, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__incomplete_site_due_diligence__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "cofinancing_and_cashflow_plan",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "technical_brief_and_performance_requirements"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_function_safety_accessibility_and_quality_met",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "environmental_social_and_permit_gates_satisfied",
+              "funding_and_liquidity_cover_authorized_project"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "incomplete_site_due_diligence",
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "environmental_social_and_permit_gates_satisfied",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "screening, assessment, consultation, design information, permit, or competent-authority decision is late, incomplete, or adverse",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::permit_or_eia_gate_delay"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For permit_or_eia_gate_delay, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__permit_or_eia_gate_delay__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "screening, assessment, consultation, design information, permit, or competent-authority decision is late, incomplete, or adverse",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::permit_or_eia_gate_delay"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For permit_or_eia_gate_delay, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__permit_or_eia_gate_delay__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_environmental_social_standards",
+              "eu_eia_directive"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::permit_or_eia_gate_delay"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For permit_or_eia_gate_delay, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__permit_or_eia_gate_delay__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "cost increase",
+              "critical-path delay",
+              "environmental harm if bypassed",
+              "unusable design"
+            ],
+            "routes": [
+              "additional mitigation",
+              "authorization delay",
+              "construction injunction",
+              "design revision"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::permit_or_eia_gate_delay"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For permit_or_eia_gate_delay, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__permit_or_eia_gate_delay__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "environmental_social_and_permit_gates_satisfied"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "permit_or_eia_gate_delay",
+      "target_invariant_ids": [
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "environmental_social_and_permit_gates_satisfied"
+      ]
+    },
+    {
+      "description": "procedure, competition, equal-treatment, transparency, integrity, notice, evaluation, record, or complaint handling fails",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::procurement_noncompliance_or_challenge"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For procurement_noncompliance_or_challenge, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__procurement_noncompliance_or_challenge__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "procedure, competition, equal-treatment, transparency, integrity, notice, evaluation, record, or complaint handling fails",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::procurement_noncompliance_or_challenge"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For procurement_noncompliance_or_challenge, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__procurement_noncompliance_or_challenge__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_procurement_guide_2024"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::procurement_noncompliance_or_challenge"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For procurement_noncompliance_or_challenge, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__procurement_noncompliance_or_challenge__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "cost escalation",
+              "loss of financing eligibility",
+              "reputational damage",
+              "schedule delay"
+            ],
+            "routes": [
+              "award cancellation",
+              "bid challenge",
+              "contract ineligibility",
+              "excluded supplier or prohibited conduct",
+              "standstill delay"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::procurement_noncompliance_or_challenge"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For procurement_noncompliance_or_challenge, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__procurement_noncompliance_or_challenge__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "procurement_strategy_and_plan",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "procurement_remains_lawful_competitive_and_project_eligible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "procurement_noncompliance_or_challenge",
+      "target_invariant_ids": [
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "procurement_remains_lawful_competitive_and_project_eligible"
+      ]
+    },
+    {
+      "description": "affected people are not identified, informed, consulted, protected, or provided an effective grievance route",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::stakeholder_opposition_or_rights_harm"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For stakeholder_opposition_or_rights_harm, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__stakeholder_opposition_or_rights_harm__activation_conditions",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "affected people are not identified, informed, consulted, protected, or provided an effective grievance route",
+            "kind": "dependency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::stakeholder_opposition_or_rights_harm"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For stakeholder_opposition_or_rights_harm, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__stakeholder_opposition_or_rights_harm__detection_evidence",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "eib_due_diligence_2025",
+              "eib_environmental_social_standards"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::stakeholder_opposition_or_rights_harm"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For stakeholder_opposition_or_rights_harm, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__stakeholder_opposition_or_rights_harm__route_parameters",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "authorization delay",
+              "loss of social licence",
+              "redesign",
+              "rights harm"
+            ],
+            "routes": [
+              "access or livelihood impact",
+              "complaint",
+              "discrimination or exclusion",
+              "legal challenge",
+              "protest"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::stakeholder_opposition_or_rights_harm"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For stakeholder_opposition_or_rights_harm, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__stakeholder_opposition_or_rights_harm__target_compatibility",
+          "source_input_ids": [
+            "campus_location_and_applicable_law",
+            "eib_product_and_finance_contract",
+            "environmental_social_and_eia_determination",
+            "project_scope_cost_schedule_and_contingency",
+            "promoter_borrower_and_governance",
+            "site_title_surveys_and_existing_conditions",
+            "stakeholder_and_campus_continuity_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "campus_operations_and_affected_people_protected",
+              "cost_schedule_scope_and_change_control_remain_coherent",
+              "environmental_social_and_permit_gates_satisfied"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "stakeholder_opposition_or_rights_harm",
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "environmental_social_and_permit_gates_satisfied"
+      ]
+    }
+  ],
+  "rule_pack_digest": "97af5204db42ef76346f3748e3f5a12f1f49a38802add8584a47d1a550d98a4d",
+  "rule_pack_id": "generic_risk_instance_form_rules_v0_1",
+  "schema": "pie-risk-instance-input-form-v0.1",
+  "source_pack_digest": "4871ab9c569529547a0b9108d719a2a0457167a1493646f45d6a5889a978dc18",
+  "source_pack_id": "eib_financed_university_campus_v0_1"
+}

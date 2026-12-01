@@ -1,0 +1,542 @@
+{
+  "candidate_contract": {
+    "required_parts": [
+      "construction_procedure",
+      "dynamics",
+      "readout_maps",
+      "residue"
+    ]
+  },
+  "constituents": [
+    {
+      "attribution_boundary": "Contains user claims plus quoted/corrected assistant interpretations; the file explicitly preserves speaker/correction status. It is evidence of the requested construction, not proof of plugin implementation.",
+      "id": "C_user_correction_chain",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Normalized user-supplied correction chain",
+      "maps_to_hyperedges": [
+        "E_executable_lift",
+        "E_engine_xi",
+        "E_xi_projection_transport",
+        "E_status_delivery",
+        "E_observation_separation",
+        "E_self_application"
+      ],
+      "maps_to_residents": [
+        "R_relation_typing",
+        "R_typed_open_seat",
+        "R_engine_carrier",
+        "R_xi_continuity",
+        "R_store_projections",
+        "R_cross_store_transport",
+        "R_havs_witness",
+        "R_pseudopile_residue",
+        "R_outer_interpreter"
+      ],
+      "pie_inference": "The residents and hyperedges are constructed from these distinctions; no plugin-conformance verdict is inferred here.",
+      "provenance_class": "USER_SUPPLIED_CONVERSATION_SOURCE",
+      "reference": "piles/compare_verify/SOURCE_PROSE_v0_1.md",
+      "source_contribution": "Supplies the distinction between provenance and executable ancestry, typed open seats, corrected Xi meaning, storage-projection candidate, H_AVS separation, pseudo-pile residue, and intended later comparison.",
+      "user_cross_connection": "After construction, collide this pile with the actual plugin."
+    },
+    {
+      "attribution_boundary": "Defines ENGINE carrier/order; does not by itself witness current plugin recovery across stores.",
+      "id": "C_engine_equation",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Newest ENGINE model/prototype carrier",
+      "maps_to_hyperedges": [
+        "E_engine_xi",
+        "E_self_application"
+      ],
+      "maps_to_residents": [
+        "R_engine_carrier"
+      ],
+      "pie_inference": "Constrains R_engine_carrier and its comparison coordinates.",
+      "provenance_class": "REPOSITORY_NORMATIVE_SPECIFICATION",
+      "reference": "releases/PIE_ENGINE_MODEL_PROTOTYPE_BUILDING_v0_1.md",
+      "source_contribution": "Supplies the PlanUpdate -> ENGINE -> stage/world/return -> successor carrier equation.",
+      "user_cross_connection": "Used to reject filesystem-root semantics as the ENGINE law."
+    },
+    {
+      "attribution_boundary": "Defines continuity/dispatch/commit obligations; does not certify any physical storage realization.",
+      "id": "C_continuity_theorem",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "First-order continuity and coherent commit theorem",
+      "maps_to_hyperedges": [
+        "E_engine_xi",
+        "E_xi_projection_transport",
+        "E_self_application"
+      ],
+      "maps_to_residents": [
+        "R_engine_carrier",
+        "R_xi_continuity",
+        "R_store_projections",
+        "R_cross_store_transport"
+      ],
+      "pie_inference": "Forces logical continuity to remain distinct from one store path.",
+      "provenance_class": "REPOSITORY_NORMATIVE_THEOREM",
+      "reference": "piles/pie_plugin_continuity_v0_1/THEOREM_FIRST_ORDER_SPECIFICATION_BEFORE_SECOND_ORDER_REALIZATION_v0_1.md",
+      "source_contribution": "Supplies C_Xi, LawfulDispatch_A, Recover_Xi(parent/successor), and CoherentCommit_Xi.",
+      "user_cross_connection": "Grounds the correction that unknown_engine cannot be resolved merely by selecting a root."
+    },
+    {
+      "attribution_boundary": "Supplies the pile/continuity law; it does not identify current physical heads as one Xi.",
+      "id": "C_ratio_append_law",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Ratio Construendi Xi append-only law",
+      "maps_to_hyperedges": [
+        "E_xi_projection_transport"
+      ],
+      "maps_to_residents": [
+        "R_xi_continuity",
+        "R_store_projections",
+        "R_cross_store_transport"
+      ],
+      "pie_inference": "Makes disappearance across a store switch a continuity/recovery question rather than automatic deletion.",
+      "provenance_class": "REPOSITORY_ANCESTRAL_GRAMMAR",
+      "reference": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "source_contribution": "Supplies Xi_n+1 = Xi_n union the next admitted construction record.",
+      "user_cross_connection": "Supports one logical Xi across multiple projections."
+    },
+    {
+      "attribution_boundary": "Evidence only for the declared H_AVS comparison and its executable producer ancestry.",
+      "id": "C_havs_result",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "H_AVS scoped comparison result",
+      "maps_to_hyperedges": [
+        "E_executable_lift",
+        "E_observation_separation"
+      ],
+      "maps_to_residents": [
+        "R_relation_typing",
+        "R_typed_open_seat",
+        "R_havs_witness"
+      ],
+      "pie_inference": "Supports the executable/provenance distinction and typed-seat interpretation; supplies no pseudo-pile or cross-store ENGINE proof.",
+      "provenance_class": "GENERATED_MEASURED_ARTIFACT",
+      "reference": "runs/analytical_virtual_system_compiler_v0_1/H_AVS_comparison_v0_1.json",
+      "source_contribution": "Supplies the generated child whose executable compiler/runtime ancestry was admitted and forced within the declared fiber.",
+      "user_cross_connection": "The user explicitly preserved this as a successful result."
+    },
+    {
+      "attribution_boundary": "These files are executable parents for H_AVS; their presence does not establish general scientific provenance or Xi continuity.",
+      "id": "C_havs_producers",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "H_AVS executable compiler and runtime parents",
+      "maps_to_hyperedges": [
+        "E_executable_lift"
+      ],
+      "maps_to_residents": [
+        "R_relation_typing",
+        "R_havs_witness"
+      ],
+      "pie_inference": "Binds the H_AVS witness to runnable parents without generalizing beyond its fiber.",
+      "provenance_class": "EXECUTABLE_SOURCE_ANCESTRY",
+      "reference": [
+        "tools/run_analytical_virtual_system_compiler_v0_1.py",
+        "tools/analytical_virtual_system_runtime_v0_1.py"
+      ],
+      "source_contribution": "Supplies the executable ancestry whose exact bindings cleared NEEDS_BINDINGS.",
+      "user_cross_connection": "Distinguishes the successful atlas binding from the untraced pseudo-pile."
+    }
+  ],
+  "construction_triad": {
+    "action": "preserve distinct claims and corrections, intersect them through their shared invariants, retain rejected hypotheses as historical constituents, and expose a comparison-ready pile without auditing the plugin yet",
+    "actionable_surface": "typed status semantics, provenance and executable ancestry, ENGINE identity and recovery, logical Xi continuity, physical store projections, cross-store transport, the H_AVS witness, the untraced pseudo-pile, and the LLM-facing status interface",
+    "actor": "a source-bound Ratio Construendi pile construction over the user's correction chain and cited ENGINE/Xi laws"
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "historical_parent_epoch": {
+    "comparison_deferred": "This pile is constructed from the supplied prose and its cited laws. Comparison with the current plugin is a subsequent operation.",
+    "correction_chain": [
+      "initial forced/durable versus gauge/provenance interpretation",
+      "NEEDS_BINDINGS re-read as a located construction demand",
+      "H_AVS executable-ancestry witness",
+      "process-local ENGINE identity hypothesis rejected",
+      "Xi-root-local resolution rejected as theory",
+      "physical roots retained only as projections of one logical Xi"
+    ],
+    "parent_piles": [
+      "pie_plugin_continuity_v0_1",
+      "same_same_coordinate_grid_v0_1"
+    ],
+    "immediate_parent": {
+      "path": "PIE_v2.0/piles/compare_verify/PILE_SPEC_v0_1.json",
+      "sha256": "4b3523de650823d16f38dbd7b0248a0e39aad2428404a055602099a7cd440ee2",
+      "preservation_law": "All nine result residents, six result hyperedges, six original constituents, and their source attribution remain unchanged."
+    },
+    "successor_parent": {
+      "path": "PIE_v2.0/piles/compare_verify/PILE_SPEC_v0_2.json",
+      "sha256": "d9026c3f792831acc4702eb84319de2c7dfb8b506a03b84d947cd6eb14284958",
+      "preservation_law": "All nine result residents and the attached eleven-coordinate mechanism remain unchanged; v0.3 adds only the compiled adjacent-specification pressure chart."
+    }
+  },
+  "hyperedges": [
+    {
+      "id": "E_executable_lift",
+      "joint_obligations": [
+        "NEEDS_BINDINGS names the missing executable relation; supplying exact executable parents must preserve provenance while adding runnable authority.",
+        "Successful scoped forcing must not erase the prior diagnostic seat."
+      ],
+      "members": [
+        "R_relation_typing",
+        "R_typed_open_seat",
+        "R_havs_witness"
+      ]
+    },
+    {
+      "id": "E_engine_xi",
+      "joint_obligations": [
+        "ENGINE progression is lawful only when the parent and successor are recoverable through logical Xi.",
+        "An unknown ENGINE read is a recovery obligation until deletion or absence is separately proved."
+      ],
+      "members": [
+        "R_engine_carrier",
+        "R_xi_continuity"
+      ]
+    },
+    {
+      "id": "E_xi_projection_transport",
+      "joint_obligations": [
+        "Every physical root is registered as a projection, not an independent Xi.",
+        "Cross-store recovery preserves engine identity, transaction, parent, content hash, and append-only continuity."
+      ],
+      "members": [
+        "R_xi_continuity",
+        "R_store_projections",
+        "R_cross_store_transport"
+      ]
+    },
+    {
+      "id": "E_status_delivery",
+      "joint_obligations": [
+        "The receiving interface carries the typed role and next required relation, not only an error-shaped token.",
+        "Conventional error inference cannot silently override the source contract."
+      ],
+      "members": [
+        "R_typed_open_seat",
+        "R_outer_interpreter"
+      ]
+    },
+    {
+      "id": "E_observation_separation",
+      "joint_obligations": [
+        "Keep the valid H_AVS result, untraced pseudo-pile, and ENGINE reachability event as three independently sourced observations until an explicit comparison proves a relation."
+      ],
+      "members": [
+        "R_havs_witness",
+        "R_pseudopile_residue",
+        "R_engine_carrier"
+      ]
+    },
+    {
+      "id": "E_self_application",
+      "joint_obligations": [
+        "The plugin must preserve its own continuity and status semantics across restart/compaction cuts if it claims to mediate those properties for other tasks."
+      ],
+      "members": [
+        "R_engine_carrier",
+        "R_xi_continuity",
+        "R_outer_interpreter"
+      ]
+    }
+  ],
+  "pile_id": "compare_verify_plugin_intent_collision_v0_3",
+  "residents": [
+    {
+      "aptitudo": "distinguish historical descent from authority-bearing runnable parent membership",
+      "id": "R_relation_typing",
+      "independence_family": "relation_semantics",
+      "obligations": [
+        "Never let a hash lineage alone confer executable authority.",
+        "Expose the lawful lift or admitted executable parent when the executable relation is required."
+      ],
+      "relation": "PROVENANCE_ANCESTRY_IS_NOT_EXECUTABLE_ADMISSION",
+      "scope": "atlas and intake relation typing",
+      "source_ids": [
+        "S_prose",
+        "S_havs",
+        "S_havs_compiler",
+        "S_havs_runtime"
+      ],
+      "valentia": "FORCED_BY_H_AVS_BINDING_EXPERIMENT_WITHIN_DECLARED_FIBER"
+    },
+    {
+      "aptitudo": "interpret NEEDS_BINDINGS, open witness, and carried residue as typed result coordinates when their contracts say so",
+      "id": "R_typed_open_seat",
+      "independence_family": "status_semantics",
+      "obligations": [
+        "Preserve the named missing relation.",
+        "Do not translate a located seat into conventional failure without its typed contract."
+      ],
+      "relation": "PARTIAL_MAP_BOTTOM_LOCATES_MISSING_STRUCTURE",
+      "scope": "PIE status and result semantics",
+      "source_ids": [
+        "S_prose",
+        "S_havs"
+      ],
+      "valentia": "SUPPORTED_BY_H_AVS_COMPILE_AFTER_EXECUTABLE_BINDING"
+    },
+    {
+      "aptitudo": "carry recoverable parent, aperture, authority, residue, stopping state, stage consequences, and successor identity",
+      "id": "R_engine_carrier",
+      "independence_family": "engine_process",
+      "obligations": [
+        "Recover parent before lawful dispatch.",
+        "Recover successor after commit.",
+        "Do not infer deletion from a null projection read."
+      ],
+      "relation": "RECOVERABLE_ENGINE_PROCESS",
+      "scope": "PlanUpdate through ENGINE stages, world return, and successor",
+      "source_ids": [
+        "S_prose",
+        "S_engine",
+        "S_continuity_theorem"
+      ],
+      "valentia": "NORMATIVE_SOURCE_BOUND_ENGINE_LAW"
+    },
+    {
+      "aptitudo": "retain parent, proposal, route, action, consequence, residue, close, child, and successor as one recoverable chain",
+      "id": "R_xi_continuity",
+      "independence_family": "logical_continuity",
+      "obligations": [
+        "Xi_n must embed in Xi_n+1.",
+        "Every coherent commit names one transaction and recovers each resident parent.",
+        "Xi must not be identified with one filesystem root."
+      ],
+      "relation": "ONE_LOGICAL_APPEND_ONLY_CONTINUITY_COORDINATE",
+      "scope": "transaction, receipt, lineage, return, and recovery",
+      "source_ids": [
+        "S_prose",
+        "S_continuity_theorem",
+        "S_ratio"
+      ],
+      "valentia": "NORMATIVE_SOURCE_BOUND_CONTINUITY_LAW"
+    },
+    {
+      "aptitudo": "encode a recoverable subset or representation of logical Xi at a client/store boundary",
+      "id": "R_store_projections",
+      "independence_family": "storage_realization",
+      "obligations": [
+        "Do not treat the currently visible store as the complete Xi.",
+        "Retain store identity and content hashes without promoting paths into continuity law."
+      ],
+      "relation": "PHYSICAL_STORE_IS_A_PROJECTION_OF_XI",
+      "scope": "Codex, Claude, portable, and repository storage realizations",
+      "source_ids": [
+        "S_prose",
+        "S_continuity_theorem",
+        "S_ratio"
+      ],
+      "valentia": "USER_DERIVED_CANDIDATE_REQUIRING_PLUGIN_COMPARISON"
+    },
+    {
+      "aptitudo": "resolve content-derived ENGINE identities through registered store/location/hash/transaction/parent bindings and invariant-preserving transports",
+      "id": "R_cross_store_transport",
+      "independence_family": "storage_realization",
+      "obligations": [
+        "Recover engine identity independently of the currently selected physical root.",
+        "Require Decode_k(T_h_to_k(Encode_h(x))) = x for admitted transports.",
+        "Preserve parent and transaction bindings."
+      ],
+      "relation": "REGISTERED_PROJECTION_TRANSPORT_AND_RECOVERY",
+      "scope": "recovery across physical Xi projections",
+      "source_ids": [
+        "S_prose",
+        "S_continuity_theorem",
+        "S_ratio"
+      ],
+      "valentia": "CANDIDATE_CONSTRUCTION_NOT_YET_COMPARED_WITH_PLUGIN"
+    },
+    {
+      "aptitudo": "demonstrate that executable compiler/runtime parents clear the located binding demand and yield a scoped forcing verdict",
+      "id": "R_havs_witness",
+      "independence_family": "experimental_witness",
+      "obligations": [
+        "Keep the verdict scoped to the declared fiber.",
+        "Do not reinterpret this successful atlas result as evidence about the separate pseudo-pile."
+      ],
+      "relation": "EXECUTABLE_ANCESTRY_BINDING_WITNESS",
+      "scope": "H_AVS comparison receipt",
+      "source_ids": [
+        "S_prose",
+        "S_havs",
+        "S_havs_compiler",
+        "S_havs_runtime"
+      ],
+      "valentia": "MEASURED_FORCED_WITHIN_DECLARED_FIBER"
+    },
+    {
+      "aptitudo": "retain the reported pseudo-pile as a named comparison target without inventing its identity, cause, or ancestry",
+      "id": "R_pseudopile_residue",
+      "independence_family": "unresolved_artifact",
+      "obligations": [
+        "Recover the exact artifact before comparison.",
+        "Do not collapse its cause into H_AVS, ENGINE, or Xi continuity."
+      ],
+      "relation": "UNRECOVERED_SEPARATE_PSEUDO_PILE_ARTIFACT",
+      "scope": "fresh-LLM pile construction behavior",
+      "source_ids": [
+        "S_prose"
+      ],
+      "valentia": "OPEN_SOURCE_BINDING"
+    },
+    {
+      "aptitudo": "preserve typed status semantics across the plugin/LLM boundary",
+      "id": "R_outer_interpreter",
+      "independence_family": "interface_delivery",
+      "obligations": [
+        "Deliver the result contract with the label.",
+        "Prevent the receiving LLM from needing to infer whether a status is failure, diagnosis, seat, or certification."
+      ],
+      "relation": "TYPED_RESULT_TO_UNTYPED_LABEL_TO_CONVENTIONAL_GUESS",
+      "scope": "plugin-to-LLM delivery surface",
+      "source_ids": [
+        "S_prose"
+      ],
+      "valentia": "RECURRING_USER_OBSERVATION_REQUIRING_IMPLEMENTATION_COMPARISON"
+    }
+  ],
+  "unknown": "What remains constructible, distinguishable, and recoverable when the user's corrected account of typed open seats, executable ancestry, ENGINE continuity, one logical Xi, physical storage projections, and the observed H_AVS witness act together; and what exact comparison object should later be collided with the plugin actually implemented?",
+  "initial_residue": [
+    "Actual plugin comparison is deliberately deferred until this source-bound pile exists.",
+    "The exact fresh-LLM pseudo-pile artifact and producer trace remain unrecovered.",
+    "Registered Xi projection transport is a source-derived construction candidate, not an implementation witness.",
+    "The actual installed/running plugin has not yet been inserted as the comparison candidate.",
+    "The eleven-coordinate mechanism is attached as a mechanism projection, not added as eleven competing result residents.",
+    "The recursive 8+3 control shell remains a distinct routing chart."
+  ],
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "comparison_mechanism": {
+    "state": "SOURCE_BOUND_MECHANISM_ATTACHED_CANDIDATE_NOT_YET_INSERTED",
+    "result_face": {
+      "path": "PIE_v2.0/piles/compare_verify/PILE_SPEC_v0_1.json",
+      "sha256": "4b3523de650823d16f38dbd7b0248a0e39aad2428404a055602099a7cd440ee2",
+      "resident_count": 9,
+      "resident_ids": [
+        "R_relation_typing",
+        "R_typed_open_seat",
+        "R_engine_carrier",
+        "R_xi_continuity",
+        "R_store_projections",
+        "R_cross_store_transport",
+        "R_havs_witness",
+        "R_pseudopile_residue",
+        "R_outer_interpreter"
+      ],
+      "interpretation": "These nine residents are the distinctions recovered from the correction chain; they are not incomplete seats 1 through 9."
+    },
+    "eleven_coordinate_chart": {
+      "path": "PIE_v2.0/piles/compare_verify/ELEVEN_PRESSURE_CHART_v0_1.json",
+      "sha256": "14b79294be1cf3d974e9ad3ac98ce4f00bd2501fcb73a6dc9d896e70211c146f",
+      "coordinate_count": 11,
+      "bands": [
+        {
+          "id": "B_1_3",
+          "seats": [
+            1,
+            2,
+            3
+          ],
+          "role": "Establish a typed object, its complete split, and an actual candidate field."
+        },
+        {
+          "id": "B_4_7",
+          "seats": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "role": "Construction/recovery kernel: select, materialize, preserve branches, recover generator."
+        },
+        {
+          "id": "B_8",
+          "seats": [
+            8
+          ],
+          "role": "Emit one bounded close from the recovered construction."
+        },
+        {
+          "id": "B_9_11",
+          "seats": [
+            9,
+            10,
+            11
+          ],
+          "role": "Render and compare, carry the complete typed result and residue, then return/reseed it."
+        }
+      ],
+      "role": "C01-C08 construct and recover the object; C09-C11 render/compare, carry without erasure, and return/reseed the result."
+    },
+    "constructed_expansion": {
+      "pile": {
+        "path": "PIE_v2.0/piles/compare_verify/MECHANISM_PILE_SPEC_v0_1.json",
+        "sha256": "2ffddab1f705eb349991e33aa8f067414f1195b6d505f14261e5e4fd8f301e2b"
+      },
+      "source_snapshot": {
+        "path": "PIE_v2.0/piles/compare_verify/MECHANISM_SOURCE_SNAPSHOT_v0_1.json",
+        "sha256": "41470aa051b0795c69c4f1211ff231a47921ae9d100402e3522928ee42891404"
+      },
+      "factory_receipt": {
+        "path": "PIE_v2.0/piles/compare_verify/MECHANISM_FACTORY_RECEIPT_v0_1.json",
+        "sha256": "903f61dcdfaf735735e2476ccf59b4328e4b651c6b2ae752e3341d6b34fad562"
+      },
+      "execution_witness": {
+        "path": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/forcing-returns/1ca30ec5df7dced5adb071cbc3e0ce7363c47a9118262f2f363ba90ba7ef1ca5.json",
+        "sha256": "c50783da3d669a02595b31c93717964e63a9433b252a9ad81f4e9bb08789e20c"
+      },
+      "certificate_scope": "CONSTRUCTED_SOURCE_BOUND_PILE_NOT_REALIZATION_OR_PROMOTION"
+    },
+    "recursive_control_overlay": {
+      "chart": "Gamma_8 plus {A_in,A_out,A_up}",
+      "relation": "SEPARATE_ROUTING_OVERLAY_NOT_ELEVEN_STAGE_CHRONOLOGY",
+      "source_id": "S_control_shell"
+    },
+    "collision_contract": {
+      "next_candidate": "actual installed/running PIE plugin snapshot",
+      "required_common_coordinates": "the eleven-coordinate mechanism chart, the preserved nine-resident result face, and the nine-resident adjacent-specification pressure chart",
+      "prohibition": "No matched/weaker/open verdict may be authored before the plugin candidate is constructed and collided.",
+      "current_candidate_fiber": "UNINSTANTIATED_CANDIDATE_FIBER"
+    }
+  },
+  "adjacent_specification_pressure_expansion": {
+    "state": "SOURCE_BOUND_CONSTRUCTED_PRESSURE_CHART_PLUGIN_CANDIDATE_NOT_YET_INSERTED",
+    "selection_law": "Admit only fragments permitting plausible surface-equivalent but runtime-distinct implementations; exclude purely mechanical conformance checks.",
+    "pressure_chart": {
+      "path": "PIE_v2.0/piles/compare_verify/ADJACENT_SPEC_PRESSURES_v0_1.json",
+      "sha256": "9c2f126ad192615ef64aef56fa70c8c91cef101f9f2782d69ebdcdaabe0cab1c",
+      "resident_count": 9,
+      "hyperedge_count": 4
+    },
+    "readable_note": {
+      "path": "PIE_v2.0/piles/compare_verify/ADJACENT_SPEC_PRESSURES_v0_1.md",
+      "sha256": "71ad6a88b02c2bd0ca0d3c767223706c568d36716875b9a2b45a9abf90a5e614"
+    },
+    "source_snapshot": {
+      "path": "PIE_v2.0/piles/compare_verify/ADJACENT_SOURCE_SNAPSHOT_v0_1.json",
+      "sha256": "9bdc23b89f0272ad157f9a4bc493a5f5ae6a78dd0aa891b95b913b31826b0947"
+    },
+    "factory_receipt": {
+      "path": "PIE_v2.0/piles/compare_verify/ADJACENT_FACTORY_RECEIPT_v0_1.json",
+      "sha256": "fbce6afa3c116f87b328508810e2b8b577845b535e784748da39f8f921f89a14"
+    },
+    "execution_witness": {
+      "path": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/forcing-returns/3901194bd9ec3821bbc9fa58b831d3909160340e3bc1f2a54439ae3133344f93.json",
+      "sha256": "0b61cdbc1881d9df5c3892a56ddf3a99a00dd445dc36a2bdafcea1dc06b09a3a"
+    },
+    "certificate_scope": "CONSTRUCTED_SOURCE_BOUND_PILE_NOT_REALIZATION_OR_PROMOTION",
+    "candidate_fiber": "UNINSTANTIATED_CANDIDATE_FIBER"
+  }
+}

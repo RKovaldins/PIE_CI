@@ -1,0 +1,48 @@
+{
+  "schema": "pie_interface_measurement_pullback_v0_1",
+  "date": "2026-08-20",
+  "operator": "PIEMainOperatorV12::temporal_pullback_recovery",
+  "tool_surface": "Pullback_tau",
+  "direct_read": "transport a later lawful face back onto an earlier missing face without reversing causation",
+  "obstruction_class": "missing_ledger",
+  "registry": "interface_measurement_registry_v0_1",
+  "results": {
+    "m_5": {
+      "name": "depth_warp",
+      "status": "absent",
+      "reason": "no downstream operational realization exists yet",
+      "downstream_realized": false,
+      "invariants_ok": true,
+      "causal_order_preserved": true,
+      "realization_sites": [],
+      "carried_residue": [
+        "m_5_built_before_ancestry_was_recovered"
+      ],
+      "prior_declared_status": "CARRIED_UNSEATED_DESCENDANT"
+    },
+    "m_6": {
+      "name": "ring_layer_line_element",
+      "status": "temporally_recoverable_missing",
+      "reason": "upstream absence is retyped as temporally recoverable because the same lawful route is operationally realized downstream",
+      "downstream_realized": true,
+      "invariants_ok": true,
+      "causal_order_preserved": true,
+      "realization_sites": [
+        "orchestrator\\run_pie_curvature_memory_v0_1.py::exp\\s*\\(\\s*-2",
+        "tools\\run_warp_stack_memory_core_update_audit_v0_1.py::exp\\s*\\(\\s*-2"
+      ],
+      "carried_residue": [
+        "m_6_built_before_ancestry_was_recovered"
+      ],
+      "prior_declared_status": "CARRIED_BUILT_SOURCE"
+    }
+  },
+  "temporally_recoverable": [
+    "m_6"
+  ],
+  "absent": [
+    "m_5"
+  ],
+  "typed_read": "a slot whose route executes downstream has its missing receipt retyped as temporally recoverable; a slot with no realization stays absent and no pullback is available to it",
+  "verdict": "PULLBACK_PARTIAL_RECOVERY"
+}

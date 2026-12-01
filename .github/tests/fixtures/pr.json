@@ -1,0 +1,42 @@
+{
+  "repository": {
+    "id": 12345,
+    "full_name": "owner/pie-dev",
+    "default_branch": "main"
+  },
+  "sender": {
+    "id": 101,
+    "login": "maintainer",
+    "type": "User"
+  },
+  "action": "opened",
+  "pull_request": {
+    "id": 901,
+    "number": 8,
+    "title": "Candidate repair",
+    "body": "/pie review\nFixes #7",
+    "updated_at": "2026-12-01T10:00:00Z",
+    "user": {
+      "id": 101,
+      "login": "maintainer",
+      "type": "User"
+    },
+    "base": {
+      "ref": "main",
+      "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "repo": {
+        "id": 12345,
+        "full_name": "owner/pie-dev",
+        "default_branch": "main"
+      }
+    },
+    "head": {
+      "ref": "fix",
+      "sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "repo": {
+        "id": 222,
+        "full_name": "contributor/fork"
+      }
+    }
+  }
+}

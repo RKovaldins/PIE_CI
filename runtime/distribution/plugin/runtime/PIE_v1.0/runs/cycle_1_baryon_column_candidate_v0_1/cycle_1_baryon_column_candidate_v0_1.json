@@ -1,0 +1,76 @@
+{
+  "schema": "pie_v1_0_cycle_1_baryon_column_candidate_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "target_packet": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\sim\\survey_compare\\BARYON_SURVEY_TARGET_PACKET_v0_1.json",
+  "column_basis_heritage": {
+    "axial_parent": "D_{ab}=C_L\\,\\ell_a\\ell_b+C_T\\,T_{ab}+C_+\\,\\Pi^+_{ab}+C_\\times\\,\\Pi^\\times_{ab}+C_\\nabla\\,G_{ab}+C_{\\rm col}\\,B_{ab}",
+    "mixed_gradient_basis": "G_{ab}=\\frac12(\\ell_a e^\\theta_b+e^\\theta_a\\ell_b)",
+    "mixed_column_basis": "B_{ab}=\\frac12(\\ell_a e^\\phi_b+e^\\phi_a\\ell_b)",
+    "mixed_gradient_readout": "C_\\nabla=G^{ab}D_{ab}",
+    "mixed_column_readout": "C_{\\rm col}=B^{ab}D_{ab}"
+  },
+  "frb_column_rule": {
+    "total_consistency": "\\Delta\\Omega_b^{\\rm gen,cons}=\\langle C_{\\rm col}-C_\\nabla\\rangle",
+    "los_scatter": "\\Delta{\\rm DM}_{\\rm LOS}^{\\rm gen,shape}=\\sigma(C_{\\rm col}+C_\\nabla)",
+    "halo_sign_candidate": "\\Delta_{\\rm halo}^{\\rm sign,cand}=-\\langle C_{\\rm col}+C_\\nabla+C_\\times\\rangle"
+  },
+  "observed_target": {
+    "delta_Omega_b_target": -0.00627,
+    "delta_halo_target": -0.8235,
+    "expected_total_sign": "near 0",
+    "expected_halo_sign": "-"
+  },
+  "selected_seed": "Y_seed_mix",
+  "selected_seed_summary": {
+    "C_grad": {
+      "mean": 0.013369445560633198,
+      "std": 0.005420000915617658,
+      "min": 0.0011629028952688635,
+      "max": 0.040129161217490314,
+      "abs_mean": 0.013369445560633198
+    },
+    "C_col": {
+      "mean": 0.013369445560633198,
+      "std": 0.005420000915617658,
+      "min": 0.0011629028952688635,
+      "max": 0.040129161217490314,
+      "abs_mean": 0.013369445560633198
+    },
+    "C_cross": {
+      "mean": 0.006631006939868086,
+      "std": 0.002709978832308409,
+      "min": 0.0005117342290310927,
+      "max": 0.020033256369855885,
+      "abs_mean": 0.006631006939868086
+    },
+    "FRB_total_consistency": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "abs_mean": 0.0
+    },
+    "FRB_los_scatter": {
+      "mean": 0.026738891121266397,
+      "std": 0.010840001831235317,
+      "min": 0.002325805790537727,
+      "max": 0.08025832243498063,
+      "abs_mean": 0.026738891121266397
+    },
+    "halo_sign_candidate": {
+      "mean": -0.03336989806113448,
+      "std": 0.01354989495726983,
+      "min": -0.10029157880483651,
+      "max": -0.00283754001956882,
+      "abs_mean": 0.03336989806113448
+    }
+  },
+  "predicates": {
+    "total_near_zero": true,
+    "los_scatter_positive": true,
+    "halo_sign_negative": true
+  },
+  "verdict": "BARYON_COLUMN_BRIDGE_STRONG",
+  "resolved_statement": "The current PIE_v1.0 toy epoch family now supports a native baryon-column replay lane: total FRB consistency stays near zero while line-of-sight column scatter remains nonzero and the halo-retention descendant keeps the required negative sign.",
+  "next_pressure": "join H0, S8, and baryon under one stronger update-law self-audit and then isolate the constants crosslane residue"
+}

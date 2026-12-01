@@ -1,0 +1,17 @@
+{
+  "description": "Ensure a single Codex-owned Serena HTTP server bound to PIE_v1.0.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/Users/Administrator/.codex/serena-singleton/ensure_serena.ps1 -Hook",
+            "timeout": 180,
+            "statusMessage": "Connecting to the single Serena server"
+          }
+        ]
+      }
+    ]
+  }
+}

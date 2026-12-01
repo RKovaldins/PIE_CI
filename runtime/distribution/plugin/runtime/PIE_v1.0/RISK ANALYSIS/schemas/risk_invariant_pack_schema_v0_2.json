@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-operational-invariant-pack-v0.2",
+  "title": "PIE Operational Invariant Risk Pack with Dependency and Compound Routes",
+  "type": "object",
+  "required": [
+    "schema",
+    "pack_id",
+    "domain_binding",
+    "operational_invariants"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-operational-invariant-pack-v0.2"},
+    "pack_id": {"type": "string", "minLength": 1},
+    "domain_binding": {
+      "type": "object",
+      "required": ["domain_id", "domain_label"],
+      "properties": {
+        "domain_id": {"type": "string", "minLength": 1},
+        "domain_label": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    },
+    "operational_invariants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "invariant_id",
+          "statement",
+          "scope",
+          "metric",
+          "comparator",
+          "threshold",
+          "unit",
+          "horizon",
+          "consequence",
+          "observables"
+        ],
+        "properties": {
+          "invariant_id": {"type": "string", "minLength": 1},
+          "statement": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "metric": {"type": "string", "minLength": 1},
+          "comparator": {"enum": [">=", ">", "<=", "<", "==", "!="]},
+          "threshold": {"type": ["number", "string", "boolean"]},
+          "unit": {"type": "string"},
+          "horizon": {
+            "type": "object",
+            "required": ["kind", "value", "unit"]
+          },
+          "consequence": {
+            "type": "object",
+            "required": ["end_state_id", "description", "severity_ordinal"]
+          },
+          "observables": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string"}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "admitted_pressures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pressure_id", "kind", "target_metric"],
+        "properties": {
+          "pressure_id": {"type": "string", "minLength": 1},
+          "kind": {"type": "string", "minLength": 1},
+          "target_metric": {"type": "string", "minLength": 1},
+          "affected_invariants": {
+            "type": "array",
+            "items": {"type": "string"}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "dependency_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "dependency_id",
+          "support_invariant_id",
+          "target_invariant_id",
+          "description"
+        ],
+        "properties": {
+          "dependency_id": {"type": "string", "minLength": 1},
+          "support_invariant_id": {"type": "string", "minLength": 1},
+          "target_invariant_id": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "compound_pressures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "compound_id",
+          "member_pressure_ids",
+          "affected_invariants",
+          "combination_rule",
+          "description"
+        ],
+        "properties": {
+          "compound_id": {"type": "string", "minLength": 1},
+          "member_pressure_ids": {
+            "type": "array",
+            "minItems": 2,
+            "items": {"type": "string"}
+          },
+          "affected_invariants": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string"}
+          },
+          "combination_rule": {"enum": ["all", "any", "declared_joint_route"]},
+          "description": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "seed_risks": {"type": "array", "items": {"type": "object"}},
+    "risk_categories": {"type": "array", "items": {"type": "object"}},
+    "likelihood_models": {"type": "array", "items": {"type": "object"}}
+  },
+  "anyOf": [
+    {"required": ["admitted_pressures"]},
+    {"required": ["seed_risks"]},
+    {"required": ["dependency_links"]}
+  ],
+  "additionalProperties": false
+}
+

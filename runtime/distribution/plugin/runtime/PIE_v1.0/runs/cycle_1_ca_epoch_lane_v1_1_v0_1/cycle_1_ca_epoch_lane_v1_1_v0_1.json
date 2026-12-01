@@ -1,0 +1,67 @@
+{
+  "schema": "pie_v1_1_cycle_1_ca_epoch_lane_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_15",
+  "grid": 48,
+  "steps": 18,
+  "selected_stats": {
+    "min": 0.3131429366440849,
+    "mean": 0.32508358485623584,
+    "max": 0.34188203668774714
+  },
+  "interface_stats": {
+    "min": 0.002921667122838331,
+    "mean": 0.007696211466063401,
+    "max": 0.013943537798502877
+  },
+  "reservoir_stats": {
+    "min": 0.010788570475206306,
+    "mean": 0.022586733445952314,
+    "max": 0.03603315871457693
+  },
+  "q_q_mean": 0.8777732573627989,
+  "lambda_eff_mean": 2.255397194522729,
+  "carried_residue_active": true,
+  "exports": {
+    "composite_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\cycle_1_ca_epoch_lane_v1_1_v0_1_composite.png",
+    "panel_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\cycle_1_ca_epoch_lane_v1_1_v0_1_panel.png",
+    "selected_face_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\faces\\selected_final.png",
+    "interface_face_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\faces\\interface_final.png",
+    "reservoir_face_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\faces\\reservoir_final.png",
+    "gif": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\cycle_1_ca_epoch_lane_v1_1_v0_1.gif",
+    "frame_count": 19,
+    "frame_paths": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_000.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_001.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_002.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_003.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_004.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_005.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_006.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_007.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_008.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_009.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_010.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_011.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_012.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_013.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_014.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_015.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_016.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_017.png",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\frames\\step_018.png"
+    ],
+    "main_render_packet": {
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet",
+      "question_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\visual_question.md",
+      "operator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\visual_operator.md",
+      "payload_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\visual_payload.json",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\visual_manifest.json",
+      "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\audits\\visual_recoverability_audit.json",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_ca_epoch_lane_v1_1_v0_1\\visual_packets\\cycle_1_ca_epoch_lane_panel_packet\\renders\\cycle_1_ca_epoch_lane_panel_packet.png",
+      "render_hash": "c0ff6f127314a8158e38c9c0045a67ecb4b380d53f1b40e7b32ad8aa47f139c3",
+      "payload_hash": "ccaf1c3123fb7bf9254b7fc080685a8a2de4e3cc36e2d26e7dee594fcf467fb6",
+      "verdict": "PASS"
+    }
+  },
+  "resolved_statement": "The carried-residue lane now replays lawfully under PIE_v1.1 and exports readable face-separated CA artifacts inside a recoverability packet instead of a single dim blended image."
+}

@@ -1,0 +1,25 @@
+{
+  "repository": {
+    "id": 12345,
+    "full_name": "owner/pie-dev",
+    "default_branch": "main"
+  },
+  "sender": {
+    "id": 101,
+    "login": "maintainer",
+    "type": "User"
+  },
+  "action": "opened",
+  "issue": {
+    "id": 900,
+    "number": 7,
+    "title": "Finite receiver regression",
+    "body": "/pie run\nReproduction: expected two survivors.",
+    "updated_at": "2026-12-01T10:00:00Z",
+    "user": {
+      "id": 101,
+      "login": "maintainer",
+      "type": "User"
+    }
+  }
+}

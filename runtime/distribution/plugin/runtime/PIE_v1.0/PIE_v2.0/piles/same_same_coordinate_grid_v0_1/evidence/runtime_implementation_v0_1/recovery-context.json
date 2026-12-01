@@ -1,0 +1,66 @@
+{
+  "obligation": {
+    "scope": "pilot_incremental_atlas",
+    "gauge": "exact_source_binding",
+    "invariant": "retained unaffected ancestry",
+    "variables": {
+      "inputs": "Int",
+      "affected": "Int",
+      "history_preserved": "Bool"
+    },
+    "field": [],
+    "formal": [
+      {
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "inputs"
+            },
+            1
+          ]
+        },
+        "source": {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\request-inputs.json",
+          "sha256": "5e9324be43bec20bdaa730dc683992cd7ae097e91f9667c8005c98479a41c22c"
+        }
+      }
+    ],
+    "context": [],
+    "unencoded_residue": [],
+    "goal": {
+      "op": "eq",
+      "args": [
+        {
+          "var": "history_preserved"
+        },
+        true
+      ]
+    },
+    "alternative_ids": [
+      "pilot::incremental_atlas"
+    ],
+    "candidate": {
+      "level": "process",
+      "route": "Sort_2",
+      "description_only": false,
+      "enacts_change": false
+    },
+    "coverage": {
+      "complete": true,
+      "boundary": "this single declared source-bound pilot capability, not every possible tool",
+      "source": {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\request-inputs.json",
+        "sha256": "5e9324be43bec20bdaa730dc683992cd7ae097e91f9667c8005c98479a41c22c"
+      }
+    }
+  },
+  "execution_authorized": true,
+  "changed_artifacts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\pilot-interface.json"
+  ],
+  "primary_artifact": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_pie_forcing_pilot_v0_1.py",
+  "admitted_files": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_pie_forcing_pilot_v0_1.py"
+  ]
+}

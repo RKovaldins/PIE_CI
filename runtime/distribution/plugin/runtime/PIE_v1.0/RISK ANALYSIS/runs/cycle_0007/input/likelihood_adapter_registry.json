@@ -1,0 +1,127 @@
+{
+  "adapters": [
+    {
+      "adapter_id": "authorization_empirical_rate",
+      "horizon": {
+        "unit": "service_hour",
+        "value": 1000
+      },
+      "model_kind": "empirical_rate",
+      "parameters": {
+        "event_count": 2,
+        "exposure": {
+          "unit": "service_hour",
+          "value": 1000
+        }
+      },
+      "provenance": {
+        "assumptions": [
+          "event definition is stable over the declared exposure",
+          "exposure ledger covers the same service scope"
+        ],
+        "method_id": "events_divided_by_observed_exposure",
+        "source_ids": [
+          "authorization_event_ledger",
+          "service_exposure_ledger"
+        ]
+      },
+      "scope": {
+        "conditions": "service hours with the admitted authorization monitor active",
+        "population": "declared controlled-access service"
+      },
+      "target_pressure_id": "authorization_route_revocation"
+    },
+    {
+      "adapter_id": "authorization_declared_probability",
+      "horizon": {
+        "unit": "service_month",
+        "value": 1
+      },
+      "model_kind": "declared_probability_model",
+      "parameters": {
+        "conditioning_statement": "authorization route revocation within one service month",
+        "model_validation_state": "domain_owner_declared_not_globally_validated",
+        "probability": 0.015
+      },
+      "provenance": {
+        "assumptions": [
+          "future operating conditions remain inside the declared model scope"
+        ],
+        "method_id": "declared_domain_probability_model_v0_1",
+        "source_ids": [
+          "authorization_probability_model_receipt"
+        ]
+      },
+      "scope": {
+        "conditions": "next service month under the stated model conditions",
+        "population": "declared controlled-access service"
+      },
+      "target_pressure_id": "authorization_route_revocation"
+    },
+    {
+      "adapter_id": "mode_transition_scenario_weight",
+      "horizon": {
+        "unit": "exercise",
+        "value": 1
+      },
+      "model_kind": "scenario_weight",
+      "parameters": {
+        "scenario_id": "unsupported_mode_transition_scenario",
+        "scenario_set_id": "mode_transition_planning_set_v0_1",
+        "semantics": "planning_weight_not_frequency",
+        "weight": 0.3
+      },
+      "provenance": {
+        "assumptions": [
+          "weight is used only inside the identified planning set"
+        ],
+        "method_id": "domain_owner_scenario_weighting",
+        "source_ids": [
+          "mode_transition_scenario_register"
+        ]
+      },
+      "scope": {
+        "conditions": "planning comparison only",
+        "population": "declared operating-mode scenario exercise"
+      },
+      "target_pressure_id": "unsupported_mode_transition"
+    },
+    {
+      "adapter_id": "mode_transition_ordinal_class",
+      "horizon": {
+        "unit": "service_month",
+        "value": 1
+      },
+      "model_kind": "ordinal_class",
+      "parameters": {
+        "label": "unlikely",
+        "ordered_labels": [
+          "rare",
+          "unlikely",
+          "possible",
+          "likely",
+          "almost_certain"
+        ],
+        "scale_id": "five_level_likelihood_scale_v0_1"
+      },
+      "provenance": {
+        "assumptions": [
+          "ordinal labels have no implicit numeric spacing"
+        ],
+        "method_id": "structured_domain_owner_elicitation",
+        "source_ids": [
+          "mode_transition_assessment_receipt"
+        ]
+      },
+      "scope": {
+        "conditions": "domain-owner qualitative assessment",
+        "population": "declared controlled-access service"
+      },
+      "target_pressure_id": "unsupported_mode_transition"
+    }
+  ],
+  "completeness_claim": "ADMITTED_ADAPTERS_ONLY",
+  "domain_id": "controlled_access_service_example",
+  "registry_id": "controlled_access_likelihood_registry_v0_1",
+  "schema": "pie-risk-likelihood-adapter-registry-v0.1"
+}

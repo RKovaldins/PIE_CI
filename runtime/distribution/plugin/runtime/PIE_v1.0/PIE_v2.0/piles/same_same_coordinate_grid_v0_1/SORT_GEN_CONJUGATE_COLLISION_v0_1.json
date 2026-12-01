@@ -1,0 +1,41 @@
+{
+  "schema": "source_bound_sort_gen_conjugate_collision_v0_1",
+  "parent_S": "PILE_SPEC_v0_1.json",
+  "parent_G": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+  "H": "Declared constraints/survivor fiber, object distinctions, ordered ports and recoverable construction ancestry under the current demand/aperture.",
+  "construction_invariant_source": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md: minimal basis preserves K; construction returns operator/pile/memory/lineage/residue",
+  "S_direction": "current obligation -> recover retained forcing ancestry -> known applicable construction",
+  "G_direction": "located construction gap -> constraint intersection -> sufficient basis -> compiled/executed/bound construction -> retained forcing ancestry",
+  "exchange": [
+    {"id":"J_demand_trace","S":"obligation -> recover known trace","G":"construction -> produce retained trace","invariant":"same typed obligation and trace meaning"},
+    {"id":"J_parts_glue","S":"recover compatibility of existing parts","G":"construct missing part or compatibility witness","invariant":"same intermediate port contract"},
+    {"id":"J_reuse_construct","S":"recover current applicability from the cache","G":"bind a new witnessed construction into the cache","invariant":"same identity/mechanism/description, scope and parent ancestry"},
+    {"id":"J_field_return","S":"current field constrains recovery","G":"bound construction updates the field for later recovery","invariant":"retained input field plus explicitly returned delta, not erased history"}
+  ],
+  "target_relation": "With retained witnesses: J_H exchanges construction/recovery presentations, J_H^2=1 and H o J_H=H on the declared common face.",
+  "tests_to_execute": ["role-presentation exchange is involutive","H is retained under that exchange","each exchanged row has both source-bound ports","lost ancestry or missing intermediate witness invalidates recovery"],
+  "strong_boundary": "An involutive exchange of these witnessed presentations is not proof that the raw Gen_2 and Sort_2 functions are mutual inverses. The operational round-trip must retain the generated mechanism, trace, interfaces and consequence witness.",
+  "shared_chart": {
+    "basis": ["intake","admit","attach","intersect","classify_fiber","recover_minimal_basis","compile","execute","bind","perturb","carry"],
+    "source": "architecture/ratio_construendi_workspace_contract_v0_1.json#/execution_order",
+    "unit": "number of explicit authored trace/phase bindings to the same Ratio stage",
+    "transport": "Exact declared Ratio-stage IDs; preserve the source pointers and both native resident charts beside this common projection.",
+    "action": "Existing cross-lane local_action/sector_weights after matched normalize_vectors; zero imported historical lane bias.",
+    "meaning": "Structural binding-incidence curvature only. The complete operational packet and its unbound interfaces remain the primary comparison result."
+  },
+  "shared_chart_sectors": {
+    "typed_admission":["intake","admit","attach"],
+    "survivor_recovery":["intersect","classify_fiber","recover_minimal_basis"],
+    "realization":["compile","execute","bind"],
+    "return":["perturb","carry"]
+  },
+  "joint_update_edges": [
+    {"id":"E_gap_constructor","from":"S_gap","to":"G0","required":"typed gap kind, retained parents and constructor constraints"},
+    {"id":"E_generated_trace","from":"G3/G4","to":"S_recover/S_reuse","required":"executed mechanism, applicability/consequence contract and forcing ancestry"},
+    {"id":"E_parts_glue","from":"G2","to":"S_compose","required":"intermediate obligation/port transport witness"},
+    {"id":"E_constructor_field","from":"G4","to":"S_sort","required":"typed new artifact/interface delta and incremental ancestry update"},
+    {"id":"E_meta_return","from":"actual process return","to":"CoreUpdatePath","required":"a governing-process candidate distinct from ordinary construction results"}
+  ],
+  "selection_rule": "Use the current demand, recovered applicability and located gap to activate one of these paths. Discovery/construction is not a mandatory prelude to every cache reuse.",
+  "later_edges": "Preserve exposed parent/component/contract pointers so a later pass can compare these new constructions to an existing better realization. Do not perform that literature/derivation expansion now."
+}

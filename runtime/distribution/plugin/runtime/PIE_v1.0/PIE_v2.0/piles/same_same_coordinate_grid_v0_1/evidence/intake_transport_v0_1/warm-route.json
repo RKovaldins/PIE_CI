@@ -1,0 +1,125 @@
+{
+  "current_scope": {
+    "label": "intake_frontdoor_demo",
+    "authority": "CALLER_DECLARED_HOST_SCOPE",
+    "active_cell_identity": "pie-cell::f65f9b9490288a47f3690b3e"
+  },
+  "active_obstruction": {
+    "selected": "FORCED_WITHIN_DECLARED_FIBER",
+    "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+  },
+  "routed_action": {
+    "action_class": "runtime_contract_recovery",
+    "routed_surface": "KnownContract",
+    "primitive": "pie.capability.incremental_atlas::b3ebb41aa3f8e47b4622",
+    "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+    "forcing_recovery": {
+      "schema": "pie-forcing-recovery-v0.1",
+      "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+      "survivors": [
+        "pie.capability.incremental_atlas::b3ebb41aa3f8e47b4622"
+      ],
+      "excluded": [],
+      "residue": [],
+      "coverage": {
+        "complete": true,
+        "boundary": "only this declared existing capability; not all PIE tools",
+        "source": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\obligation_intake.py",
+          "sha256": "da7369ef46c196561172efe4531d15849d506998541a8c53b3f4d9596508b5be"
+        }
+      },
+      "qwen_faces_generated": false,
+      "proof_receipt_opened": false,
+      "execution_certified": false,
+      "survivor_classes": [
+        [
+          "pie.capability.incremental_atlas::b3ebb41aa3f8e47b4622"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "necessity_scope": "only this declared existing capability; not all PIE tools",
+      "domain_memory_head": "7a7f685507652277ebcb072f6421040d526607e82eae56c8b66dc97bed6df92a"
+    },
+    "construction_gap": null,
+    "construction_check": null,
+    "construction_return": null,
+    "actual_consequence": null,
+    "derivation": null
+  },
+  "intake": {
+    "status": "COMPILED",
+    "schema_id": "pie.intake.incremental_atlas",
+    "schema_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\obligation_intake.py",
+      "sha256": "da7369ef46c196561172efe4531d15849d506998541a8c53b3f4d9596508b5be"
+    },
+    "pressure_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\pressures\\e92560307b91ece31f8514fd2a75e0b86d596d1cffc50e63f22d3950aada8d58.json",
+      "sha256": "b2a7c6e5ca48ea58f56197cfa999e02750085d1535f76a584bb129a32c86cdf1"
+    },
+    "input_source": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\88e76f66502d7285ec7f5b8f8113f402975f580d6b1d20b67bcd4a806fc73059.json",
+      "sha256": "9e1d59389414ef7e42b6df861736256e5d84f5f8396e4990376d69b7dfe4142c"
+    },
+    "obligation_digest": "b6ac00908f2281688a5459d3bb08510f4237c0115f72c3170abc838611e24cf5",
+    "translation": {
+      "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+      "verdict": "TRANSLATED_EXACT",
+      "receipt_sha256": "37ea7ab45189ca2833d6be8cc24f76e594e10d03dc04e932e9f06a7bfb29186e"
+    },
+    "unencoded_demand": "Refresh this explicitly bound ancestry source and retain unaffected history.",
+    "prose_entailment_claimed": false
+  },
+  "next_action": {
+    "tool": "pie_execute_contract",
+    "arguments": {
+      "question": "Refresh this explicitly bound ancestry source and retain unaffected history.",
+      "scope": "intake_frontdoor_demo",
+      "context": {
+        "intake": {
+          "schema_id": "pie.intake.incremental_atlas",
+          "values": {
+            "changed_artifacts": [
+              "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\intake_transport_v0_1\\interface.json"
+            ],
+            "ancestry_bindings": [
+              {
+                "child": {
+                  "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\intake_transport_v0_1\\interface.json",
+                  "sha256": "4cbf8a3b8d21d4b908dd7e0580014a44b3ea57b93bece41241fa9fd3fda5de09"
+                },
+                "parents": [
+                  {
+                    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_pie_intake_pilot_v0_1.py",
+                    "sha256": "cf2e55726697ccfb68a4f3c9dde2022af222cdc40d60b38e1afdee55f633bfe5"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "execution_authorized": true
+      }
+    },
+    "requires": "context.execution_authorized=true for this current action"
+  },
+  "admitted_files": [
+    "PIE_v2.0/piles/same_same_coordinate_grid_v0_1/evidence/intake_transport_v0_1/interface.json"
+  ],
+  "declared_output_files": [],
+  "effect_residue": [],
+  "affected_interfaces": [],
+  "stopping_condition": {
+    "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+    "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+    "enforced": false
+  },
+  "carried_residue": {
+    "items": [],
+    "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+    "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+    "lemma_cache_verdict": "FORCING_CACHE_HIT"
+  }
+}

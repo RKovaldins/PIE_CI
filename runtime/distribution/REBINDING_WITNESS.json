@@ -1,0 +1,103 @@
+{
+  "schema": "pie-rebinding-release-witness-v0.1",
+  "verdict": "PASS",
+  "source_coverage": {
+    "scripts": 231,
+    "covered": 231,
+    "uncovered": []
+  },
+  "shipped_coverage": {
+    "scripts": 216,
+    "covered": 216,
+    "uncovered": []
+  },
+  "source_operations": 1861,
+  "shipped_operations": 1797,
+  "existing_operation_identities_removed": 0,
+  "tests": {
+    "rebinding_and_native_intake": 20,
+    "catalogue_regressions": 16,
+    "passed": true
+  },
+  "installed_content_set_sha256": "d30c6ffcfdcfbb640dd5bba0a5603064160f67cc9cd1a63a7a99e724e1fe4750",
+  "fresh_mcp": {
+    "gateway": "TUNNEL_MCP_LAUNCHER",
+    "backend_state": "READY",
+    "rebinding_output": {
+      "fresh-sector": [
+        0
+      ]
+    },
+    "collision_steps": 4,
+    "collision_stages": [
+      "freeze",
+      "transport",
+      "comparator",
+      "hessian"
+    ],
+    "binding_mode": "SOURCE_BOUND_LANE_PAIR",
+    "hessian_verdict": "D_AB_ORDER2_FACE_BUILT",
+    "scope": "SOURCE_BOUND_FOUR_STAGE_COMPOSITION; DOMAIN_FRAME_APPLICABILITY_REMAINS_EXPLICIT",
+    "agent_or_model_worker_invoked": false
+  },
+  "source_files": [
+    {
+      "path": "source/mcp_proxy/pie_native_capabilities_v0_1.py",
+      "sha256": "2292197082669ef82f9a547dfc7bc7d6994a5a6119bb13cac7f653c0e38fefaf"
+    },
+    {
+      "path": "source/pie_runtime/modular_operations.py",
+      "sha256": "3cb8886caf946ae1296499b6936034d4757bfb5b131be7f14b5774e3515049e2"
+    },
+    {
+      "path": "source/pie_runtime/operation_adapters.py",
+      "sha256": "b820958f1ebac6f63afc1eda25528fb1672d031b46278b7802ecd39985c00492"
+    },
+    {
+      "path": "source/pie_runtime/operation_catalogue.py",
+      "sha256": "79e32f14ee534cccc4e72a495d200a63ce3ea7e4e17751ed1ee1c356da446a57"
+    },
+    {
+      "path": "source/pie_runtime/operation_worker.py",
+      "sha256": "7b28bfb762f251ca8ca441f2ec15a1ba6989020fef5128e8b6e56e489013e137"
+    },
+    {
+      "path": "source/pie_runtime/research_compositions.py",
+      "sha256": "617275b02b28df9153fe08e2b06a7b2b660768a732c2e81570a8ca1c3677fc3a"
+    },
+    {
+      "path": "source/pie_runtime/script_rebinding.py",
+      "sha256": "8df86dacf573e4ca30d0fc7ee6cfa6db809073af9e8a8f24ea65fc05e89827cb"
+    },
+    {
+      "path": "source/skills/pie-build/SKILL.md",
+      "sha256": "c1f0b8db634713019e25b672bdee39b602520d2d410f43e655819dedafc18342"
+    },
+    {
+      "path": "source/skills/pie-certify/SKILL.md",
+      "sha256": "2b95751a82bd209945016927368c4d6df5c354c61f6d83e304d0a4715ee669b7"
+    },
+    {
+      "path": "source/skills/pie-plan/SKILL.md",
+      "sha256": "d6d6221f0f4afc88c684b216bf8410f0d93dfc0ab90459a9b9d428c76f9c1af4"
+    },
+    {
+      "path": "source/skills/pie-tools/SKILL.md",
+      "sha256": "fbb67e55ec9b9088fc587466fd2e7ac85abc292bbbd49641d2ef126ae5e49a0e"
+    },
+    {
+      "path": "source/skills/pie-verify/SKILL.md",
+      "sha256": "8824508e513c901f6fc9df4641b7bcdd6907992cd8235a5680d6219b3265e8f5"
+    },
+    {
+      "path": "source/tests/test_operation_catalogue_v0_1.py",
+      "sha256": "33f57302463f44124305346ea8a5aa6e62aa15500d859906f3a567276608b7af"
+    },
+    {
+      "path": "source/tests/test_script_rebinding_v0_1.py",
+      "sha256": "5558df8b5bf66c46f6a197ffba4a33cde90779fb3b67e2681b1c058f95aa68ea"
+    }
+  ],
+  "reproduce": "Configure/start the extracted plugin, then use its runtime Python to run verify_rebinding.py --plugin <extraction>/plugin --work <new evidence directory>.",
+  "scope": "Source-data rebinding and complete four-stage execution. Scientific frame applicability remains a domain obligation."
+}

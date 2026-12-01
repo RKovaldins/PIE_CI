@@ -1,0 +1,99 @@
+{
+  "schema": "fin-qwen-guard-face-sft-training-receipt-v0.1",
+  "status": "TRAIN_TYPED_FACE_ADAPTER_WEIGHT_CHANGED",
+  "role": "Q_sys",
+  "run_kind": "TRAIN",
+  "training_stage": "TYPED_FACE_SFT",
+  "deployment_eligible": false,
+  "deployment_gate": "held typed-face generation and closed Factorio world-cut qualification remain required",
+  "preflight": {
+    "schema": "fin-qwen-guard-face-sft-preflight-v0.1",
+    "role": "Q_sys",
+    "base_model": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\base\\Qwen3-0.6B",
+    "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "start_adapter": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_4\\Q_sys",
+    "start_adapter_sha256": "16f4f2b16a76199a32fe2f5ef174e8aaa57ac846093c4bacbca56d6a51265b4e",
+    "face_manifest": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_4\\Q_sys\\face_manifest.json",
+    "face_manifest_sha256": "934b79b4b09303f7a36e31a71016a3cf34514194a4f99562e633191a14763545",
+    "train_sha256": "087ff5558e017c5df27bdca5ddcef37aa09594c2fa74b5f938c0a785ebed3431",
+    "eval_sha256": "70c4ca9b990c7ef140f930fd684c7500b71e732ccecb2ade5983380b95d554f4",
+    "device": "cuda",
+    "cuda_device": "NVIDIA GeForce RTX 3050",
+    "token_budget": {
+      "train": {
+        "split": "train",
+        "rows": 3668,
+        "max_length": 2048,
+        "full_row_tokens": {
+          "min": 922,
+          "median": 1376.0,
+          "p95": 1477,
+          "max": 1724
+        },
+        "prompt_tokens": {
+          "min": 695,
+          "max": 1475
+        },
+        "assistant_tokens": {
+          "min": 174,
+          "max": 351
+        },
+        "oversized_rows": 0,
+        "first_oversized": [],
+        "full_question_and_face_preserved": true
+      },
+      "eval": {
+        "split": "eval",
+        "rows": 428,
+        "max_length": 2048,
+        "full_row_tokens": {
+          "min": 929,
+          "median": 1375.5,
+          "p95": 1472,
+          "max": 1743
+        },
+        "prompt_tokens": {
+          "min": 710,
+          "max": 1448
+        },
+        "assistant_tokens": {
+          "min": 193,
+          "max": 336
+        },
+        "oversized_rows": 0,
+        "first_oversized": [],
+        "full_question_and_face_preserved": true
+      }
+    }
+  },
+  "training": {
+    "steps": 50,
+    "initial_step": 0,
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "max_length": 2048,
+    "learning_rate": 0.0001,
+    "last_loss": 0.18177522718906403,
+    "eval_loss_before": 0.07603333692532033,
+    "eval_loss_after": 0.06459671712946147,
+    "assistant_tokens_only": true
+  },
+  "parameters": {
+    "total": 601096192,
+    "trainable": 5046272
+  },
+  "lineage": {
+    "base_model": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\base\\Qwen3-0.6B",
+    "parent_adapter": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_4\\Q_sys",
+    "parent_adapter_model_sha256": "16f4f2b16a76199a32fe2f5ef174e8aaa57ac846093c4bacbca56d6a51265b4e",
+    "parent_training_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_derivation_atlas_v0_4\\Q_sys\\training-receipt.json",
+    "parent_training_receipt_sha256": "4616b2116cd01652d56dc9f7a1d7191253a142bb08b4de88d0eed311b991bf11",
+    "training_manifest": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_derivation_atlas_v0_4\\Q_sys\\face_manifest.json",
+    "training_manifest_sha256": "934b79b4b09303f7a36e31a71016a3cf34514194a4f99562e633191a14763545",
+    "adapter_before_sha256": "02dbb00d5f2b8a964599aeed4471cdfabaef17497a4942beac7bd8b1bcdfba5f",
+    "adapter_after_sha256": "015bdc9d1f4681478fe2067057c036f165f926c3dbb0f86e29a81a509e379599",
+    "adapter_model_sha256": "4ad9d8df7991e5ab232465ab177ce92946fdb8f71e3053b7819d44acad3a016e",
+    "adapter_artifact_set_sha256": "9f7e68dab58d88983fc406c79c925e67c6fc3765b34d2aaae8a3efb86524da2a"
+  },
+  "authority": "typed faces remain proposals; warden rank/recovery and Factorio world return remain authoritative"
+}

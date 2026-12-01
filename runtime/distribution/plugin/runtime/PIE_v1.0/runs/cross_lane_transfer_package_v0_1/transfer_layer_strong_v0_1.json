@@ -1,0 +1,166 @@
+{
+  "schema": "cross_lane_transfer_layer_strong_v0_1",
+  "object": "transported_susceptibility_guidance",
+  "order": 2,
+  "carrier": "full transported probe delta",
+  "common_chart": {
+    "basis": [
+      "epoch",
+      "cycle_index",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "representative_epoch",
+      "placement_loss",
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "transport_rule": "feature-wise transport into shared gate/survey/state probe chart",
+    "common_features": [
+      "epoch",
+      "cycle_index",
+      "survey_compare_open",
+      "survey_witness_live",
+      "domain_accepted",
+      "cycle_1_can_close",
+      "cycle_2_can_open",
+      "faithful_transport_ok",
+      "no_teleology",
+      "external_pressure_count",
+      "next_seed_count",
+      "internal_open_count",
+      "typed_residue_count",
+      "parent_frozen",
+      "core_mutated_in_place",
+      "candidate_core_used",
+      "invariant_count"
+    ],
+    "user_only_features": [
+      "representative_epoch",
+      "placement_loss"
+    ],
+    "nouser_only_features": [
+      "stabilization_candidate",
+      "exact_identity_found",
+      "new_distinction_count",
+      "structural_concordance_count",
+      "ca_render_pass",
+      "ca_state_distinct",
+      "survey_comparison_executed"
+    ]
+  },
+  "alignment_quotient": {
+    "quotient_features": [
+      "cycle_index"
+    ],
+    "delta": {
+      "cycle_index": -13.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "transported_delta_full": {
+    "epoch": 0.0,
+    "cycle_index": -13.0,
+    "survey_compare_open": 1.0,
+    "survey_witness_live": 0.0,
+    "domain_accepted": 1.0,
+    "cycle_1_can_close": 1.0,
+    "cycle_2_can_open": 1.0,
+    "faithful_transport_ok": 0.0,
+    "no_teleology": 0.0,
+    "external_pressure_count": 2.0,
+    "next_seed_count": 2.0,
+    "internal_open_count": 0.0,
+    "typed_residue_count": -2.0,
+    "parent_frozen": 0.0,
+    "core_mutated_in_place": 0.0,
+    "candidate_core_used": 0.0,
+    "invariant_count": 0.0
+  },
+  "transported_delta_substantive": {
+    "epoch": 0.0,
+    "survey_compare_open": 1.0,
+    "survey_witness_live": 0.0,
+    "domain_accepted": 1.0,
+    "cycle_1_can_close": 1.0,
+    "cycle_2_can_open": 1.0,
+    "faithful_transport_ok": 0.0,
+    "no_teleology": 0.0,
+    "external_pressure_count": 2.0,
+    "next_seed_count": 2.0,
+    "internal_open_count": 0.0,
+    "typed_residue_count": -2.0,
+    "parent_frozen": 0.0,
+    "core_mutated_in_place": 0.0,
+    "candidate_core_used": 0.0,
+    "invariant_count": 0.0
+  },
+  "group_norms_substantive": {
+    "admission": 3.4641016151377544,
+    "identity_transport": 2.0,
+    "stabilization": 0.0,
+    "survey_witness": 0.0,
+    "core_ancestry": 0.0
+  },
+  "user_probe_only_values": {
+    "representative_epoch": 9.0,
+    "placement_loss": 1.0
+  },
+  "no_user_probe_only_values": {
+    "stabilization_candidate": 1.0,
+    "exact_identity_found": 0.0,
+    "new_distinction_count": 4.0,
+    "structural_concordance_count": 8.0,
+    "ca_render_pass": 1.0,
+    "ca_state_distinct": 1.0,
+    "survey_comparison_executed": 1.0
+  },
+  "user_lane_state": {
+    "compare_state": "epoch3_cycle2_externalization_open",
+    "epoch": 3,
+    "cycle": 2,
+    "ask_class": "external_physical_pressure_justification"
+  },
+  "no_user_lane_state": {
+    "compare_state": "epoch3_cycle15_structural_reference_only",
+    "epoch": 3,
+    "cycle": 15,
+    "ask_class": "structural_reference_only"
+  },
+  "source_hashes": {
+    "user_sigma": "630427ac7f8950ff8b10bccf6ffdb7d529d480d9ef62fa2529194095be39616c",
+    "nouser_sigma": "ae358694244f91887e63bf4fed4ebba979a7279c32a5c61076582dee47451c42",
+    "user_probe": "d75d496ee6ea234962c72f506f68c5ec99b05587be7dccca25865e2ff4f1fa78",
+    "nouser_probe": "1ce31664accb54fe3a48a57123deee1680db56d899354648bf3e8c439ef400a7"
+  },
+  "user_sigma_sources": {
+    "cycle2": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json",
+    "live": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_pie_v1_1_live_iteration_0002_v0_1\\cycle_1_pie_v1_1_live_iteration_0002_v0_1.json",
+    "domain": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v1_1_v0_1\\cycle_1_epoch_domain_probe_v1_1_v0_1.json",
+    "cycle11_monitor": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_basin_monitor_v0_1\\cycle_11_basin_monitor_v0_1.json",
+    "epoch_synthesis": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_2_to_epoch_3_causal_synthesis_v0_1\\epoch_2_to_epoch_3_causal_synthesis_v0_1.json"
+  },
+  "no_user_sigma_sources": {
+    "pressure": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_successor_v0_1\\pressure_receipt_v0_1.json",
+    "gate_summary": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\epoch_3_to_epoch_4_gate_summary.json",
+    "cycle13_blocked": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\cycle_13\\cycle_13_blocked_receipt.json",
+    "cycle15": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\epoch_3_cycle_15_receipt.json"
+  }
+}

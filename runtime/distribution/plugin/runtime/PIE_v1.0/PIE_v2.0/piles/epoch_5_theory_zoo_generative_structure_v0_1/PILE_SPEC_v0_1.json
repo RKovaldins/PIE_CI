@@ -1,0 +1,1991 @@
+{
+  "candidate_contract": {
+    "closure_requires": [
+      "evaluated constraint fiber",
+      "bound witness",
+      "matched perturbations",
+      "explicit residue"
+    ],
+    "required_cross_domain_consequence": "the same candidate determines Q^nu, the produced matter class, later organization, and observable readouts",
+    "required_parts": [
+      "dynamics",
+      "readout_maps",
+      "construction_procedure",
+      "residue"
+    ],
+    "symbol": "G"
+  },
+  "candidate_question": "What generative structure G can produce the constants, source-entry, cosmological, particle, LRD, observer, geometry, and readout faces under one auditable action criterion while preserving every admitted constraint and carrying unresolved residue?",
+  "candidates": [
+    {
+      "action_seat": {
+        "audit_coordinates": {
+          "coordinates": [
+            "Xi",
+            "rho"
+          ],
+          "rule": "not varied unless an independent constraint makes them dynamical"
+        },
+        "candidate_coordinate": {
+          "role": "minimally occupied action coordinate required by the unified-field-equation demand",
+          "status": "SEAT_OCCUPIED_BY_CONSTRAINED_VARIATIONAL_ACTION",
+          "symbol": "S_star"
+        },
+        "functional": {
+          "adjoint_equation": "delta_Z S_G^c=0 => dot(Lambda)=-(D F_G(Z))^dagger Lambda",
+          "choice_inversion": "ChoiceOpen(Z,A_adm) => a_star in ArgStationary_(a in A_adm) S_G^c[Z,a]",
+          "construction": "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+          "integrability_gate": "not required for the extended constrained action; Helmholtz conditions apply only to multiplier-free native reduction",
+          "native_reduction": "recover a multiplier-free physical action on the original coordinates only if an independent demand requires it",
+          "projector_action": "S_Pi^c=integral dt Tr[Lambda_Pi(dot(Pi)-[B,Pi])]",
+          "projector_equation": "delta_(Lambda_Pi) S_Pi^c=0 => dot(Pi)=[B,Pi]",
+          "signature": "S_G^c:(Z,Lambda)->R",
+          "stationarity": "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)",
+          "status": "CONSTRAINED_VARIATIONAL_ACTION_SEATED_NATIVE_REDUCTION_OPEN",
+          "symbol": "S_G"
+        },
+        "linguistic_vacancy": {
+          "status": "PROVENANCE_ONLY_ZERO_DERIVATIONAL_FORCE",
+          "symbol": "S_empty"
+        }
+      },
+      "claim_boundary": "the pile forces this architecture and a constrained variational action; it does not yet force a unique multiplier-free physical Lagrangian, field solution, particle spectrum, or numerical constants",
+      "component_ablations": [
+        {
+          "broken_constraints": [
+            "K_generator_recovery"
+          ],
+          "perturbation": "remove::C_parent_generator",
+          "removed_component": "C_parent_generator",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_axiomatic_realization",
+            "K_background_independence"
+          ],
+          "perturbation": "remove::C_dynamic_carrier",
+          "removed_component": "C_dynamic_carrier",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_axiomatic_realization",
+            "K_background_independence",
+            "K_compatible_exactness",
+            "K_conservation"
+          ],
+          "perturbation": "remove::C_variational_balance",
+          "removed_component": "C_variational_balance",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_source"
+          ],
+          "perturbation": "remove::C_source_exchange",
+          "removed_component": "C_source_exchange",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_observer_inclusion"
+          ],
+          "perturbation": "remove::C_observer_aperture",
+          "removed_component": "C_observer_aperture",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_consequence_transport",
+            "K_definite_readout"
+          ],
+          "perturbation": "remove::C_readout_certificate_transport",
+          "removed_component": "C_readout_certificate_transport",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_LRD",
+            "K_constants",
+            "K_cosmology",
+            "K_particles"
+          ],
+          "perturbation": "remove::C_domain_readout_family",
+          "removed_component": "C_domain_readout_family",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        },
+        {
+          "broken_constraints": [
+            "K_adaptive_construction",
+            "K_computational_accounting",
+            "K_formal_open_boundary"
+          ],
+          "perturbation": "remove::C_adaptive_open_constructor",
+          "removed_component": "C_adaptive_open_constructor",
+          "verdict": "REJECTED_AS_INSUFFICIENT_G"
+        }
+      ],
+      "components": [
+        {
+          "equations": [
+            "P_self-projection=[Phi_ID/G/D o tau_split o W_(Lambda,beta,zeta)]_(~I)",
+            "P_local_cut -> P_self_projection -> G_star"
+          ],
+          "forced_by": [
+            "K_generator_recovery"
+          ],
+          "id": "C_parent_generator",
+          "realization": "SEATED_PARENT_EXTENDED",
+          "role": "inherit the seated local-cut/self-projection primitive instead of postulating a fresh primitive"
+        },
+        {
+          "equations": [
+            "Z_t=(g_t,Phi_t,chi_t,Pi_t,Ob_t,M_t,Xi_t,rho_t)",
+            "Z_t -> Z_(t+1)"
+          ],
+          "forced_by": [
+            "K_background_independence",
+            "K_axiomatic_realization"
+          ],
+          "id": "C_dynamic_carrier",
+          "realization": "TYPE_SIGNATURE_COMPILED_DYNAMICS_OPEN",
+          "role": "place matter, reservoir, geometry, aperture, observer, construction state, provenance, and residue inside one evolving carrier"
+        },
+        {
+          "equations": [
+            "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+            "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)",
+            "delta_Z S_G^c=0 => dot(Lambda)=-(D F_G(Z))^dagger Lambda",
+            "S_Pi^c=integral dt Tr[Lambda_Pi(dot(Pi)-[B,Pi])]",
+            "a_star in ArgStationary_(a in A_adm) S_G^c[Z,a]",
+            "Helmholtz conditions are owed only by a demanded multiplier-free reduction on the original coordinates",
+            "nabla_mu(T_matter^(mu nu)+T_reservoir^(mu nu))=0",
+            "Delta A Delta B >= abs(<[A,B]>)/(2)",
+            "Xi and rho are not varied without independent dynamical admission"
+          ],
+          "forced_by": [
+            "K_conservation",
+            "K_compatible_exactness",
+            "K_axiomatic_realization",
+            "K_background_independence"
+          ],
+          "id": "C_variational_balance",
+          "realization": "CONSTRAINED_VARIATIONAL_ACTION_SEATED_NATIVE_REDUCTION_OPEN",
+          "role": "recover admitted motion and exchange from one action criterion without promoting audit coordinates into physical fields"
+        },
+        {
+          "equations": [
+            "nabla_mu T_matter^(mu nu)=Q^nu",
+            "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+          ],
+          "forced_by": [
+            "K_source"
+          ],
+          "id": "C_source_exchange",
+          "realization": "BALANCE_SEATED_CONVERSION_MECHANISM_OPEN",
+          "role": "couple reservoir loss to matter gain through one typed conversion current"
+        },
+        {
+          "equations": [
+            "Pi_(t+1)=U_t Pi_t U_t^(-1)",
+            "X=Pi X Pi+[Pi,[Pi,X]]+Q_Pi X Q_Pi",
+            "y_(i,t)=R_i(Z_t,Ob_t,Pi_t)"
+          ],
+          "forced_by": [
+            "K_observer_inclusion"
+          ],
+          "id": "C_observer_aperture",
+          "realization": "SEATED_GEOMETRIC_PARENT_OBSERVER_PHYSICS_OPEN",
+          "role": "include the observer and moving cut in the carrier and derive only aperture-relative effective readouts"
+        },
+        {
+          "equations": [
+            "source_state != observation_event != certification_receipt",
+            "T_boundary(source_residue)=observable_effect+carried_unread_residue"
+          ],
+          "forced_by": [
+            "K_definite_readout",
+            "K_consequence_transport"
+          ],
+          "id": "C_readout_certificate_transport",
+          "realization": "EXECUTABLE_LEDGER_PHYSICAL_MEASUREMENT_OPEN",
+          "role": "separate source, observation, and certification while preserving consequences that cross a boundary"
+        },
+        {
+          "equations": [
+            "R={R_constants,R_cosmology,R_particles,R_LRD}",
+            "shared generator parent does not imply shared readout",
+            "projector spectral invariants reduce to rank and cannot encode natural constants"
+          ],
+          "forced_by": [
+            "K_constants",
+            "K_cosmology",
+            "K_particles",
+            "K_LRD"
+          ],
+          "id": "C_domain_readout_family",
+          "realization": "READOUT_TYPES_BOUND_DOMAIN_EQUATIONS_AND_WITNESSES_OPEN",
+          "role": "project one carrier into distinct constants, cosmology, particle, and LRD readout contracts without conflating them"
+        },
+        {
+          "equations": [
+            "M_(t+1)=Refine_D(M_t,rho_t) when essential variables leave viable bounds",
+            "rho_t -> GenerateCondition -> Intersect -> Compile -> Execute -> Bind -> Perturb -> rho_(t+1)",
+            "task-relative sufficiency != exhaustive self-certification"
+          ],
+          "forced_by": [
+            "K_computational_accounting",
+            "K_adaptive_construction",
+            "K_formal_open_boundary"
+          ],
+          "id": "C_adaptive_open_constructor",
+          "realization": "EXECUTABLE_CONSTRUCTION_OPERATOR",
+          "role": "execute the full construction trajectory, refine organization under failed bounds, and carry non-totalized ancestry"
+        }
+      ],
+      "constraint_results": {
+        "K_LRD": {
+          "evidence": [
+            "C_domain_readout_family",
+            "C_source_exchange",
+            "C_observer_aperture"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "LRD source-entry dynamics and matched spectral trajectory not executed"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_SOURCE_AND_READOUT_OPEN",
+          "structural_pass": true
+        },
+        "K_adaptive_construction": {
+          "evidence": [
+            "C_adaptive_open_constructor",
+            "organization-refinement guard"
+          ],
+          "physical_witness": true,
+          "residue": [],
+          "status": "EXECUTABLY_SATISFIED",
+          "structural_pass": true
+        },
+        "K_axiomatic_realization": {
+          "evidence": [
+            "C_dynamic_carrier",
+            "C_variational_balance"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "formal action shell is not yet a physical field realization"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_PHYSICAL_BINDING_OPEN",
+          "structural_pass": true
+        },
+        "K_background_independence": {
+          "evidence": [
+            "C_dynamic_carrier",
+            "C_observer_aperture"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "dynamical geometry action and continuum limit owed"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_GEOMETRIC_DYNAMICS_OPEN",
+          "structural_pass": true
+        },
+        "K_compatible_exactness": {
+          "evidence": [
+            "C_variational_balance",
+            "incompatible-exactness guard"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "domain-specific conjugate operators and states owed"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_DOMAIN_OPERATORS_OPEN",
+          "structural_pass": true
+        },
+        "K_computational_accounting": {
+          "evidence": [
+            "C_adaptive_open_constructor",
+            "Ratio Construendi parent compiler receipt"
+          ],
+          "physical_witness": true,
+          "residue": [],
+          "status": "EXECUTABLY_SATISFIED",
+          "structural_pass": true
+        },
+        "K_consequence_transport": {
+          "evidence": [
+            "C_readout_certificate_transport",
+            "boundary consequence ledger"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "cat-robin cross-connection has no physical transport witness"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_TRANSPORT_WITNESS_OPEN",
+          "structural_pass": true
+        },
+        "K_conservation": {
+          "evidence": [
+            "C_variational_balance",
+            "C_source_exchange"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "explicit Lagrangian density and solved field equations owed"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_PHYSICAL_ACTION_OPEN",
+          "structural_pass": true
+        },
+        "K_constants": {
+          "evidence": [
+            "C_domain_readout_family",
+            "existing V2 constants route registry"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "independent constant readout ancestry and K_physics remain open"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_DOMAIN_WITNESSES_OPEN",
+          "structural_pass": true
+        },
+        "K_cosmology": {
+          "evidence": [
+            "C_domain_readout_family",
+            "distinct cosmological role contract"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "clustering, lensing, and expansion equations not derived"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_DOMAIN_EQUATIONS_OPEN",
+          "structural_pass": true
+        },
+        "K_definite_readout": {
+          "evidence": [
+            "C_readout_certificate_transport",
+            "three-seat separation"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "definite-record dynamics not supplied"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_MEASUREMENT_DYNAMICS_OPEN",
+          "structural_pass": true
+        },
+        "K_formal_open_boundary": {
+          "evidence": [
+            "C_adaptive_open_constructor",
+            "typed residue retained"
+          ],
+          "physical_witness": true,
+          "residue": [],
+          "status": "EXECUTABLY_SATISFIED",
+          "structural_pass": true
+        },
+        "K_generator_recovery": {
+          "evidence": [
+            "C_parent_generator",
+            "P_local_cut -> P_self_projection"
+          ],
+          "physical_witness": true,
+          "residue": [],
+          "status": "SEATED_PARENT_SATISFIED",
+          "structural_pass": true
+        },
+        "K_observer_inclusion": {
+          "evidence": [
+            "C_dynamic_carrier",
+            "C_observer_aperture"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "observer dynamics and capacity map not derived"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_OBSERVER_MODEL_OPEN",
+          "structural_pass": true
+        },
+        "K_particles": {
+          "evidence": [
+            "C_domain_readout_family",
+            "generated-mode property recovery contract"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "charge, spin, mass, and interaction spectrum not recovered"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_MODE_SPECTRUM_OPEN",
+          "structural_pass": true
+        },
+        "K_source": {
+          "evidence": [
+            "C_source_exchange",
+            "two-sided Q^nu balance"
+          ],
+          "physical_witness": false,
+          "residue": [
+            "reservoir-to-matter conversion mechanism not supplied"
+          ],
+          "status": "STRUCTURALLY_SATISFIED_CONVERSION_OPEN",
+          "structural_pass": true
+        }
+      },
+      "generator_parent": "P_self_projection",
+      "historical_parent_epoch": "EPOCH 5",
+      "hyperedge_bindings": {
+        "E_adaptive_factory": [
+          "C_adaptive_open_constructor",
+          "C_variational_balance"
+        ],
+        "E_common_generator": [
+          "C_parent_generator",
+          "C_domain_readout_family"
+        ],
+        "E_confinement_consequence": [
+          "C_observer_aperture",
+          "C_readout_certificate_transport"
+        ],
+        "E_cosmology_source": [
+          "C_source_exchange",
+          "C_domain_readout_family"
+        ],
+        "E_exactness_axiom_boundary": [
+          "C_dynamic_carrier",
+          "C_variational_balance",
+          "C_adaptive_open_constructor"
+        ],
+        "E_generator_representation": [
+          "C_parent_generator",
+          "C_domain_readout_family"
+        ],
+        "E_geometry_constructor": [
+          "C_dynamic_carrier",
+          "C_observer_aperture",
+          "C_adaptive_open_constructor"
+        ],
+        "E_invariant_ceiling_self_audit": [
+          "C_parent_generator",
+          "C_adaptive_open_constructor",
+          "C_observer_aperture",
+          "C_readout_certificate_transport"
+        ],
+        "E_lrd_observer": [
+          "C_observer_aperture",
+          "C_readout_certificate_transport",
+          "C_domain_readout_family"
+        ],
+        "E_observability": [
+          "C_observer_aperture",
+          "C_domain_readout_family"
+        ],
+        "E_observer_readout": [
+          "C_dynamic_carrier",
+          "C_observer_aperture",
+          "C_readout_certificate_transport"
+        ],
+        "E_particle_source": [
+          "C_source_exchange",
+          "C_domain_readout_family"
+        ],
+        "E_self_constructor": [
+          "C_parent_generator",
+          "C_adaptive_open_constructor"
+        ],
+        "E_source_conservation": [
+          "C_variational_balance",
+          "C_source_exchange",
+          "C_domain_readout_family"
+        ],
+        "E_variational_unification": [
+          "C_parent_generator",
+          "C_dynamic_carrier",
+          "C_variational_balance",
+          "C_source_exchange",
+          "C_observer_aperture"
+        ]
+      },
+      "id": "G_ratio_construendi_forced_v0_1",
+      "invariant_ceiling": {
+        "acyclicity_rule": "each generation is a DAG; recursion exists only across append-only generations",
+        "closed_universe_rule": "manufactured by internal partition; no metaphysical exterior is inferred",
+        "gamma_alias_guard": "do not identify C_star with correction angle gamma without a physical morphism",
+        "kind": "PARTITIONED_INTERNAL_AUDIT_COMPARATOR",
+        "meta_audit": "C_t audits Z_t; immutable receipt Xi_(t+1) permits C_t to be audited when constructing C_(t+1)",
+        "separation": "C_star is not the active object it certifies",
+        "status": "STRUCTURAL_RELATION_FORCED_PHYSICAL_CALIBRATION_OPEN",
+        "symbol": "C_star",
+        "temporal_unrolling": "(Z_t,C_t)->Xi_(t+1); (C_t,Xi_(t+1))->C_(t+1)"
+      },
+      "kind": "MINIMAL_FORCED_GENERATOR_ARCHITECTURE",
+      "open_realization_coordinates": [
+        "K_LRD",
+        "K_axiomatic_realization",
+        "K_background_independence",
+        "K_compatible_exactness",
+        "K_consequence_transport",
+        "K_conservation",
+        "K_constants",
+        "K_cosmology",
+        "K_definite_readout",
+        "K_observer_inclusion",
+        "K_particles",
+        "K_source"
+      ],
+      "pile_id": "epoch_5_theory_zoo_generative_structure_v0_1",
+      "primitive_parent": "P_local_cut",
+      "provenance": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\core\\geometric_generator_binding_v0_1.json"
+      ],
+      "receipt_id": "forced_generator_g_v0_1",
+      "required_parts": {
+        "construction_procedure": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry"
+        ],
+        "dynamics": {
+          "action_shell": "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+          "action_signature": "S_G^c:(Z,Lambda)->R",
+          "native_reduction_problem": "if independently required, eliminate auxiliary multipliers and test the resulting original-coordinate equations against Helmholtz conditions",
+          "projector_flow": "dot(Pi)=[B,Pi]=-[Pi,[Pi,X]]",
+          "source_exchange": [
+            "nabla_mu T_matter^(mu nu)=Q^nu",
+            "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+          ],
+          "state": "Z_t=(g_t,Phi_t,chi_t,Pi_t,Ob_t,M_t,Xi_t,rho_t)",
+          "variational_realization": "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)"
+        },
+        "readout_maps": {
+          "domains": [
+            "R_constants",
+            "R_cosmology",
+            "R_particles",
+            "R_LRD"
+          ],
+          "generic": "y_(i,t)=R_i(Z_t,Ob_t,Pi_t)",
+          "three_seat": [
+            "source_state",
+            "observation_event",
+            "certification_receipt"
+          ]
+        },
+        "residue": [
+          "K_LRD",
+          "K_axiomatic_realization",
+          "K_background_independence",
+          "K_compatible_exactness",
+          "K_consequence_transport",
+          "K_conservation",
+          "K_constants",
+          "K_cosmology",
+          "K_definite_readout",
+          "K_observer_inclusion",
+          "K_particles",
+          "K_source"
+        ]
+      },
+      "schema": "pie_v2_forced_generator_candidate_v0_1",
+      "semantic_perturbations": [
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_conservation",
+            "K_source"
+          ],
+          "id": "P_Q_SIGN",
+          "operation": "replace exchange coefficients (+1,-1) with (+1,+1)",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_observer_inclusion",
+            "K_definite_readout"
+          ],
+          "id": "P_DELETE_OBSERVER",
+          "operation": "remove Ob_t from Z_t",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_definite_readout",
+            "K_consequence_transport"
+          ],
+          "id": "P_COLLAPSE_CERTIFICATE",
+          "operation": "identify source_state, observation_event, and certification_receipt",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_formal_open_boundary",
+            "K_adaptive_construction"
+          ],
+          "id": "P_ERASE_RESIDUE",
+          "operation": "replace typed residue with an empty global state",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_computational_accounting",
+            "K_adaptive_construction"
+          ],
+          "id": "P_SHORTCUT_TRAJECTORY",
+          "operation": "delete execution stages between generator and readout",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_constants",
+            "K_generator_recovery"
+          ],
+          "id": "P_PROJECTOR_SPECTRUM_CONSTANTS",
+          "operation": "promote tr(Pi^n) as the natural-constant inventory",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_background_independence",
+            "K_axiomatic_realization"
+          ],
+          "id": "P_EXTERNAL_BACKGROUND",
+          "operation": "freeze g_t as an unexplained external stage",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_compatible_exactness"
+          ],
+          "id": "P_FORCE_CONJUGATE_EXACTNESS",
+          "operation": "demand exact simultaneous values for an incompatible observable pair",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_formal_open_boundary",
+            "K_definite_readout",
+            "K_adaptive_construction"
+          ],
+          "id": "P_SELF_CERTIFY_ACTIVE_STATE",
+          "operation": "identify the active object with the comparator that certifies it",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_generator_recovery",
+            "K_axiomatic_realization"
+          ],
+          "id": "P_PROMOTE_LINGUISTIC_S",
+          "operation": "use the missing letter S as evidence for the action functional",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_formal_open_boundary",
+            "K_axiomatic_realization"
+          ],
+          "id": "P_VARY_AUDIT_COORDINATES",
+          "operation": "include Xi and rho in the Euler-Lagrange variation without independent dynamical admission",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_conservation",
+            "K_source",
+            "K_background_independence"
+          ],
+          "id": "P_SPLIT_UNIFIED_ACTION",
+          "operation": "replace one action criterion with unrelated sector equations",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_computational_accounting",
+            "K_formal_open_boundary"
+          ],
+          "id": "P_SAME_TICK_META_AUDIT",
+          "operation": "let the comparator certify itself in the same generation",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        },
+        {
+          "baseline": true,
+          "broken_constraints": [
+            "K_axiomatic_realization",
+            "K_conservation",
+            "K_generator_recovery"
+          ],
+          "id": "P_ASSUME_VARIATIONAL_INTEGRABILITY",
+          "operation": "name the projector residual an Euler-Lagrange equation without multiplier and Helmholtz checks",
+          "perturbed": false,
+          "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+        }
+      ],
+      "status": "FORCED_GENERATOR_ARCHITECTURE_CONSTRUCTED_PHYSICAL_REALIZATION_OPEN",
+      "symbol": "G_star",
+      "type_signature": "G_star=(Z,S_G,Pi,Q,R,U,M,Xi,rho)"
+    }
+  ],
+  "constituents": [
+    {
+      "attribution_boundary": "The final sentence is the user's PIE formulation, not a quotation from Noether.",
+      "id": "noether_invariant_variation",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Emmy Noether \u2014 Invariant Variation Problems (1918)",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_source_conservation"
+      ],
+      "maps_to_residents": [
+        "K_conservation"
+      ],
+      "pie_inference": "Preservation under variation becomes a construction constraint and transport audit.",
+      "provenance_class": "PRIMARY_SOURCE",
+      "reference": "https://arxiv.org/abs/physics/0503066",
+      "source_contribution": "Continuous variational symmetries constrain corresponding differential relations and conservation laws.",
+      "user_cross_connection": "Whatever is built must carry governing invariants through admitted changes."
+    },
+    {
+      "attribution_boundary": "PIE's receipt requirement is an inference and implementation, not Wolfram's formalism.",
+      "id": "wolfram_computational_irreducibility",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Stephen Wolfram \u2014 Computational Irreducibility",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_self_constructor"
+      ],
+      "maps_to_residents": [
+        "K_computational_accounting"
+      ],
+      "pie_inference": "Knowing a compact law and invariants does not erase execution or recovery accounting.",
+      "provenance_class": "PRIMARY_SOURCE_PLUS_LOCAL_DESCENDANT",
+      "reference": "https://www.wolframscience.com/nks/p741--computational-irreducibility/",
+      "source_contribution": "For many systems there is no general shortcut to their evolution.",
+      "user_cross_connection": "The Rule-30 recovery experiment is the local operational descendant."
+    },
+    {
+      "attribution_boundary": "PIE's compilation and receipt machinery remain additional structure.",
+      "id": "ashby_ultrastability",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "W. Ross Ashby \u2014 Design for a Brain (1952)",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_geometry_constructor",
+        "E_self_constructor"
+      ],
+      "maps_to_residents": [
+        "K_adaptive_construction"
+      ],
+      "pie_inference": "Construction failure may lawfully modify the organization that generates behavior.",
+      "provenance_class": "PRIMARY_SOURCE",
+      "reference": "https://archive.org/download/designforbrain00ashb/designforbrain00ashb.pdf",
+      "source_contribution": "Ultrastability changes organization when essential variables leave viable bounds.",
+      "user_cross_connection": "The factory changes how it constructs when its products fail."
+    },
+    {
+      "attribution_boundary": "The potato diagnostic belongs to the user and this PIE history, not to Eddington.",
+      "id": "eddington_unification_potato",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Arthur Eddington \u2014 Fundamental Theory and the potato diagnostic",
+      "maps_to_hyperedges": [
+        "E_common_generator",
+        "E_generator_representation"
+      ],
+      "maps_to_residents": [
+        "K_constants"
+      ],
+      "pie_inference": "A unification candidate must survive assumed-number and target-leak perturbations.",
+      "provenance_class": "HISTORICAL_SOURCE_PLUS_USER_DIAGNOSTIC",
+      "reference": "https://archives.trin.cam.ac.uk/index.php/drafts-of-fundamental-theory-and-related-papers",
+      "source_contribution": "Eddington's project supplies historical pressure to derive constants within a unified physical structure.",
+      "user_cross_connection": "The Eddington potato asks whether constraints produced the answer or the chosen answer produced the constraints."
+    },
+    {
+      "attribution_boundary": "The joint modern targets are user/PIE pressures, not Einstein's completed mechanism.",
+      "id": "einstein_reservoir",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Albert Einstein \u2014 1931 steady-state manuscript",
+      "maps_to_hyperedges": [
+        "E_source_conservation",
+        "E_cosmology_source"
+      ],
+      "maps_to_residents": [
+        "K_source"
+      ],
+      "pie_inference": "Any reservoir candidate must expose a conversion operator and two-sided conservation ledger.",
+      "provenance_class": "HISTORICAL_SOURCE_ANALYSIS",
+      "reference": "https://arxiv.org/abs/1402.0132",
+      "source_contribution": "Einstein explored maintaining matter density by continuous matter formation from empty space; the draft model contained a fundamental flaw.",
+      "user_cross_connection": "The reservoir is tested jointly against matter production, black-hole growth, galaxy formation, and LRD source supply."
+    },
+    {
+      "attribution_boundary": "The conflation challenge is the user's hypothesis to test, not a Planck conclusion.",
+      "id": "lcdm_role_challenge",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Lambda-CDM \u2014 Planck 2018 cosmological constraints",
+      "maps_to_hyperedges": [
+        "E_cosmology_source",
+        "E_common_generator",
+        "E_generator_representation"
+      ],
+      "maps_to_residents": [
+        "K_cosmology"
+      ],
+      "pie_inference": "Shared-origin proposals must preserve the distinct observational obligations currently assigned to dark matter and dark energy.",
+      "provenance_class": "OBSERVATIONAL_SOURCE_PLUS_USER_CHALLENGE",
+      "reference": "https://www.cosmos.esa.int/documents/387566/387653/Planck_2018_results_L06.pdf/38659860-210c-ffac-3921-e5eac3ae4101",
+      "source_contribution": "Cosmological observations constrain expansion, clustering, lensing, and inventory parameters.",
+      "user_cross_connection": "The conflation challenge asks whether the roles are separate constituents or separate responses of deeper common structure."
+    },
+    {
+      "attribution_boundary": "The mistake diagnosis is the user's hypothesis; Standard Model data remain constraints.",
+      "id": "standard_model_zoo_challenge",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Standard Model particle zoo",
+      "maps_to_hyperedges": [
+        "E_particle_source",
+        "E_common_generator",
+        "E_generator_representation",
+        "E_observability"
+      ],
+      "maps_to_residents": [
+        "K_particles"
+      ],
+      "pie_inference": "Generated-mode proposals must recover those distinctions rather than rename the catalogue.",
+      "provenance_class": "REFERENCE_SOURCE_PLUS_USER_CHALLENGE",
+      "reference": "https://cern.web.cern.ch/science/physics/standard-model",
+      "source_contribution": "The Standard Model supplies particle identities, generations, charges, masses, and interactions together with known open questions.",
+      "user_cross_connection": "The particle-zoo mistake challenge asks which apparent primitives are stable realizations of a smaller generator."
+    },
+    {
+      "attribution_boundary": "The inequality is standard modern notation; the pile interpretation is PIE's.",
+      "id": "heisenberg_uncertainty",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Werner Heisenberg \u2014 uncertainty relation",
+      "maps_to_hyperedges": [
+        "E_exactness_axiom_boundary"
+      ],
+      "maps_to_residents": [
+        "K_compatible_exactness"
+      ],
+      "pie_inference": "A constraint pile must test whether its exactness demands are jointly physically compatible.",
+      "provenance_class": "PRIMARY_SOURCE",
+      "reference": "https://doi.org/10.1007/BF01397280",
+      "source_contribution": "Conjugate observables are subject to limits on simultaneous specification, represented here by Delta x Delta p >= hbar/2.",
+      "user_cross_connection": "Uncertainty is assigned to Heisenberg, not Hilbert; incompatible rulers must produce located conflict rather than false closure."
+    },
+    {
+      "attribution_boundary": "The observer conclusion is the user's cross-connection through later physics, not Hilbert's statement.",
+      "id": "hilbert_axiomatization",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "David Hilbert \u2014 Mathematical Problems (1900)",
+      "maps_to_hyperedges": [
+        "E_exactness_axiom_boundary",
+        "E_geometry_constructor",
+        "E_observer_readout"
+      ],
+      "maps_to_residents": [
+        "K_axiomatic_realization",
+        "K_observer_inclusion"
+      ],
+      "pie_inference": "Formal axioms must declare the process and scale bridges that make them operative in a physical domain.",
+      "provenance_class": "PRIMARY_SOURCE_PLUS_USER_CROSS_CONNECTION",
+      "reference": "https://www.gutenberg.org/files/71655/71655-h/71655-h.htm",
+      "source_contribution": "Hilbert's sixth problem pressures the axiomatization of physics and mathematical treatment of physical theories.",
+      "user_cross_connection": "Hilbert can be certain only after the observer and realization are inside the construction, not supplied as an external stage."
+    },
+    {
+      "attribution_boundary": "The operational response is the user's design rule, not a claimed resolution of Goedel's theorem.",
+      "id": "godel_incompleteness",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Kurt Goedel \u2014 Incompleteness Theorems (1931)",
+      "maps_to_hyperedges": [
+        "E_exactness_axiom_boundary",
+        "E_self_constructor"
+      ],
+      "maps_to_residents": [
+        "K_formal_open_boundary"
+      ],
+      "pie_inference": "Construction should require task-relative recoverability, not exhaustive internal self-certification.",
+      "provenance_class": "PRIMARY_SOURCE_PLUS_USER_OPERATIONAL_RESPONSE",
+      "reference": "https://richardzach.org/wp-content/uploads/2022/01/godel1931.pdf",
+      "source_contribution": "Sufficiently expressive effective formal systems face limits on completeness and internal consistency proof.",
+      "user_cross_connection": "Goedel's concern is operationally eased by carrying unresolved ancestral history instead of over-defining it into counterfeit exactness."
+    },
+    {
+      "attribution_boundary": "The last sentence is the user's Hilbert-space cross-connection; the dimensional claims belong to the cited paper.",
+      "id": "harlow_closed_universe_observer",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Harlow, Usatyuk, Zhao \u2014 observers in a closed universe (2025)",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_confinement_consequence",
+        "E_lrd_observer"
+      ],
+      "maps_to_residents": [
+        "K_observer_inclusion"
+      ],
+      "pie_inference": "Meaningful distinctions can require an observer physically included in an otherwise minimal carrier.",
+      "provenance_class": "CONTEMPORARY_PRIMARY_SOURCE_PLUS_USER_SYNTHESIS",
+      "reference": "https://arxiv.org/abs/2501.02359",
+      "source_contribution": "The paper proposes a one-dimensional real fundamental Hilbert space for a closed universe while an included observer has an approximate effective description of dimension roughly exp(S_Ob).",
+      "user_cross_connection": "Even a one-dimensional fundamental space requires the observer inside the account to recover an effective world."
+    },
+    {
+      "attribution_boundary": "The desk formulation is PIE's analogy, not Rovelli's wording.",
+      "id": "loop_quantum_gravity",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Carlo Rovelli \u2014 Loop Quantum Gravity",
+      "maps_to_hyperedges": [
+        "E_geometry_constructor"
+      ],
+      "maps_to_residents": [
+        "K_background_independence"
+      ],
+      "pie_inference": "The geometry on which a construction runs must itself enter the candidate account.",
+      "provenance_class": "PRIMARY_SOURCE",
+      "reference": "https://arxiv.org/abs/gr-qc/9710008",
+      "source_contribution": "Loop quantum gravity is presented as a non-perturbative, background-independent quantization of general relativity with quantum-geometric spectra.",
+      "user_cross_connection": "The stage cannot remain a secret external desk holding the object in place."
+    },
+    {
+      "attribution_boundary": "PIE's three-seat formulation is a reconstruction, not Schroedinger's notation.",
+      "id": "schrodinger_cat",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Erwin Schroedinger \u2014 cat thought experiment (1935)",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_confinement_consequence"
+      ],
+      "maps_to_residents": [
+        "K_definite_readout"
+      ],
+      "pie_inference": "The pile must separate source state, observation event, apparatus boundary, and certification.",
+      "provenance_class": "PRIMARY_SOURCE_PLUS_PIE_RECONSTRUCTION",
+      "reference": "https://materias.df.uba.ar/f4Aa2012c2/files/2012/08/Schrod_cat.pdf",
+      "source_contribution": "The cat thought experiment pressures extension of quantum superposition and measurement language to macroscopic records.",
+      "user_cross_connection": "The cat does not leave merely because the description says the box has been resolved."
+    },
+    {
+      "attribution_boundary": "This is a user-created cross-over and logical pressure, not a scientific claim by Blake.",
+      "id": "blake_caged_robin",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "William Blake \u2014 Auguries of Innocence",
+      "maps_to_hyperedges": [
+        "E_confinement_consequence"
+      ],
+      "maps_to_residents": [
+        "K_consequence_transport"
+      ],
+      "pie_inference": "A declared boundary on the actor does not establish a boundary on every causal consequence.",
+      "provenance_class": "LITERARY_SOURCE_PLUS_USER_CROSS_CONNECTION",
+      "reference": "https://poets.org/poem/auguries-innocence",
+      "source_contribution": "The poem connects a caged robin to consequences beyond the cage.",
+      "user_cross_connection": "The cat escapes its box when a robin redbreast is put in a cage: the confinement assumptions collide and the consequence channel becomes the object of audit."
+    },
+    {
+      "attribution_boundary": "The formal generator-recovery interpretation belongs to the user/PIE pile.",
+      "id": "matrix_no_spoon",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "The Wachowskis \u2014 The Matrix (1999)",
+      "maps_to_hyperedges": [
+        "E_generator_representation",
+        "E_self_constructor"
+      ],
+      "maps_to_residents": [
+        "K_generator_recovery"
+      ],
+      "pie_inference": "A rendered object should not receive primitive status before its generator and readout relation are recovered.",
+      "provenance_class": "CULTURAL_REFERENCE_PLUS_USER_SYNTHESIS",
+      "reference": "The Matrix (film, 1999)",
+      "source_contribution": "The film supplies the cultural phrase 'there is no spoon.'",
+      "user_cross_connection": "Neo understands that the apparent spoon is a generated representation, not the primitive under test."
+    },
+    {
+      "attribution_boundary": "Candidate status is not an axion detection, a background veto, or evidence that PIE generated the frequency.",
+      "id": "axion_hunter_terrestrial_magnetic_fields_2025",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Taruya, Nishizawa, Himemoto \u2014 Hunting Axion Dark Matter Signatures in Low-Frequency Terrestrial Magnetic Fields (2025)",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_observability"
+      ],
+      "maps_to_residents": [
+        "K_cosmology",
+        "K_definite_readout"
+      ],
+      "pie_inference": "The 15.6250 Hz face is admitted as an empirical readout candidate whose source and relation to the sweep construction remain open.",
+      "provenance_class": "PRIMARY_EMPIRICAL_PREDATOR",
+      "reference": "https://academic.oup.com/ptep/article/2025/11/111E01/8266541",
+      "source_contribution": "The primary hunt searches 0.01\u201343.97 Hz terrestrial magnetic-field data and retains 342 candidates; its highest-SNR candidate is 15.6250 Hz at SNR 13.342.",
+      "user_cross_connection": "This is the predator/main source; its two 2026 papers are descendants that elaborate the signal model and audit the candidate selection."
+    },
+    {
+      "attribution_boundary": "The forward model predicts what an axion-induced signal could look like; it neither detects axions nor derives the PIE operator.",
+      "id": "axion_terrestrial_field_theory_2026",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Taruya, Nishizawa, Himemoto \u2014 Signature of Axion Dark Matter in Low-Frequency Terrestrial Electromagnetic Fields: Formulation and Predictions (2026)",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_observability"
+      ],
+      "maps_to_residents": [
+        "K_cosmology",
+        "K_definite_readout"
+      ],
+      "pie_inference": "It supplies the forward-model face required to compare a generated readout with the hunter's search channel.",
+      "provenance_class": "THEORY_DESCENDANT_OF_EMPIRICAL_HUNT",
+      "reference": "https://academic.oup.com/ptep/article/2026/7/073B06/8691578",
+      "source_contribution": "The theory companion derives the conditional terrestrial electromagnetic signal, including conductivity, Earth-ionosphere cavity response, Schumann structure, and geographic dependence.",
+      "user_cross_connection": "It is a theory descendant of the hunter source family, not the empirical authority for the 15.6250 Hz candidate."
+    },
+    {
+      "attribution_boundary": "Retention after stated cuts does not establish an axion origin; independent veto and cross-station evidence remain owed.",
+      "id": "axion_terrestrial_field_analysis_2026",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Nishizawa, Taruya, Himemoto \u2014 Axion Dark Matter Search from Terrestrial Magnetic Fields at Extremely Low Frequencies (2026)",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_observability"
+      ],
+      "maps_to_residents": [
+        "K_cosmology",
+        "K_definite_readout"
+      ],
+      "pie_inference": "It supplies the audit face for candidate selection and exposes the unresolved background/veto boundary.",
+      "provenance_class": "ANALYSIS_DESCENDANT_OF_EMPIRICAL_HUNT",
+      "reference": "https://academic.oup.com/ptep/article/2026/7/073E02/8704104",
+      "source_contribution": "The analysis companion documents the full search and filters, retaining 65 SNR>3 candidates after persistence and neat-frequency cuts; 15.6250 Hz remains the highest-SNR entry at 13.342.",
+      "user_cross_connection": "It is the data-analysis descendant of the hunter, not a separate discovery claim."
+    },
+    {
+      "attribution_boundary": "The user's mechanism remains a candidate tested by the observations.",
+      "id": "kokorev_lrd_cocoon",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Kokorev et al. \u2014 dense gas cocoon around an LRD (2025)",
+      "maps_to_hyperedges": [
+        "E_observability",
+        "E_lrd_observer"
+      ],
+      "maps_to_residents": [
+        "K_LRD"
+      ],
+      "pie_inference": "The LRD candidate must satisfy these concrete spectral constraints jointly rather than one at a time.",
+      "provenance_class": "CONTEMPORARY_OBSERVATIONAL_SOURCE",
+      "reference": "https://arxiv.org/abs/2511.07515",
+      "source_contribution": "The work reports a dense, partly ionized cocoon supported by multiple spectral diagnostics including Fe II lines, scattering wings, and fluorescence.",
+      "user_cross_connection": "The observations constrain the correction-angle and reservoir construction without themselves proving it."
+    },
+    {
+      "attribution_boundary": "This is the user's research manuscript and stated open boundary.",
+      "id": "lrd_correction_angle_manuscript",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "Ricards Racs \u2014 LRD correction-angle evolution manuscript",
+      "maps_to_hyperedges": [
+        "E_source_conservation",
+        "E_observability",
+        "E_lrd_observer"
+      ],
+      "maps_to_residents": [
+        "K_LRD",
+        "K_source",
+        "K_observer_inclusion"
+      ],
+      "pie_inference": "LRD phase and time become a specific evolving-object cross-reference for candidate G.",
+      "provenance_class": "USER_MANUSCRIPT",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\LRD_correction_angle_evolution_summary.md",
+      "source_contribution": "The manuscript develops engine, cocoon, host, source-entry residue, correction-angle evolution, cosmic time, and redshift relations.",
+      "user_cross_connection": "The reservoir-to-matter connection remains explicitly unfinished and must not be filled by label matching."
+    },
+    {
+      "attribution_boundary": "This constituent is PIE architecture and method provenance.",
+      "id": "pie_ratio_construendi",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "PIE \u2014 Ratio Construendi constraint-pile grammar",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_self_constructor",
+        "E_generator_representation"
+      ],
+      "maps_to_residents": [
+        "K_adaptive_construction",
+        "K_formal_open_boundary",
+        "K_generator_recovery"
+      ],
+      "pie_inference": "The explanatory reconstruction now acts as the normative intake/compiler contract for V2.",
+      "provenance_class": "PIE_ARCHITECTURE",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "source_contribution": "The grammar records typed intake, attachment, intersection, residue, perturbation, recovery, compilation, execution, and binding.",
+      "user_cross_connection": "The object was reconstructed from how the user built PIE, not imported from one prior author."
+    },
+    {
+      "attribution_boundary": "This is local PIE evidence, not a general proof about every computational system.",
+      "id": "pie_rule30_recovery",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "PIE \u2014 Rule-30 recovery experiment and receipts",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_self_constructor"
+      ],
+      "maps_to_residents": [
+        "K_computational_accounting",
+        "K_conservation"
+      ],
+      "pie_inference": "Exact recovery can coexist with computationally expensive generation.",
+      "provenance_class": "LOCAL_RESEARCH_ARTIFACT",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\rule30\\RULE30_ALL_T_RECOVERABILITY_PROOF.md",
+      "source_contribution": "The local experiment distinguishes retained-face recovery from the work needed to generate the trajectory.",
+      "user_cross_connection": "Preserve both information and computation ledgers."
+    },
+    {
+      "attribution_boundary": "The packet is a user/LLM synthesis. It is not attributed to Noether, Goedel, Harlow, theology, or Latin, and its metaphysical reading does not compile.",
+      "id": "invariant_ceiling_ouroboros",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "PIE/User synthesis - invariant ceiling and Ouroboros",
+      "maps_to_hyperedges": [
+        "E_self_constructor",
+        "E_observer_readout",
+        "E_generator_representation",
+        "E_invariant_ceiling_self_audit"
+      ],
+      "maps_to_residents": [
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_definite_readout",
+        "K_generator_recovery",
+        "K_adaptive_construction"
+      ],
+      "pie_inference": "A closed carrier can manufacture an internal comparator by partition, provided the comparator is not identified with the active state it certifies; its own audit must be temporally unrolled into the next immutable generation.",
+      "provenance_class": "USER_SYNTHESIS_PACKET",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\provenance\\intake\\INVARIANT_CEILING_SYNTHESIS_PACKET_v0_1.md",
+      "source_contribution": "The packet proposes a recursively applied certification boundary: the criterion used to reject self-promotion must itself remain auditable.",
+      "user_cross_connection": "The construction grammar and the invariant-ceiling demand are treated as two recursion levels of one self-auditing relation."
+    },
+    {
+      "attribution_boundary": "The packet proposes a test. It does not supply a Lagrangian, prove variational integrability, or establish that every forced flow has an action.",
+      "id": "action_seat_inverse_variational",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "PIE/User synthesis - action seat inverse-variational test",
+      "maps_to_hyperedges": [
+        "E_adaptive_factory",
+        "E_exactness_axiom_boundary",
+        "E_geometry_constructor",
+        "E_common_generator",
+        "E_variational_unification"
+      ],
+      "maps_to_residents": [
+        "K_conservation",
+        "K_axiomatic_realization",
+        "K_background_independence",
+        "K_compatible_exactness",
+        "K_generator_recovery"
+      ],
+      "pie_inference": "The unified-field-equation demand seats a constrained first-order variational action on an extended state with auxiliary multipliers; only a multiplier-free native physical reduction remains open, while provenance and residue remain audit coordinates unless independently made dynamical.",
+      "provenance_class": "USER_SYNTHESIS_PACKET",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\provenance\\intake\\ACTION_SEAT_INVERSE_VARIATIONAL_PACKET_v0_1.md",
+      "source_contribution": "The packet distinguishes a linguistic vacancy, a candidate action seat, and the action functional S_G, then proposes recovering the latter from already-forced dynamics.",
+      "user_cross_connection": "The missing letter S may be compared with the independently recovered action seat only after construction; it contributes no derivational force."
+    },
+    {
+      "attribution_boundary": "These metaphors are user synthesis and must compile only through their typed resident mappings.",
+      "id": "user_factory_bear_bar",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+      "label": "User factory, bear, and bar constructions",
+      "maps_to_hyperedges": [
+        "E_observer_readout",
+        "E_self_constructor",
+        "E_generator_representation"
+      ],
+      "maps_to_residents": [
+        "K_adaptive_construction",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery"
+      ],
+      "pie_inference": "Factory maps to self-changing construction; bear maps source versus observation versus certification; bar maps joint constraint pressure producing a survivor.",
+      "provenance_class": "USER_SYNTHESIS",
+      "reference": "THIS_CONVERSATION_PROVENANCE",
+      "source_contribution": "These are user-authored construction metaphors and tests.",
+      "user_cross_connection": "Build the factory that discovers and builds; source is not observation or certification; the survivor emerges from interacting demands."
+    }
+  ],
+  "construction_triad": {
+    "action": "RatioConstruendi intersection, compilation, execution, binding, perturbation, and carry",
+    "actionable_surface": "the typed cross-domain constraint hypergraph",
+    "actor": "candidate G with dynamics, readout maps, construction procedure, and residue"
+  },
+  "coupled_target": "candidate -> cross-domain consequences -> joint comparison -> located residue -> refined construction",
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "historical_parent_epoch": "EPOCH 5",
+  "historical_parent_work": "theory_zoo",
+  "hyperedges": [
+    {
+      "id": "E_adaptive_factory",
+      "joint_obligations": [
+        "preserve essential invariants while changing organization",
+        "execute and receipt the search trajectory"
+      ],
+      "members": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction"
+      ],
+      "relation": "CONSTRUCTION_MACHINERY"
+    },
+    {
+      "id": "E_source_conservation",
+      "joint_obligations": [
+        "nabla_mu T_matter^(mu nu)=Q^nu",
+        "nabla_mu T_reservoir^(mu nu)=-Q^nu",
+        "connect Q^nu to LRD source supply"
+      ],
+      "members": [
+        "K_conservation",
+        "K_source",
+        "K_LRD"
+      ],
+      "relation": "SOURCE_ENTRY_BALANCE"
+    },
+    {
+      "id": "E_cosmology_source",
+      "joint_obligations": [
+        "propagate source mechanism into clustering, lensing, and expansion",
+        "preserve role distinctions"
+      ],
+      "members": [
+        "K_source",
+        "K_cosmology"
+      ],
+      "relation": "RESERVOIR_COSMOLOGY_COUPLING"
+    },
+    {
+      "id": "E_particle_source",
+      "joint_obligations": [
+        "Q^nu determines produced matter class",
+        "produced matter supports the LRD envelope and engine"
+      ],
+      "members": [
+        "K_source",
+        "K_particles",
+        "K_LRD"
+      ],
+      "relation": "MATTER_PRODUCT_COUPLING"
+    },
+    {
+      "id": "E_common_generator",
+      "joint_obligations": [
+        "one candidate generator emits distinct constant, cosmology, and particle readouts",
+        "input ablation preserves only forced relations"
+      ],
+      "members": [
+        "K_constants",
+        "K_cosmology",
+        "K_particles"
+      ],
+      "relation": "COMMON_GENERATOR_COLLISION"
+    },
+    {
+      "id": "E_observability",
+      "joint_obligations": [
+        "separate cosmic time from correction phase",
+        "derive changing spectral visibility from physical organization"
+      ],
+      "members": [
+        "K_cosmology",
+        "K_particles",
+        "K_LRD"
+      ],
+      "relation": "PHASE_TO_OBSERVABLE"
+    },
+    {
+      "id": "E_exactness_axiom_boundary",
+      "joint_obligations": [
+        "reject incompatible exactness demands",
+        "compile enough structure for the physical task",
+        "carry what cannot be internally totalized"
+      ],
+      "members": [
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary"
+      ],
+      "relation": "COMPATIBLE_SUFFICIENT_FORMALIZATION"
+    },
+    {
+      "id": "E_observer_readout",
+      "joint_obligations": [
+        "include the observer in the modeled carrier",
+        "separate source, observation, and certification",
+        "bind the effective readout to a physical realization"
+      ],
+      "members": [
+        "K_observer_inclusion",
+        "K_definite_readout",
+        "K_axiomatic_realization"
+      ],
+      "relation": "OBSERVER_BOUND_REALIZATION"
+    },
+    {
+      "id": "E_geometry_constructor",
+      "joint_obligations": [
+        "do not assume an unexplained external geometry",
+        "permit organization refinement",
+        "show how the formal object becomes operative"
+      ],
+      "members": [
+        "K_background_independence",
+        "K_adaptive_construction",
+        "K_axiomatic_realization"
+      ],
+      "relation": "CONSTRUCTED_STAGE_AND_CONSTRUCTOR"
+    },
+    {
+      "id": "E_confinement_consequence",
+      "joint_obligations": [
+        "distinguish confinement of an actor from confinement of its effects",
+        "locate the observation boundary",
+        "measure what consequence crosses"
+      ],
+      "members": [
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_observer_inclusion"
+      ],
+      "relation": "BOUNDARY_READOUT_TRANSPORT"
+    },
+    {
+      "id": "E_generator_representation",
+      "joint_obligations": [
+        "withhold primitive status from rendered objects",
+        "recover one generator only where distinct readout obligations survive",
+        "ablate target-fed structure"
+      ],
+      "members": [
+        "K_generator_recovery",
+        "K_constants",
+        "K_cosmology",
+        "K_particles"
+      ],
+      "relation": "APPARENT_OBJECT_TO_COMMON_GENERATOR"
+    },
+    {
+      "id": "E_self_constructor",
+      "joint_obligations": [
+        "apply construction pressure to the constructor",
+        "retain trajectory and ancestry residue",
+        "refine organization without demanding total self-proof"
+      ],
+      "members": [
+        "K_formal_open_boundary",
+        "K_adaptive_construction",
+        "K_generator_recovery",
+        "K_computational_accounting"
+      ],
+      "relation": "CONSTRUCTOR_UNDER_ITS_OWN_CONSTRAINTS"
+    },
+    {
+      "id": "E_invariant_ceiling_self_audit",
+      "joint_obligations": [
+        "partition the calibration criterion from the active object being certified",
+        "submit the criterion to the same provenance, perturbation, and residue discipline",
+        "unroll self-audit across immutable generations so each generation remains acyclic",
+        "do not promote an internally manufactured comparator into a metaphysical exterior"
+      ],
+      "members": [
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_definite_readout",
+        "K_generator_recovery",
+        "K_adaptive_construction"
+      ],
+      "relation": "PARTITIONED_COMPARATOR_UNDER_ITS_OWN_AUDIT"
+    },
+    {
+      "id": "E_variational_unification",
+      "joint_obligations": [
+        "seek one action functional over the declared physical coordinates",
+        "recover the forced projector flow and source exchange as Euler-Lagrange consequences or carry failure",
+        "seat the constrained multiplier action, and require Helmholtz conditions only before promoting a multiplier-free original-coordinate reduction",
+        "exclude provenance and residue from variation unless independently made dynamical",
+        "withhold all evidential force from the linguistic missing-S event"
+      ],
+      "members": [
+        "K_conservation",
+        "K_axiomatic_realization",
+        "K_background_independence",
+        "K_observer_inclusion",
+        "K_source",
+        "K_compatible_exactness",
+        "K_generator_recovery"
+      ],
+      "relation": "INVERSE_VARIATIONAL_UNIFICATION"
+    },
+    {
+      "id": "E_lrd_observer",
+      "joint_obligations": [
+        "separate cosmic time, correction phase, and observation aperture",
+        "derive spectral visibility from the evolving object",
+        "carry unobserved consequences rather than deleting them"
+      ],
+      "members": [
+        "K_LRD",
+        "K_observer_inclusion",
+        "K_definite_readout",
+        "K_consequence_transport"
+      ],
+      "relation": "EVOLVING_OBJECT_TO_OBSERVER_READOUT"
+    }
+  ],
+  "imported_descendants": [
+    "epoch6_conservation_doodles",
+    "rule30_recoverability",
+    "rule30_noether_edge",
+    "ashby_design_for_a_brain",
+    "einstein_steady_state_draft_analysis",
+    "lrd_correction_angle_manuscript",
+    "invariant_ceiling_synthesis_packet",
+    "action_seat_inverse_variational_packet",
+    "axion_hunter_terrestrial_magnetic_fields_2025",
+    "axion_terrestrial_field_theory_2026",
+    "axion_terrestrial_field_analysis_2026"
+  ],
+  "initial_residue": [
+    "candidate G architecture is structurally forced; its physical realization remains open",
+    "the partitioned invariant ceiling has no unique physical calibration witness",
+    "S_G has a constrained variational realization; a unique multiplier-free physical reduction remains open",
+    "the linguistic missing-S event carries zero derivational force",
+    "reservoir-to-matter conversion current Q remains open",
+    "shared generator parent is bound; domain readout equations and witnesses remain open",
+    "LRD phase correlation does not itself construct source entry",
+    "cross-domain witness and matched perturbation packet remain owed",
+    "compatible exactness has not yet been evaluated against candidate G",
+    "observer, apparatus, and certification have not yet been bound into one executed readout",
+    "background-independent geometry has not yet been coupled to the candidate dynamics",
+    "cat-robin consequence transport is a typed user cross-connection, not a witnessed physical law",
+    "the 15.6250 Hz terrestrial-field candidate is empirically retained but its physical source and relation to the sweep construction remain unresolved",
+    "task-relative formal sufficiency has not yet survived candidate perturbation"
+  ],
+  "intersection": "K = K_conservation cap K_computational_accounting cap K_adaptive_construction cap K_constants cap K_source cap K_cosmology cap K_particles cap K_LRD cap K_compatible_exactness cap K_axiomatic_realization cap K_formal_open_boundary cap K_observer_inclusion cap K_background_independence cap K_definite_readout cap K_consequence_transport cap K_generator_recovery",
+  "label": "Epoch 5 Theory-Zoo Generative Structure Constraint Pile",
+  "parent_sources": [
+    "epoch5_theory_zoo_v04",
+    "epoch5_lcdm_sm_hessian",
+    "epoch5_eddington_bridge",
+    "epoch5_historical_thread"
+  ],
+  "pile_id": "epoch_5_theory_zoo_generative_structure_v0_1",
+  "residents": [
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "variation",
+        "invariant_read",
+        "current_or_balance"
+      ],
+      "claim_class": "ANCESTRAL_PRESSURE",
+      "id": "K_conservation",
+      "independence_family": "symmetry_conservation",
+      "label": "Noether pressure",
+      "obligations": [
+        "declared_transformation_family",
+        "action_invariance",
+        "conserved_current_or_balance"
+      ],
+      "pressure": "Identify admitted transformations that preserve the action and expose the corresponding conserved current or balance.",
+      "relation": "PRESERVATION_UNDER_VARIATION",
+      "scope": "action, transformations, conserved transport",
+      "source_ids": [
+        "epoch6_conservation_doodles",
+        "rule30_noether_edge"
+      ],
+      "valentia": [
+        "conservation_gate",
+        "parent_recovery",
+        "invariant_transport"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "generator",
+        "trajectory",
+        "readout"
+      ],
+      "claim_class": "ANCESTRAL_PRESSURE",
+      "id": "K_computational_accounting",
+      "independence_family": "computational_trajectory",
+      "label": "Wolfram pressure",
+      "obligations": [
+        "explicit_trajectory",
+        "cost_or_step_receipt",
+        "no_shortcut_promotion"
+      ],
+      "pressure": "Knowing a compact generator and its invariants does not erase the trajectory required to obtain or recover the readout.",
+      "relation": "TRAJECTORY_REQUIRED",
+      "scope": "generation, recovery, resource and step accounting",
+      "source_ids": [
+        "rule30_recoverability"
+      ],
+      "valentia": [
+        "execution_receipt",
+        "resource_account",
+        "no_shortcut_gate"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "essential_variables",
+        "viable_bounds",
+        "organization_change"
+      ],
+      "claim_class": "ANCESTRAL_PRESSURE",
+      "id": "K_adaptive_construction",
+      "independence_family": "adaptive_organization",
+      "label": "Ashby pressure",
+      "obligations": [
+        "essential_variables_declared",
+        "viable_bounds",
+        "organization_change_rule",
+        "stability_test"
+      ],
+      "pressure": "When essential variables leave viable bounds, permit changes to the organization governing behavior and continue until a stable arrangement is found.",
+      "relation": "ORGANIZATION_REFINEMENT_UNDER_FAILURE",
+      "scope": "adaptive machinery and viable bounds",
+      "source_ids": [
+        "ashby_design_for_a_brain"
+      ],
+      "valentia": [
+        "refinement_trigger",
+        "stability_search",
+        "self_reorganization"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "constant_relations",
+        "generator_candidates",
+        "ablation"
+      ],
+      "claim_class": "USER_DIAGNOSTIC_ON_HISTORICAL_ANCESTRY",
+      "id": "K_constants",
+      "independence_family": "constants_unification",
+      "label": "Eddington unification potato diagnostic",
+      "obligations": [
+        "common_generator",
+        "constant_route_ablation",
+        "assumed_number_audit"
+      ],
+      "pressure": "Seek common ancestry for constants while perturbing assumed numbers to detect target leakage and accidental construction.",
+      "relation": "COMMON_ORIGIN_WITH_INPUT_LEAK_AUDIT",
+      "scope": "natural constants and common generators",
+      "source_ids": [
+        "epoch5_eddington_bridge",
+        "epoch5_historical_thread"
+      ],
+      "valentia": [
+        "common_origin_test",
+        "target_leak_detection",
+        "constant_route_perturbation"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "reservoir_state",
+        "conversion_current",
+        "matter_product"
+      ],
+      "claim_class": "HISTORICAL_PRESSURE_PLUS_PIE_REQUIREMENT",
+      "id": "K_source",
+      "independence_family": "reservoir_source",
+      "label": "Einstein reservoir pressure",
+      "obligations": [
+        "conversion_mechanism",
+        "matter_product_typing",
+        "matter_balance_Q_nu",
+        "reservoir_balance_minus_Q_nu"
+      ],
+      "pressure": "Allow source supply from a spatial or vacuum reservoir only with an explicit conversion mechanism and two-sided conservation accounting.",
+      "relation": "RESERVOIR_TO_MATTER_CONVERSION",
+      "scope": "source entry, matter production, stress-energy exchange",
+      "source_ids": [
+        "einstein_steady_state_draft_analysis",
+        "epoch5_historical_thread"
+      ],
+      "valentia": [
+        "Q_nu",
+        "matter_typing",
+        "two_sided_balance"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "clustering",
+        "lensing",
+        "expansion"
+      ],
+      "claim_class": "USER_HYPOTHESIS_TO_TEST",
+      "id": "K_cosmology",
+      "independence_family": "cosmological_response",
+      "label": "LambdaCDM challenge",
+      "obligations": [
+        "clustering_obligation",
+        "lensing_obligation",
+        "expansion_obligation",
+        "no_name_merge_discharge"
+      ],
+      "pressure": "Test whether dark-matter and dark-energy roles require separate primitives or are distinct responses of shared structure without merging their obligations.",
+      "relation": "DISTINCT_COSMOLOGICAL_ROLES",
+      "scope": "clustering, lensing, expansion and inventory",
+      "source_ids": [
+        "epoch5_lcdm_sm_hessian",
+        "axion_hunter_terrestrial_magnetic_fields_2025",
+        "axion_terrestrial_field_theory_2026",
+        "axion_terrestrial_field_analysis_2026"
+      ],
+      "valentia": [
+        "role_separation",
+        "shared_structure_test",
+        "cosmological_readout"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "species_classes",
+        "interaction_classes",
+        "mass_pattern"
+      ],
+      "claim_class": "USER_HYPOTHESIS_TO_TEST",
+      "id": "K_particles",
+      "independence_family": "particle_generation",
+      "label": "Standard Model particle-zoo challenge",
+      "obligations": [
+        "charge_recovery",
+        "spin_recovery",
+        "mass_pattern_recovery",
+        "interaction_recovery",
+        "no_arbitrary_mode_catalogue"
+      ],
+      "pressure": "Test whether species are generated modes or interaction classes while recovering their charges, spins, masses, and couplings rather than renaming the catalogue.",
+      "relation": "GENERATED_MODE_RECOVERY",
+      "scope": "particle classes and interactions",
+      "source_ids": [
+        "epoch5_theory_zoo_v04",
+        "epoch5_lcdm_sm_hessian"
+      ],
+      "valentia": [
+        "mode_generation_test",
+        "property_recovery",
+        "interaction_recovery"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "source_supply",
+        "dense_envelope",
+        "engine",
+        "cosmic_time",
+        "correction_phase"
+      ],
+      "claim_class": "USER_MANUSCRIPT_CONSTRAINT",
+      "id": "K_LRD",
+      "independence_family": "lrd_evolution",
+      "label": "LRD manuscript constraint",
+      "obligations": [
+        "rapid_source_supply",
+        "dense_envelope",
+        "recoverable_engine",
+        "cosmic_time_coordinate",
+        "correction_phase_coordinate",
+        "spectral_visibility"
+      ],
+      "pressure": "Require the candidate to couple source supply, dense envelope, recoverable engine, cosmic time, correction phase, and changing observability on one evolving object.",
+      "relation": "EVOLVING_OBJECT_CROSS_REFERENCE",
+      "scope": "little red dot source-entry and phase evolution",
+      "source_ids": [
+        "lrd_correction_angle_manuscript"
+      ],
+      "valentia": [
+        "specific_object_test",
+        "phase_readout",
+        "source_entry_pressure"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "observable_pair",
+        "uncertainty_bound",
+        "measurement_context"
+      ],
+      "claim_class": "SOURCE_PRESSURE_PLUS_PIE_NORMALIZATION",
+      "id": "K_compatible_exactness",
+      "independence_family": "measurement_compatibility",
+      "label": "Heisenberg compatible-exactness pressure",
+      "obligations": [
+        "conjugate_pair_declared",
+        "uncertainty_bound_respected",
+        "incompatible_exactness_rejected"
+      ],
+      "pressure": "Reject piles that demand jointly exact values for physically incompatible observables; exactness itself must be typed by the admissible measurement context.",
+      "relation": "COMPATIBLE_SIMULTANEOUS_SPECIFICATION",
+      "scope": "conjugate observables and exactness demands",
+      "source_ids": [],
+      "valentia": [
+        "exactness_compatibility_gate",
+        "conflicting_demand_locator"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "axiom_system",
+        "physical_domain",
+        "realization_map"
+      ],
+      "claim_class": "SOURCE_PRESSURE_PLUS_USER_EXTENSION",
+      "id": "K_axiomatic_realization",
+      "independence_family": "axiomatic_construction",
+      "label": "Hilbert axiomatic-realization pressure",
+      "obligations": [
+        "axioms_declared",
+        "physical_realization_map",
+        "cross_scale_relation"
+      ],
+      "pressure": "A formal construction must state what physical process, scale bridge, and realization would make its axioms operative rather than merely descriptive.",
+      "relation": "FORMAL_TO_PHYSICAL_REALIZATION",
+      "scope": "axiomatization, scale linkage, and executable realization",
+      "source_ids": [],
+      "valentia": [
+        "formalization_gate",
+        "scale_bridge",
+        "execution_requirement"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "formal_system_scope",
+        "task_sufficiency",
+        "ancestry_residue"
+      ],
+      "claim_class": "SOURCE_LIMIT_PLUS_USER_OPERATIONAL_RESPONSE",
+      "id": "K_formal_open_boundary",
+      "independence_family": "formal_incompleteness",
+      "label": "Goedel sufficient-recoverability pressure",
+      "obligations": [
+        "formal_scope_declared",
+        "task_relative_sufficiency",
+        "unresolved_ancestry_carried"
+      ],
+      "pressure": "Do not require exhaustive internal self-certification or exact ancestral completion before construction; preserve unresolved ancestry as typed residue.",
+      "relation": "SUFFICIENT_RECOVERABILITY_WITH_OPEN_ANCESTRY",
+      "scope": "formal limits, ancestry, and non-total closure",
+      "source_ids": [],
+      "valentia": [
+        "anti_totalization_gate",
+        "open_ancestry_carry",
+        "bounded_certification"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "fundamental_carrier",
+        "observer_state",
+        "effective_readout_space"
+      ],
+      "claim_class": "CONTEMPORARY_THEORY_PRESSURE_PLUS_USER_SYNTHESIS",
+      "id": "K_observer_inclusion",
+      "independence_family": "observer_inclusion",
+      "label": "Observer-included Hilbert-space pressure",
+      "obligations": [
+        "observer_physically_included",
+        "observer_capacity_declared",
+        "effective_readout_derived"
+      ],
+      "pressure": "Require the observer's physical inclusion and finite effective capacity when deriving meaningful readouts from a globally minimal carrier.",
+      "relation": "OBSERVER_INCLUDED_EFFECTIVE_READOUT",
+      "scope": "closed-universe carrier, observer capacity, and effective description",
+      "source_ids": [],
+      "valentia": [
+        "observer_binding",
+        "capacity_bound",
+        "effective_dimension_readout"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "geometric_state",
+        "background_choice",
+        "dynamics"
+      ],
+      "claim_class": "SOURCE_PRESSURE_PLUS_PIE_NORMALIZATION",
+      "id": "K_background_independence",
+      "independence_family": "quantum_geometry",
+      "label": "Loop-gravity geometric-stage pressure",
+      "obligations": [
+        "background_status_declared",
+        "geometry_enters_dynamics",
+        "external_stage_not_assumed"
+      ],
+      "pressure": "The geometry supporting construction must be generated or constrained by the account rather than smuggled in as an unexplained external stage.",
+      "relation": "CONSTRUCTED_GEOMETRIC_STAGE",
+      "scope": "background-independent geometry and dynamical stage",
+      "source_ids": [],
+      "valentia": [
+        "background_audit",
+        "geometry_generation",
+        "stage_dependency_test"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "source_state",
+        "observation_event",
+        "certificate"
+      ],
+      "claim_class": "SOURCE_THOUGHT_EXPERIMENT_PLUS_PIE_TRIAD",
+      "id": "K_definite_readout",
+      "independence_family": "measurement_readout",
+      "label": "Schroedinger definite-readout pressure",
+      "obligations": [
+        "source_observation_separated",
+        "observation_certification_separated",
+        "definite_record_mechanism"
+      ],
+      "pressure": "Separate source state, observation event, and certification; identify what produces a definite readable record and where the apparatus boundary enters.",
+      "relation": "SOURCE_OBSERVATION_CERTIFICATION_SEPARATION",
+      "scope": "macroscopic record, apparatus boundary, and certification",
+      "source_ids": [
+        "axion_hunter_terrestrial_magnetic_fields_2025",
+        "axion_terrestrial_field_theory_2026",
+        "axion_terrestrial_field_analysis_2026"
+      ],
+      "valentia": [
+        "readout_instantiation",
+        "apparatus_boundary_audit",
+        "three_seat_separation"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "confined_actor",
+        "boundary",
+        "transmitted_consequence"
+      ],
+      "claim_class": "USER_CROSS_CONNECTION_FROM_LITERARY_AND_PHYSICS_THOUGHT_EXPERIMENTS",
+      "id": "K_consequence_transport",
+      "independence_family": "consequence_transport",
+      "label": "Cat-robin consequence-transport pressure",
+      "obligations": [
+        "object_boundary_declared",
+        "consequence_channel_declared",
+        "transport_measured"
+      ],
+      "pressure": "Confining an object does not by itself confine the consequences it can transmit across the declared boundary.",
+      "relation": "CONFINEMENT_DOES_NOT_BOUND_CONSEQUENCE",
+      "scope": "boundary transport and downstream effects",
+      "source_ids": [],
+      "valentia": [
+        "boundary_leak_audit",
+        "consequence_transport_test",
+        "downstream_effect_readout"
+      ]
+    },
+    {
+      "admission": "ADMITTED_AS_CONSTRUCTION_PRESSURE",
+      "aptitudo": [
+        "rendered_object",
+        "generator_candidate",
+        "recovery_map"
+      ],
+      "claim_class": "CULTURAL_METAPHOR_PLUS_PIE_CONSTRUCTION_RULE",
+      "id": "K_generator_recovery",
+      "independence_family": "generator_recovery",
+      "label": "No-spoon generator-recovery pressure",
+      "obligations": [
+        "representation_identified",
+        "generator_recovered_or_open",
+        "primitive_status_not_assumed"
+      ],
+      "pressure": "Recover the mechanism generating an apparent object before granting the rendered representation primitive status.",
+      "relation": "GENERATED_REPRESENTATION_NOT_PRIMITIVE",
+      "scope": "representation, generator, and primitive-status audit",
+      "source_ids": [],
+      "valentia": [
+        "representation_cut",
+        "generator_search",
+        "primitive_status_gate"
+      ]
+    }
+  ],
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "source_ledger": {
+    "coupling_rule": "the same candidate must determine Q^nu, what matter is produced, and how later organization becomes observable",
+    "matter": "nabla_mu T_matter^(mu nu)=Q^nu",
+    "reservoir": "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+  },
+  "terminal_policy": {
+    "current": "STRUCTURAL_G_CONSTRUCTED_REALIZATION_OPEN",
+    "forbidden": [
+      "PASS",
+      "UNIFICATION_CLOSED",
+      "PHYSICAL_THEORY_IDENTIFIED"
+    ],
+    "reason": "the pile forces one generator architecture, while its Lagrangian, field solutions, domain readouts, and physical witnesses remain open"
+  },
+  "unknown": "What can be constructed, remain distinguishable, and be recovered when all admitted constraints act together, including on the constructor?"
+}

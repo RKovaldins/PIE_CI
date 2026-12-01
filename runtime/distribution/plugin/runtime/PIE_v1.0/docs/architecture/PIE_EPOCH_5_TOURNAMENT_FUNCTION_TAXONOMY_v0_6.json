@@ -1,0 +1,248 @@
+{
+  "schema": "pie_epoch_5_tournament_function_taxonomy_v0_6",
+  "status": "OPERATOR_SPLIT_EXPANDED",
+  "governing_law": "FunctionTypedImportsWithReconcilerAnchor",
+  "architecture": {
+    "content_to_readout_route": "P_{\\rm SM} \\xrightarrow{T_{\\mu\\nu}} B_{\\rm GR} \\xrightarrow{\\text{FLRW}+\\Lambda+\\text{inventory}} P_{\\Lambda{\\rm CDM}}",
+    "deeper_limit_rule": "B_{\\rm deeper} \\to B_{\\rm GR},\\qquad \\Delta_{\\mu\\nu}^{\\rm deeper}\\to 0"
+  },
+  "groups": [
+    {
+      "group": "baseline_anchors",
+      "tournament_function": "declared microscopic content and symmetry-reduced cosmological readout products",
+      "members": [
+        {
+          "name": "Standard Model",
+          "kind": "ontology_packet",
+          "role": "microscopic content / mechanism packet with lawful T_munu export",
+          "equation": "\\text{SM} \\to T_{\\mu\\nu}[\\psi,g]"
+        },
+        {
+          "name": "LambdaCDM",
+          "kind": "ontology_packet",
+          "role": "FLRW-reduced cosmological reconciliation product and readout model",
+          "equation": "H^2(a)=H_0^2(\\Omega_r a^{-4} + \\Omega_m a^{-3} + \\Omega_k a^{-2} + \\Omega_\\Lambda)"
+        }
+      ]
+    },
+    {
+      "group": "successful_reconciliation_anchors",
+      "tournament_function": "already-successful content-agnostic reconciler anchors on empirically occupied faces",
+      "members": [
+        {
+          "name": "General Relativity",
+          "kind": "reconciler_anchor",
+          "role": "matter-geometry reconciler",
+          "equation": "G_{\\mu\\nu}[g] + \\Lambda g_{\\mu\\nu} = 8\\pi G\\,T_{\\mu\\nu}[\\psi,g]"
+        }
+      ]
+    },
+    {
+      "group": "exact_equivalence_controls",
+      "tournament_function": "positive-control same-same edges",
+      "members": [
+        {
+          "name": "Seiberg duality",
+          "kind": "equivalence_control",
+          "role": "strong/weak IR same-physics control"
+        },
+        {
+          "name": "T-duality",
+          "kind": "equivalence_control",
+          "role": "geometry-replacement same-spectrum control"
+        },
+        {
+          "name": "Minimal realizations",
+          "kind": "equivalence_control",
+          "role": "coordinate-transport same-behavior control"
+        }
+      ]
+    },
+    {
+      "group": "partial_reconciliation_candidates",
+      "tournament_function": "edge operators that transform a pair debt rather than compete as baseline packets",
+      "members": [
+        {
+          "name": "Warped brane / SMS effective equation",
+          "kind": "edge_operator",
+          "role": "projection plus unrecovered residue"
+        },
+        {
+          "name": "EFT of inflation",
+          "kind": "edge_operator",
+          "role": "declared-scope common fluctuation grammar"
+        },
+        {
+          "name": "RG flow / relative entropy",
+          "kind": "edge_operator",
+          "role": "equivalence as scale tube"
+        },
+        {
+          "name": "Petz / approximate recoverability",
+          "kind": "edge_operator",
+          "role": "projection judged by recoverability"
+        },
+        {
+          "name": "Behavioral systems theory",
+          "kind": "edge_operator",
+          "role": "manifest behavior with latent completion"
+        },
+        {
+          "name": "Structured cospans",
+          "kind": "edge_operator",
+          "role": "explicit pair-reconciliation object and boundary composition operator"
+        },
+        {
+          "name": "Holographic dictionary / GKP-W",
+          "kind": "edge_operator",
+          "role": "cross-dimensional generating-functional transport operator"
+        }
+      ]
+    },
+    {
+      "group": "hessian_hinge",
+      "tournament_function": "bridge showing second-order information geometry is already physics-facing",
+      "members": [
+        {
+          "name": "Quantum Fisher / canonical energy",
+          "kind": "metric_bridge",
+          "role": "information Hessian to gravitational canonical energy"
+        },
+        {
+          "name": "Ryu-Takayanagi",
+          "kind": "metric_bridge",
+          "role": "entanglement readout surface"
+        },
+        {
+          "name": "Jacobson thermodynamic GR",
+          "kind": "metric_bridge",
+          "role": "entropy variation to Einstein equation"
+        }
+      ]
+    },
+    {
+      "group": "reconciler_stress_tests",
+      "tournament_function": "packets that keep the gravity face empirical but try to relocate burden inside a deformed reconciler law",
+      "members": [
+        {
+          "name": "f(R) gravity",
+          "kind": "reconciler_variant",
+          "role": "curvature self-interaction deformation with explicit GR-limit demand"
+        },
+        {
+          "name": "TeVeS / MOND",
+          "kind": "reconciler_variant",
+          "role": "low-acceleration readout deformation replacing part of the dark-sector burden"
+        },
+        {
+          "name": "Reconciler Stress Family (f(R) / TeVeS)",
+          "kind": "family_packet",
+          "role": "shared anchor-stress family of gravity-law deformations with common admissibility wound"
+        }
+      ]
+    },
+    {
+      "group": "uv_completion_candidates",
+      "tournament_function": "packets that claim a deeper substrate or RG completion while still owing an admitted GR recovery face",
+      "members": [
+        {
+          "name": "Asymptotic Safety Gravity",
+          "kind": "ontology_packet",
+          "role": "UV fixed-point trajectory with explicit IR GR-recovery demand"
+        },
+        {
+          "name": "Causal Dynamical Triangulations",
+          "kind": "ontology_packet",
+          "role": "causal triangulated substrate with continuum-witness recovery demand"
+        }
+      ]
+    },
+    {
+      "group": "primitive_challengers",
+      "tournament_function": "packets that pressure what counts as primitive substrate",
+      "members": [
+        {
+          "name": "Loop quantum gravity",
+          "kind": "ontology_packet",
+          "role": "discrete area / non-primitive continuum test"
+        },
+        {
+          "name": "Causal sets",
+          "kind": "ontology_packet",
+          "role": "order-plus-counting substrate test"
+        },
+        {
+          "name": "String theory / holography",
+          "kind": "ontology_packet",
+          "role": "different-dimensional shared generating functional test"
+        }
+      ]
+    },
+    {
+      "group": "ancestry_guardians",
+      "tournament_function": "veto layer against fake same-same promotion",
+      "members": [
+        {
+          "name": "'t Hooft anomaly matching",
+          "kind": "ancestry_guard",
+          "role": "UV/IR ancestry conservation"
+        },
+        {
+          "name": "Generalized global symmetries",
+          "kind": "ancestry_guard",
+          "role": "charged extended-operator ancestry"
+        },
+        {
+          "name": "Topology / invariant matching",
+          "kind": "ancestry_guard",
+          "role": "nonlocal heritage veto"
+        },
+        {
+          "name": "Topology / invariant matching",
+          "kind": "ancestry_guard",
+          "role": "nonlocal/topological heritage veto"
+        }
+      ]
+    }
+  ],
+  "current_mechanism_read": {
+    "compare_object": "same_same_space",
+    "descendant_face": "second_order_hessian",
+    "classification_output": "equivalence_set_not_single_score",
+    "current_pair_pressure": [
+      "projection_bridge",
+      "quotient_label_control",
+      "boundary_preservation",
+      "constraint_admissibility",
+      "readout_surface",
+      "exact_recovery_bridge",
+      "ancestry_preservation"
+    ],
+    "anchor_route": "P_{\\rm SM} \\xrightarrow{T_{\\mu\\nu}} B_{\\rm GR} \\xrightarrow{\\text{FLRW}+\\Lambda+\\text{inventory}} P_{\\Lambda{\\rm CDM}}",
+    "live_hessian_hinge_ids": [
+      "P_quantum_fisher_canonical_energy",
+      "P_ryu_takayanagi",
+      "P_jacobson_thermodynamic_gr"
+    ],
+    "live_reconciler_stress_ids": [
+      "P_fR_gravity",
+      "P_teves_mond"
+    ],
+    "live_uv_completion_ids": [
+      "P_asymptotic_safety_gravity",
+      "P_cdt"
+    ],
+    "live_topology_guard_id": "P_topology_invariant_matching",
+    "live_reconciler_stress_family_id": "P_reconciler_stress_family",
+    "operator_content_split_explicit": true,
+    "live_edge_operator_ids": [
+      "P_warped_brane_sms",
+      "P_eft_inflation",
+      "P_rg_relative_entropy",
+      "P_petz_recoverability",
+      "P_behavioral_systems",
+      "P_structured_cospans",
+      "P_holographic_dictionary"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "pie_core_update_sequence_v0_1",
+  "date": "2026-08-13",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\description_action_law_core_update_package_v0_1\\description_action_law_core_update_package_v0_1.json",
+  "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\description_action_law_core_update_audit_v0_1\\description_action_law_core_update_audit_v0_1.json",
+  "perturbation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\epoch_6_residue_mobility_perturbation_v0_1.json",
+  "sequence": [
+    {
+      "step": "freeze_parent",
+      "read": "use seated source receipts without rewriting parent truth by narration"
+    },
+    {
+      "step": "force_residue",
+      "read": "scrub semantic labels until description, action/field, and law separate into live seats"
+    },
+    {
+      "step": "compile_minimal_change",
+      "read": "submit one typed packet instead of inventing another engine"
+    },
+    {
+      "step": "self_audit",
+      "read": "require all seat, coupling, and source checks to close"
+    },
+    {
+      "step": "recoverable_promotion",
+      "read": "accept only if the stack stays non-collapsed and source-anchored"
+    }
+  ],
+  "candidate_name": "description_action_law_stack_scrubbed",
+  "audit_verdict": "CORE_UPDATE_STACK_PASS",
+  "audit_reason": "after label scrubbing, the three seats close coherently as description, action/field, and law without role collapse",
+  "response_profile": {
+    "description": 1.0,
+    "action": 1.0,
+    "law": 1.0,
+    "coupling": 1.0,
+    "sources": 1.0
+  },
+  "promotion_read": "description -> action/field -> laws is now seated as a core-update stack candidate",
+  "perturbation_read": {
+    "event_name": "epoch6_residue_mobility_threshold",
+    "event_claim": "perturbation becomes a local reorg when the residue starts defining a privileged organizer seat inside the field",
+    "verdict": "LOCAL_EPOCH6_PERTURBATION_REORG_SEATED"
+  },
+  "verdict": "CORE_UPDATE_SEQUENCE_SEATED"
+}

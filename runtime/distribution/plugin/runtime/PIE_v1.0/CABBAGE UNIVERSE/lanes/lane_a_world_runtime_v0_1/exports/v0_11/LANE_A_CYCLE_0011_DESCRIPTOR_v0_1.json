@@ -1,0 +1,499 @@
+{
+  "D_A": {
+    "active_world_surfaces": {
+      "care_trace_budget": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0005\\lane_a_care_trace_budget_surface_v0_1.json",
+      "healing_surface": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0009\\lane_a_healing_surface_v0_1.json",
+      "pressure_economy": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0008\\lane_a_pressure_economy_surface_v0_1.json",
+      "recovery_memory_surface": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0010\\lane_a_recovery_memory_surface_v0_1.json",
+      "resilience_surface": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0010\\lane_a_resilience_surface_v0_1.json",
+      "tick_cadence": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0007\\lane_a_tick_cadence_surface_v0_1.json"
+    },
+    "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+    "canonical_inputs": {
+      "C_A": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0002\\lane_a_descriptor_bundle_v0_1.json",
+      "Pi_A": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0002\\lane_a_descriptor_bundle_v0_1.json",
+      "W_A": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0002\\lane_a_descriptor_bundle_v0_1.json",
+      "rho_A": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\runs\\cycle_0002\\lane_a_descriptor_bundle_v0_1.json"
+    },
+    "collision_focus": [
+      "finite witness budget",
+      "translation-conditioned readability",
+      "carrier integrity",
+      "lawful carry of unresolved quotient"
+    ],
+    "cycle": 11,
+    "local_neighborhood": "H_A_2_v0_1.json",
+    "memory_extension": {
+      "all_heals_successful": true,
+      "all_stories_responsive": true,
+      "typed_read": "world-side recovery now leaves a responsive memory trace after successful repair, but that memory is exported as an extension rather than identified with the core owner gate."
+    },
+    "object": "D_A",
+    "owner_packet": "J_A_v0_1.json",
+    "same_same_anchor": "SAME_SAME_SUPPORT_STRENGTHENS_SHARED_RESIDUE_OWNER_STILL_UNSEATED",
+    "schema": "cabbage-universe-lane-a-collision-ready-neighborhood-packet-v0.1",
+    "status": "COLLISION_READY_OWNER_NEIGHBORHOOD_SEATED",
+    "stiff_soft_read": {
+      "soft": [
+        "orientation_equivalence_carried",
+        "responsive recovery memory after repair"
+      ],
+      "stiff": [
+        "partition witness starvation",
+        "partition synchrony wound",
+        "shared carrier corruption"
+      ]
+    }
+  },
+  "H_A_2": {
+    "cycle": 11,
+    "interpretation_boundary": "mixed responses are ordinal world-side closure interactions, not a measured differentiable physical Hessian.",
+    "memory_extension_status": "SEPARATE_EXPORTED_EXTENSION",
+    "object": "H_A_2",
+    "replacement_kind": "lawful_discrete_finite_difference_over_world_closure_surface",
+    "schema": "cabbage-universe-lane-a-discrete-owner-neighborhood-v0.1",
+    "soft_direction_Q": {
+      "carried_face": {
+        "closure_status": "ACCEPTED_WITH_RESIDUE",
+        "residue_codes": [
+          "orientation_equivalence_carried"
+        ]
+      },
+      "exact_face": {
+        "closure_status": "ACCEPTED",
+        "residue_codes": []
+      },
+      "typed_read": "orientation can be lawfully carried as periodic_shift(|1|) rather than forcing sign resolution."
+    },
+    "surfaces": {
+      "synchrony_x_integrity": {
+        "axis_x": {
+          "negative": "local witness synchrony is wounded",
+          "positive": "local witness synchrony remains exact"
+        },
+        "axis_y": {
+          "negative": "shared carrier integrity is broken",
+          "positive": "shared carrier integrity remains clean"
+        },
+        "cells": {
+          "x_negative_y_negative": {
+            "candidate_offsets": [],
+            "case_id": "delay_smear_joint",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "delay_steps": 1,
+                "kind": "delay_witness",
+                "partition": "B",
+                "source_tick": 15,
+                "target_tick": 16,
+                "typed_read": "make one local partition witness arrive late relative to the shared trace"
+              },
+              {
+                "after": 1,
+                "before": 0,
+                "cell": 0,
+                "kind": "smear_carrier",
+                "tick": 16,
+                "typed_read": "corrupt the shared carrier trace without reconciling local descendants"
+              }
+            ],
+            "recovered_class": "UNRESOLVED",
+            "recovery_exact": false,
+            "residue_codes": [
+              "occupied_cell_count_failure",
+              "state_hash_mismatch",
+              "no_exact_local_operator",
+              "partition_view_mismatch",
+              "partition_view_tick_mismatch",
+              "generated_recovered_class_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "synchrony wound and carrier corruption are jointly active at one event locus"
+          },
+          "x_negative_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "delay_witness_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "delay_steps": 1,
+                "kind": "delay_witness",
+                "partition": "B",
+                "source_tick": 15,
+                "target_tick": 16,
+                "typed_read": "make one local partition witness arrive late relative to the shared trace"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": false,
+            "residue_codes": [
+              "partition_view_tick_mismatch",
+              "no_partition_translation",
+              "no_partition_translation",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "one local witness loses synchrony against the shared trace"
+          },
+          "x_positive_y_negative": {
+            "candidate_offsets": [],
+            "case_id": "smear_carrier_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "after": 1,
+                "before": 0,
+                "cell": 0,
+                "kind": "smear_carrier",
+                "tick": 16,
+                "typed_read": "corrupt the shared carrier trace without reconciling local descendants"
+              }
+            ],
+            "recovered_class": "UNRESOLVED",
+            "recovery_exact": false,
+            "residue_codes": [
+              "occupied_cell_count_failure",
+              "state_hash_mismatch",
+              "no_exact_local_operator",
+              "partition_view_mismatch",
+              "partition_view_mismatch",
+              "generated_recovered_class_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "shared carrier integrity breaks at one exact tick"
+          },
+          "x_positive_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "clear",
+            "closure_score": 2,
+            "closure_status": "ACCEPTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "clear",
+                "typed_read": "no active perturbation"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": true,
+            "residue_codes": [],
+            "typed_read": "quiet lawful transport on the admitted shared carrier"
+          }
+        },
+        "discrete_mixed_response": 2,
+        "finite_difference_status": "EXECUTED_ALL_FOUR_CELLS",
+        "object": "H_A_2.T_x_I",
+        "ordinal_score": {
+          "ACCEPTED": 2,
+          "ACCEPTED_WITH_RESIDUE": 1,
+          "REJECTED": 0
+        },
+        "typed_read": "timing wounds and carrier wounds do not reduce to one another on the world side."
+      },
+      "witness_x_integrity": {
+        "axis_x": {
+          "negative": "partition witness budget is wounded",
+          "positive": "partition witness sufficiency remains full"
+        },
+        "axis_y": {
+          "negative": "shared carrier integrity is broken",
+          "positive": "shared carrier integrity remains clean"
+        },
+        "cells": {
+          "x_negative_y_negative": {
+            "candidate_offsets": [],
+            "case_id": "starve_smear_joint",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "starve_witness",
+                "partition": "B",
+                "removed_tick": 16,
+                "tick": 16,
+                "typed_read": "remove one local partition witness from the shared trace"
+              },
+              {
+                "after": 1,
+                "before": 0,
+                "cell": 0,
+                "kind": "smear_carrier",
+                "tick": 16,
+                "typed_read": "corrupt the shared carrier trace without reconciling local descendants"
+              }
+            ],
+            "recovered_class": "UNRESOLVED",
+            "recovery_exact": false,
+            "residue_codes": [
+              "occupied_cell_count_failure",
+              "state_hash_mismatch",
+              "no_exact_local_operator",
+              "partition_view_mismatch",
+              "partition_view_length_mismatch",
+              "generated_recovered_class_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "finite witness loss and carrier corruption are jointly active across local and shared faces"
+          },
+          "x_negative_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "starve_witness_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "starve_witness",
+                "partition": "B",
+                "removed_tick": 16,
+                "tick": 16,
+                "typed_read": "remove one local partition witness from the shared trace"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": false,
+            "residue_codes": [
+              "partition_view_length_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "finite witness budget falls below full partition sufficiency"
+          },
+          "x_positive_y_negative": {
+            "candidate_offsets": [],
+            "case_id": "smear_carrier_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "after": 1,
+                "before": 0,
+                "cell": 0,
+                "kind": "smear_carrier",
+                "tick": 16,
+                "typed_read": "corrupt the shared carrier trace without reconciling local descendants"
+              }
+            ],
+            "recovered_class": "UNRESOLVED",
+            "recovery_exact": false,
+            "residue_codes": [
+              "occupied_cell_count_failure",
+              "state_hash_mismatch",
+              "no_exact_local_operator",
+              "partition_view_mismatch",
+              "partition_view_mismatch",
+              "generated_recovered_class_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "shared carrier integrity breaks at one exact tick"
+          },
+          "x_positive_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "clear",
+            "closure_score": 2,
+            "closure_status": "ACCEPTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "clear",
+                "typed_read": "no active perturbation"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": true,
+            "residue_codes": [],
+            "typed_read": "quiet lawful transport on the admitted shared carrier"
+          }
+        },
+        "discrete_mixed_response": 2,
+        "finite_difference_status": "EXECUTED_ALL_FOUR_CELLS",
+        "object": "H_A_2.E_x_I",
+        "ordinal_score": {
+          "ACCEPTED": 2,
+          "ACCEPTED_WITH_RESIDUE": 1,
+          "REJECTED": 0
+        },
+        "typed_read": "finite witness loss and carrier corruption are independent wounds over one shared carrier."
+      },
+      "witness_x_synchrony": {
+        "axis_x": {
+          "negative": "partition witness budget is wounded",
+          "positive": "partition witness sufficiency remains full"
+        },
+        "axis_y": {
+          "negative": "local witness synchrony is wounded",
+          "positive": "local witness synchrony remains exact"
+        },
+        "cells": {
+          "x_negative_y_negative": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "starve_delay_joint",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "starve_witness",
+                "partition": "B",
+                "removed_tick": 16,
+                "tick": 16,
+                "typed_read": "remove one local partition witness from the shared trace"
+              },
+              {
+                "delay_steps": 1,
+                "kind": "delay_witness",
+                "partition": "B",
+                "source_tick": 15,
+                "target_tick": 16,
+                "typed_read": "make one local partition witness arrive late relative to the shared trace"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": false,
+            "residue_codes": [
+              "partition_view_length_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "finite witness loss and synchrony wound are jointly active on one partition face"
+          },
+          "x_negative_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "starve_witness_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "starve_witness",
+                "partition": "B",
+                "removed_tick": 16,
+                "tick": 16,
+                "typed_read": "remove one local partition witness from the shared trace"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": false,
+            "residue_codes": [
+              "partition_view_length_mismatch",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "finite witness budget falls below full partition sufficiency"
+          },
+          "x_positive_y_negative": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "delay_witness_only",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "delay_steps": 1,
+                "kind": "delay_witness",
+                "partition": "B",
+                "source_tick": 15,
+                "target_tick": 16,
+                "typed_read": "make one local partition witness arrive late relative to the shared trace"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": false,
+            "residue_codes": [
+              "partition_view_tick_mismatch",
+              "no_partition_translation",
+              "no_partition_translation",
+              "partition_translation_unseated"
+            ],
+            "typed_read": "one local witness loses synchrony against the shared trace"
+          },
+          "x_positive_y_positive": {
+            "candidate_offsets": [
+              1
+            ],
+            "case_id": "clear",
+            "closure_score": 2,
+            "closure_status": "ACCEPTED",
+            "generated_class": "periodic_shift(+1)",
+            "interventions": [
+              {
+                "kind": "clear",
+                "typed_read": "no active perturbation"
+              }
+            ],
+            "recovered_class": "periodic_shift(+1)",
+            "recovery_exact": true,
+            "residue_codes": [],
+            "typed_read": "quiet lawful transport on the admitted shared carrier"
+          }
+        },
+        "discrete_mixed_response": 2,
+        "finite_difference_status": "EXECUTED_ALL_FOUR_CELLS",
+        "object": "H_A_2.E_x_T",
+        "ordinal_score": {
+          "ACCEPTED": 2,
+          "ACCEPTED_WITH_RESIDUE": 1,
+          "REJECTED": 0
+        },
+        "typed_read": "witness sufficiency and synchrony form a joint world-side recovery burden."
+      }
+    }
+  },
+  "J_A": {
+    "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+    "coordinates": {
+      "E": "finite partition witness sufficiency on the shared ring",
+      "I": "shared carrier integrity",
+      "Q": "lawful carried quotient over orientation-sensitive readout faces",
+      "T": "local synchrony and translation-conditioned world readability"
+    },
+    "cycle": 11,
+    "object": "J_A",
+    "owner_status": "WORLD_SIDE_OWNER_CANDIDATE_SEATED_GLOBAL_UNIQUENESS_UNSEATED",
+    "schema": "cabbage-universe-lane-a-owner-candidate-packet-v0.1",
+    "soft_directions": [
+      "orientation equivalence can be carried",
+      "repair memory can accumulate after closure returns"
+    ],
+    "stiff_directions": [
+      "below-threshold witness budget",
+      "desynced witness timing",
+      "carrier corruption"
+    ],
+    "support_level": [
+      "SUPPORTED_WORLD_SIDE_OWNER_CANDIDATE",
+      "SCOPED_NECESSITY_INSIDE_ADMITTED_RING_RUNTIME"
+    ],
+    "world_read": "recoverability on the world side requires enough witness, lawful timing/translation, a compatible quotient, and intact carrier support."
+  },
+  "cycle": 11,
+  "next_gate": "PIE_COLLIDE_H_A_AND_H_B_OVER_SHARED_OWNER_CANDIDATE",
+  "schema": "cabbage-universe-lane-a-cycle-0011-owner-pass-descriptor-v0.1",
+  "seat_status": {
+    "D_A": "FILLED_COLLISION_READY_PACKET",
+    "H_A_2": "FILLED_LOCAL_WORLD_NEIGHBORHOOD",
+    "J_A": "FILLED_WORLD_SIDE_OWNER_PACKET",
+    "memory_extension": "EXPORTED_NOT_COLLAPSED_INTO_OWNER"
+  },
+  "source_cycle_0010_status": "LANE_A_RESILIENCE_AND_RECOVERY_MEMORY_SEATED",
+  "status": "LANE_A_CYCLE_0011_OWNER_NEIGHBORHOOD_SEATED"
+}

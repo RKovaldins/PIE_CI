@@ -1,0 +1,135 @@
+{
+  "schema": "pie-ci-verification-lane-evidence-v0.1",
+  "project_id": "pie-dev-repo-v1",
+  "repository": "RKovaldins/PIE_CI",
+  "task_id": "verification",
+  "actor": "chatgpt-verification",
+  "session_id": "chatgpt-verification-20261201-01",
+  "state": "STAGED_FIXTURE_CONTROLS_AND_NATIVE_HISTORICAL_EXAMPLE_EXECUTED_INTEGRATION_OPEN",
+  "pile_ref": {
+    "path": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/PILE_SPEC_v0_1.json",
+    "sha256": "0d9aabf6cb568de615b06a328bb709726bf066676714e455ff1acd1b63f59b7b"
+  },
+  "plan_ref": {
+    "path": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/plan/context.json",
+    "sha256": "8e1602ada2a6ddbf6064defa3e8cced20fdcbbd8b1fa9fe53898f5fca091ba7d"
+  },
+  "artifacts": [
+    {
+      "path": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/staging/PIE_CI/verification/verification_gate.py",
+      "sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253",
+      "tested_LF_sha256": "4bb7266bae07fe010323d0db215d93f0802144bd543f0f7dc69de6ad377e0a66"
+    },
+    {
+      "path": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/staging/PIE_CI/verification/test_verification_gate.py",
+      "sha256": "370710526fedcd3b318dd5a1e20cc8ea18b36a51bfc0626ac2b9a448467f0906",
+      "tested_LF_sha256": "df42e5a2f5984b939722d711cf9433668ba0f46122dbbfb8a105c98e278aed8e"
+    },
+    {
+      "path": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/staging/PIE_CI/verification/TEST_RETURN.txt",
+      "sha256": "f14b8857f887b3ffad887da65a924884b1bd70218a54c0a157c198ea91938e08",
+      "original_LF_sha256": "6597e5d945148844200c410c34764b3ac4e5429b1421c78cb00d9b273d3620e1"
+    }
+  ],
+  "software_trial": {
+    "command": "python -m unittest -v test_verification_gate",
+    "environment": "isolated ChatGPT Linux container, not Windows host",
+    "tests": 11,
+    "failures": 0,
+    "scope": "actual software fixture execution and adverse controls; native responses in fixture tests are deliberately inadequate negative controls",
+    "transport": "Windows byte hashes equal local CRLF transforms"
+  },
+  "native_historical_collision": {
+    "operation": "CrossLaneRecoverableHessian",
+    "scope": "registered historical lane pair only",
+    "execution_witness": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\060489eb6c7ea86297e17d872bc274444f2aad25b0c930912332dcf1e7f27be6.json",
+      "sha256": "6df5664fcf7dd1c93501a7d852ac3649fd210519ad890c26291dba342ff00b4d"
+    },
+    "inputs": {
+      "left": {
+        "path": "runs/cross_lane_freeze_probe_compare_v0_1/sigma_user_lane_v0_1.json",
+        "sha256": "3fe9729e3a7e72e1d870695ac48743bb85d99e8a8397d5055f61dbead375f469"
+      },
+      "right": {
+        "path": "runs/cross_lane_freeze_probe_compare_v0_1/sigma_no_user_lane_v0_1.json",
+        "sha256": "0cad31c4471972232a0c31f3485dd15d2527fc72dbfe8658f3378bdfb19fbfe1"
+      },
+      "parameters": {},
+      "run_original_workflow": false
+    },
+    "executed_step_count": 4,
+    "stage_output_sha256": {
+      "freeze": "5db72851efaefe6aef2d0f18c525c6e183e67b40d4c9fdff26b131eac9891a9b",
+      "transport": "ef080f2006374619198d44a004ce388dcb1afa96142fa336dc70541f512d518e",
+      "comparator": "4abb7927464640e9fe65a7a078ec043a82a967bf74b418bf539555b663359132",
+      "hessian": "fd870db464eed382cd914ac413fd51c986b2ddfc175fa4e0cbc63b2258d113bd"
+    },
+    "cross_lane_hessian_built": true,
+    "comparator_checks": [
+      12,
+      12
+    ],
+    "frobenius_delta_h": 32.44225639501666,
+    "original_tool_outputs_overwritten": false
+  },
+  "reused_formal_closures": [
+    {
+      "artifact": "joined_finite_T2",
+      "predicates": [
+        7,
+        7
+      ],
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/agent_lean/dependency_join_20261201/run_01/3_VerificationResult.json",
+      "sha256": "953379c381d41bc0a0038de2a70094cf3786da111800de58ca976277bd8dddf5",
+      "dependency_status": "DEPENDENCIES_BOUND",
+      "current_bytes_checked": true,
+      "proof_reexecution": false
+    },
+    {
+      "artifact": "derivative_cert_01",
+      "predicates": [
+        4,
+        4
+      ],
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/agent_lean/dependency_join_20261201/derivative_cert_01_dependencies_01/3_VerificationResult.json",
+      "sha256": "4ac94a40c1fd2cd657e13484d8c5ad7d5a5f9847040f61aaf3193386fd70929c",
+      "dependency_status": "DEPENDENCIES_BOUND",
+      "current_bytes_checked": true,
+      "proof_reexecution": false
+    },
+    {
+      "artifact": "rational_cert_04",
+      "predicates": [
+        4,
+        4
+      ],
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/agent_lean/dependency_join_20261201/rational_cert_04_dependencies_02/3_VerificationResult.json",
+      "sha256": "b47d4046af351067765ab45ffe0862c0b862db0f12db89c3b3f01e7700b0d3fd",
+      "dependency_status": "DEPENDENCIES_BOUND",
+      "current_bytes_checked": true,
+      "proof_reexecution": false
+    }
+  ],
+  "project_lane_products": {
+    "runtime": "NOT_RETURNED",
+    "github": "NOT_RETURNED",
+    "generators": "NOT_RETURNED",
+    "local_runner": "NOT_RETURNED"
+  },
+  "open_bindings": [
+    "trusted policy.executor_argv: actual runtime transport adapter and isolated software runner",
+    "trusted event adapter supplies admitted diff changed_paths, exact source refs, and selected test rules",
+    "project lane return pair + actual common frame and chart/parameter bindings",
+    "actual pile constraint_refs and common_comparison_face for contribution submission",
+    "Windows execution of the staged test suite; local integration with native return format"
+  ],
+  "pile_read_receipt": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\e240402f6785f9141b5d87d078747925853299c83beffced65e5a6ccf12419cb.json",
+    "sha256": "1c5813970273c299137b4d8fb2614d1e40607b232b49ac8fa998d68d840c9493",
+    "pointer": "/actual_results/0",
+    "status": "SOURCE_BOUND_OUTPUT_EXCEEDS_INLINE_APERTURE"
+  },
+  "certification": "NOT_GLOBAL_CERTIFICATION",
+  "local_handoff": "PIE_v2.0/coordination/inbox/projects/pie-dev-repo-v1/staging/PIE_CI/verification/README.md"
+}

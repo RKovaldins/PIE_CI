@@ -1,0 +1,75 @@
+TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE
+
+PARENT_EPOCH: 13
+CHILD_EPOCH: 13
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_32_EPOCH_13_SELF_PROJECTION_PRIMITIVE_CANDIDATE
+SUCCESSOR_CHANGE: RatioConstruendi_v0_1
+OPERATOR_OWNER: PIEMainOperatorV23
+PRIMITIVE_PARENT: PrimitiveGenerator
+
+The v0.32 self-projection primitive remains unchanged. This child adds the
+developmental inverse of self-sort. Self-sort classifies existing artifacts;
+RatioConstruendi converts typed residue into the minimal lawful construction
+pile and binds its unique executable witness into the current pressure state.
+
+ANCESTRAL PRESSURES:
+  Noether-pressure:
+    admitted variation must expose invariant carry.
+    delta_B L = partial_mu K_B^mu
+    partial_mu J_B^mu = 0 on solutions.
+
+  Wolfram-pressure:
+    S_n = F^n(S_0)
+    y_n = Read(S_n)
+    compact F plus its invariants does not erase the required trajectory.
+
+  These names identify ancestry-bearing pressures. They are not quotations and
+  do not claim to summarize either source body.
+
+CONSTRUCTION:
+  K_math = intersection_j Sat(C_j)
+  K_eng  = recoverable invariant survivors under admitted transforms
+  K       = K_math intersect K_eng
+
+  B_star = Argmin_{P' subset P} |P'| subject to K(P') = K(P)
+  x_hat  = Bind(Execute(Compile(B_star)), Z_t)
+  Z_t    = (P_t, M_t, Xi_t, rho_t)
+
+RECURSION:
+  rho_t -> GenerateCondition -> Intersect -> Compile -> Bind -> Perturb -> rho_(t+1)
+
+LOAD-BEARING CONSTRAINTS:
+  diagnostic_fit
+  invariant_preservation
+  trajectory_accounting
+  witness_realization
+  provenance_binding
+
+VALENTIA:
+  member valences connect invariant transport, trajectory execution, survivor
+  intersection, witness realization, and residue recursion.
+  the class outward ports are the unconsumed connections exported by the bound
+  construction witness.
+
+RUNTIME BINDING:
+  FailureReintegrate no longer exports only an action label.
+  It asks RatioConstruendi to derive the action from the obstruction, prove the
+  minimal sufficient pile by deletion, bind the witness, and export its
+  valentia with the next pressure.
+
+NEW LAWS:
+  DiagnosticForcesConstructionAction
+  InvariantCarrySurvivesAdmittedVariation
+  CompactGeneratorDoesNotEraseTrajectoryCost
+  MinimalPilePreservesSurvivorFiber
+  CompiledWitnessMustBindIntoState
+  ConstructionResidueReentersGeneration
+  ConstructionClassValentiaIsOutwardUnconsumedPorts
+
+RECOVERY:
+  Pi_parent(K_v0_33)=K_v0_32
+  Delete(RatioConstruendi_v0_1)
+    => v0.32 survives and FailureReintegrate returns to label-only routing.
+
+FORCING_RESIDUE: rho_genesis_missing_from_operative_core
+OPEN_OBLIGATION: perturb every construction constraint and prove the runtime handoff

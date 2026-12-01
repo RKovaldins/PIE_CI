@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-operational-invariant-pack-v0.6",
+  "title": "PIE Risk Pack with Scalar and Finite-Set Operational Invariants",
+  "type": "object",
+  "required": [
+    "schema", "pack_id", "domain_binding", "operational_invariants",
+    "admitted_pressures", "evidence_contract", "evidence_records"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-operational-invariant-pack-v0.6"},
+    "pack_id": {"type": "string", "minLength": 1},
+    "domain_binding": {
+      "type": "object",
+      "required": ["domain_id", "domain_label"],
+      "properties": {
+        "domain_id": {"type": "string", "minLength": 1},
+        "domain_label": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    },
+    "operational_invariants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "invariant_id", "statement", "scope", "metric", "unit",
+          "horizon", "consequence", "observables"
+        ],
+        "properties": {
+          "invariant_id": {"type": "string", "minLength": 1},
+          "statement": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "metric": {"type": "string", "minLength": 1},
+          "unit": {"type": "string"},
+          "comparator": {"enum": [">=", ">", "<=", "<", "==", "!="]},
+          "threshold": {"type": ["number", "string", "boolean"]},
+          "predicate": {
+            "type": "object",
+            "required": ["value_type", "operator", "target_labels"],
+            "properties": {
+              "value_type": {"const": "set[string]"},
+              "operator": {"enum": ["contains_all", "contains_any", "subset_of"]},
+              "target_labels": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {"type": "string"}
+              }
+            },
+            "additionalProperties": false
+          },
+          "horizon": {"type": "object", "required": ["kind", "value", "unit"]},
+          "consequence": {
+            "type": "object",
+            "required": ["end_state_id", "description", "severity_ordinal"]
+          },
+          "observables": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+        },
+        "oneOf": [
+          {"required": ["comparator", "threshold"], "not": {"required": ["predicate"]}},
+          {"required": ["predicate"], "not": {"anyOf": [{"required": ["comparator"]}, {"required": ["threshold"]}]}}
+        ],
+        "additionalProperties": true
+      }
+    },
+    "admitted_pressures": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "dependency_links": {"type": "array", "items": {"type": "object"}},
+    "compound_pressures": {"type": "array", "items": {"type": "object"}},
+    "risk_categories": {"type": "array", "items": {"type": "object"}},
+    "likelihood_models": {"type": "array", "items": {"type": "object"}},
+    "evidence_contract": {
+      "type": "object",
+      "required": ["assessment_time", "default_max_age_seconds"]
+    },
+    "evidence_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id", "invariant_id", "observable_id", "observed_at",
+          "value", "unit", "observation_scope", "source"
+        ],
+        "properties": {
+          "evidence_id": {"type": "string"},
+          "invariant_id": {"type": "string"},
+          "observable_id": {"type": "string"},
+          "observed_at": {"type": "string", "format": "date-time"},
+          "value": {
+            "oneOf": [
+              {"type": ["number", "string", "boolean"]},
+              {"type": "array", "items": {"type": "string"}}
+            ]
+          },
+          "unit": {"type": "string"},
+          "observation_scope": {"type": "string"},
+          "source": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

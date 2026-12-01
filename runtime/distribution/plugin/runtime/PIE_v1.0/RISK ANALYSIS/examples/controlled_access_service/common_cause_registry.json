@@ -1,0 +1,88 @@
+{
+  "schema": "pie-risk-common-cause-registry-v0.1",
+  "registry_id": "controlled_access_common_cause_registry_v0_1",
+  "domain_id": "controlled_access_service_example",
+  "completeness_claim": "DECLARED_COMMON_CAUSES_ONLY",
+  "shared_dependencies": [
+    {
+      "dependency_id": "shared_control_plane",
+      "kind": "shared_infrastructure_dependency",
+      "description": "Both recovery controls require the same control-plane service.",
+      "provenance": {
+        "source_ids": ["controlled_access_architecture_receipt"],
+        "method_id": "declared_dependency_trace",
+        "assumptions": ["declared control dependency graph is current"]
+      }
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "authorization_recovery_control",
+      "description": "Attempts to restore the admitted authorization route.",
+      "target_pressure_ids": ["authorization_route_revocation"],
+      "dependency_ids": ["shared_control_plane"],
+      "effectiveness_state": "UNSEATED",
+      "provenance": {
+        "source_ids": ["authorization_control_contract"],
+        "method_id": "declared_control_dependency_mapping",
+        "assumptions": ["control identity does not imply effectiveness"]
+      }
+    },
+    {
+      "control_id": "mode_recovery_control",
+      "description": "Attempts to return the service to a supported mode.",
+      "target_pressure_ids": ["unsupported_mode_transition"],
+      "dependency_ids": ["shared_control_plane"],
+      "effectiveness_state": "UNSEATED",
+      "provenance": {
+        "source_ids": ["mode_control_contract"],
+        "method_id": "declared_control_dependency_mapping",
+        "assumptions": ["control identity does not imply effectiveness"]
+      }
+    }
+  ],
+  "control_independence_claims": [
+    {
+      "claim_id": "recovery_controls_share_control_plane",
+      "control_ids": ["authorization_recovery_control", "mode_recovery_control"],
+      "declared_state": "NOT_INDEPENDENT",
+      "provenance": {
+        "source_ids": ["controlled_access_architecture_receipt"],
+        "method_id": "shared_dependency_intersection",
+        "assumptions": ["shared dependency can co-disable both controls"]
+      }
+    }
+  ],
+  "causes": [
+    {
+      "cause_id": "shared_platform_outage",
+      "description": "One upstream platform outage can revoke authorization and force an unsupported operating mode.",
+      "activation_rule": {
+        "kind": "declared_upstream_condition",
+        "statement": "the shared platform becomes unavailable to both operational routes"
+      },
+      "descendant_pressure_ids": [
+        "authorization_route_revocation",
+        "unsupported_mode_transition"
+      ],
+      "affected_control_ids": [
+        "authorization_recovery_control",
+        "mode_recovery_control"
+      ],
+      "affected_evidence_source_ids": [
+        "access_monitor_a",
+        "access_monitor_b",
+        "mode_monitor_b"
+      ],
+      "shared_dependency_ids": ["shared_control_plane"],
+      "provenance": {
+        "source_ids": ["controlled_access_architecture_receipt"],
+        "method_id": "declared_common_ancestor_trace",
+        "assumptions": [
+          "the outage can reach both declared pressure routes",
+          "independent_access_adjudicator_c remains outside the shared platform"
+        ]
+      }
+    }
+  ]
+}

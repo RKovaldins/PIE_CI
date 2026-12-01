@@ -1,0 +1,29 @@
+{
+  "phase": "cold_execution",
+  "cache": "FORCING_CACHE_COLD",
+  "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+  "survivors": [
+    "pilot::incremental_atlas"
+  ],
+  "cell": "pie-cell::91f07826238c8d70432a35bd",
+  "actual": {
+    "contract_identity": "pilot::incremental_atlas",
+    "executed_step_count": 1,
+    "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+    "observed_values": {
+      "inputs": 1,
+      "affected": 2,
+      "history_preserved": true
+    },
+    "passed": true,
+    "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "execution_witness": {
+      "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\ff93a7db316d2501c75fab57e25c05a1dc9de61d9a04fd53196f3b6f0fcb4e3e.json",
+      "sha256": "425e68c47c3da494e0f8dc6ef93621106cd69b90672ebb30779fc97994363b70"
+    }
+  },
+  "domain_memory_head": "2346b9da1746c0b6332b2daae513edafc6efadb2fd967f01be18f7f05c03336c",
+  "qwen_faces_generated": false,
+  "activity_source": "typed branch explicitly bypasses CPU; no old transaction receipt is opened",
+  "return": "CLOSE_CURRENT"
+}

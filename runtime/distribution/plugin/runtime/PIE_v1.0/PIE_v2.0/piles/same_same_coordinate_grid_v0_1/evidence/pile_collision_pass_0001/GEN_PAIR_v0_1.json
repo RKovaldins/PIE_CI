@@ -1,0 +1,3242 @@
+{
+  "chart": {
+    "basis": [
+      "K_conservation",
+      "K_computational_accounting",
+      "K_adaptive_construction",
+      "K_constants",
+      "K_source",
+      "K_cosmology",
+      "K_particles",
+      "K_LRD",
+      "K_compatible_exactness",
+      "K_axiomatic_realization",
+      "K_formal_open_boundary",
+      "K_observer_inclusion",
+      "K_background_independence",
+      "K_definite_readout",
+      "K_consequence_transport",
+      "K_generator_recovery"
+    ],
+    "labels": {
+      "K_conservation": "Noether pressure",
+      "K_computational_accounting": "Wolfram pressure",
+      "K_adaptive_construction": "Ashby pressure",
+      "K_constants": "Eddington unification potato diagnostic",
+      "K_source": "Einstein reservoir pressure",
+      "K_cosmology": "LambdaCDM challenge",
+      "K_particles": "Standard Model particle-zoo challenge",
+      "K_LRD": "LRD manuscript constraint",
+      "K_compatible_exactness": "Heisenberg compatible-exactness pressure",
+      "K_axiomatic_realization": "Hilbert axiomatic-realization pressure",
+      "K_formal_open_boundary": "Goedel sufficient-recoverability pressure",
+      "K_observer_inclusion": "Observer-included Hilbert-space pressure",
+      "K_background_independence": "Loop-gravity geometric-stage pressure",
+      "K_definite_readout": "Schroedinger definite-readout pressure",
+      "K_consequence_transport": "Cat-robin consequence-transport pressure",
+      "K_generator_recovery": "No-spoon generator-recovery pressure"
+    },
+    "unit": "authored source-binding incidence",
+    "incidence_a": {
+      "K_conservation": [
+        "GF1"
+      ],
+      "K_computational_accounting": [
+        "GF2",
+        "GF3",
+        "GF4"
+      ],
+      "K_adaptive_construction": [
+        "GF2",
+        "GF4"
+      ],
+      "K_constants": [],
+      "K_source": [],
+      "K_cosmology": [],
+      "K_particles": [],
+      "K_LRD": [],
+      "K_compatible_exactness": [
+        "GF1"
+      ],
+      "K_axiomatic_realization": [
+        "GF0",
+        "GF1"
+      ],
+      "K_formal_open_boundary": [
+        "GF1",
+        "GF2",
+        "GF3",
+        "GF4"
+      ],
+      "K_observer_inclusion": [
+        "GF0",
+        "GF4"
+      ],
+      "K_background_independence": [
+        "GF0"
+      ],
+      "K_definite_readout": [
+        "GF1",
+        "GF3"
+      ],
+      "K_consequence_transport": [
+        "GF3"
+      ],
+      "K_generator_recovery": [
+        "GF0",
+        "GF2"
+      ]
+    },
+    "incidence_b": {
+      "K_conservation": [
+        "action_seat_inverse_variational",
+        "noether_invariant_variation",
+        "pie_rule30_recovery"
+      ],
+      "K_computational_accounting": [
+        "pie_rule30_recovery",
+        "wolfram_computational_irreducibility"
+      ],
+      "K_adaptive_construction": [
+        "ashby_ultrastability",
+        "invariant_ceiling_ouroboros",
+        "pie_ratio_construendi",
+        "user_factory_bear_bar"
+      ],
+      "K_constants": [
+        "eddington_unification_potato"
+      ],
+      "K_source": [
+        "einstein_reservoir",
+        "lrd_correction_angle_manuscript"
+      ],
+      "K_cosmology": [
+        "axion_hunter_terrestrial_magnetic_fields_2025",
+        "axion_terrestrial_field_analysis_2026",
+        "axion_terrestrial_field_theory_2026",
+        "lcdm_role_challenge"
+      ],
+      "K_particles": [
+        "standard_model_zoo_challenge"
+      ],
+      "K_LRD": [
+        "kokorev_lrd_cocoon",
+        "lrd_correction_angle_manuscript"
+      ],
+      "K_compatible_exactness": [
+        "action_seat_inverse_variational",
+        "heisenberg_uncertainty"
+      ],
+      "K_axiomatic_realization": [
+        "action_seat_inverse_variational",
+        "hilbert_axiomatization"
+      ],
+      "K_formal_open_boundary": [
+        "godel_incompleteness",
+        "invariant_ceiling_ouroboros",
+        "pie_ratio_construendi"
+      ],
+      "K_observer_inclusion": [
+        "harlow_closed_universe_observer",
+        "hilbert_axiomatization",
+        "invariant_ceiling_ouroboros",
+        "lrd_correction_angle_manuscript"
+      ],
+      "K_background_independence": [
+        "action_seat_inverse_variational",
+        "loop_quantum_gravity"
+      ],
+      "K_definite_readout": [
+        "axion_hunter_terrestrial_magnetic_fields_2025",
+        "axion_terrestrial_field_analysis_2026",
+        "axion_terrestrial_field_theory_2026",
+        "invariant_ceiling_ouroboros",
+        "schrodinger_cat",
+        "user_factory_bear_bar"
+      ],
+      "K_consequence_transport": [
+        "blake_caged_robin",
+        "user_factory_bear_bar"
+      ],
+      "K_generator_recovery": [
+        "action_seat_inverse_variational",
+        "invariant_ceiling_ouroboros",
+        "matrix_no_spoon",
+        "pie_ratio_construendi",
+        "user_factory_bear_bar"
+      ]
+    },
+    "normalization_scales": [
+      3.0,
+      3.0,
+      4.0,
+      1.0,
+      2.0,
+      4.0,
+      1.0,
+      2.0,
+      2.0,
+      2.0,
+      4.0,
+      4.0,
+      2.0,
+      6.0,
+      2.0,
+      5.0
+    ]
+  },
+  "input_sigmas": {
+    "A": {
+      "lane": "GEN_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 5
+      },
+      "contract_incidence": {
+        "K_conservation": 1.0,
+        "K_computational_accounting": 3.0,
+        "K_adaptive_construction": 2.0,
+        "K_constants": 0.0,
+        "K_source": 0.0,
+        "K_cosmology": 0.0,
+        "K_particles": 0.0,
+        "K_LRD": 0.0,
+        "K_compatible_exactness": 1.0,
+        "K_axiomatic_realization": 2.0,
+        "K_formal_open_boundary": 4.0,
+        "K_observer_inclusion": 2.0,
+        "K_background_independence": 1.0,
+        "K_definite_readout": 2.0,
+        "K_consequence_transport": 1.0,
+        "K_generator_recovery": 2.0,
+        "presentation_kind": 1.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "GEN_PAIR"
+      }
+    },
+    "B": {
+      "lane": "GEN_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 25
+      },
+      "contract_incidence": {
+        "K_conservation": 3.0,
+        "K_computational_accounting": 2.0,
+        "K_adaptive_construction": 4.0,
+        "K_constants": 1.0,
+        "K_source": 2.0,
+        "K_cosmology": 4.0,
+        "K_particles": 1.0,
+        "K_LRD": 2.0,
+        "K_compatible_exactness": 2.0,
+        "K_axiomatic_realization": 2.0,
+        "K_formal_open_boundary": 3.0,
+        "K_observer_inclusion": 4.0,
+        "K_background_independence": 2.0,
+        "K_definite_readout": 6.0,
+        "K_consequence_transport": 2.0,
+        "K_generator_recovery": 5.0,
+        "presentation_kind": 0.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "GEN_PAIR"
+      }
+    }
+  },
+  "freeze_transport": {
+    "transport_compare": {
+      "schema": "pie_cross_lane_transport_compare_v0_1",
+      "common_chart": {
+        "basis": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "transported_delta": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0,
+        "presentation_kind": 1.0
+      },
+      "group_norms": {
+        "E_adaptive_factory": 3.0,
+        "E_source_conservation": 3.4641016151377544,
+        "E_cosmology_source": 4.47213595499958,
+        "E_particle_source": 3.0,
+        "E_common_generator": 4.242640687119285,
+        "E_observability": 4.58257569495584,
+        "E_exactness_axiom_boundary": 1.4142135623730951,
+        "E_observer_readout": 4.47213595499958,
+        "E_geometry_constructor": 2.23606797749979,
+        "E_confinement_consequence": 4.58257569495584,
+        "E_generator_representation": 5.196152422706632,
+        "E_self_constructor": 3.872983346207417,
+        "E_invariant_ceiling_self_audit": 5.830951894845301,
+        "E_variational_unification": 4.795831523312719,
+        "E_lrd_observer": 5.0
+      },
+      "largest_mismatches": [
+        {
+          "feature": "K_cosmology",
+          "delta": -4.0,
+          "abs_delta": 4.0
+        },
+        {
+          "feature": "K_definite_readout",
+          "delta": -4.0,
+          "abs_delta": 4.0
+        },
+        {
+          "feature": "K_generator_recovery",
+          "delta": -3.0,
+          "abs_delta": 3.0
+        },
+        {
+          "feature": "K_conservation",
+          "delta": -2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "K_adaptive_construction",
+          "delta": -2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "K_source",
+          "delta": -2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "K_LRD",
+          "delta": -2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "K_observer_inclusion",
+          "delta": -2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "K_computational_accounting",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "K_constants",
+          "delta": -1.0,
+          "abs_delta": 1.0
+        }
+      ]
+    },
+    "core_relation": {
+      "same_parent": true,
+      "same_child": false
+    },
+    "dominant_sector": "E_invariant_ceiling_self_audit",
+    "probe_spaces": {
+      "user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "GEN_PAIR_A",
+        "basis": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "values": {
+          "K_conservation": 1.0,
+          "K_computational_accounting": 3.0,
+          "K_adaptive_construction": 2.0,
+          "K_constants": 0.0,
+          "K_source": 0.0,
+          "K_cosmology": 0.0,
+          "K_particles": 0.0,
+          "K_LRD": 0.0,
+          "K_compatible_exactness": 1.0,
+          "K_axiomatic_realization": 2.0,
+          "K_formal_open_boundary": 4.0,
+          "K_observer_inclusion": 2.0,
+          "K_background_independence": 1.0,
+          "K_definite_readout": 2.0,
+          "K_consequence_transport": 1.0,
+          "K_generator_recovery": 2.0,
+          "presentation_kind": 1.0
+        },
+        "hash": "c0b1ee3c2a24afb774e665651527facd6d465ab86a0333377a57b32bdd948a7c"
+      },
+      "no_user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "GEN_PAIR_B",
+        "basis": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "values": {
+          "K_conservation": 3.0,
+          "K_computational_accounting": 2.0,
+          "K_adaptive_construction": 4.0,
+          "K_constants": 1.0,
+          "K_source": 2.0,
+          "K_cosmology": 4.0,
+          "K_particles": 1.0,
+          "K_LRD": 2.0,
+          "K_compatible_exactness": 2.0,
+          "K_axiomatic_realization": 2.0,
+          "K_formal_open_boundary": 3.0,
+          "K_observer_inclusion": 4.0,
+          "K_background_independence": 2.0,
+          "K_definite_readout": 6.0,
+          "K_consequence_transport": 2.0,
+          "K_generator_recovery": 5.0,
+          "presentation_kind": 0.0
+        },
+        "hash": "84e961b57c7e06012f063726eec6e1deed3e95fd823d105c5d6327f31b904f7d"
+      }
+    },
+    "lane_states": {
+      "user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      }
+    },
+    "lane_hashes": {
+      "user_sigma": "fde29938bda2cc3c765117d659ea6db9449d214d6fb2daf16820363286f2a3a2",
+      "nouser_sigma": "901d6c1e83096e1a7bb5596e12f51e33e5ee81121a23d4196e52677bd0b6c098",
+      "user_probe": "c0b1ee3c2a24afb774e665651527facd6d465ab86a0333377a57b32bdd948a7c",
+      "nouser_probe": "84e961b57c7e06012f063726eec6e1deed3e95fd823d105c5d6327f31b904f7d"
+    }
+  },
+  "transfer": {
+    "weak": {
+      "schema": "cross_lane_transfer_layer_weak_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "transported probe-space delta",
+      "dominant_sector": "E_invariant_ceiling_self_audit",
+      "core_relation": {
+        "same_parent": true,
+        "same_child": false
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "group_norms_substantive": {
+        "E_adaptive_factory": 3.0,
+        "E_source_conservation": 3.4641016151377544,
+        "E_cosmology_source": 4.47213595499958,
+        "E_particle_source": 3.0,
+        "E_common_generator": 4.242640687119285,
+        "E_observability": 4.58257569495584,
+        "E_exactness_axiom_boundary": 1.4142135623730951,
+        "E_observer_readout": 4.47213595499958,
+        "E_geometry_constructor": 2.23606797749979,
+        "E_confinement_consequence": 4.58257569495584,
+        "E_generator_representation": 5.196152422706632,
+        "E_self_constructor": 3.872983346207417,
+        "E_invariant_ceiling_self_audit": 5.830951894845301,
+        "E_variational_unification": 4.795831523312719,
+        "E_lrd_observer": 5.0
+      },
+      "top_mismatch_names_substantive": [
+        "K_cosmology",
+        "K_definite_readout",
+        "K_generator_recovery",
+        "K_conservation",
+        "K_adaptive_construction"
+      ],
+      "user_only_feature_count": 0,
+      "no_user_only_feature_count": 0,
+      "instruction": {
+        "do": [
+          "Recover the retained typed bindings and interface differences."
+        ],
+        "dont": [
+          "Do not identify this local-action curvature with runtime quality."
+        ]
+      }
+    },
+    "medium": {
+      "schema": "cross_lane_transfer_layer_medium_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "sector-projected transported probe delta",
+      "dominant_sector": "E_invariant_ceiling_self_audit",
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "sector_blocks_substantive": {
+        "E_adaptive_factory": {
+          "K_conservation": -2.0,
+          "K_computational_accounting": 1.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_source_conservation": {
+          "K_conservation": -2.0,
+          "K_source": -2.0,
+          "K_LRD": -2.0
+        },
+        "E_cosmology_source": {
+          "K_source": -2.0,
+          "K_cosmology": -4.0
+        },
+        "E_particle_source": {
+          "K_source": -2.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_common_generator": {
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_observability": {
+          "K_cosmology": -4.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_exactness_axiom_boundary": {
+          "K_compatible_exactness": -1.0,
+          "K_axiomatic_realization": 0.0,
+          "K_formal_open_boundary": 1.0
+        },
+        "E_observer_readout": {
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_geometry_constructor": {
+          "K_background_independence": -1.0,
+          "K_adaptive_construction": -2.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_confinement_consequence": {
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0,
+          "K_observer_inclusion": -2.0
+        },
+        "E_generator_representation": {
+          "K_generator_recovery": -3.0,
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_self_constructor": {
+          "K_formal_open_boundary": 1.0,
+          "K_adaptive_construction": -2.0,
+          "K_generator_recovery": -3.0,
+          "K_computational_accounting": 1.0
+        },
+        "E_invariant_ceiling_self_audit": {
+          "K_formal_open_boundary": 1.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_generator_recovery": -3.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_variational_unification": {
+          "K_conservation": -2.0,
+          "K_axiomatic_realization": 0.0,
+          "K_background_independence": -1.0,
+          "K_observer_inclusion": -2.0,
+          "K_source": -2.0,
+          "K_compatible_exactness": -1.0,
+          "K_generator_recovery": -3.0
+        },
+        "E_lrd_observer": {
+          "K_LRD": -2.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0
+        }
+      },
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "descent_question": {
+        "prompt": "Which predecessor/admission-class discrepancy could generate this sector geometry without handing over the direct lower-order answer?",
+        "preferred_sector": "E_invariant_ceiling_self_audit"
+      }
+    },
+    "strong": {
+      "schema": "cross_lane_transfer_layer_strong_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "full transported probe delta",
+      "common_chart": {
+        "basis": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "transported_delta_full": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0,
+        "presentation_kind": 1.0
+      },
+      "transported_delta_substantive": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0
+      },
+      "group_norms_substantive": {
+        "E_adaptive_factory": 3.0,
+        "E_source_conservation": 3.4641016151377544,
+        "E_cosmology_source": 4.47213595499958,
+        "E_particle_source": 3.0,
+        "E_common_generator": 4.242640687119285,
+        "E_observability": 4.58257569495584,
+        "E_exactness_axiom_boundary": 1.4142135623730951,
+        "E_observer_readout": 4.47213595499958,
+        "E_geometry_constructor": 2.23606797749979,
+        "E_confinement_consequence": 4.58257569495584,
+        "E_generator_representation": 5.196152422706632,
+        "E_self_constructor": 3.872983346207417,
+        "E_invariant_ceiling_self_audit": 5.830951894845301,
+        "E_variational_unification": 4.795831523312719,
+        "E_lrd_observer": 5.0
+      },
+      "user_probe_only_values": {},
+      "no_user_probe_only_values": {},
+      "user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "source_hashes": {
+        "user_sigma": "fde29938bda2cc3c765117d659ea6db9449d214d6fb2daf16820363286f2a3a2",
+        "nouser_sigma": "901d6c1e83096e1a7bb5596e12f51e33e5ee81121a23d4196e52677bd0b6c098",
+        "user_probe": "c0b1ee3c2a24afb774e665651527facd6d465ab86a0333377a57b32bdd948a7c",
+        "nouser_probe": "84e961b57c7e06012f063726eec6e1deed3e95fd823d105c5d6327f31b904f7d"
+      },
+      "user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "no_user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "alignment_quotient": {
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "current_carrier": "retained source-bound specification incidence and interface packet",
+    "package_paths": {
+      "weak_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/weak",
+      "medium_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/medium",
+      "strong_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/strong"
+    },
+    "historical_guidance_not_applied": {
+      "do": [
+        "treat this as Hessian-level guidance, not a first-order answer",
+        "search predecessor/admission ancestry before searching literal files",
+        "if descent is non-unique, carry typed order residue"
+      ],
+      "dont": [
+        "do not collapse this into a missing flag hunt",
+        "do not treat sky-survey witness as the parent question",
+        "do not interpret local phase mismatch as the substantive admission delta"
+      ]
+    }
+  },
+  "comparator_C": {
+    "schema": "cross_lane_comparator_object_v0_2",
+    "symbol": "C_ab",
+    "Sigma_a": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/input_sigmas/A",
+      "sha256": "fde29938bda2cc3c765117d659ea6db9449d214d6fb2daf16820363286f2a3a2",
+      "probe_sha256": "c0b1ee3c2a24afb774e665651527facd6d465ab86a0333377a57b32bdd948a7c",
+      "lane": "GEN_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 5
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "GEN_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "Sigma_b": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/input_sigmas/B",
+      "sha256": "901d6c1e83096e1a7bb5596e12f51e33e5ee81121a23d4196e52677bd0b6c098",
+      "probe_sha256": "84e961b57c7e06012f063726eec6e1deed3e95fd823d105c5d6327f31b904f7d",
+      "lane": "GEN_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 25
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "GEN_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "iota_a": {
+      "name": "iota_a",
+      "map": "Sigma_a -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "fde29938bda2cc3c765117d659ea6db9449d214d6fb2daf16820363286f2a3a2",
+      "source_probe_sha256": "c0b1ee3c2a24afb774e665651527facd6d465ab86a0333377a57b32bdd948a7c",
+      "admitted": true
+    },
+    "iota_b": {
+      "name": "iota_b",
+      "map": "Sigma_b -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "901d6c1e83096e1a7bb5596e12f51e33e5ee81121a23d4196e52677bd0b6c098",
+      "source_probe_sha256": "84e961b57c7e06012f063726eec6e1deed3e95fd823d105c5d6327f31b904f7d",
+      "admitted": true
+    },
+    "X_common": {
+      "chart_name": "shared_probe_chart_v0_1",
+      "basis": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_constants",
+        "K_source",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_background_independence",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery",
+        "presentation_kind"
+      ],
+      "common_features": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_constants",
+        "K_source",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_background_independence",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery",
+        "presentation_kind"
+      ],
+      "substantive_features": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_constants",
+        "K_source",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_background_independence",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery"
+      ],
+      "user_only_features": [],
+      "nouser_only_features": []
+    },
+    "T_b_to_a": {
+      "name": "T_b_to_a",
+      "law": "Exact source-bound chart IDs and retained authored incidence",
+      "direction": "b_to_a",
+      "same_parent": true,
+      "same_child": false,
+      "recoverable": true
+    },
+    "alpha": {
+      "name": "alpha_cmp",
+      "disclosure_order": [
+        "weak",
+        "medium",
+        "strong"
+      ],
+      "weak_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/weak",
+      "medium_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/medium",
+      "strong_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\GEN_PAIR_v0_1.json#/transfer/strong",
+      "substantive_mask": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_constants",
+        "K_source",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_background_independence",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery"
+      ],
+      "do_not_rule": [
+        "Do not identify this local-action curvature with runtime quality."
+      ]
+    },
+    "Q_align": {
+      "name": "Q_align",
+      "features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "Delta": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0
+      },
+      "sector_blocks": {
+        "E_adaptive_factory": {
+          "K_conservation": -2.0,
+          "K_computational_accounting": 1.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_source_conservation": {
+          "K_conservation": -2.0,
+          "K_source": -2.0,
+          "K_LRD": -2.0
+        },
+        "E_cosmology_source": {
+          "K_source": -2.0,
+          "K_cosmology": -4.0
+        },
+        "E_particle_source": {
+          "K_source": -2.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_common_generator": {
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_observability": {
+          "K_cosmology": -4.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_exactness_axiom_boundary": {
+          "K_compatible_exactness": -1.0,
+          "K_axiomatic_realization": 0.0,
+          "K_formal_open_boundary": 1.0
+        },
+        "E_observer_readout": {
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_geometry_constructor": {
+          "K_background_independence": -1.0,
+          "K_adaptive_construction": -2.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_confinement_consequence": {
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0,
+          "K_observer_inclusion": -2.0
+        },
+        "E_generator_representation": {
+          "K_generator_recovery": -3.0,
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_self_constructor": {
+          "K_formal_open_boundary": 1.0,
+          "K_adaptive_construction": -2.0,
+          "K_generator_recovery": -3.0,
+          "K_computational_accounting": 1.0
+        },
+        "E_invariant_ceiling_self_audit": {
+          "K_formal_open_boundary": 1.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_generator_recovery": -3.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_variational_unification": {
+          "K_conservation": -2.0,
+          "K_axiomatic_realization": 0.0,
+          "K_background_independence": -1.0,
+          "K_observer_inclusion": -2.0,
+          "K_source": -2.0,
+          "K_compatible_exactness": -1.0,
+          "K_generator_recovery": -3.0
+        },
+        "E_lrd_observer": {
+          "K_LRD": -2.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0
+        }
+      },
+      "group_norms": {
+        "E_adaptive_factory": 3.0,
+        "E_source_conservation": 3.4641016151377544,
+        "E_cosmology_source": 4.47213595499958,
+        "E_particle_source": 3.0,
+        "E_common_generator": 4.242640687119285,
+        "E_observability": 4.58257569495584,
+        "E_exactness_axiom_boundary": 1.4142135623730951,
+        "E_observer_readout": 4.47213595499958,
+        "E_geometry_constructor": 2.23606797749979,
+        "E_confinement_consequence": 4.58257569495584,
+        "E_generator_representation": 5.196152422706632,
+        "E_self_constructor": 3.872983346207417,
+        "E_invariant_ceiling_self_audit": 5.830951894845301,
+        "E_variational_unification": 4.795831523312719,
+        "E_lrd_observer": 5.0
+      },
+      "top_substantive_features": [
+        "K_cosmology",
+        "K_definite_readout",
+        "K_generator_recovery",
+        "K_conservation",
+        "K_adaptive_construction"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "Adm_C": {
+      "name": "Adm_C",
+      "admitted": true,
+      "reason": "lawful embeddings into one common chart exist and parent ancestry is preserved"
+    },
+    "R_C": {
+      "name": "R_C",
+      "recoverable_fields": [
+        "Sigma_a",
+        "Sigma_b",
+        "iota_a",
+        "iota_b",
+        "T_b_to_a",
+        "alpha_cmp",
+        "Q_align"
+      ],
+      "recoverable": true
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "6f7643246b9241b321f9d8e658c015dc3574588f306fc01bf117456a94f3ab6d",
+      "transfer_receipt_sha256": "a04bb81a2a9e6263106d95e2940cee0f094c2ef1394576089379e79a0022f2f5",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "ChartInvariant_C": {
+      "name": "ChartInvariant_C",
+      "law": "D_ab^C ~_gen D_ab^Cprime after lawful transport and quotient",
+      "status": "declared_not_yet_stressed_on_new_pair",
+      "residue_if_fail": "rho_chart"
+    },
+    "Audit_C": {
+      "name": "Audit_C",
+      "target": "Audit(S_a,S_b,C_ab,D_ab)",
+      "mode": "reflexive_comparator_audit"
+    },
+    "source_bound_chart": {
+      "basis": [
+        "K_conservation",
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_constants",
+        "K_source",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_formal_open_boundary",
+        "K_observer_inclusion",
+        "K_background_independence",
+        "K_definite_readout",
+        "K_consequence_transport",
+        "K_generator_recovery"
+      ],
+      "labels": {
+        "K_conservation": "Noether pressure",
+        "K_computational_accounting": "Wolfram pressure",
+        "K_adaptive_construction": "Ashby pressure",
+        "K_constants": "Eddington unification potato diagnostic",
+        "K_source": "Einstein reservoir pressure",
+        "K_cosmology": "LambdaCDM challenge",
+        "K_particles": "Standard Model particle-zoo challenge",
+        "K_LRD": "LRD manuscript constraint",
+        "K_compatible_exactness": "Heisenberg compatible-exactness pressure",
+        "K_axiomatic_realization": "Hilbert axiomatic-realization pressure",
+        "K_formal_open_boundary": "Goedel sufficient-recoverability pressure",
+        "K_observer_inclusion": "Observer-included Hilbert-space pressure",
+        "K_background_independence": "Loop-gravity geometric-stage pressure",
+        "K_definite_readout": "Schroedinger definite-readout pressure",
+        "K_consequence_transport": "Cat-robin consequence-transport pressure",
+        "K_generator_recovery": "No-spoon generator-recovery pressure"
+      },
+      "incidence_a": {
+        "K_conservation": [
+          "GF1"
+        ],
+        "K_computational_accounting": [
+          "GF2",
+          "GF3",
+          "GF4"
+        ],
+        "K_adaptive_construction": [
+          "GF2",
+          "GF4"
+        ],
+        "K_constants": [],
+        "K_source": [],
+        "K_cosmology": [],
+        "K_particles": [],
+        "K_LRD": [],
+        "K_compatible_exactness": [
+          "GF1"
+        ],
+        "K_axiomatic_realization": [
+          "GF0",
+          "GF1"
+        ],
+        "K_formal_open_boundary": [
+          "GF1",
+          "GF2",
+          "GF3",
+          "GF4"
+        ],
+        "K_observer_inclusion": [
+          "GF0",
+          "GF4"
+        ],
+        "K_background_independence": [
+          "GF0"
+        ],
+        "K_definite_readout": [
+          "GF1",
+          "GF3"
+        ],
+        "K_consequence_transport": [
+          "GF3"
+        ],
+        "K_generator_recovery": [
+          "GF0",
+          "GF2"
+        ]
+      },
+      "incidence_b": {
+        "K_conservation": [
+          "action_seat_inverse_variational",
+          "noether_invariant_variation",
+          "pie_rule30_recovery"
+        ],
+        "K_computational_accounting": [
+          "pie_rule30_recovery",
+          "wolfram_computational_irreducibility"
+        ],
+        "K_adaptive_construction": [
+          "ashby_ultrastability",
+          "invariant_ceiling_ouroboros",
+          "pie_ratio_construendi",
+          "user_factory_bear_bar"
+        ],
+        "K_constants": [
+          "eddington_unification_potato"
+        ],
+        "K_source": [
+          "einstein_reservoir",
+          "lrd_correction_angle_manuscript"
+        ],
+        "K_cosmology": [
+          "axion_hunter_terrestrial_magnetic_fields_2025",
+          "axion_terrestrial_field_analysis_2026",
+          "axion_terrestrial_field_theory_2026",
+          "lcdm_role_challenge"
+        ],
+        "K_particles": [
+          "standard_model_zoo_challenge"
+        ],
+        "K_LRD": [
+          "kokorev_lrd_cocoon",
+          "lrd_correction_angle_manuscript"
+        ],
+        "K_compatible_exactness": [
+          "action_seat_inverse_variational",
+          "heisenberg_uncertainty"
+        ],
+        "K_axiomatic_realization": [
+          "action_seat_inverse_variational",
+          "hilbert_axiomatization"
+        ],
+        "K_formal_open_boundary": [
+          "godel_incompleteness",
+          "invariant_ceiling_ouroboros",
+          "pie_ratio_construendi"
+        ],
+        "K_observer_inclusion": [
+          "harlow_closed_universe_observer",
+          "hilbert_axiomatization",
+          "invariant_ceiling_ouroboros",
+          "lrd_correction_angle_manuscript"
+        ],
+        "K_background_independence": [
+          "action_seat_inverse_variational",
+          "loop_quantum_gravity"
+        ],
+        "K_definite_readout": [
+          "axion_hunter_terrestrial_magnetic_fields_2025",
+          "axion_terrestrial_field_analysis_2026",
+          "axion_terrestrial_field_theory_2026",
+          "invariant_ceiling_ouroboros",
+          "schrodinger_cat",
+          "user_factory_bear_bar"
+        ],
+        "K_consequence_transport": [
+          "blake_caged_robin",
+          "user_factory_bear_bar"
+        ],
+        "K_generator_recovery": [
+          "action_seat_inverse_variational",
+          "invariant_ceiling_ouroboros",
+          "matrix_no_spoon",
+          "pie_ratio_construendi",
+          "user_factory_bear_bar"
+        ]
+      }
+    },
+    "sha256": "89efd9949b92d7873954ef4ec4611c79ef9484dd2c98984a45cf905d2603e9a9"
+  },
+  "comparison_D0": {
+    "schema": "compare_recoverably_debt_v0_2",
+    "symbol": "D_ab",
+    "definition": "CompareRecoverably(S_a,S_b;C_ab)",
+    "order": 0,
+    "Delta_ab": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "K_conservation": -2.0,
+        "K_computational_accounting": 1.0,
+        "K_adaptive_construction": -2.0,
+        "K_constants": -1.0,
+        "K_source": -2.0,
+        "K_cosmology": -4.0,
+        "K_particles": -1.0,
+        "K_LRD": -2.0,
+        "K_compatible_exactness": -1.0,
+        "K_axiomatic_realization": 0.0,
+        "K_formal_open_boundary": 1.0,
+        "K_observer_inclusion": -2.0,
+        "K_background_independence": -1.0,
+        "K_definite_readout": -4.0,
+        "K_consequence_transport": -1.0,
+        "K_generator_recovery": -3.0
+      },
+      "sector_blocks": {
+        "E_adaptive_factory": {
+          "K_conservation": -2.0,
+          "K_computational_accounting": 1.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_source_conservation": {
+          "K_conservation": -2.0,
+          "K_source": -2.0,
+          "K_LRD": -2.0
+        },
+        "E_cosmology_source": {
+          "K_source": -2.0,
+          "K_cosmology": -4.0
+        },
+        "E_particle_source": {
+          "K_source": -2.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_common_generator": {
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_observability": {
+          "K_cosmology": -4.0,
+          "K_particles": -1.0,
+          "K_LRD": -2.0
+        },
+        "E_exactness_axiom_boundary": {
+          "K_compatible_exactness": -1.0,
+          "K_axiomatic_realization": 0.0,
+          "K_formal_open_boundary": 1.0
+        },
+        "E_observer_readout": {
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_geometry_constructor": {
+          "K_background_independence": -1.0,
+          "K_adaptive_construction": -2.0,
+          "K_axiomatic_realization": 0.0
+        },
+        "E_confinement_consequence": {
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0,
+          "K_observer_inclusion": -2.0
+        },
+        "E_generator_representation": {
+          "K_generator_recovery": -3.0,
+          "K_constants": -1.0,
+          "K_cosmology": -4.0,
+          "K_particles": -1.0
+        },
+        "E_self_constructor": {
+          "K_formal_open_boundary": 1.0,
+          "K_adaptive_construction": -2.0,
+          "K_generator_recovery": -3.0,
+          "K_computational_accounting": 1.0
+        },
+        "E_invariant_ceiling_self_audit": {
+          "K_formal_open_boundary": 1.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_generator_recovery": -3.0,
+          "K_adaptive_construction": -2.0
+        },
+        "E_variational_unification": {
+          "K_conservation": -2.0,
+          "K_axiomatic_realization": 0.0,
+          "K_background_independence": -1.0,
+          "K_observer_inclusion": -2.0,
+          "K_source": -2.0,
+          "K_compatible_exactness": -1.0,
+          "K_generator_recovery": -3.0
+        },
+        "E_lrd_observer": {
+          "K_LRD": -2.0,
+          "K_observer_inclusion": -2.0,
+          "K_definite_readout": -4.0,
+          "K_consequence_transport": -1.0
+        }
+      },
+      "group_norms": {
+        "E_adaptive_factory": 3.0,
+        "E_source_conservation": 3.4641016151377544,
+        "E_cosmology_source": 4.47213595499958,
+        "E_particle_source": 3.0,
+        "E_common_generator": 4.242640687119285,
+        "E_observability": 4.58257569495584,
+        "E_exactness_axiom_boundary": 1.4142135623730951,
+        "E_observer_readout": 4.47213595499958,
+        "E_geometry_constructor": 2.23606797749979,
+        "E_confinement_consequence": 4.58257569495584,
+        "E_generator_representation": 5.196152422706632,
+        "E_self_constructor": 3.872983346207417,
+        "E_invariant_ceiling_self_audit": 5.830951894845301,
+        "E_variational_unification": 4.795831523312719,
+        "E_lrd_observer": 5.0
+      },
+      "top_substantive_features": [
+        "K_cosmology",
+        "K_definite_readout",
+        "K_generator_recovery",
+        "K_conservation",
+        "K_adaptive_construction"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "6f7643246b9241b321f9d8e658c015dc3574588f306fc01bf117456a94f3ab6d",
+      "transfer_receipt_sha256": "a04bb81a2a9e6263106d95e2940cee0f094c2ef1394576089379e79a0022f2f5",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "descendant_faces": {
+      "D_ab^(1)": "not built",
+      "D_ab^(2)": "cross_lane_hessian_upgrade_v0_1.json"
+    },
+    "interpretation": "recoverable comparison debt at lawful order 0; higher-order faces descend from the same comparator object",
+    "sha256": "4555d62f98f2808cc397e83b2917408594c946372b8d3e2ad539624754a15c35"
+  },
+  "hessians": {
+    "H_A": [
+      [
+        5.517460317460317,
+        1.6111111111111114,
+        1.6111111111111105,
+        0.0,
+        2.573015873015873,
+        0.0,
+        0.0,
+        1.1111111111111112,
+        1.4619047619047625,
+        1.4619047619047616,
+        0.0,
+        1.4619047619047625,
+        1.4619047619047616,
+        0.0,
+        0.0,
+        1.4619047619047618
+      ],
+      [
+        1.6111111111111114,
+        5.336111111111111,
+        3.3361111111111112,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.7249999999999992,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.7249999999999999
+      ],
+      [
+        1.6111111111111105,
+        3.3361111111111112,
+        8.049444444444443,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.6666666666666652,
+        3.2716666666666665,
+        1.546666666666666,
+        1.666666666666666,
+        1.5466666666666666,
+        0.0,
+        3.2716666666666665
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        3.1,
+        0.0,
+        2.1,
+        2.1,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.1
+      ],
+      [
+        2.573015873015873,
+        0.0,
+        0.0,
+        0.0,
+        5.573015873015873,
+        0.9999999999999997,
+        0.9999999999999997,
+        2.111111111111111,
+        1.4619047619047616,
+        1.4619047619047612,
+        0.0,
+        1.4619047619047618,
+        1.4619047619047616,
+        0.0,
+        0.0,
+        1.4619047619047618
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        2.1,
+        0.9999999999999997,
+        5.1,
+        3.1,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.1
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        2.1,
+        0.9999999999999997,
+        3.1,
+        5.1,
+        2.0000000000000004,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.1
+      ],
+      [
+        1.1111111111111112,
+        0.0,
+        0.0,
+        0.0,
+        2.111111111111111,
+        1.0,
+        2.0000000000000004,
+        5.444444444444445,
+        0.0,
+        0.0,
+        0.0,
+        1.333333333333333,
+        0.0,
+        1.3333333333333333,
+        1.3333333333333333,
+        0.0
+      ],
+      [
+        1.4619047619047625,
+        0.0,
+        0.0,
+        0.0,
+        1.4619047619047616,
+        0.0,
+        0.0,
+        0.0,
+        4.795238095238094,
+        3.295238095238095,
+        1.8333333333333337,
+        1.4619047619047612,
+        1.4619047619047618,
+        0.0,
+        0.0,
+        1.4619047619047623
+      ],
+      [
+        1.4619047619047616,
+        0.0,
+        1.6666666666666652,
+        0.0,
+        1.4619047619047612,
+        0.0,
+        0.0,
+        0.0,
+        3.295238095238095,
+        8.573015873015875,
+        1.833333333333333,
+        3.0730158730158728,
+        3.1285714285714286,
+        1.61111111111111,
+        0.0,
+        1.4619047619047618
+      ],
+      [
+        0.0,
+        1.7249999999999992,
+        3.2716666666666665,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8333333333333337,
+        1.833333333333333,
+        7.105,
+        1.546666666666666,
+        0.0,
+        1.546666666666666,
+        0.0,
+        3.271666666666666
+      ],
+      [
+        1.4619047619047625,
+        0.0,
+        1.546666666666666,
+        0.0,
+        1.4619047619047618,
+        0.0,
+        0.0,
+        1.333333333333333,
+        1.4619047619047612,
+        3.0730158730158728,
+        1.546666666666666,
+        8.897460317460316,
+        1.4619047619047612,
+        5.9355555555555535,
+        2.7777777777777777,
+        3.0085714285714285
+      ],
+      [
+        1.4619047619047616,
+        0.0,
+        1.666666666666666,
+        0.0,
+        1.4619047619047616,
+        0.0,
+        0.0,
+        0.0,
+        1.4619047619047618,
+        3.1285714285714286,
+        0.0,
+        1.4619047619047612,
+        4.628571428571428,
+        0.0,
+        0.0,
+        1.4619047619047618
+      ],
+      [
+        0.0,
+        0.0,
+        1.5466666666666666,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.3333333333333333,
+        0.0,
+        1.61111111111111,
+        1.546666666666666,
+        5.9355555555555535,
+        0.0,
+        7.268888888888888,
+        2.7777777777777777,
+        1.5466666666666657
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.3333333333333333,
+        0.0,
+        0.0,
+        0.0,
+        2.7777777777777777,
+        0.0,
+        2.7777777777777777,
+        4.277777777777779,
+        0.0
+      ],
+      [
+        1.4619047619047618,
+        1.7249999999999999,
+        3.2716666666666665,
+        1.1,
+        1.4619047619047618,
+        1.1,
+        1.1,
+        0.0,
+        1.4619047619047623,
+        1.4619047619047618,
+        3.271666666666666,
+        3.0085714285714285,
+        1.4619047619047618,
+        1.5466666666666657,
+        0.0,
+        7.233571428571428
+      ]
+    ],
+    "H_B": [
+      [
+        7.888888888888888,
+        1.8888888888888882,
+        1.8888888888888888,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        2.000000000000001,
+        2.0,
+        2.0,
+        0.0,
+        2.000000000000001,
+        1.9999999999999996,
+        0.0,
+        0.0,
+        2.000000000000001
+      ],
+      [
+        1.8888888888888882,
+        5.409722222222221,
+        3.743055555555556,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8541666666666672,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.8541666666666665
+      ],
+      [
+        1.8888888888888888,
+        3.743055555555556,
+        9.693055555555555,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.000000000000001,
+        3.8041666666666667,
+        1.9500000000000006,
+        2.0,
+        1.9500000000000006,
+        0.0,
+        3.8041666666666667
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        6.0,
+        0.0,
+        4.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        2.000000000000001,
+        2.000000000000001,
+        4.000000000000002,
+        1.9999999999999996,
+        2.000000000000001,
+        0.0,
+        2.000000000000001,
+        2.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.000000000000001,
+        10.0,
+        6.0,
+        2.000000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.000000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.000000000000001,
+        6.0,
+        10.0,
+        3.999999999999999,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.000000000000001
+      ],
+      [
+        2.000000000000001,
+        0.0,
+        0.0,
+        0.0,
+        4.000000000000002,
+        2.000000000000001,
+        3.999999999999999,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        2.000000000000001,
+        0.0,
+        2.0,
+        2.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.9999999999999996,
+        0.0,
+        0.0,
+        0.0,
+        5.916666666666666,
+        3.916666666666666,
+        1.9166666666666659,
+        2.0,
+        1.9999999999999996,
+        0.0,
+        0.0,
+        1.9999999999999996
+      ],
+      [
+        2.0,
+        0.0,
+        2.000000000000001,
+        0.0,
+        2.000000000000001,
+        0.0,
+        0.0,
+        0.0,
+        3.916666666666666,
+        9.916666666666666,
+        1.9166666666666667,
+        4.000000000000001,
+        4.0,
+        2.000000000000001,
+        0.0,
+        2.000000000000001
+      ],
+      [
+        0.0,
+        1.8541666666666672,
+        3.8041666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.9166666666666659,
+        1.9166666666666667,
+        7.470833333333332,
+        1.9500000000000006,
+        0.0,
+        1.95,
+        0.0,
+        3.8041666666666667
+      ],
+      [
+        2.000000000000001,
+        0.0,
+        1.9500000000000006,
+        0.0,
+        2.000000000000001,
+        0.0,
+        0.0,
+        2.000000000000001,
+        2.0,
+        4.000000000000001,
+        1.9500000000000006,
+        11.95,
+        2.000000000000001,
+        7.950000000000001,
+        4.0,
+        3.95
+      ],
+      [
+        1.9999999999999996,
+        0.0,
+        2.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.9999999999999996,
+        4.0,
+        0.0,
+        2.000000000000001,
+        6.0,
+        0.0,
+        0.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.9500000000000006,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        2.000000000000001,
+        1.95,
+        7.950000000000001,
+        0.0,
+        9.95,
+        4.0,
+        1.9500000000000006
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        0.0,
+        4.0,
+        6.0,
+        0.0
+      ],
+      [
+        2.000000000000001,
+        1.8541666666666665,
+        3.8041666666666667,
+        2.0,
+        2.0,
+        2.000000000000001,
+        2.000000000000001,
+        0.0,
+        1.9999999999999996,
+        2.000000000000001,
+        3.8041666666666667,
+        3.95,
+        2.0,
+        1.9500000000000006,
+        0.0,
+        9.804166666666665
+      ]
+    ],
+    "Delta_H": [
+      [
+        -2.371428571428571,
+        -0.2777777777777768,
+        -0.27777777777777835,
+        0.0,
+        -1.4269841269841268,
+        0.0,
+        0.0,
+        -0.8888888888888897,
+        -0.5380952380952375,
+        -0.5380952380952384,
+        0.0,
+        -0.5380952380952384,
+        -0.538095238095238,
+        0.0,
+        0.0,
+        -0.5380952380952391
+      ],
+      [
+        -0.2777777777777768,
+        -0.07361111111111018,
+        -0.40694444444444455,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.12916666666666798,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.12916666666666665
+      ],
+      [
+        -0.27777777777777835,
+        -0.40694444444444455,
+        -1.6436111111111114,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.3333333333333357,
+        -0.5325000000000002,
+        -0.40333333333333465,
+        -0.3333333333333339,
+        -0.403333333333334,
+        0.0,
+        -0.5325000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -2.9,
+        0.0,
+        -1.9,
+        -1.9,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.8999999999999999
+      ],
+      [
+        -1.4269841269841268,
+        0.0,
+        0.0,
+        0.0,
+        -4.426984126984127,
+        -1.0000000000000013,
+        -1.0000000000000013,
+        -1.8888888888888906,
+        -0.538095238095238,
+        -0.5380952380952397,
+        0.0,
+        -0.5380952380952391,
+        -0.5380952380952384,
+        0.0,
+        0.0,
+        -0.5380952380952382
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -1.9,
+        -1.0000000000000013,
+        -4.9,
+        -2.9,
+        -1.0000000000000009,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9000000000000008
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -1.9,
+        -1.0000000000000013,
+        -2.9,
+        -4.9,
+        -1.9999999999999987,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9000000000000008
+      ],
+      [
+        -0.8888888888888897,
+        0.0,
+        0.0,
+        0.0,
+        -1.8888888888888906,
+        -1.0000000000000009,
+        -1.9999999999999987,
+        -4.555555555555555,
+        0.0,
+        0.0,
+        0.0,
+        -0.6666666666666679,
+        0.0,
+        -0.6666666666666667,
+        -0.6666666666666667,
+        0.0
+      ],
+      [
+        -0.5380952380952375,
+        0.0,
+        0.0,
+        0.0,
+        -0.538095238095238,
+        0.0,
+        0.0,
+        0.0,
+        -1.1214285714285719,
+        -0.621428571428571,
+        -0.08333333333333215,
+        -0.5380952380952388,
+        -0.5380952380952377,
+        0.0,
+        0.0,
+        -0.5380952380952373
+      ],
+      [
+        -0.5380952380952384,
+        0.0,
+        -0.3333333333333357,
+        0.0,
+        -0.5380952380952397,
+        0.0,
+        0.0,
+        0.0,
+        -0.621428571428571,
+        -1.3436507936507915,
+        -0.0833333333333337,
+        -0.9269841269841281,
+        -0.8714285714285714,
+        -0.38888888888889084,
+        0.0,
+        -0.5380952380952391
+      ],
+      [
+        0.0,
+        -0.12916666666666798,
+        -0.5325000000000002,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.08333333333333215,
+        -0.0833333333333337,
+        -0.3658333333333319,
+        -0.40333333333333465,
+        0.0,
+        -0.403333333333334,
+        0.0,
+        -0.5325000000000006
+      ],
+      [
+        -0.5380952380952384,
+        0.0,
+        -0.40333333333333465,
+        0.0,
+        -0.5380952380952391,
+        0.0,
+        0.0,
+        -0.6666666666666679,
+        -0.5380952380952388,
+        -0.9269841269841281,
+        -0.40333333333333465,
+        -3.052539682539683,
+        -0.5380952380952397,
+        -2.0144444444444476,
+        -1.2222222222222223,
+        -0.9414285714285717
+      ],
+      [
+        -0.538095238095238,
+        0.0,
+        -0.3333333333333339,
+        0.0,
+        -0.5380952380952384,
+        0.0,
+        0.0,
+        0.0,
+        -0.5380952380952377,
+        -0.8714285714285714,
+        0.0,
+        -0.5380952380952397,
+        -1.3714285714285719,
+        0.0,
+        0.0,
+        -0.5380952380952382
+      ],
+      [
+        0.0,
+        0.0,
+        -0.403333333333334,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.6666666666666667,
+        0.0,
+        -0.38888888888889084,
+        -0.403333333333334,
+        -2.0144444444444476,
+        0.0,
+        -2.681111111111111,
+        -1.2222222222222223,
+        -0.4033333333333349
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.6666666666666667,
+        0.0,
+        0.0,
+        0.0,
+        -1.2222222222222223,
+        0.0,
+        -1.2222222222222223,
+        -1.7222222222222214,
+        0.0
+      ],
+      [
+        -0.5380952380952391,
+        -0.12916666666666665,
+        -0.5325000000000002,
+        -0.8999999999999999,
+        -0.5380952380952382,
+        -0.9000000000000008,
+        -0.9000000000000008,
+        0.0,
+        -0.5380952380952373,
+        -0.5380952380952391,
+        -0.5325000000000006,
+        -0.9414285714285717,
+        -0.5380952380952382,
+        -0.4033333333333349,
+        0.0,
+        -2.5705952380952377
+      ]
+    ],
+    "frobenius_delta_h": 15.355571649659636,
+    "top_rows": [
+      {
+        "feature": "K_particles",
+        "row_norm": 6.468384651518492
+      },
+      {
+        "feature": "K_cosmology",
+        "row_norm": 6.232174580353154
+      },
+      {
+        "feature": "K_LRD",
+        "row_norm": 5.607534613753574
+      },
+      {
+        "feature": "K_source",
+        "row_norm": 5.352579361401925
+      },
+      {
+        "feature": "K_observer_inclusion",
+        "row_norm": 4.306203125904775
+      },
+      {
+        "feature": "K_constants",
+        "row_norm": 4.054626986542659
+      },
+      {
+        "feature": "K_definite_readout",
+        "row_norm": 3.718048240145547
+      },
+      {
+        "feature": "K_generator_recovery",
+        "row_norm": 3.481157044012719
+      },
+      {
+        "feature": "K_conservation",
+        "row_norm": 3.1705100597223637
+      },
+      {
+        "feature": "K_consequence_transport",
+        "row_norm": 2.5294560972960465
+      },
+      {
+        "feature": "K_axiomatic_realization",
+        "row_norm": 2.2244522540814025
+      },
+      {
+        "feature": "K_background_independence",
+        "row_norm": 2.0491577828580265
+      },
+      {
+        "feature": "K_adaptive_construction",
+        "row_norm": 2.014674176396035
+      },
+      {
+        "feature": "K_compatible_exactness",
+        "row_norm": 1.7602421370233072
+      },
+      {
+        "feature": "K_formal_open_boundary",
+        "row_norm": 1.0280442597476052
+      },
+      {
+        "feature": "K_computational_accounting",
+        "row_norm": 0.5306137257232663
+      }
+    ],
+    "analytic_replay_max_abs_error": 1.7763568394002505e-15,
+    "action_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+    }
+  },
+  "scope": "Declared local-action incidence curvature, not semantic equivalence, executable completion or evidence rank.",
+  "initial_pile": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+    "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+  },
+  "initial_plan": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+    "sha256": "30c9853ebb6325558d8ef0912c5dd66732eb25300819d08e80f6b787dbdc991a"
+  },
+  "refined_plan": {
+    "schema": "gen2_plugin_realization_plan_v0_1",
+    "state": "CONSTRUCTIVELY_REFINED_NOT_IMPLEMENTED",
+    "parent_pile": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+    },
+    "grammar": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+    "construction_contract": "architecture/ratio_construendi_workspace_contract_v0_1.json",
+    "unknown": "What can be constructed, remain distinguishable, and be recovered when all admitted constraints act together, including on the constructor?",
+    "demand": "Realize the existing construction capability as plugin tools for a located missing trace, composition interface or realization, and return the construction to Sort_2 recovery.",
+    "equation": "(K_G,Gamma_Ratio,d_toolage) -> P_G_plugin -> callable, distinguishable, recoverable construction",
+    "parent_is_not_replaced": true,
+    "physical_residents": "Retain their source obligations and readout boundaries. Architectural transport into toolage does not discharge Q_nu, spectra, constants, cosmology or any other physical obligation.",
+    "phases": [
+      {
+        "id": "G0",
+        "ratio_stages": [
+          "intake",
+          "admit",
+          "attach"
+        ],
+        "input": "located missing object + existing tool/trace parents + active field",
+        "output": "typed construction pile face",
+        "required": "Declare type, scope, provenance, independence and typed relations; recover the source of the missing part and include constructor constraints.",
+        "forbidden": "Do not convert a topic/name into a complete construction demand or replace settled parents.",
+        "invariant": "Source-linked demand, distinct identities and recoverable parents.",
+        "parent_components": [
+          "C_parent_generator",
+          "C_dynamic_carrier",
+          "C_observer_aperture"
+        ],
+        "residents": [
+          "K_generator_recovery",
+          "K_background_independence",
+          "K_axiomatic_realization",
+          "K_observer_inclusion"
+        ],
+        "existing_surface": "tools/run_constraint_pile_factory_v0_1.py",
+        "sort_plan_interfaces": [
+          "I_request_field",
+          "I_gap_generation",
+          "I_admission_effect"
+        ]
+      },
+      {
+        "id": "G1",
+        "ratio_stages": [
+          "intersect",
+          "classify_fiber"
+        ],
+        "input": "admitted constraints including constructor constraints",
+        "output": "evaluated survivor fiber, plural classes or located conflict",
+        "required": "Evaluate the common fiber under the declared variation/coverage; preserve distinct roles, alternatives and source-observation-certification separation.",
+        "forbidden": "Do not claim necessity from an empty fiber, asserted readiness, a label merge or a source hash.",
+        "invariant": "All admitted constraints and distinct construction/readout roles.",
+        "parent_components": [
+          "C_variational_balance",
+          "C_domain_readout_family",
+          "C_readout_certificate_transport"
+        ],
+        "residents": [
+          "K_conservation",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_definite_readout"
+        ],
+        "existing_surface": "tools/construct_forced_generator_g_v0_1.py::load_ratio_operator -> ratio_operator.ratio_construendi",
+        "sort_plan_interfaces": [
+          "I_system_domain",
+          "I_coordinate_trace"
+        ]
+      },
+      {
+        "id": "G2",
+        "ratio_stages": [
+          "recover_minimal_basis",
+          "compile"
+        ],
+        "input": "nonempty evaluated fiber + available component contracts",
+        "output": "minimal sufficient construction basis + ordered compatible executable candidate",
+        "required": "Recover bases preserving the survivor fiber; derive parts AND glue, including compilation/transport witnesses. Preserve alternative minimal bases.",
+        "forbidden": "Do not regenerate a known primitive or treat a component catalogue as its composition law.",
+        "invariant": "K(B_star)=K(P), inherited parent operations and explicit intermediate ports.",
+        "parent_components": [
+          "C_parent_generator",
+          "C_adaptive_open_constructor"
+        ],
+        "residents": [
+          "K_generator_recovery",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_formal_open_boundary"
+        ],
+        "existing_surface": "tools/construct_forced_generator_g_v0_1.py::build_candidate and parent ratio compilation",
+        "sort_plan_interfaces": [
+          "I_part_glue",
+          "I_gap_generation"
+        ]
+      },
+      {
+        "id": "G3",
+        "ratio_stages": [
+          "execute",
+          "bind"
+        ],
+        "input": "authorized compiled candidate",
+        "output": "bound mechanism, typed contract, forcing trace and scoped consequence",
+        "required": "Run the candidate through the existing tool surfaces; bind identity/mechanism/description, trajectory, source parents and actual return into the current state.",
+        "forbidden": "Do not promote a generated description or predicted readout as an executed witness.",
+        "invariant": "Recoverable trajectory and source/observation/certificate separation.",
+        "parent_components": [
+          "C_readout_certificate_transport",
+          "C_adaptive_open_constructor"
+        ],
+        "residents": [
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_computational_accounting",
+          "K_formal_open_boundary"
+        ],
+        "existing_surface": "Fin/pie_runtime/development_assistant.py::query and return_result",
+        "sort_plan_interfaces": [
+          "I_admission_effect",
+          "I_install_witness",
+          "I_return_schedule"
+        ]
+      },
+      {
+        "id": "G4",
+        "ratio_stages": [
+          "perturb",
+          "carry"
+        ],
+        "input": "bound construction and its tested consequences",
+        "output": "validated current applicability, failed condition, residue and recoverable parent",
+        "required": "Perturb the demanded conditions and intermediate ports; retain failure and plural results. Return the new construction to the Sort_2/cache path and record any governing-process candidate separately.",
+        "forbidden": "Do not close a physical parent obligation by software analogy or auto-run a carried child.",
+        "invariant": "Task-relative sufficiency, ancestry, scope and the process/meta distinction.",
+        "parent_components": [
+          "C_adaptive_open_constructor",
+          "C_observer_aperture"
+        ],
+        "residents": [
+          "K_adaptive_construction",
+          "K_observer_inclusion",
+          "K_formal_open_boundary",
+          "K_computational_accounting"
+        ],
+        "existing_surface": "Existing test/tool returns, atlas incremental update and cache dependency checks",
+        "sort_plan_interfaces": [
+          "I_change_restart",
+          "I_return_schedule",
+          "I_chart_curvature"
+        ]
+      }
+    ],
+    "target_packet": [
+      "identity",
+      "mechanism or ordered composition",
+      "typed applicability/consequence description",
+      "forcing construction trace",
+      "component and intermediate-port witnesses",
+      "source/parent hashes",
+      "scoped execution and perturbation receipts",
+      "residue"
+    ],
+    "return_to_sort": "generated packet -> source-linked registration -> current trace applicability recovery; settled construction is reused, not regenerated",
+    "joint_build_binding": {
+      "G0": [
+        "P0",
+        "P1",
+        "P2"
+      ],
+      "G1": [
+        "P3"
+      ],
+      "G2": [
+        "P1",
+        "P3"
+      ],
+      "G3": [
+        "P4"
+      ],
+      "G4": [
+        "P2",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    "dependencies": "Implement the existing Sort-side P0..P3 shared contract/cache/ancestry/check substrate first; bind both known-recovery and located-construction routes at P4; retain the two branches through P5..P7. No separate generator daemon is introduced.",
+    "remaining_runtime_edges": [
+      "typed located-gap -> constructor request",
+      "component consequence -> next component precondition",
+      "constructor consequence -> forcing cache entry",
+      "generated output -> declared producer effects",
+      "actual result -> process/meta candidate routing"
+    ],
+    "acceptance": [
+      "Known construction recovered without regeneration",
+      "Missing interface constructs only the glue",
+      "Missing realization returns an executed witness, not prose",
+      "Plural sufficient bases remain distinct",
+      "Broken source/port reopens the affected construction",
+      "Constructor constraints are checked as part of the same request",
+      "Physical obligations stay carried outside the toolage realization"
+    ],
+    "constructive_faces": [
+      {
+        "id": "GF0",
+        "source": "/phases/0",
+        "positive": "Recover a typed located-gap construction packet from the active field and retained parents; make the constructor's own capacity, authority and output boundaries explicit.",
+        "interfaces": [
+          "gap-kind -> construction target",
+          "source parents -> constructor aperture"
+        ],
+        "original_constraints": {
+          "id": "G0",
+          "ratio_stages": [
+            "intake",
+            "admit",
+            "attach"
+          ],
+          "input": "located missing object + existing tool/trace parents + active field",
+          "output": "typed construction pile face",
+          "required": "Declare type, scope, provenance, independence and typed relations; recover the source of the missing part and include constructor constraints.",
+          "forbidden": "Do not convert a topic/name into a complete construction demand or replace settled parents.",
+          "invariant": "Source-linked demand, distinct identities and recoverable parents.",
+          "parent_components": [
+            "C_parent_generator",
+            "C_dynamic_carrier",
+            "C_observer_aperture"
+          ],
+          "residents": [
+            "K_generator_recovery",
+            "K_background_independence",
+            "K_axiomatic_realization",
+            "K_observer_inclusion"
+          ],
+          "existing_surface": "tools/run_constraint_pile_factory_v0_1.py",
+          "sort_plan_interfaces": [
+            "I_request_field",
+            "I_gap_generation",
+            "I_admission_effect"
+          ]
+        },
+        "invariant": "Source-linked demand, distinct identities and recoverable parents.",
+        "residents": [
+          "K_generator_recovery",
+          "K_background_independence",
+          "K_axiomatic_realization",
+          "K_observer_inclusion"
+        ]
+      },
+      {
+        "id": "GF1",
+        "source": "/phases/1",
+        "positive": "Evaluate the joint survivor fiber and the scope of the comparison; provide consistency/nonemptiness and distinguishable-role witnesses, or return the precise unresolved condition.",
+        "interfaces": [
+          "typed constraints -> supported model predicates",
+          "survivor classes -> demanded resolution"
+        ],
+        "original_constraints": {
+          "id": "G1",
+          "ratio_stages": [
+            "intersect",
+            "classify_fiber"
+          ],
+          "input": "admitted constraints including constructor constraints",
+          "output": "evaluated survivor fiber, plural classes or located conflict",
+          "required": "Evaluate the common fiber under the declared variation/coverage; preserve distinct roles, alternatives and source-observation-certification separation.",
+          "forbidden": "Do not claim necessity from an empty fiber, asserted readiness, a label merge or a source hash.",
+          "invariant": "All admitted constraints and distinct construction/readout roles.",
+          "parent_components": [
+            "C_variational_balance",
+            "C_domain_readout_family",
+            "C_readout_certificate_transport"
+          ],
+          "residents": [
+            "K_conservation",
+            "K_compatible_exactness",
+            "K_axiomatic_realization",
+            "K_formal_open_boundary",
+            "K_definite_readout"
+          ],
+          "existing_surface": "tools/construct_forced_generator_g_v0_1.py::load_ratio_operator -> ratio_operator.ratio_construendi",
+          "sort_plan_interfaces": [
+            "I_system_domain",
+            "I_coordinate_trace"
+          ]
+        },
+        "invariant": "All admitted constraints and distinct construction/readout roles.",
+        "residents": [
+          "K_conservation",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_definite_readout"
+        ]
+      },
+      {
+        "id": "GF2",
+        "source": "/phases/2",
+        "positive": "Recover sufficient component bases and construct their ordered intermediate ports; export the executable composition and its recovery witness together.",
+        "interfaces": [
+          "component result -> next precondition",
+          "minimal basis -> compatible compiled realization"
+        ],
+        "original_constraints": {
+          "id": "G2",
+          "ratio_stages": [
+            "recover_minimal_basis",
+            "compile"
+          ],
+          "input": "nonempty evaluated fiber + available component contracts",
+          "output": "minimal sufficient construction basis + ordered compatible executable candidate",
+          "required": "Recover bases preserving the survivor fiber; derive parts AND glue, including compilation/transport witnesses. Preserve alternative minimal bases.",
+          "forbidden": "Do not regenerate a known primitive or treat a component catalogue as its composition law.",
+          "invariant": "K(B_star)=K(P), inherited parent operations and explicit intermediate ports.",
+          "parent_components": [
+            "C_parent_generator",
+            "C_adaptive_open_constructor"
+          ],
+          "residents": [
+            "K_generator_recovery",
+            "K_computational_accounting",
+            "K_adaptive_construction",
+            "K_formal_open_boundary"
+          ],
+          "existing_surface": "tools/construct_forced_generator_g_v0_1.py::build_candidate and parent ratio compilation",
+          "sort_plan_interfaces": [
+            "I_part_glue",
+            "I_gap_generation"
+          ]
+        },
+        "invariant": "K(B_star)=K(P), inherited parent operations and explicit intermediate ports.",
+        "residents": [
+          "K_generator_recovery",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_formal_open_boundary"
+        ]
+      },
+      {
+        "id": "GF3",
+        "source": "/phases/3",
+        "positive": "Execute one authorized construction and bind its actual consequence with the generated contract, forcing ancestry and declared effects.",
+        "interfaces": [
+          "compiled candidate -> tool invocation",
+          "generated artifacts -> scoped result packet"
+        ],
+        "original_constraints": {
+          "id": "G3",
+          "ratio_stages": [
+            "execute",
+            "bind"
+          ],
+          "input": "authorized compiled candidate",
+          "output": "bound mechanism, typed contract, forcing trace and scoped consequence",
+          "required": "Run the candidate through the existing tool surfaces; bind identity/mechanism/description, trajectory, source parents and actual return into the current state.",
+          "forbidden": "Do not promote a generated description or predicted readout as an executed witness.",
+          "invariant": "Recoverable trajectory and source/observation/certificate separation.",
+          "parent_components": [
+            "C_readout_certificate_transport",
+            "C_adaptive_open_constructor"
+          ],
+          "residents": [
+            "K_definite_readout",
+            "K_consequence_transport",
+            "K_computational_accounting",
+            "K_formal_open_boundary"
+          ],
+          "existing_surface": "Fin/pie_runtime/development_assistant.py::query and return_result",
+          "sort_plan_interfaces": [
+            "I_admission_effect",
+            "I_install_witness",
+            "I_return_schedule"
+          ]
+        },
+        "invariant": "Recoverable trajectory and source/observation/certificate separation.",
+        "residents": [
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_computational_accounting",
+          "K_formal_open_boundary"
+        ]
+      },
+      {
+        "id": "GF4",
+        "source": "/phases/4",
+        "positive": "Use matched condition/port perturbations to recover what survived; register the new reusable construction, carry the exterior and route governing-process changes separately.",
+        "interfaces": [
+          "perturbation return -> current applicability",
+          "construction result -> Sort_2/cache registration",
+          "governing-process change -> CoreUpdatePath"
+        ],
+        "original_constraints": {
+          "id": "G4",
+          "ratio_stages": [
+            "perturb",
+            "carry"
+          ],
+          "input": "bound construction and its tested consequences",
+          "output": "validated current applicability, failed condition, residue and recoverable parent",
+          "required": "Perturb the demanded conditions and intermediate ports; retain failure and plural results. Return the new construction to the Sort_2/cache path and record any governing-process candidate separately.",
+          "forbidden": "Do not close a physical parent obligation by software analogy or auto-run a carried child.",
+          "invariant": "Task-relative sufficiency, ancestry, scope and the process/meta distinction.",
+          "parent_components": [
+            "C_adaptive_open_constructor",
+            "C_observer_aperture"
+          ],
+          "residents": [
+            "K_adaptive_construction",
+            "K_observer_inclusion",
+            "K_formal_open_boundary",
+            "K_computational_accounting"
+          ],
+          "existing_surface": "Existing test/tool returns, atlas incremental update and cache dependency checks",
+          "sort_plan_interfaces": [
+            "I_change_restart",
+            "I_return_schedule",
+            "I_chart_curvature"
+          ]
+        },
+        "invariant": "Task-relative sufficiency, ancestry, scope and the process/meta distinction.",
+        "residents": [
+          "K_adaptive_construction",
+          "K_observer_inclusion",
+          "K_formal_open_boundary",
+          "K_computational_accounting"
+        ]
+      }
+    ],
+    "parent_plan": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "30c9853ebb6325558d8ef0912c5dd66732eb25300819d08e80f6b787dbdc991a"
+    }
+  },
+  "refined_pile_face": {
+    "parent": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+    },
+    "demand": "Realize the existing construction capability as plugin tools for a located missing trace, composition interface or realization, and return the construction to Sort_2 recovery.",
+    "parent_components": [
+      {
+        "equations": [
+          "P_self-projection=[Phi_ID/G/D o tau_split o W_(Lambda,beta,zeta)]_(~I)",
+          "P_local_cut -> P_self_projection -> G_star"
+        ],
+        "forced_by": [
+          "K_generator_recovery"
+        ],
+        "id": "C_parent_generator",
+        "realization": "SEATED_PARENT_EXTENDED",
+        "role": "inherit the seated local-cut/self-projection primitive instead of postulating a fresh primitive"
+      },
+      {
+        "equations": [
+          "Z_t=(g_t,Phi_t,chi_t,Pi_t,Ob_t,M_t,Xi_t,rho_t)",
+          "Z_t -> Z_(t+1)"
+        ],
+        "forced_by": [
+          "K_background_independence",
+          "K_axiomatic_realization"
+        ],
+        "id": "C_dynamic_carrier",
+        "realization": "TYPE_SIGNATURE_COMPILED_DYNAMICS_OPEN",
+        "role": "place matter, reservoir, geometry, aperture, observer, construction state, provenance, and residue inside one evolving carrier"
+      },
+      {
+        "equations": [
+          "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+          "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)",
+          "delta_Z S_G^c=0 => dot(Lambda)=-(D F_G(Z))^dagger Lambda",
+          "S_Pi^c=integral dt Tr[Lambda_Pi(dot(Pi)-[B,Pi])]",
+          "a_star in ArgStationary_(a in A_adm) S_G^c[Z,a]",
+          "Helmholtz conditions are owed only by a demanded multiplier-free reduction on the original coordinates",
+          "nabla_mu(T_matter^(mu nu)+T_reservoir^(mu nu))=0",
+          "Delta A Delta B >= abs(<[A,B]>)/(2)",
+          "Xi and rho are not varied without independent dynamical admission"
+        ],
+        "forced_by": [
+          "K_conservation",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_background_independence"
+        ],
+        "id": "C_variational_balance",
+        "realization": "CONSTRAINED_VARIATIONAL_ACTION_SEATED_NATIVE_REDUCTION_OPEN",
+        "role": "recover admitted motion and exchange from one action criterion without promoting audit coordinates into physical fields"
+      },
+      {
+        "equations": [
+          "nabla_mu T_matter^(mu nu)=Q^nu",
+          "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+        ],
+        "forced_by": [
+          "K_source"
+        ],
+        "id": "C_source_exchange",
+        "realization": "BALANCE_SEATED_CONVERSION_MECHANISM_OPEN",
+        "role": "couple reservoir loss to matter gain through one typed conversion current"
+      },
+      {
+        "equations": [
+          "Pi_(t+1)=U_t Pi_t U_t^(-1)",
+          "X=Pi X Pi+[Pi,[Pi,X]]+Q_Pi X Q_Pi",
+          "y_(i,t)=R_i(Z_t,Ob_t,Pi_t)"
+        ],
+        "forced_by": [
+          "K_observer_inclusion"
+        ],
+        "id": "C_observer_aperture",
+        "realization": "SEATED_GEOMETRIC_PARENT_OBSERVER_PHYSICS_OPEN",
+        "role": "include the observer and moving cut in the carrier and derive only aperture-relative effective readouts"
+      },
+      {
+        "equations": [
+          "source_state != observation_event != certification_receipt",
+          "T_boundary(source_residue)=observable_effect+carried_unread_residue"
+        ],
+        "forced_by": [
+          "K_definite_readout",
+          "K_consequence_transport"
+        ],
+        "id": "C_readout_certificate_transport",
+        "realization": "EXECUTABLE_LEDGER_PHYSICAL_MEASUREMENT_OPEN",
+        "role": "separate source, observation, and certification while preserving consequences that cross a boundary"
+      },
+      {
+        "equations": [
+          "R={R_constants,R_cosmology,R_particles,R_LRD}",
+          "shared generator parent does not imply shared readout",
+          "projector spectral invariants reduce to rank and cannot encode natural constants"
+        ],
+        "forced_by": [
+          "K_constants",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD"
+        ],
+        "id": "C_domain_readout_family",
+        "realization": "READOUT_TYPES_BOUND_DOMAIN_EQUATIONS_AND_WITNESSES_OPEN",
+        "role": "project one carrier into distinct constants, cosmology, particle, and LRD readout contracts without conflating them"
+      },
+      {
+        "equations": [
+          "M_(t+1)=Refine_D(M_t,rho_t) when essential variables leave viable bounds",
+          "rho_t -> GenerateCondition -> Intersect -> Compile -> Execute -> Bind -> Perturb -> rho_(t+1)",
+          "task-relative sufficiency != exhaustive self-certification"
+        ],
+        "forced_by": [
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_formal_open_boundary"
+        ],
+        "id": "C_adaptive_open_constructor",
+        "realization": "EXECUTABLE_CONSTRUCTION_OPERATOR",
+        "role": "execute the full construction trajectory, refine organization under failed bounds, and carry non-totalized ancestry"
+      }
+    ],
+    "new_construction_interfaces": [
+      [
+        "gap-kind -> construction target",
+        "source parents -> constructor aperture"
+      ],
+      [
+        "typed constraints -> supported model predicates",
+        "survivor classes -> demanded resolution"
+      ],
+      [
+        "component result -> next precondition",
+        "minimal basis -> compatible compiled realization"
+      ],
+      [
+        "compiled candidate -> tool invocation",
+        "generated artifacts -> scoped result packet"
+      ],
+      [
+        "perturbation return -> current applicability",
+        "construction result -> Sort_2/cache registration",
+        "governing-process change -> CoreUpdatePath"
+      ]
+    ],
+    "physical_obligations": "RETAINED_NOT_DISCHARGED_BY_TOOLAGE_TRANSPORT"
+  },
+  "verification": {
+    "authored_inversion_coverage": 5,
+    "full_semantic_entailment_proved": false
+  }
+}

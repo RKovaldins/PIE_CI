@@ -1,0 +1,28 @@
+{
+  "pile_source": {
+    "path": "PIE_v2.0/plans/examples/tamagotchi-world/PILE_SPEC.json",
+    "sha256": "ae89e5fc3f200922761b1887fc511ae82b5791e7804623e93ceeaa88dafeea25"
+  },
+  "operation_ids": [
+    "ConstructPile"
+  ],
+  "title": "Create an interactive Tamagotchi-world simulation",
+  "intent": "Generate a plan-only example; do not build or include the donor game.",
+  "summary": "Use Meowniverse's public project as presentation-shell reference. Preserve user-authored care/world/event/readout and Trace Morph/card directions; recover the smallest adapter interfaces and actual checks before any game build. Public references only; no donor code or assets travel.",
+  "user_inputs": [
+    {
+      "id": "U_demand",
+      "text": "create interactive Tamagotchi-world simulation"
+    },
+    {
+      "id": "U_scope",
+      "text": "IT ONLY A PLAN. moewniverse obviously doesnt go into the transfer"
+    }
+  ],
+  "open_questions": [
+    "Meowniverse https://github.com/akash098p/Meowniverse is a reference, not bundled code.",
+    "User design is unpublished and is not attributed to a paper.",
+    "Memory/reflection research: https://arxiv.org/abs/2304.03442v2 ; executable skill reuse research: https://arxiv.org/abs/2305.16291v2 . Neither paper proves this game implementation.",
+    "Domain adapter and typed pile-plan comparison face remain to construct."
+  ]
+}

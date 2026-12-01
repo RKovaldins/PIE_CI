@@ -1,0 +1,124 @@
+{
+  "schema": "pie_self_projection_primitive_core_update_package_v0_1",
+  "candidate_name": "self_projection_primitive",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_31_EPOCH_13_CONJUGATE_OPERATIONAL_LANES_CANDIDATE",
+  "candidate_core_version": "TYPED_OPERATOR_RING_v0_32_EPOCH_13_SELF_PROJECTION_PRIMITIVE_CANDIDATE",
+  "operator_surface": "PIEMainOperatorV22",
+  "primitive_equivalence_class": "[anchor grading o moving projector o (+1,0,-1) split o (Identify,Generate,DescribeRecover)]_I",
+  "composition": {
+    "anchors": {
+      "Lambda": 2.75,
+      "beta": 0.016666666666666666,
+      "zeta": 1.4142135623730951
+    },
+    "wobble": "Pi_(t+1)=U_t Pi_t U_t^-1; k=5<->k=6 is the seated conjugate realization",
+    "tau_split": {
+      "1": {
+        "block": "selected",
+        "operator": "Identify",
+        "direct_read": "read the retained identity face"
+      },
+      "0": {
+        "block": "interface",
+        "operator": "Generate",
+        "direct_read": "produce the distinction at the moving cut"
+      },
+      "-1": {
+        "block": "reservoir",
+        "operator": "DescribeRecover",
+        "direct_read": "recover the carried exterior face"
+      }
+    },
+    "owner_coordinates": [
+      "place_cut",
+      "recover_basis",
+      "evaluate_read"
+    ]
+  },
+  "conjugate_realization": {
+    "lane_a": {
+      "rank": 5,
+      "selected": 25,
+      "interface": 60,
+      "reservoir": 36,
+      "matrix": [
+        [
+          25,
+          30
+        ],
+        [
+          30,
+          36
+        ]
+      ],
+      "spectrum": [
+        61,
+        0
+      ]
+    },
+    "lane_b": {
+      "rank": 6,
+      "selected": 36,
+      "interface": 60,
+      "reservoir": 25,
+      "matrix": [
+        [
+          36,
+          30
+        ],
+        [
+          30,
+          25
+        ]
+      ],
+      "spectrum": [
+        61,
+        0
+      ]
+    },
+    "shared_interface": 60,
+    "beta": 0.016666666666666666,
+    "read": "selected and reservoir swap; interface/generator remains 60"
+  },
+  "runtime_instantiation": {
+    "aperture_module": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_aperture_state_v0_1.py",
+    "seed_role": "tick-zero fallback only",
+    "generated_role": "derive cut from accumulated frozen-parent/candidate-child pressure receipts",
+    "rehydration_law": "generated cut persists; source declaration cannot overwrite it",
+    "projection_law": "Pi_n K_(n+1)=K_n on generated recovered fields",
+    "residue_law": "unclassifiable or violating fields remain explicit sort residue"
+  },
+  "source_cluster": {
+    "parent": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_31_EPOCH_13_CONJUGATE_OPERATIONAL_LANES_CANDIDATE.txt",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py"
+    ],
+    "primitive_parent": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE.txt"
+    ],
+    "aperture_pressure": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\APERTURE_SEATING_AND_RESIDENT_EXPANSION_HANDOFF_v0_1.md",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_aperture_state_v0_1\\records"
+    ],
+    "wobble": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 7\\Fresh_Conversation_Start_transcript.md",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\session_handoff_2026_08_21_v0_1\\SPINE_from_reality_metric_v0_1.md"
+    ]
+  },
+  "new_laws": [
+    "AnchorGradeWobbleSplitRoleComposition",
+    "SelfProjectionPrimitiveOwnsCutPlacement",
+    "GeneratedCutPrecedesRecoveredBasis",
+    "ProjectionOwnerHasPlaceRecoverEvaluateCoordinates",
+    "GeneratedCutPersistsAcrossRehydrate",
+    "FreeDomainMotionDoesNotCreateFalseResidue",
+    "CutViolationCarriesSortResidue"
+  ],
+  "recovery": {
+    "parent_projection": "Pi_parent(K_v0_32)=K_v0_31",
+    "delete_read": "deleting the child preserves the conjugate lane geometry but returns generated cut ownership to residue and restores the tick-zero declared aperture"
+  },
+  "carried_residue": []
+}

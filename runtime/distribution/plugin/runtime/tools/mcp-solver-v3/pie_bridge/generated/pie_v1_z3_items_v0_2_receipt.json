@@ -1,0 +1,22 @@
+{
+  "schema": "pie_solver_bootstrap_promotion_receipt_v0_2",
+  "parent": {
+    "path": "C:\\FIIIIIIn\\tools\\mcp-solver-v3\\pie_bridge\\generated\\pie_v1_z3_items.json",
+    "sha256": "c4ba7413c3b41673dde3995efe217bced761a4ee238f5ea344f940239a022268",
+    "item_count": 49
+  },
+  "output": {
+    "path": "C:\\FIIIIIIn\\tools\\mcp-solver-v3\\pie_bridge\\generated\\pie_v1_z3_items_v0_2.json",
+    "sha256": "813315547b857d447fce776ce178d4fcd7303b401769d8c49fdea4bcd28960d3",
+    "item_count": 50
+  },
+  "operation": "insert_before_export",
+  "inserted_index": 48,
+  "parent_preserved": true,
+  "promotions": [
+    "equation_witness_to_invariant_admission",
+    "internal_closure",
+    "readable_closure",
+    "readout_residue"
+  ]
+}

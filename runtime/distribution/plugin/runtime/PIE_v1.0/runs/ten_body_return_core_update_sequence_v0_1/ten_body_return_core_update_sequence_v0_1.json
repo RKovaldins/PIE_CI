@@ -1,0 +1,36 @@
+{
+  "schema": "pie_ten_body_return_core_update_sequence_v0_1",
+  "date": "2026-08-17",
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\ten_body_return_core_update_package_v0_1\\ten_body_return_core_update_package_v0_1.json",
+  "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\ten_body_return_core_update_audit_v0_1\\ten_body_return_core_update_audit_v0_1.json",
+  "perturbation_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\ten_body_return_perturbation_v0_1\\ten_body_return_perturbation_v0_1.json",
+  "candidate_name": "ten_body_dual_chart_with_hidden_return",
+  "audit_verdict": "CORE_UPDATE_CANDIDATE_PASS",
+  "audit_reason": "ten-body plus hidden-return candidate closes coherently: reconstruct is slot 7, close is slot 8, carry is slot 10, and 11 remains a return seat",
+  "perturbation_verdict": "TEN_BODY_RETURN_LOCAL_STABILITY_PASS",
+  "perturbation_read": "the 11-split candidate is locally stable under chart-face rephrasing and rigid against slot migration, hidden-return promotion, and world-octet collapse",
+  "promotion_read": "the 11 split is seated as world octet plus reconstruct plus close, with 11 carried as hidden return",
+  "sequence": [
+    {
+      "step": "freeze_parent",
+      "read": "preserve the ring order and do not overwrite the source chart"
+    },
+    {
+      "step": "compile_second_chart",
+      "read": "seat the physics read over the world octet instead of flattening it into the ring"
+    },
+    {
+      "step": "self_audit",
+      "read": "require slot 7, slot 8, slot 10, and hidden 11 to close coherently"
+    },
+    {
+      "step": "perturb",
+      "read": "disturb role placements and body membership to measure what is rigid and what is only chart phrasing"
+    },
+    {
+      "step": "recoverable_promotion",
+      "read": "promote only if the update survives audit and local perturbation without source-order collapse"
+    }
+  ],
+  "verdict": "TEN_BODY_RETURN_SEQUENCE_SEATED"
+}

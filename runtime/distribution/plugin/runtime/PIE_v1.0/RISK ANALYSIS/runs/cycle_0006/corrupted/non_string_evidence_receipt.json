@@ -1,0 +1,75 @@
+{
+  "closure_status": "REJECTED",
+  "control_name": "non_string_label_negative_control",
+  "evidence_states": {
+    "backup_route_available": "ADMITTED_HOLD",
+    "channel_labels_missing_text": "REJECTED",
+    "outside_region_active": "ADMITTED_BREACH"
+  },
+  "fatal_residue": [
+    {
+      "code": "evidence_value_or_time_invalid",
+      "evidence_id": "channel_labels_missing_text"
+    }
+  ],
+  "residue_codes": [
+    "category_auto_derived",
+    "evidence_value_or_time_invalid",
+    "likelihood_unseated",
+    "pressure_coverage_not_claimed_complete"
+  ],
+  "risk_count": 3,
+  "runtime_cycle": {
+    "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+    "compile": {
+      "admitted_tools": [],
+      "executable_state": "UNSEATED",
+      "next_routes": [
+        "repair_predicate_or_evidence_typing_before_reseat"
+      ],
+      "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+    },
+    "generate": {
+      "descendants": [
+        "risk__active_regions_allowed__outside_region_activation",
+        "risk__one_recovery_route_available__recovery_route_isolation",
+        "risk__required_channels_available__required_channel_loss"
+      ],
+      "lawful_route": "scalar_or_finite_set_invariant_to_witnessed_risk_boundary",
+      "state_signature": "multi_label_service_v0_1",
+      "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+    },
+    "recover": {
+      "primitive_fiber_active": false,
+      "recovered_class": "UNRESOLVED",
+      "recovery_kind": "canonical_parent_predicate_and_evidence_witness_recovery",
+      "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+    },
+    "sort": {
+      "ancestry_edges": [
+        "active_regions_allowed->risk__active_regions_allowed__outside_region_activation",
+        "one_recovery_route_available->risk__one_recovery_route_available__recovery_route_isolation",
+        "required_channels_available->risk__required_channels_available__required_channel_loss"
+      ],
+      "carried_residue": [
+        "category_auto_derived",
+        "evidence_value_or_time_invalid",
+        "likelihood_unseated",
+        "pressure_coverage_not_claimed_complete"
+      ],
+      "real_separators": [
+        "operation_outside_allowed_region",
+        "recovery_route_isolation",
+        "required_channel_coverage_loss"
+      ],
+      "same_operation_classes": [
+        "contains_all",
+        "contains_any",
+        "subset_of"
+      ],
+      "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+    },
+    "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+  },
+  "schema": "pie-risk-generalized-predicate-validation-receipt-v0.1"
+}

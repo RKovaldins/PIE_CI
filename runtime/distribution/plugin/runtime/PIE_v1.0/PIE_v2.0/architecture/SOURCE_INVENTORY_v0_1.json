@@ -1,0 +1,117 @@
+{
+  "schema": "architecture-frozen-source-inventory-v0.1",
+  "sources": [
+    {
+      "source_id": "S01",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\Boolean_Gates_Valere.PNG",
+      "sha256": "8f8dbe11b01a9f6d6a8b6079f706eded2c3dce3737bffc4038eeece1dd617eea",
+      "bytes": 140052,
+      "preexisting": true
+    },
+    {
+      "source_id": "S02",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FIN_PILE_INVARIANT_PROVENANCE_v0_1.md",
+      "sha256": "0f591bd7f081158c94f16a6162e3e9ff000de1e8adf2615f332c6870bba78fa9",
+      "bytes": 13199,
+      "preexisting": true
+    },
+    {
+      "source_id": "S03",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d",
+      "bytes": 6947,
+      "preexisting": true
+    },
+    {
+      "source_id": "S04",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GEOMETRIC_GENERATOR_SYSTEM_MAP_v0_1.md",
+      "sha256": "f6e9bf053d74fe246cebfb8464eb9dd821efe9b020bc263c3a966a410f6d9995",
+      "bytes": 1401,
+      "preexisting": true
+    },
+    {
+      "source_id": "S05",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\OPENCODE_HANDOFF_PATH_INTAKE_AND_ADAPTER_DERIVATION_v0_1.md",
+      "sha256": "ae64e8793b0fbf15bde4cbcd7e9482372b44027718fe4a350fca468cf3966b42",
+      "bytes": 14491,
+      "preexisting": true
+    },
+    {
+      "source_id": "S06",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json",
+      "sha256": "75ffbe1576554194866a1d5cf19001bfcf46e82984dcffd573379d9bbbf6b0bf",
+      "bytes": 16402,
+      "preexisting": true
+    },
+    {
+      "source_id": "S07",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_ENTIRE_SYSTEM_DAG_v0_1.png",
+      "sha256": "28a0a9f5db69e67533d9ee791cf497cc5ba0823e7d982e3876bc55a0bdb9f5d7",
+      "bytes": 775635,
+      "preexisting": true
+    },
+    {
+      "source_id": "S08",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_RECOVERY_LIBRARY_ADAPTATION_INTEGRATION_v0_1.md",
+      "sha256": "c65ddbfb2ab48a48d3419e73970e1c0637c13cfd06ccb2c16bf15bcf47ed8b0e",
+      "bytes": 7391,
+      "preexisting": true
+    },
+    {
+      "source_id": "S09",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_RESEARCH_PATH_TASK_PLAN_v0_1.md",
+      "sha256": "54ba67886e8b25317c8181b95b19695eb3f26262e15aae7b5ef9215dc7d7e156",
+      "bytes": 2624,
+      "preexisting": true
+    },
+    {
+      "source_id": "S10",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "bytes": 38411,
+      "preexisting": true
+    },
+    {
+      "source_id": "S11",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_LOGICAL_NECESSITY_RECONSTRUCTION_NOTE_v0_1.md",
+      "sha256": "b6c19e6b9b8522b27af539c9df25a57932668cd43320f3a6a9dab5b084105b96",
+      "bytes": 4167,
+      "preexisting": true
+    },
+    {
+      "source_id": "S12",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+      "sha256": "815acd017cd20c598961f2f0d327652a65ad2e3422d44563f8ed7458a7f3f537",
+      "bytes": 2530,
+      "preexisting": true
+    },
+    {
+      "source_id": "S13",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\README.md",
+      "sha256": "0cbffa229b7e3bbffcc570e93d209d7b4482d1b317d31c968cdfcda65d999aa2",
+      "bytes": 813,
+      "preexisting": true
+    },
+    {
+      "source_id": "S14",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\softmaxPNG.PNG",
+      "sha256": "eeca6118eb5cdc77f1e759b5b3e7d022facc9a2b405a936ca95179d3806b4d08",
+      "bytes": 218347,
+      "preexisting": true
+    },
+    {
+      "source_id": "S15",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_V2_0_UPDATE_PLAN_v0_1.md",
+      "sha256": "4148e51cebff2f857c06f9c27ffb75c5180ce652807cf06ac214eecd32120b80",
+      "bytes": 6734,
+      "preexisting": false
+    },
+    {
+      "source_id": "S16",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_ROLE_v0_1.md",
+      "sha256": "dc927658f6580c1af7c621e57445f8ca611b69b8c3858eb9dc39e90b210aeb3a",
+      "bytes": 2126,
+      "preexisting": false
+    }
+  ]
+}

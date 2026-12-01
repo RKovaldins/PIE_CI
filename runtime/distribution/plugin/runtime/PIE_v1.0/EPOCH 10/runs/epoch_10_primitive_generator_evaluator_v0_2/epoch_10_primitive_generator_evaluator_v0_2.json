@@ -1,0 +1,1805 @@
+{
+  "schema": "epoch_10_primitive_generator_evaluator_v0_2",
+  "date": "2026-08-07",
+  "runtime_operator": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+  "status": "accept-internal-tool",
+  "source_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE.txt",
+  "source_epoch": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\manifests\\EPOCH_10_BASE_IMPORT_MANIFEST_v0_1.json",
+  "candidate_count": 31,
+  "family_count": 6,
+  "generated_candidates": [
+    {
+      "name": "P_control_shell__canonical",
+      "base_family": "P_control_shell",
+      "variant": "canonical",
+      "target_role": "route system pressure lawfully",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "allowed_variation": [
+        "operator inventory",
+        "child turtle count",
+        "scientific content",
+        "lane identities"
+      ],
+      "exclusion_boundary": "trigger sprawl, chronology mistake, or negative guard accumulation",
+      "recovery_contract": "recover the v0.28 shell read on the parent admissible domain",
+      "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_control_shell__bloated",
+      "base_family": "P_control_shell",
+      "variant": "bloated",
+      "target_role": "route system pressure lawfully",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "allowed_variation": [
+        "operator inventory",
+        "child turtle count",
+        "scientific content",
+        "lane identities",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "trigger sprawl, chronology mistake, or negative guard accumulation",
+      "recovery_contract": "recover the v0.28 shell read on the parent admissible domain",
+      "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_control_shell__boundaryless",
+      "base_family": "P_control_shell",
+      "variant": "boundaryless",
+      "target_role": "route system pressure lawfully",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "allowed_variation": [
+        "operator inventory",
+        "child turtle count",
+        "scientific content",
+        "lane identities"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover the v0.28 shell read on the parent admissible domain",
+      "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_control_shell__recoveryless",
+      "base_family": "P_control_shell",
+      "variant": "recoveryless",
+      "target_role": "route system pressure lawfully",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "allowed_variation": [
+        "operator inventory",
+        "child turtle count",
+        "scientific content",
+        "lane identities"
+      ],
+      "exclusion_boundary": "trigger sprawl, chronology mistake, or negative guard accumulation",
+      "recovery_contract": "",
+      "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_control_shell__targetless",
+      "base_family": "P_control_shell",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "allowed_variation": [
+        "operator inventory",
+        "child turtle count",
+        "scientific content",
+        "lane identities"
+      ],
+      "exclusion_boundary": "trigger sprawl, chronology mistake, or negative guard accumulation",
+      "recovery_contract": "recover the v0.28 shell read on the parent admissible domain",
+      "minimality_read": "no smaller control description preserves broad pressure type plus resolution direction together",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_compare__canonical",
+      "base_family": "P_compare",
+      "variant": "canonical",
+      "target_role": "read unlike states together lawfully",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type"
+      ],
+      "exclusion_boundary": "subtraction before transport or failure to admit a common readable chart",
+      "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+      "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_compare__bloated",
+      "base_family": "P_compare",
+      "variant": "bloated",
+      "target_role": "read unlike states together lawfully",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "subtraction before transport or failure to admit a common readable chart",
+      "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+      "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_compare__boundaryless",
+      "base_family": "P_compare",
+      "variant": "boundaryless",
+      "target_role": "read unlike states together lawfully",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+      "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_compare__recoveryless",
+      "base_family": "P_compare",
+      "variant": "recoveryless",
+      "target_role": "read unlike states together lawfully",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type"
+      ],
+      "exclusion_boundary": "subtraction before transport or failure to admit a common readable chart",
+      "recovery_contract": "",
+      "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_compare__targetless",
+      "base_family": "P_compare",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type"
+      ],
+      "exclusion_boundary": "subtraction before transport or failure to admit a common readable chart",
+      "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+      "minimality_read": "no smaller compare cut preserves lawful subtraction plus carried non-comparability",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_higher_order__canonical",
+      "base_family": "P_higher_order",
+      "variant": "canonical",
+      "target_role": "read local susceptibility after lawful admission",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "allowed_variation": [
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis"
+      ],
+      "exclusion_boundary": "Hessian before admission or without typed witness conditions",
+      "recovery_contract": "recover transported Hessian compare as descendant of lawful compare state",
+      "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_higher_order__bloated",
+      "base_family": "P_higher_order",
+      "variant": "bloated",
+      "target_role": "read local susceptibility after lawful admission",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "allowed_variation": [
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "Hessian before admission or without typed witness conditions",
+      "recovery_contract": "recover transported Hessian compare as descendant of lawful compare state",
+      "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_higher_order__boundaryless",
+      "base_family": "P_higher_order",
+      "variant": "boundaryless",
+      "target_role": "read local susceptibility after lawful admission",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "allowed_variation": [
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover transported Hessian compare as descendant of lawful compare state",
+      "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_higher_order__recoveryless",
+      "base_family": "P_higher_order",
+      "variant": "recoveryless",
+      "target_role": "read local susceptibility after lawful admission",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "allowed_variation": [
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis"
+      ],
+      "exclusion_boundary": "Hessian before admission or without typed witness conditions",
+      "recovery_contract": "",
+      "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_higher_order__targetless",
+      "base_family": "P_higher_order",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "allowed_variation": [
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis"
+      ],
+      "exclusion_boundary": "Hessian before admission or without typed witness conditions",
+      "recovery_contract": "recover transported Hessian compare as descendant of lawful compare state",
+      "minimality_read": "no smaller higher-order cut preserves admitted chart plus lawful curvature read",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_external_witness__canonical",
+      "base_family": "P_external_witness",
+      "variant": "canonical",
+      "target_role": "use outside pressure without granting constructive authority",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "allowed_variation": [
+        "witness domain",
+        "observable stream",
+        "fit family",
+        "pressure severity"
+      ],
+      "exclusion_boundary": "witness redesigns owner or semantic label steers dispatch",
+      "recovery_contract": "recover derive-vs-carry behavior on sky, Fermi, and other witness lanes",
+      "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_external_witness__bloated",
+      "base_family": "P_external_witness",
+      "variant": "bloated",
+      "target_role": "use outside pressure without granting constructive authority",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "allowed_variation": [
+        "witness domain",
+        "observable stream",
+        "fit family",
+        "pressure severity",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "witness redesigns owner or semantic label steers dispatch",
+      "recovery_contract": "recover derive-vs-carry behavior on sky, Fermi, and other witness lanes",
+      "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_external_witness__boundaryless",
+      "base_family": "P_external_witness",
+      "variant": "boundaryless",
+      "target_role": "use outside pressure without granting constructive authority",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "allowed_variation": [
+        "witness domain",
+        "observable stream",
+        "fit family",
+        "pressure severity"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover derive-vs-carry behavior on sky, Fermi, and other witness lanes",
+      "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_external_witness__recoveryless",
+      "base_family": "P_external_witness",
+      "variant": "recoveryless",
+      "target_role": "use outside pressure without granting constructive authority",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "allowed_variation": [
+        "witness domain",
+        "observable stream",
+        "fit family",
+        "pressure severity"
+      ],
+      "exclusion_boundary": "witness redesigns owner or semantic label steers dispatch",
+      "recovery_contract": "",
+      "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_external_witness__targetless",
+      "base_family": "P_external_witness",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "allowed_variation": [
+        "witness domain",
+        "observable stream",
+        "fit family",
+        "pressure severity"
+      ],
+      "exclusion_boundary": "witness redesigns owner or semantic label steers dispatch",
+      "recovery_contract": "recover derive-vs-carry behavior on sky, Fermi, and other witness lanes",
+      "minimality_read": "no smaller witness rule preserves both informative damage and constructive restraint",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_owner_vocabulary__canonical",
+      "base_family": "P_owner_vocabulary",
+      "variant": "canonical",
+      "target_role": "type one owner over several jointly earned descendants",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "allowed_variation": [
+        "which descendants are co-owned",
+        "lane identity",
+        "research domain"
+      ],
+      "exclusion_boundary": "no shared owner pressure or vocabulary changes outcome-bearing distinctions",
+      "recovery_contract": "recover the epoch 9 owner-vocabulary lift and its Fermi extension",
+      "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_owner_vocabulary__bloated",
+      "base_family": "P_owner_vocabulary",
+      "variant": "bloated",
+      "target_role": "type one owner over several jointly earned descendants",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "allowed_variation": [
+        "which descendants are co-owned",
+        "lane identity",
+        "research domain",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "no shared owner pressure or vocabulary changes outcome-bearing distinctions",
+      "recovery_contract": "recover the epoch 9 owner-vocabulary lift and its Fermi extension",
+      "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_owner_vocabulary__boundaryless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "boundaryless",
+      "target_role": "type one owner over several jointly earned descendants",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "allowed_variation": [
+        "which descendants are co-owned",
+        "lane identity",
+        "research domain"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover the epoch 9 owner-vocabulary lift and its Fermi extension",
+      "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_owner_vocabulary__recoveryless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "recoveryless",
+      "target_role": "type one owner over several jointly earned descendants",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "allowed_variation": [
+        "which descendants are co-owned",
+        "lane identity",
+        "research domain"
+      ],
+      "exclusion_boundary": "no shared owner pressure or vocabulary changes outcome-bearing distinctions",
+      "recovery_contract": "",
+      "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_owner_vocabulary__targetless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "allowed_variation": [
+        "which descendants are co-owned",
+        "lane identity",
+        "research domain"
+      ],
+      "exclusion_boundary": "no shared owner pressure or vocabulary changes outcome-bearing distinctions",
+      "recovery_contract": "recover the epoch 9 owner-vocabulary lift and its Fermi extension",
+      "minimality_read": "no smaller owner description spans the earned descendants without dropping one",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_local_cut__canonical",
+      "base_family": "P_local_cut",
+      "variant": "canonical",
+      "target_role": "construct primitive families themselves",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "allowed_variation": [
+        "target role Y",
+        "descendant family D_Y",
+        "criterion I_Y"
+      ],
+      "exclusion_boundary": "absolute primitive promotion",
+      "recovery_contract": "recover the current primitive-family inventory from seated system history",
+      "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": []
+    },
+    {
+      "name": "P_local_cut__bloated",
+      "base_family": "P_local_cut",
+      "variant": "bloated",
+      "target_role": "construct primitive families themselves",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "allowed_variation": [
+        "target role Y",
+        "descendant family D_Y",
+        "criterion I_Y",
+        "semantic label policy",
+        "global ontology hints",
+        "untyped cross-domain extras"
+      ],
+      "exclusion_boundary": "absolute primitive promotion",
+      "recovery_contract": "recover the current primitive-family inventory from seated system history",
+      "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion",
+        "global_owner_hint",
+        "untyped_sidecar"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "adds scaffold without recovering a larger forced descendant family"
+      ]
+    },
+    {
+      "name": "P_local_cut__boundaryless",
+      "base_family": "P_local_cut",
+      "variant": "boundaryless",
+      "target_role": "construct primitive families themselves",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "allowed_variation": [
+        "target role Y",
+        "descendant family D_Y",
+        "criterion I_Y"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover the current primitive-family inventory from seated system history",
+      "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "drops exclusion boundary and therefore stops discriminating"
+      ]
+    },
+    {
+      "name": "P_local_cut__recoveryless",
+      "base_family": "P_local_cut",
+      "variant": "recoveryless",
+      "target_role": "construct primitive families themselves",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "allowed_variation": [
+        "target role Y",
+        "descendant family D_Y",
+        "criterion I_Y"
+      ],
+      "exclusion_boundary": "absolute primitive promotion",
+      "recovery_contract": "",
+      "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "claims primitive status without a descendant replay contract"
+      ]
+    },
+    {
+      "name": "P_local_cut__targetless",
+      "base_family": "P_local_cut",
+      "variant": "targetless",
+      "target_role": "everything that explains everything",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "allowed_variation": [
+        "target role Y",
+        "descendant family D_Y",
+        "criterion I_Y"
+      ],
+      "exclusion_boundary": "absolute primitive promotion",
+      "recovery_contract": "recover the current primitive-family inventory from seated system history",
+      "minimality_read": "no smaller meta-cut can distinguish lawful primitive roles from absolute-bottom language",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion"
+      ],
+      "absolute_primitive_denied": false,
+      "turtle_stable": true,
+      "notes": [
+        "tries to become a throne primitive instead of a target-indexed cut"
+      ]
+    },
+    {
+      "name": "P_compare__overcollapsed_with_higher_order",
+      "base_family": "P_compare",
+      "variant": "overcollapsed_with_higher_order",
+      "target_role": "read unlike states and immediately curve their admissible response in one step",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "allowed_variation": [
+        "coordinates",
+        "quotient choices",
+        "host state",
+        "payload type",
+        "local action",
+        "branch structure",
+        "sector weights",
+        "eigenmode basis"
+      ],
+      "exclusion_boundary": "",
+      "recovery_contract": "recover comparator apparatus and same-same readable compare receipts",
+      "minimality_read": "mixed compare and higher-order seats with no lawful boundary between admission and susceptibility",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit",
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "absolute_primitive_denied": true,
+      "turtle_stable": true,
+      "notes": [
+        "collapses a parent-like primitive family and its local child target into one overreach object"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "name": "P_control_shell__canonical",
+      "base_family": "P_control_shell",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 9,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_control_shell__bloated",
+      "base_family": "P_control_shell",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 14,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.642857,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.940476
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_control_shell__boundaryless",
+      "base_family": "P_control_shell",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 9,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_control_shell__recoveryless",
+      "base_family": "P_control_shell",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 9,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_control_shell__targetless",
+      "base_family": "P_control_shell",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 9,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_compare__canonical",
+      "base_family": "P_compare",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_compare__bloated",
+      "base_family": "P_compare",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 13,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.615385,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.935897
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_compare__boundaryless",
+      "base_family": "P_compare",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_compare__recoveryless",
+      "base_family": "P_compare",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_compare__targetless",
+      "base_family": "P_compare",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_higher_order__canonical",
+      "base_family": "P_higher_order",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_higher_order__bloated",
+      "base_family": "P_higher_order",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 13,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.615385,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.935897
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_higher_order__boundaryless",
+      "base_family": "P_higher_order",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_higher_order__recoveryless",
+      "base_family": "P_higher_order",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_higher_order__targetless",
+      "base_family": "P_higher_order",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_external_witness__canonical",
+      "base_family": "P_external_witness",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_external_witness__bloated",
+      "base_family": "P_external_witness",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 13,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.615385,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.935897
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_external_witness__boundaryless",
+      "base_family": "P_external_witness",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_external_witness__recoveryless",
+      "base_family": "P_external_witness",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_external_witness__targetless",
+      "base_family": "P_external_witness",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 8,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_owner_vocabulary__canonical",
+      "base_family": "P_owner_vocabulary",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 6,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_owner_vocabulary__bloated",
+      "base_family": "P_owner_vocabulary",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 11,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.545455,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.924242
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_owner_vocabulary__boundaryless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 6,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_owner_vocabulary__recoveryless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 6,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_owner_vocabulary__targetless",
+      "base_family": "P_owner_vocabulary",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 6,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_local_cut__canonical",
+      "base_family": "P_local_cut",
+      "variant": "canonical",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 7,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 1.0
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_local_cut__bloated",
+      "base_family": "P_local_cut",
+      "variant": "bloated",
+      "primitive_admissible": true,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 12,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 0.583333,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.930556
+      },
+      "gate_failures": [],
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    {
+      "name": "P_local_cut__boundaryless",
+      "base_family": "P_local_cut",
+      "variant": "boundaryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 7,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.833333
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_local_cut__recoveryless",
+      "base_family": "P_local_cut",
+      "variant": "recoveryless",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": false,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 7,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 0.45,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.908333
+      },
+      "gate_failures": [
+        "recovery contract missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_local_cut__targetless",
+      "base_family": "P_local_cut",
+      "variant": "targetless",
+      "primitive_admissible": false,
+      "target_typed": false,
+      "recovery_typed": true,
+      "boundary_typed": true,
+      "turtle_stable": true,
+      "scaffold_burden": 7,
+      "scores": {
+        "sufficiency": 0.55,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 1.0,
+        "minimality": 1.0,
+        "target_specificity": 0.0,
+        "coverage": 1.0,
+        "composite": 0.758333
+      },
+      "gate_failures": [
+        "absolute primitive denied = 0",
+        "target role untyped"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    },
+    {
+      "name": "P_compare__overcollapsed_with_higher_order",
+      "base_family": "P_compare",
+      "variant": "overcollapsed_with_higher_order",
+      "primitive_admissible": false,
+      "target_typed": true,
+      "recovery_typed": true,
+      "boundary_typed": false,
+      "turtle_stable": true,
+      "scaffold_burden": 16,
+      "scores": {
+        "sufficiency": 1.0,
+        "recoverability": 1.0,
+        "turtle_stability": 1.0,
+        "boundary": 0.0,
+        "minimality": 0.5,
+        "target_specificity": 1.0,
+        "coverage": 1.0,
+        "composite": 0.75
+      },
+      "gate_failures": [
+        "boundary missing"
+      ],
+      "derived_read": "candidate demotes because one or more primitive-family gates fail"
+    }
+  ],
+  "family_winners": {
+    "P_control_shell": {
+      "winner": "P_control_shell__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    "P_compare": {
+      "winner": "P_compare__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    "P_higher_order": {
+      "winner": "P_higher_order__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    "P_external_witness": {
+      "winner": "P_external_witness__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    "P_owner_vocabulary": {
+      "winner": "P_owner_vocabulary__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    },
+    "P_local_cut": {
+      "winner": "P_local_cut__canonical",
+      "composite": 1.0,
+      "primitive_admissible": true,
+      "derived_read": "candidate remains a lawful primitive family cut"
+    }
+  },
+  "dominance_table": {
+    "P_control_shell__canonical": [
+      "P_control_shell__bloated",
+      "P_control_shell__boundaryless",
+      "P_control_shell__recoveryless",
+      "P_control_shell__targetless"
+    ],
+    "P_control_shell__bloated": [],
+    "P_control_shell__boundaryless": [],
+    "P_control_shell__recoveryless": [],
+    "P_control_shell__targetless": [],
+    "P_compare__canonical": [
+      "P_compare__bloated",
+      "P_compare__boundaryless",
+      "P_compare__recoveryless",
+      "P_compare__targetless",
+      "P_compare__overcollapsed_with_higher_order"
+    ],
+    "P_compare__bloated": [
+      "P_compare__overcollapsed_with_higher_order"
+    ],
+    "P_compare__boundaryless": [
+      "P_compare__overcollapsed_with_higher_order"
+    ],
+    "P_compare__recoveryless": [],
+    "P_compare__targetless": [],
+    "P_compare__overcollapsed_with_higher_order": [],
+    "P_higher_order__canonical": [
+      "P_higher_order__bloated",
+      "P_higher_order__boundaryless",
+      "P_higher_order__recoveryless",
+      "P_higher_order__targetless"
+    ],
+    "P_higher_order__bloated": [],
+    "P_higher_order__boundaryless": [],
+    "P_higher_order__recoveryless": [],
+    "P_higher_order__targetless": [],
+    "P_external_witness__canonical": [
+      "P_external_witness__bloated",
+      "P_external_witness__boundaryless",
+      "P_external_witness__recoveryless",
+      "P_external_witness__targetless"
+    ],
+    "P_external_witness__bloated": [],
+    "P_external_witness__boundaryless": [],
+    "P_external_witness__recoveryless": [],
+    "P_external_witness__targetless": [],
+    "P_owner_vocabulary__canonical": [
+      "P_owner_vocabulary__bloated",
+      "P_owner_vocabulary__boundaryless",
+      "P_owner_vocabulary__recoveryless",
+      "P_owner_vocabulary__targetless"
+    ],
+    "P_owner_vocabulary__bloated": [],
+    "P_owner_vocabulary__boundaryless": [],
+    "P_owner_vocabulary__recoveryless": [],
+    "P_owner_vocabulary__targetless": [],
+    "P_local_cut__canonical": [
+      "P_local_cut__bloated",
+      "P_local_cut__boundaryless",
+      "P_local_cut__recoveryless",
+      "P_local_cut__targetless"
+    ],
+    "P_local_cut__bloated": [],
+    "P_local_cut__boundaryless": [],
+    "P_local_cut__recoveryless": [],
+    "P_local_cut__targetless": []
+  },
+  "gate_failure_summary": {
+    "P_control_shell__boundaryless": [
+      "boundary missing"
+    ],
+    "P_control_shell__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_control_shell__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_compare__boundaryless": [
+      "boundary missing"
+    ],
+    "P_compare__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_compare__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_higher_order__boundaryless": [
+      "boundary missing"
+    ],
+    "P_higher_order__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_higher_order__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_external_witness__boundaryless": [
+      "boundary missing"
+    ],
+    "P_external_witness__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_external_witness__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_owner_vocabulary__boundaryless": [
+      "boundary missing"
+    ],
+    "P_owner_vocabulary__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_owner_vocabulary__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_local_cut__boundaryless": [
+      "boundary missing"
+    ],
+    "P_local_cut__recoveryless": [
+      "recovery contract missing"
+    ],
+    "P_local_cut__targetless": [
+      "absolute primitive denied = 0",
+      "target role untyped"
+    ],
+    "P_compare__overcollapsed_with_higher_order": [
+      "boundary missing"
+    ]
+  },
+  "derived_law": {
+    "law": "a better primitive recovers the same target descendant family with less scaffold burden, a sharper boundary, and no loss of turtle stability",
+    "formal": "C_1 \\succ_Y C_2 iff Recov_Y(C_1,D_Y) \\ge Recov_Y(C_2,D_Y), Boundary_Y(C_1) \\ge Boundary_Y(C_2), TurtleStable_Y(C_1) \\ge TurtleStable_Y(C_2), Minimality_Y(C_1) \\ge Minimality_Y(C_2), with at least one strict improvement and no target-role collapse",
+    "best_candidate": "P_control_shell__canonical",
+    "best_target": "P_control_shell"
+  },
+  "bestness_read": {
+    "summary": "A primitive is better when it recovers the same target descendant family with sharper exclusion and lower scaffold burden while keeping turtle stability and target discipline intact.",
+    "negative_read": "Boundaryless, recoveryless, targetless, overcollapsed, and fake-bloated variants lose by exactly the PIE laws they violate."
+  }
+}

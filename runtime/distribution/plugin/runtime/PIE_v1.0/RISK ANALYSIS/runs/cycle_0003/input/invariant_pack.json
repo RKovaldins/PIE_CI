@@ -1,0 +1,136 @@
+{
+  "admitted_pressures": [
+    {
+      "affected_invariants": [
+        "authorized_access_enabled"
+      ],
+      "description": "The admitted authorization route changes from enabled to disabled.",
+      "kind": "boolean_state_loss",
+      "pressure_id": "authorization_route_revocation",
+      "target_metric": "authorization_enabled"
+    },
+    {
+      "affected_invariants": [
+        "service_mode_supported"
+      ],
+      "description": "The service enters a mode outside the declared serviceable state.",
+      "kind": "categorical_state_transition",
+      "pressure_id": "unsupported_mode_transition",
+      "target_metric": "operating_mode"
+    }
+  ],
+  "compound_pressures": [],
+  "dependency_links": [],
+  "domain_binding": {
+    "binding_note": "A nonnumeric replay domain for Cycle 0003 evidence admission.",
+    "domain_id": "controlled_access_service_example",
+    "domain_label": "generic controlled-access service"
+  },
+  "evidence_contract": {
+    "assessment_time": "2026-08-11T12:05:00+03:00",
+    "default_max_age_seconds": 900
+  },
+  "evidence_records": [
+    {
+      "evidence_id": "fresh_authorization_hold",
+      "invariant_id": "authorized_access_enabled",
+      "observable_id": "authorization_state_signal",
+      "observation_scope": "access_control",
+      "observed_at": "2026-08-11T12:04:00+03:00",
+      "source": {
+        "capture_method": "direct_state_read",
+        "original_record_id": "access-a-120400",
+        "source_id": "access_monitor_a",
+        "transformation_chain": [
+          "decode_boolean_state"
+        ]
+      },
+      "unit": "state",
+      "value": true
+    },
+    {
+      "evidence_id": "stale_authorization_breach",
+      "invariant_id": "authorized_access_enabled",
+      "observable_id": "authorization_state_signal",
+      "observation_scope": "access_control",
+      "observed_at": "2026-08-11T10:00:00+03:00",
+      "source": {
+        "capture_method": "direct_state_read",
+        "original_record_id": "access-a-100000",
+        "source_id": "access_monitor_a",
+        "transformation_chain": [
+          "decode_boolean_state"
+        ]
+      },
+      "unit": "state",
+      "value": false
+    },
+    {
+      "evidence_id": "fresh_mode_breach",
+      "invariant_id": "service_mode_supported",
+      "observable_id": "operating_mode_signal",
+      "observation_scope": "service_operation",
+      "observed_at": "2026-08-11T12:03:00+03:00",
+      "source": {
+        "capture_method": "declared_mode_read",
+        "original_record_id": "mode-b-120300",
+        "source_id": "mode_monitor_b",
+        "transformation_chain": [
+          "normalize_mode_label"
+        ]
+      },
+      "unit": "mode",
+      "value": "degraded"
+    }
+  ],
+  "likelihood_models": [],
+  "operational_invariants": [
+    {
+      "comparator": "==",
+      "consequence": {
+        "description": "The declared controlled-access operation cannot be provided.",
+        "end_state_id": "authorized_route_unavailable",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "invariant_id": "authorized_access_enabled",
+      "metric": "authorization_enabled",
+      "observables": [
+        "authorization_state_signal"
+      ],
+      "scope": "access_control",
+      "statement": "The admitted authorization route must remain enabled while controlled access is offered.",
+      "threshold": true,
+      "unit": "state"
+    },
+    {
+      "comparator": "==",
+      "consequence": {
+        "description": "The declared service operation is outside its supported state.",
+        "end_state_id": "unsupported_operating_state",
+        "severity_ordinal": 3
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "invariant_id": "service_mode_supported",
+      "metric": "operating_mode",
+      "observables": [
+        "operating_mode_signal"
+      ],
+      "scope": "service_operation",
+      "statement": "The active operating mode must remain serviceable.",
+      "threshold": "serviceable",
+      "unit": "mode"
+    }
+  ],
+  "pack_id": "controlled_access_service_v0_1",
+  "risk_categories": [],
+  "schema": "pie-risk-operational-invariant-pack-v0.3"
+}

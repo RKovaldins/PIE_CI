@@ -1,0 +1,16 @@
+{
+  "sectors": {
+    "native_zoo": [
+      "projection_bridge",
+      "constraint_admissibility",
+      "readout_surface",
+      "carry_residue",
+      "quotient_label_control",
+      "boundary_preservation",
+      "exact_recovery_bridge",
+      "ancestry_preservation"
+    ]
+  },
+  "biases": {},
+  "step": 0.01
+}

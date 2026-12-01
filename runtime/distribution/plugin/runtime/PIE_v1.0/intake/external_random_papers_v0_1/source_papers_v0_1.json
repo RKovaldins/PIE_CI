@@ -1,0 +1,152 @@
+﻿{
+  "schema": "pie_external_paper_source_set_v0_1",
+  "set_id": "random_shit_box_v0_1",
+  "selection_rule": "four intentionally disconnected primary-source papers pulled from the public web and staged inside the random shit box before family promotion",
+  "papers": [
+    {
+      "paper_id": "P_ext_attention_transformer",
+      "title": "Attention Is All You Need",
+      "domain": "cs.CL",
+      "source_kind": "arXiv",
+      "source_url": "https://arxiv.org/abs/1706.03762",
+      "abstract_summary": "Introduces the Transformer, a sequence transduction architecture that replaces recurrence and convolution with attention, exposing an explicit mapping from input tokens to output tokens through stacked learned layers.",
+      "projection_hints": [
+        "sequence to sequence mapping",
+        "attention layers expose routed dependency paths"
+      ],
+      "readout_hints": [
+        "token predictions",
+        "translation quality",
+        "parallel decoder output"
+      ],
+      "residue_hints": [
+        "attention only carries finite context budgets",
+        "representation mismatch remains active across layers"
+      ],
+      "boundary_hints": [
+        "parallelization regime",
+        "fixed context window"
+      ],
+      "quotient_hints": [
+        "multiple heads read the same sequence under different local charts",
+        "internal latent representation is not the same thing as the emitted tokens"
+      ],
+      "recovery_hints": [
+        "recover dependencies from weighted paths",
+        "recover long-range relation from local token observations"
+      ],
+      "ancestry_hints": [
+        "decoder output must preserve source-side dependency ancestry"
+      ]
+    },
+    {
+      "paper_id": "P_ext_gene_regulatory_inference",
+      "title": "Gene regulatory network inference: An introductory survey",
+      "domain": "q-bio.MN",
+      "source_kind": "arXiv",
+      "source_url": "https://arxiv.org/abs/1105.4180",
+      "abstract_summary": "Surveys methods for reconstructing gene regulatory networks from expression data, emphasizing indirect observability, model assumptions, incomplete evidence, and multiple admissible recovery routes from the same measured face.",
+      "projection_hints": [
+        "hidden regulatory mechanism to observable expression profile",
+        "network inferred from indirect measurement"
+      ],
+      "readout_hints": [
+        "expression levels",
+        "inferred regulatory edges",
+        "model performance across datasets"
+      ],
+      "residue_hints": [
+        "hidden regulation remains unrecovered",
+        "noise and sparsity remain active"
+      ],
+      "boundary_hints": [
+        "finite samples",
+        "method-dependent identifiability limits"
+      ],
+      "quotient_hints": [
+        "distinct mechanisms can export similar observable profiles",
+        "operational equivalence classes of inferred networks"
+      ],
+      "recovery_hints": [
+        "recover candidate upstream network from descendant evidence",
+        "compare multiple recovery maps"
+      ],
+      "ancestry_hints": [
+        "expression traces must retain enough structure to claim a regulatory parent"
+      ]
+    },
+    {
+      "paper_id": "P_ext_ecological_multilayer",
+      "title": "The Multilayer Nature of Ecological Networks",
+      "domain": "physics.bio-ph / ecology",
+      "source_kind": "arXiv",
+      "source_url": "https://arxiv.org/abs/1511.04453",
+      "abstract_summary": "Describes ecological systems as multilayer networks in which different interaction types, times, or spaces form layered observable faces whose joint organization changes persistence, robustness, and response.",
+      "projection_hints": [
+        "multiple network layers project one ecological system into several coupled faces",
+        "cross-layer transport changes what the observer can read"
+      ],
+      "readout_hints": [
+        "network persistence",
+        "robustness",
+        "cross-layer ecological response"
+      ],
+      "residue_hints": [
+        "single-layer views discard live coupled structure",
+        "unseen interactions remain carried outside the reduced face"
+      ],
+      "boundary_hints": [
+        "layer-specific validity",
+        "loss under single-face collapse"
+      ],
+      "quotient_hints": [
+        "same ecological system admits several coupled readable layers",
+        "collapsed layer is not the owner of the full mechanism"
+      ],
+      "recovery_hints": [
+        "recover system organization from multilayer observables",
+        "recover missing interaction class from mismatch across faces"
+      ],
+      "ancestry_hints": [
+        "layered observations must preserve common ecological ancestry"
+      ]
+    },
+    {
+      "paper_id": "P_ext_topological_insulators",
+      "title": "Topological insulators and superconductors",
+      "domain": "cond-mat.mes-hall",
+      "source_kind": "arXiv",
+      "source_url": "https://arxiv.org/abs/1008.2026",
+      "abstract_summary": "Reviews topological phases whose physically accessible boundary or surface behavior is constrained by bulk organization, with protected surface readouts, classification structure, and a nontrivial bulk-boundary relation.",
+      "projection_hints": [
+        "bulk to boundary projection",
+        "surface modes as effective readout face"
+      ],
+      "readout_hints": [
+        "protected boundary states",
+        "classification signatures",
+        "response coefficients"
+      ],
+      "residue_hints": [
+        "boundary readout does not exhaust bulk identity",
+        "hidden bulk structure remains carried behind the surface"
+      ],
+      "boundary_hints": [
+        "phase-class validity",
+        "symmetry protection regime"
+      ],
+      "quotient_hints": [
+        "surface phenomena are quotient face over bulk topology",
+        "distinct microscopic implementations can share the same topological class"
+      ],
+      "recovery_hints": [
+        "recover bulk class from boundary observables",
+        "recover protected structure through surface response"
+      ],
+      "ancestry_hints": [
+        "surface states must preserve ancestry of the bulk phase"
+      ]
+    }
+  ]
+}
+

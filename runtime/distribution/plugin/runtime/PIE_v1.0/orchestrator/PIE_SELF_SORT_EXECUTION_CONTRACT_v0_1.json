@@ -1,0 +1,68 @@
+{
+  "schema": "pie_self_sort_execution_contract_v0_1",
+  "design": "docs/architecture/PIE_SELF_SORT_GENERATIVE_DESIGN_v0_1.md",
+  "operator_owner": "operators/pie_main_operator_v1_9.py",
+  "target_role": "repository_role_and_seat",
+  "output_path": "runs/pie_self_sort_v0_1",
+  "exclusions": {
+    "path_parts": [
+      ".git",
+      "tmp",
+      "__pycache__",
+      ".pytest_cache"
+    ],
+    "run_prefixes": [
+      "pie_repository_sort_v",
+      "pie_self_sort_v"
+    ]
+  },
+  "declared_seats": [
+    {"id": "runtime", "path": "CABBAGE UNIVERSE", "role": "stable runtime package and Tamagotchi play surface", "materialize_if_missing": true},
+    {"id": "candidates", "path": "candidates", "role": "typed candidate packets awaiting promotion or carried comparison", "materialize_if_missing": true},
+    {"id": "core", "path": "core", "role": "seated core language and typed operator rings", "materialize_if_missing": true},
+    {"id": "docs", "path": "docs", "role": "persistent architecture, geometry, hypothesis, workflow, and version contracts", "materialize_if_missing": true},
+    {"id": "exports", "path": "exports", "role": "root cross-system export surface", "materialize_if_missing": true},
+    {"id": "observer_lane", "path": "lane_q_observer_recovery_v0_1", "role": "durable observer and recovery lane", "materialize_if_missing": true},
+    {"id": "world_lane", "path": "lane_x_world_runtime_v0_1", "role": "durable world and runtime lane", "materialize_if_missing": true},
+    {"id": "operators", "path": "operators", "role": "executable operator owners over the core", "materialize_if_missing": true},
+    {"id": "orchestrator", "path": "orchestrator", "role": "routing, compile, carry, return, and deliberate reseed contracts", "materialize_if_missing": true},
+    {"id": "other", "path": "other", "role": "carried artifacts whose owner role remains unpromoted", "materialize_if_missing": true},
+    {"id": "output", "path": "output", "role": "compiled user-facing output artifacts", "materialize_if_missing": true},
+    {"id": "plugins", "path": "plugins", "role": "plugin implementations and monitored external pressure contracts", "materialize_if_missing": true},
+    {"id": "runs", "path": "runs", "role": "receipts, support results, and current-cycle descendants", "materialize_if_missing": true},
+    {"id": "runner", "path": "runner", "role": "root recurring execution entry points not owned by tools or orchestrator", "materialize_if_missing": true},
+    {"id": "sim", "path": "sim", "role": "simulation implementations and carried-residue lanes", "materialize_if_missing": true},
+    {"id": "sources", "path": "sources", "role": "external and internal source material", "materialize_if_missing": true},
+    {"id": "tests", "path": "tests", "role": "cross-system tests not owned by one package or epoch", "materialize_if_missing": true},
+    {"id": "theorems", "path": "theorems", "role": "authoritative main numbered theorem spine and its typed evidence subseat", "materialize_if_missing": true},
+    {"id": "tools", "path": "tools", "role": "diagnostics, probes, self-audits, identity checks, and bridge helpers", "materialize_if_missing": true},
+    {"id": "ui", "path": "ui", "role": "root interface contracts and implementations", "materialize_if_missing": true},
+    {"id": "workflows", "path": "workflows", "role": "typed cross-system operating workflows", "materialize_if_missing": true}
+  ],
+  "root_contract_files": [
+    ".gitignore",
+    "README.md",
+    "PIE_LLM_CYCLE_README_v0_1.md",
+    "PIE_V1_0_CONSTRUCTIVE_CHARTER.md",
+    "PIE_V1_0_MISSION_STATEMENT.md"
+  ],
+  "active_binding_manifest": "tools/PIE_ACTIVE_ROOT_BINDINGS_v0_1.json",
+  "role_rules": {
+    "epoch_tool_pattern": "^run_epoch_(\\d+)_.*\\.py$",
+    "main_theorem_pattern": "^THEOREM_(\\d+)_.*\\.(md|pdf)$",
+    "core_ring_pattern": "^TYPED_OPERATOR_RING_.*\\.txt$",
+    "main_operator_pattern": "^pie_main_operator_.*\\.py$",
+    "theorem_evidence_prefix": "theorems/evidence/",
+    "theorem_provenance_prefix": "CABBAGE UNIVERSE/theory/"
+  },
+  "compile": {
+    "materialize_missing_seats": true,
+    "move_singleton_unreferenced_artifacts": true,
+    "rewrite_consumers": false,
+    "delete": false,
+    "overwrite": false,
+    "automatic_reseed": false,
+    "watch": false,
+    "self_invoke": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "cross_lane_transfer_layer_weak_v0_1",
+  "object": "transported_susceptibility_guidance",
+  "order": 2,
+  "carrier": "transported probe-space delta",
+  "dominant_sector": "E_reuse",
+  "core_relation": {
+    "same_parent": true,
+    "same_child": false
+  },
+  "alignment_quotient": {
+    "quotient_features": [
+      "document_kind"
+    ],
+    "delta": {
+      "document_kind": 1.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "group_norms_substantive": {
+    "E_grid": 21.2602916254693,
+    "E_curvature": 8.06225774829855,
+    "E_reuse": 42.567593307585526,
+    "E_pressure": 21.540659228538015,
+    "E_force": 42.567593307585526,
+    "E_composition": 37.57658845611187
+  },
+  "top_mismatch_names_substantive": [
+    "K_forcing",
+    "K_cache",
+    "K_lineage",
+    "K_history",
+    "K_comparison"
+  ],
+  "user_only_feature_count": 10,
+  "no_user_only_feature_count": 31,
+  "instruction": {
+    "do": [
+      "Recover differences through the declared source-linked incidence chart and retain every side face."
+    ],
+    "dont": [
+      "Do not reinterpret declaration-incidence curvature as execution quality, semantic completeness or physical curvature."
+    ]
+  }
+}

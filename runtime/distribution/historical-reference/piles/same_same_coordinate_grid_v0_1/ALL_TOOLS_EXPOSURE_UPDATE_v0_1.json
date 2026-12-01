@@ -1,0 +1,173 @@
+{
+  "schema": "pie-all-tools-exposure-update-v0.1",
+  "state": "IMPLEMENTED_INSTALLED_TESTED",
+  "request": "Expose every source-declared tool, pile construction, ENGINE and update/return paths through executable self-describing forms, without caller-authored context.obligation or source grepping.",
+  "parent": {
+    "pile": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+    "role": "PILE_COLLISIONS",
+    "plan_identity": "pie-plan::3c8c475463be38adf37c648b",
+    "engine_identity": "pie-engine::35680034ff921f6f554506de",
+    "transaction_identity": "pie-tx::774157ea219f4e4ab787b371",
+    "original_cell_identity": "pie-cell::5d2f0c5796b4f2f5a90ca046"
+  },
+  "anchors": {
+    "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+    "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+    "pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "core_operator_and_pile_spec_unchanged": true,
+  "core_promotion_requested": false,
+  "mechanism": [
+    "Build-time inventory of explicit tool registries, tool roots and declared static ancestry; no runtime repository crawl.",
+    "Source-bound CLI/function/operator signatures -> exact recursive value forms.",
+    "Explicit alias -> declared realization -> filled ports -> universal translator bridge -> typed obligation compiler.",
+    "Existing forcing and Ratio Construendi path -> generic isolated invocation -> actual return -> witness -> existing return/cache.",
+    "Native ENGINE/planning/begin/return gateways retain their original authority and exact input schema.",
+    "ConstructPile invokes the existing factory, retaining source contribution, PIE inference and user connection separately.",
+    "Unimplemented surfaces retain source-located gaps rather than catalogue-printing or fabricated substitutes."
+  ],
+  "coverage": {
+    "declarations": 1449,
+    "coverage_rows": 199,
+    "current_inherited_operator_methods": 73,
+    "bundled_files": 1196,
+    "meaning": "Counts declarations and invocation faces, not 1449 independently validated domain capabilities."
+  },
+  "changed_source_artifacts": [
+    "Fin/pie_runtime/modular_operations.py",
+    "Fin/pie_runtime/obligation_intake.py",
+    "Fin/pie_runtime/development_assistant.py",
+    "Fin/spec/runtime_operations_v0_1.json",
+    "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+    "Fin/codex_plugin_pie_host_v0_1/tools/build_plugin_bundle_v0_1.py",
+    "Fin/pie_runtime/operation_catalogue.py",
+    "Fin/pie_runtime/operation_adapters.py",
+    "Fin/pie_runtime/operation_worker.py",
+    "Fin/spec/tool_operations_v0_1.json",
+    "Fin/tests/test_operation_catalogue_v0_1.py",
+    "Fin/tests/test_modular_operations_v0_1.py",
+    "Fin/codex_plugin_pie_host_v0_1/tests/test_pie_mcp_proxy_v0_1.py",
+    "Fin/codex_plugin_pie_host_v0_1/tests/test_plugin_bundle_v0_1.py",
+    "Fin/codex_plugin_pie_host_v0_1/tests/test_modular_cold_v0_1.py",
+    "Fin/codex_plugin_pie_host_v0_1/skills/pie-host-runtime/SKILL.md"
+  ],
+  "boundary_accounting": {
+    "original_six_file_cell_was_superseded_by_source_inspection": true,
+    "support_cells": [
+      {
+        "identity": "pie-cell::6e5f3673fe02ad27633bdd2e",
+        "transaction": "pie-tx::8172bd83dfcec99c61596ccb",
+        "outcome": "CLOSE_CURRENT",
+        "scope": "compiler/adapters/worker/registry and compiler tests"
+      },
+      {
+        "identity": "pie-cell::4ca71a9c841d8810a259fb49",
+        "transaction": "pie-tx::baf93e7a41dc9d0056a456d1",
+        "outcome": "CLOSE_CURRENT",
+        "scope": "regressions/cold-client tests and skill"
+      }
+    ],
+    "support_cells_record_completed_results_not_retroactive_write_ahead_authority": true,
+    "primary_return": {
+      "engine_status": "RETURNED",
+      "outcome": "CLOSE_AND_CARRY_CHILD",
+      "original_cell": "pie-cell::5d2f0c5796b4f2f5a90ca046",
+      "resumed_cell": "pie-cell::0a67d376dc2463ea354bf8ed",
+      "reason": "Inspection superseded the singleton active cell; the exact original primary aperture was explicitly rebound through the existing backend query API to record its tested consequence.",
+      "primary_files_changed": 6,
+      "supporting_source_changes_are_in_separate_return_cells": true,
+      "core_promotion": false
+    }
+  },
+  "verification": {
+    "passed_tests": 93,
+    "separate_bundle_cold_test_skipped": 1,
+    "suites": {
+      "operation_catalogue": 16,
+      "modular_operations": 17,
+      "obligation_intake": 13,
+      "forcing_map": 17,
+      "proxy": 18,
+      "bundle": 11,
+      "installed_cold_client": 1
+    },
+    "skill_validator": "PASS",
+    "installed_integrity": {
+      "verdict": "PASS",
+      "checked": 1196
+    },
+    "installed_proof": {
+      "path": "runs/pie_all_tools_installed_proof_v0_1.json",
+      "sha256": "765b8d6dbb1cb753b8b278d32a5cb9553f9fee9369da8fbe091bf64d48a48d37"
+    },
+    "fresh_client": "New MCP process for every call; unrelated cwd; isolated data; no caller obligation or composition.",
+    "checks": [
+      "all_tool_pile_engine_update_forms",
+      "unimplemented_surface_is_located_not_fabricated",
+      "declared_operator_actual_return",
+      "pile_factory_actual_return",
+      "own_targeted_form",
+      "cold_three_step_execution_and_return",
+      "warm_reuse",
+      "restart_recovery",
+      "changed_dependency_rejected"
+    ],
+    "live_operator_return": {
+      "contract_identity": "operator::branch_signature::e23349cf6c35163941f9",
+      "executed_step_count": 1,
+      "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+      "observed_values": {
+        "invocation_returned": true
+      },
+      "passed": true,
+      "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "execution_witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\9494a361105b3df3d9bb245da2cabe03926a24a6cc2661d2ea55727cd11646b4.json",
+        "sha256": "5573066010166b8a79009ab3dde4114c9c6d5b972304aa4aa756ad690c1539aa"
+      },
+      "output": {
+        "port": "ToolReturn",
+        "invocation_returned": true,
+        "output": [
+          1,
+          1,
+          1
+        ],
+        "implementation": {
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+          "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+        },
+        "symbol": "branch_signature",
+        "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+        "diagnostic_output": ""
+      }
+    },
+    "fixture_boundary": "Finite source-encoded abstraction witness, not arbitrary natural-language entailment. Temporary fixture witness content is exported in the retained proof.",
+    "serena": {
+      "version": "1.7.0",
+      "project": "PIE_v1.0",
+      "language_server": "ready",
+      "actual_symbol_query": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py::construct_pile",
+      "duplicate_server_launched": false,
+      "all_stalls_proven_fixed": false
+    }
+  },
+  "deployment": {
+    "installed_root": "C:/Users/Administrator/.codex/plugins/cache/personal/pie-host-runtime/0.1.0+codex.20260928180854",
+    "installed_bundle_sha256": "db56c1183a38690a28258c60604d23ba3b0d084272ae354e37a632dc0db634c4",
+    "source_bundle_sha256": "aecf6ba612d2a482e498939b5c5d11e081a1289ca452f7259d25fbc92da7abae",
+    "hash_boundary": "Deployed schemas are recompiled against the installed source bindings; source and installed bundle bytes need not share a digest.",
+    "backup": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backups/all-tools-exposure/20261010T135133345895Z",
+    "backend_pid": 19032,
+    "backend_state": "READY",
+    "client_receipts_preserved": true,
+    "serena_not_restarted": true,
+    "codex_app_restart_required_for_fully_reloaded_proxy_skill_and_hook_configuration": true
+  },
+  "carried_residue": [
+    "Close_one is a declared surface with no authoritative executable implementation.",
+    "Four variadic helper signatures remain explicit gaps: demand translator digest_text, forcing pilot op, cycle-11 monitor phase_totals, system-state barcode git_read. Their source-declared parent workflows remain separate.",
+    "Source-bound invocation returns do not certify arbitrary domain goals or unencoded prose.",
+    "Original fixed-default scripts require explicit run_original_workflow; they are not silently retargeted."
+  ]
+}

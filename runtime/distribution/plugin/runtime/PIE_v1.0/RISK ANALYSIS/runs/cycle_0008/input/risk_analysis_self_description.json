@@ -1,0 +1,183 @@
+{
+  "description_id": "risk_analysis_runtime_closure_self_description_v0_1",
+  "laws": [
+    {
+      "law_id": "operational_invariant_primacy",
+      "statement": "operational invariants define protected regions before risk categories or scores",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001"
+      ]
+    },
+    {
+      "law_id": "recoverable_risk_ancestry",
+      "statement": "risk descendants preserve every outcome-bearing invariant and pressure parent",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002"
+      ]
+    },
+    {
+      "law_id": "domain_binding_interface_commutation",
+      "statement": "domain binding changes facts while preserving the generator interface",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0002"
+      ]
+    },
+    {
+      "law_id": "evidence_non_creation",
+      "statement": "evidence annotates existing risk and cannot manufacture risk identity or likelihood",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0003"
+      ]
+    },
+    {
+      "law_id": "typed_measure_noncollapse",
+      "statement": "unlike likelihood measures are not silently converted, averaged, or ranked",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0004"
+      ]
+    },
+    {
+      "law_id": "disagreement_non_erasure",
+      "statement": "scoped reconciliation is added beside raw evidence disagreement",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0005"
+      ]
+    },
+    {
+      "law_id": "predicate_family_extensibility",
+      "statement": "the invariant predicate family may expand while earlier scalar structure remains conserved",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0006"
+      ]
+    },
+    {
+      "law_id": "common_cause_non_erasure",
+      "statement": "a recovered shared ancestor reorganizes the catalog without deleting descendant risks",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "law_id": "unlicensed_closure_obstruction",
+      "statement": "missing adapters block probability, ranking, reconciliation, independence, or joint claims",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "law_id": "residue_driven_next_route",
+      "statement": "an unresolved obstruction remains typed residue and emits the next admissible analysis route",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0003",
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ]
+    }
+  ],
+  "runtime_operator": {
+    "factorization": "C_o_R_o_S_o_G",
+    "identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phases": [
+      {
+        "phase": "GENERATE",
+        "role": "project operational invariants through admitted pressure routes into possible boundary-violation descendants",
+        "witness_cycle_ids": [
+          "risk_analysis_cycle_0001",
+          "risk_analysis_cycle_0002",
+          "risk_analysis_cycle_0006",
+          "risk_analysis_cycle_0007"
+        ]
+      },
+      {
+        "phase": "SORT",
+        "role": "preserve real separators while classifying evidence, likelihood kinds, conflicts, predicates, common causes, and residue",
+        "witness_cycle_ids": [
+          "risk_analysis_cycle_0003",
+          "risk_analysis_cycle_0004",
+          "risk_analysis_cycle_0005",
+          "risk_analysis_cycle_0006",
+          "risk_analysis_cycle_0007"
+        ]
+      },
+      {
+        "phase": "RECOVER",
+        "role": "reconstruct invariant owners, ancestry, reconciliation scope, and shared parents from descendants",
+        "witness_cycle_ids": [
+          "risk_analysis_cycle_0001",
+          "risk_analysis_cycle_0002",
+          "risk_analysis_cycle_0005",
+          "risk_analysis_cycle_0007"
+        ]
+      },
+      {
+        "phase": "COMPILE",
+        "role": "seat executable catalogs and receipts while emitting carried residue and next admissible routes",
+        "witness_cycle_ids": [
+          "risk_analysis_cycle_0001",
+          "risk_analysis_cycle_0002",
+          "risk_analysis_cycle_0003",
+          "risk_analysis_cycle_0004",
+          "risk_analysis_cycle_0005",
+          "risk_analysis_cycle_0006",
+          "risk_analysis_cycle_0007"
+        ]
+      }
+    ]
+  },
+  "schema": "pie-risk-analysis-self-description-v0.1",
+  "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+  "theorem_ancestry": [
+    {
+      "cycle_id": "risk_analysis_cycle_0001",
+      "parent_theorem_id": null,
+      "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0002",
+      "parent_theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+      "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0003",
+      "parent_theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+      "theorem_id": "evidence_as_non_creative_risk_readout_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0004",
+      "parent_theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+      "theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0005",
+      "parent_theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+      "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0006",
+      "parent_theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+      "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0007",
+      "parent_theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+      "theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1"
+    }
+  ],
+  "universality_boundaries": {
+    "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+    "causal_completeness": false,
+    "complete_risk_enumeration": false,
+    "guaranteed_finite_termination": false,
+    "unique_best_method": false,
+    "universal_probability_model": false,
+    "universal_risk_ranking": false
+  },
+  "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "cross_lane_comparator_self_audit_v0_2",
+  "target": "Audit(S_a,S_b,C_ab,D_ab)",
+  "checks": {
+    "common_space_admission": true,
+    "embeddings_exist": true,
+    "alignment_before_subtraction": true,
+    "noncomparability_preserved": true,
+    "missing_not_zeroed": true,
+    "comparator_recoverability": true,
+    "reflexive_audit_declared": true,
+    "chart_witness_present": true,
+    "chart_invariance_declared": true,
+    "debt_carries_rho": true,
+    "debt_carries_nu": true,
+    "substantive_features_nonempty": true
+  },
+  "count": 12,
+  "total": 12,
+  "score": 1.0,
+  "verdict": "COMPARATOR_OBJECT_LAWFUL",
+  "interpretation": "the comparator object now carries its own admission, quotient, transport, debt, witness, and recoverability contracts",
+  "sha256": "4aa13556e5e8ae3a8185a75bb61e873075bab530ea52bf4e05bc3c17a8b42c1d"
+}

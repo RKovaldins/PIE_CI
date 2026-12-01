@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-instance-input-form-schema-v0.1",
+  "title": "PIE Invariant-Derived Risk Instance Input Form",
+  "type": "object",
+  "required": [
+    "schema",
+    "form_id",
+    "source_pack_id",
+    "domain_binding",
+    "owner_class_digest",
+    "analysis_stages",
+    "domain_fields",
+    "declared_input_cards",
+    "invariant_cards",
+    "pressure_cards",
+    "control_cards",
+    "common_cause_cards",
+    "completion_summary"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-instance-input-form-v0.1"},
+    "form_id": {"type": "string"},
+    "source_pack_id": {"type": "string"},
+    "domain_binding": {"type": "object"},
+    "owner_class_digest": {"type": "string"},
+    "analysis_stages": {"type": "array", "minItems": 7},
+    "domain_fields": {"type": "array", "minItems": 7},
+    "declared_input_cards": {"type": "array"},
+    "invariant_cards": {"type": "array", "minItems": 1},
+    "pressure_cards": {"type": "array", "minItems": 1},
+    "control_cards": {"type": "array"},
+    "common_cause_cards": {"type": "array"},
+    "completion_summary": {
+      "type": "object",
+      "required": ["first_incomplete_stage", "seated_field_count", "unseated_field_count", "partial_field_count"]
+    }
+  }
+}

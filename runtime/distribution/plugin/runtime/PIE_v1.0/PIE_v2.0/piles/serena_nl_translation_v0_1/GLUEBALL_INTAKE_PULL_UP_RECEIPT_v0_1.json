@@ -1,0 +1,90 @@
+{
+  "schema": "pie_core_mechanism_pull_up_receipt_v0_1",
+  "generated_at": "2026-09-28T14:57:31.867594+00:00",
+  "child_id": "glueball_x2370_0mp_intake",
+  "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\serena_nl_translation_v0_1\\GLUEBALL_INTAKE_CHILD_AUDIT_v0_1.json",
+  "source_schema": "pie_glueball_theory_zoo_intake_obstruction_v0_1",
+  "source_sha256": "aeab06e5e96941d3fcb317736f58aaf268e53a0e9544ed0006834b6e66cab895",
+  "equation": "PullUp_F = CoreUpdate_F(local) o Abstract_Y o Sort_2",
+  "composition": [
+    {
+      "stage": "distinguish_plan_from_instance",
+      "tool": "Sort_2",
+      "symbol": "Sort_2^H",
+      "direct_read": "same-operation classes + real separators + ancestry edges + carried residue + Hessian-collision passports",
+      "surface_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_sort_tool_v0_2.py",
+      "surface_sha256": "7f4e46949b0be23e92a58d96d67aba3995b6b3550c08c5c108b77be014965f61"
+    },
+    {
+      "stage": "recover_upstream_core_mechanism",
+      "tool": "Abstract_Y",
+      "symbol": "Abstract_Y",
+      "direct_read": "export descendants relevant to target Y, sort them, recover the owner-class they force",
+      "surface_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_abstraction_tool_v0_1.py",
+      "surface_sha256": "cfc27e1fd7f77845bfff61fb9dbfb34e67d7525e514cc21155a5154c7e317861"
+    },
+    {
+      "stage": "instantiate_and_audit_child",
+      "tool": "CoreUpdate",
+      "symbol": "CoreUpdate",
+      "direct_read": "frozen parent -> forcing residue -> minimal lawful change -> self-audit -> recoverable promotion",
+      "surface_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_core_update_tool_v0_2.py",
+      "surface_sha256": "3ecbd77e4f9ff24d996b8f1304d34c23cce300bcba62056c2bd3a7884c761269"
+    }
+  ],
+  "audit_source": {
+    "audit_id": "aeab06e5e96941d3fcb317736f58aaf268e53a0e9544ed0006834b6e66cab895",
+    "audit_sha256": "aeab06e5e96941d3fcb317736f58aaf268e53a0e9544ed0006834b6e66cab895",
+    "mode": "INHERITED_AUDIT_RESTRICTED_TO_CHILD",
+    "child_audit_id": "glueball_x2370_0mp_intake::pie_glueball_theory_zoo_intake_obstruction_v0_1::aeab06e5e96941d3",
+    "new_test_created": false
+  },
+  "plan_instance_sort": {
+    "plan_present": true,
+    "instance_present_before_pull_up": false,
+    "state_before": "PLAN_SEATED_INSTANCE_MISSING",
+    "state_after": "PLAN_SEATED"
+  },
+  "recovered_foundation_mechanism": {
+    "owner": "CoreMechanismPullUp",
+    "operator": "CoreMechanismPullUp",
+    "role": "operator_refinement",
+    "source_face": "operator_refinement",
+    "recovery_status": "EXISTING_CORE_SURFACE_RECOVERED",
+    "signature": null
+  },
+  "local_mechanism_instance": {
+    "instance_id": "glueball_x2370_0mp_intake::CoreMechanismPullUp::aeab06e5e96941d3",
+    "child_id": "glueball_x2370_0mp_intake",
+    "owner": "CoreMechanismPullUp",
+    "operator": "CoreMechanismPullUp",
+    "role": "operator_refinement",
+    "realization_state": "PLAN_SEATED",
+    "typed_input": "pie_glueball_theory_zoo_intake_obstruction_v0_1",
+    "typed_output": "child-local operator receipt plus carried residue",
+    "authoritative_scripts": [],
+    "parent_projection": {
+      "map": "drop child-local binding while retaining the recovered core surface",
+      "recovers_parent": true
+    },
+    "callable_surface": ""
+  },
+  "consumed_residue": [],
+  "carried_residue": [
+    "operator_refinement_awaiting_CoreMechanismPullUp_run",
+    "child_callable_surface_not_bound"
+  ],
+  "checks": {
+    "plan_instance_distinction_preserved": true,
+    "upstream_core_mechanism_recovered": true,
+    "source_audit_admitted": true,
+    "same_audit_bound_to_child": true,
+    "new_test_created": false,
+    "local_instance_callable_or_applied": false,
+    "parent_projection_recovers_parent": true,
+    "candidate_selection_unchanged": true
+  },
+  "checks_passed": 6,
+  "checks_total": 7,
+  "verdict": "CORE_MECHANISM_PULL_UP_OPEN_CARRIED"
+}

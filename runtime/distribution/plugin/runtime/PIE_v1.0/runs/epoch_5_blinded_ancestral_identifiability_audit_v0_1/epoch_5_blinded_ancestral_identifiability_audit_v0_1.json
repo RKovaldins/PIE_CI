@@ -1,0 +1,253 @@
+{
+  "schema": "epoch_5_blinded_ancestral_identifiability_audit_v0_1",
+  "replay_pass_count": 32,
+  "partition_sizes": {
+    "A": 16,
+    "B": 16
+  },
+  "blinding_rule": {
+    "removed_from_descendants_and_auditor": [
+      "same_source_signature",
+      "parent_object_equation",
+      "expected_ancestry_label",
+      "generic_field_family_ref"
+    ]
+  },
+  "C_hat_A": {
+    "payload": {
+      "shared_branch_basis": [
+        "A_k",
+        "B_k",
+        "C_k",
+        "D_k",
+        "G_k",
+        "Prov_k",
+        "U_k",
+        "lambda_k"
+      ],
+      "shared_route_slots": [
+        "I_X",
+        "J_carry",
+        "P_pack",
+        "T_cont",
+        "delta2S",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_stationarity_slots": [
+        "delta2S",
+        "deltaPhi",
+        "deltaPi",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_component_floor": 3,
+      "shared_observable_floor": 1
+    },
+    "fingerprint": "524c63cab959eae954705d2ad040d42a66eb815e0e8225b53d8e196d35c60cfb"
+  },
+  "C_hat_B": {
+    "payload": {
+      "shared_branch_basis": [
+        "A_k",
+        "B_k",
+        "C_k",
+        "D_k",
+        "G_k",
+        "Prov_k",
+        "U_k",
+        "lambda_k"
+      ],
+      "shared_route_slots": [
+        "I_X",
+        "J_carry",
+        "P_pack",
+        "T_cont",
+        "delta2S",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_stationarity_slots": [
+        "delta2S",
+        "deltaPhi",
+        "deltaPi",
+        "deltaS",
+        "partial_mu"
+      ],
+      "shared_component_floor": 3,
+      "shared_observable_floor": 1
+    },
+    "fingerprint": "524c63cab959eae954705d2ad040d42a66eb815e0e8225b53d8e196d35c60cfb"
+  },
+  "HeldOutReplayOK": true,
+  "held_out_receipts": [
+    {
+      "theory_id": "P_anomaly_matching",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_runner",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "uses_only_branch_basis": true,
+      "route_match": true,
+      "stationarity_match": true,
+      "component_match": true,
+      "observable_match": true,
+      "HeldOutReplayMemberOK": true
+    }
+  ],
+  "BranchBudgetOK": true,
+  "ActualDeleteControlOK": true,
+  "delete_controls": [
+    {
+      "delete_key": "shared_route_slots",
+      "deleted_value": "I_X",
+      "held_out_replay_destroyed": true
+    },
+    {
+      "delete_key": "shared_stationarity_slots",
+      "deleted_value": "delta2S",
+      "held_out_replay_destroyed": true
+    },
+    {
+      "delete_key": "shared_branch_basis",
+      "deleted_value": "A_k",
+      "held_out_replay_destroyed": true
+    }
+  ],
+  "AncestralIdentifiabilityOK": true,
+  "verdict": "BLINDED_ANCESTRAL_IDENTIFIABILITY_SEEDED",
+  "next_pressure": [
+    "promote no-private-cheating and self-audit recovery together because the common leakage direction is now tested as one object"
+  ]
+}

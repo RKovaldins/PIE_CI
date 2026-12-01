@@ -1,0 +1,57 @@
+{
+  "cycle": 17,
+  "equation_replay_classes": [
+    "ACCEPTED_WITH_RESIDUE",
+    "ACCEPTED_TUTORIAL_RECONCILIATION",
+    "REJECTED"
+  ],
+  "lane_a_binding": "REASONING_STATE_AND_EVENTS_READY_FOR_GUI_BINDING",
+  "mastered_skills": [
+    "FOLLOW_THE_PULSE",
+    "BREAK_FALSE_CLOSURE",
+    "SEAT_TRANSLATION",
+    "TRACE_A_DERIVED_CONSTANT",
+    "NORMALIZE_WITHOUT_TUNING",
+    "BRAID_TWO_ROUTES",
+    "LET_RESIDUE_CHOOSE_THE_TEST",
+    "BUILD_THE_EQUATION_FROM_OPERATIONS",
+    "TRANSFER_WITHOUT_LABELS"
+  ],
+  "native_receipt_count": 6,
+  "object": "LANE_B_CYCLE_17_DESCRIPTOR",
+  "open_skills": [],
+  "reason_card_count": 6,
+  "reasoning_object": "observation -> typed distinction -> warrant -> native consequence -> cross-lane affordance -> remaining debt -> next experiment",
+  "reveal_token_count": 6,
+  "schema": "epoch-11-lane-b-cycle-17-instantiated-reasoning-descriptor-v0.1",
+  "stable_carrier_mutation": "NONE",
+  "status": "LANE_B_CYCLE_17_INSTANTIATED_TAMAGOTCHI_REASONING_ACCEPTED",
+  "validation": {
+    "checks": {
+      "all_campaign_native_receipts_preserved": true,
+      "all_source_receipts_unchanged": true,
+      "complete_equation_exact_within_tolerance": true,
+      "complete_equation_reconciled": true,
+      "constants_admission_still_reserved": true,
+      "cross_lane_reveals_instantiated": true,
+      "cycle_16_accepted": true,
+      "equation_workbench_unlocked": true,
+      "false_closure_care_signal_instantiated": true,
+      "first_prediction_accepted": true,
+      "label_blind_transfer_skill_mastered": true,
+      "lane_a_packet_has_reasoning_widgets": true,
+      "operational_equation_skill_mastered": true,
+      "partial_equation_carried": true,
+      "reason_card_per_native_receipt": true,
+      "reason_cards_have_required_fields": true,
+      "residue_care_signal_instantiated": true,
+      "target_verdict_unchanged": true,
+      "transfer_prediction_accepted": true,
+      "verdict_override_rejected": true,
+      "wrong_orientation_rejected": true
+    },
+    "passed": 21,
+    "total": 21,
+    "verdict": "PASS"
+  }
+}

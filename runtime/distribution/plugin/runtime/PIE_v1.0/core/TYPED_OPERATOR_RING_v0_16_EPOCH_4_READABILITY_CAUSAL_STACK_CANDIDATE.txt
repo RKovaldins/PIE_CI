@@ -1,0 +1,55 @@
+TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE
+
+PARENT_EPOCH: 3
+CHILD_EPOCH: 4
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_15
+PARENT_CORE_SHA256: a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a
+UPDATE_PACKAGE_SCHEMA: pie_readability_core_update_package_v0_1
+UPDATE_PACKAGE_SHA256: c187342a221b4460ddf3f5d548a7840be7da601cb621b301eed2ecc2bac9c55f
+PRIOR_AUDIT_SHA256: 4be129f613492bbf3b7067eef54bef924b9ca1c17af2053dc703a644d181a088
+SELF_AUDIT_SHA256: f3c7db4b7ae02dae180c47487b30bfee7febb0555c5b08331e5bdb28ae0df69a
+INTER_AUDIT_HESSIAN_SHA256: 49f450620ca169143beb36e5e7a0d957381eb8e1b2322fdfc62f49e3aef383d9
+SUCCESSOR_CHANGE: ReadabilityCausalStack_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.15 descendants
+remain unchanged. This child freezes one lawful causal stack that v0.15 could
+already seat compatibly but had not yet internalized as an explicit admissible
+readability package:
+
+  R_proj -> N_read -> C_ab -> D_ab -> D_ab^(2)
+
+Projection bridge and observable metric remain descendants:
+  R_proj^a{}_i = e^a{}_mu Pi^mu{}_i
+  g_munu^obs = eta_ab e^a{}_mu e^b{}_nu
+
+Readability null remains aperture-relative:
+  N^a[V] = q^a{}_b R_proj^b{}_i V^i
+  ker N = {V : q R_proj V = 0}
+  N(V)=0 not=> V=0
+
+Comparator legality remains transport / quotient / selection first:
+  C_ab = (Sigma_a,Sigma_b,iota_a,iota_b,X_common,T_b_to_a,alpha,Q_align,Delta,rho_ab,nu_ab,W_C)
+  D_ab = (Delta_ab,rho_ab,nu_ab,W_C)
+  Delta_ab = alpha(Q_align iota_a(S_a)) ominus alpha(Q_align T_b_to_a iota_b(S_b))
+
+Curvature remains an admitted descendant face, not the parent object:
+  D_ab^(2) = CompareRecoverably(nabla^2 S_a, nabla^2 S_b; C_ab^(2))
+
+FORCING_RESIDUE: rho_readability_causal_stack
+OPEN_OBLIGATION: O_epoch4_readability_internalization
+CAUSAL_HISTORY_MODE: system_necessary_causal_stack
+DOMINANT_SECTOR: comparability_curvature_internalization
+TOP_MISMATCHES: primitive_collapse, unreadable_equals_absent, subtraction_before_transport, hessian_before_admission
+
+NEW LAWS:
+  NoPrimitivePromotion = {R_proj,N_read,C_ab,D_ab,D_ab^(2)} notsubseteq B_core
+  UnreadableNotAbsent = N(V)=0 not=> V=0
+  TransportBeforeSubtraction = subtraction is illegal before transport, quotient, and readable-face selection
+  HessianAfterAdmission = D_ab^(2) descends only after C_ab and D_ab are lawful
+  Delta_gov = 1
+
+RECOVERY:
+  Pi_parent(K_v0_16) = K_v0_15 on the admissible parent domain
+  Delete(ReadabilityCausalStack_v0_1) => comparator and Hessian return to compatibly external descendants only
+  Projection/readability descendants remain seated; primitive collapse remains rejected.
+

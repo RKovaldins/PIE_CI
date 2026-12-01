@@ -1,0 +1,346 @@
+{
+  "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+  "generated_at": "2026-10-17T08:27:45.278410+00:00",
+  "pile_id": "pie_v2_0_architecture_specification_v0_1",
+  "historical_parent_epoch": {
+    "epoch": 13,
+    "role": "current research/plugin carrier parent; earlier theory and diagram ancestry retained, not redated"
+  },
+  "unknown": "What interacting specification relations must PIE v2.0 realize, and which source-bound joins must its update plan construct without conflating declaration, execution, return and certification?",
+  "source_integrity": {
+    "status": "VALID",
+    "failures": []
+  },
+  "specification": {
+    "status": "VALID",
+    "failures": []
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidate_fiber": {
+    "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+    "evaluated_count": 0,
+    "survivors": [],
+    "open_by_candidate": {},
+    "rejected": [],
+    "minimal_sufficient_pile": null
+  },
+  "constituent_intake": {
+    "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+    "count": 16,
+    "ids": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16"
+    ],
+    "direct_compile_forbidden": true,
+    "resident_support_complete": true
+  },
+  "valere": [
+    {
+      "resident_id": "R_generator",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Do not replace a constrained architecture's open realization with another ungrounded parent.",
+        "Keep PiXPi, Ix and QXQ distinct; carry the declared observer and domain readout."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_generator_compare"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_roles",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "A name, reference or historical instruction is not present execution authority.",
+        "Retain gauge changes and unresolved correspondence instead of guessing from labels."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_authority_close",
+        "E_generator_compare",
+        "E_source_intake"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_pile",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "A folder, formula, hash or compiled pressure is not a witnessed realization.",
+        "Retain construction triad, unknown, historical parent, source attribution, independence and open candidate fiber.",
+        "User designation seats architecture in place without relocating original sources."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_authority_close",
+        "E_construct_return",
+        "E_source_intake"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_attribution",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Do not count dependent copies as independent constraints.",
+        "Do not promote physics-facing explanations, diagram labels or numeric illustrations to domain proof.",
+        "Keep unreviewed cited material referenced, not asserted as reviewed source closure."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_authority_close",
+        "E_realization_witness",
+        "E_source_intake"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_continuity",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Keep proposal, action, consequence, witness and carry distinct.",
+        "Retain exact product and parent identities; unknown reachability does not establish deletion.",
+        "Return into the next admitted field without silently restarting all work."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_authority_close",
+        "E_construct_return",
+        "E_realization_witness",
+        "E_selective_reentry",
+        "E_verify_update"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_library",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Demonstrate cold retrieval of applicable knowledge without treating recorded coverage as exhaustive certification.",
+        "Retain current source bindings, historic parents and route/contract/recovery distinctions."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_recover_adapt",
+        "E_selective_reentry"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_adapter",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Derive missing correspondence, execute the admitted realization, and return actual effects.",
+        "Do not assume universal invertibility or promote SAT feasibility to semantic necessity.",
+        "Universal translation is a component, not the whole adapter generator."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_adapter_applications",
+        "E_recover_adapt"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_trial",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "A zero measured Hessian difference is not evidence of a discriminating test or universal conformance.",
+        "Bind obligations to executable predicates or explicit evidence support and retain their scope.",
+        "Normalize to a source-bound common chart before comparison; preserve OR when not discriminated."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_generator_compare",
+        "E_realization_witness",
+        "E_selective_reentry",
+        "E_verify_update"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_workflow",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "A Qwen proposal, materialized binding and executed construction are distinct products under one identity.",
+        "ENGINE carries work, not a mandatory executor at every abstract stage.",
+        "Join the complete output boundary and fresh recovery before claiming an end-to-end result.",
+        "Planning lineage must be recovered, not invented labels; plan SAT is not execution."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_adapter_applications",
+        "E_construct_return",
+        "E_recover_adapt",
+        "E_selective_reentry",
+        "E_verify_update"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_realizations",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "Do not integrate a specific broken or formerly validated vehicle file as plugin authority.",
+        "Modelica consumes typed inputs and emits versioned outputs with separate compile, simulation, render and scientific witnesses.",
+        "Paper claims consume measured run and literature references, with explicit missing evidence."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_adapter_applications",
+        "E_realization_witness"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "R_readout",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "A normalized distribution or gate decision does not establish unique mechanism, causal force or scientific truth.",
+        "Use the DAG as revisionable synthesis, not a replacement for source operator order."
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_generator_compare"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    }
+  ],
+  "joint_edges": [
+    {
+      "id": "E_source_intake",
+      "members": [
+        "R_pile",
+        "R_attribution",
+        "R_roles"
+      ],
+      "joint_obligations": [
+        "Admit sources with type/scope/provenance and role before compiling joint constraints."
+      ]
+    },
+    {
+      "id": "E_generator_compare",
+      "members": [
+        "R_generator",
+        "R_roles",
+        "R_trial",
+        "R_readout"
+      ],
+      "joint_obligations": [
+        "Construct the common chart and declared readout without identifying unrelated operational floors."
+      ]
+    },
+    {
+      "id": "E_recover_adapt",
+      "members": [
+        "R_library",
+        "R_adapter",
+        "R_workflow"
+      ],
+      "joint_obligations": [
+        "Recover an applicable contract or derive the missing correspondence; caching alone does not construct or authorize it."
+      ]
+    },
+    {
+      "id": "E_construct_return",
+      "members": [
+        "R_pile",
+        "R_workflow",
+        "R_continuity"
+      ],
+      "joint_obligations": [
+        "Bind source-backed work, proposal/check, executor, exact output boundary and recoverable actual return under the same construction."
+      ]
+    },
+    {
+      "id": "E_verify_update",
+      "members": [
+        "R_trial",
+        "R_workflow",
+        "R_continuity"
+      ],
+      "joint_obligations": [
+        "Translate supported discrepancies to localized changes and return the successor through affected verification, not rewritten authority."
+      ]
+    },
+    {
+      "id": "E_adapter_applications",
+      "members": [
+        "R_adapter",
+        "R_realizations",
+        "R_workflow"
+      ],
+      "joint_obligations": [
+        "Construct concrete paper and Modelica bindings as separate realizations with explicit executable returns and loss."
+      ]
+    },
+    {
+      "id": "E_realization_witness",
+      "members": [
+        "R_realizations",
+        "R_attribution",
+        "R_trial",
+        "R_continuity"
+      ],
+      "joint_obligations": [
+        "Bind each versioned artifact to its own evidence scope; old validation does not validate changed bytes."
+      ]
+    },
+    {
+      "id": "E_selective_reentry",
+      "members": [
+        "R_library",
+        "R_workflow",
+        "R_trial",
+        "R_continuity"
+      ],
+      "joint_obligations": [
+        "Retain dependency incidence so changed interfaces reopen affected obligations rather than causing a whole-workflow restart."
+      ]
+    },
+    {
+      "id": "E_authority_close",
+      "members": [
+        "R_pile",
+        "R_roles",
+        "R_attribution",
+        "R_continuity"
+      ],
+      "joint_obligations": [
+        "Keep specification authority, construction closure, implementation certification, empirical claims and open residue distinct."
+      ]
+    }
+  ],
+  "residue": [
+    "candidate realizations not yet supplied"
+  ],
+  "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+  "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN"
+}

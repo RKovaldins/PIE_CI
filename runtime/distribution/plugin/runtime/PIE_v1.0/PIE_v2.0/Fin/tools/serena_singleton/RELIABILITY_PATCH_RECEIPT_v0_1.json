@@ -1,0 +1,51 @@
+{
+  "schema": "pie-serena-reliability-return-v0.1",
+  "date": "2026-10-17",
+  "engine_identity": "pie-engine::46562dc1438fb49b155ce1ca",
+  "plan_identity": "pie-plan::76e618f267dea3114a098ffe",
+  "transaction_identity": "pie-tx::62d01bc8775bac35c6cb95db",
+  "pie_return": {
+    "engine_status": "RETURNED",
+    "transaction_state": "RETURNED",
+    "outcome": "REOPEN_CURRENT",
+    "reason": "Three newly created files were not included in the original cell's admitted files or producer outputs; service tests passed, output admission remains open.",
+    "files_outside_boundary": ["RELIABILITY_PATCH_RECEIPT_v0_1.json", "serena_runtime_guard.py", "test_serena_runtime_guard.py"],
+    "return_record": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/returns/pie-cell__040af98ed61511ed3097fbf7.json"
+  },
+  "scope": "shared Serena 1.7.0 Windows x64 integration; not whole-plugin certification",
+  "installed_root": "C:/Users/Administrator/.codex/serena-singleton",
+  "endpoint": "http://127.0.0.1:9121/mcp",
+  "listener_pid_observed": 14992,
+  "old_owner_tree_stopped": 18008,
+  "rollback_directory": "C:/Users/Administrator/.codex/serena-singleton/backups/reliability-v0_1-20261017",
+  "source_and_installed_byte_bindings": [
+    {"name": "ensure_serena.ps1", "sha256": "d0f94833b54779cf894aa593017e0c39239393189442a52084b286f57c819475"},
+    {"name": "serena_runtime_guard.py", "sha256": "da8b274811a57aed634adb2ad5c34f49393ea0adb807896b62f06c7f264506f0"},
+    {"name": "check_clients.py", "sha256": "1147c639b55467ff65f135e99c49c43de2f80d236d5ee0d3772ef836041839a1"}
+  ],
+  "small_regression_run": {
+    "command": "Serena environment Python Fin/tools/serena_singleton/test_serena_runtime_guard.py",
+    "tests_run": 6,
+    "tests_passed": 6,
+    "cases": ["bounded target and directory expansion", "real worker completion after caller timeout", "cancelled queued task has no effects", "hard overrun requests process retirement", "installed Serena API and dispatcher exclusivity", "real listener loss and single owned child recovery on isolated port"]
+  },
+  "live_check": {
+    "two_clients_connected": true,
+    "clients": [
+      {"label": "A", "session_id": "807b95b42ee848f4a806bcfdb077fe15", "tool_count": 23, "root_query_rejected": true, "exact_file_query_succeeded": true},
+      {"label": "B", "session_id": "ee497e39475c4694a88c1a1bf72c907f", "tool_count": 23}
+    ],
+    "native_codex_initial_instructions_succeeded": true,
+    "native_codex_scoped_symbol": "validate_target at PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py:29",
+    "native_codex_unscoped_result": "BIND_SOURCE_TARGET",
+    "warm_ensure_reused_live_service": true
+  },
+  "limits": [
+    "Request-relative explicit path/resource guard, not automatic semantic PIE cone derivation",
+    "Original WinError64 trigger is not established; supervisor recovers the lost-listener consequence",
+    "No installed Serena/CPython package files modified; guarded entry point must be used",
+    "Both fresh clients exercised the shared endpoint, not resumed paused OpenCode agents",
+    "Pinned to Serena 1.7.0; future upgrades require revalidation",
+    "Restart budget is bounded; exhaustion requires diagnosis rather than an endless restart loop"
+  ]
+}

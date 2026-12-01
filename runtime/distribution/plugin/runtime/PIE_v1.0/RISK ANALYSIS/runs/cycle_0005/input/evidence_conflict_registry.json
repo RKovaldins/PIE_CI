@@ -1,0 +1,31 @@
+{
+  "completeness_claim": "DECLARED_CONFLICTS_ONLY",
+  "domain_id": "controlled_access_service_example",
+  "registry_id": "controlled_access_conflict_registry_v0_1",
+  "routes": [
+    {
+      "adjudicator_evidence_id": "authorization_adjudicator_c_hold",
+      "conflict_evidence_ids": [
+        "authorization_observer_a_hold",
+        "authorization_observer_b_breach"
+      ],
+      "conflict_id": "authorization_current_state_conflict",
+      "decision_rule": "adjudicator_predicate_read",
+      "invariant_id": "authorized_access_enabled",
+      "provenance": {
+        "assumptions": [
+          "the adjudicator source is operationally independent of both conflict-member sources",
+          "all three observations address the same invariant and assessment window"
+        ],
+        "method_id": "independent_adjudicator_predicate_read_v0_1",
+        "source_ids": [
+          "controlled_access_conflict_contract"
+        ]
+      },
+      "resolution_kind": "independent_adjudication",
+      "route_id": "authorization_independent_adjudication",
+      "scope": "access_control"
+    }
+  ],
+  "schema": "pie-risk-evidence-conflict-registry-v0.1"
+}

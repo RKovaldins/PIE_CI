@@ -1,0 +1,18 @@
+{
+  "schema": "cross_lane_comparator_apparatus_summary_v0_2",
+  "comparator_built": true,
+  "debt_built": true,
+  "audit_verdict": "COMPARATOR_OBJECT_LAWFUL",
+  "dominant_sector": "admission_externalization",
+  "comparator_sha256": "becd1ce4162df1a62210d82a32e8d61e699db0e524ac7af8b2b1597c4865d93f",
+  "debt_sha256": "677f9f52e5d655c27249d47acc7daeec5bf8c999bd937b0c820f4a8c2a91a7d4",
+  "audit_sha256": "4aa13556e5e8ae3a8185a75bb61e873075bab530ea52bf4e05bc3c17a8b42c1d",
+  "next_gap": "chart-invariance stress and scaffold-removal on a new pair remain open; D_ab^(2) stays a descendant face, not the parent object",
+  "reason": "the build order is now comparator-first: Sigma, admission, quotient, debt, witness, and recoverability are explicit before any higher-order face is interpreted as primary",
+  "sources": {
+    "compare": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\cross_lane_freeze_probe_compare_v0_1.json",
+    "transfer": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_transfer_package_v0_1\\cross_lane_transfer_package_v0_1.json",
+    "user_sigma": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_user_lane_v0_1.json",
+    "no_user_sigma": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_no_user_lane_v0_1.json"
+  }
+}

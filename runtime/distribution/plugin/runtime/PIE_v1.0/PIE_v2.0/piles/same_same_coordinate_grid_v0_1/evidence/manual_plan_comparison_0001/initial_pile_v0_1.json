@@ -1,0 +1,1062 @@
+{
+  "schema": "pie_v2_constraint_pile_spec_v0_1",
+  "pile_id": "same_same_coordinate_grid_v0_1",
+  "label": "Same-same coordinate grid: zoo, atlas ancestry, forcing-map recovery, cache reuse, cross-lane Hessian",
+  "historical_parent_epoch": "EPOCH 5 same-same comparison; historical atlases and Fin runtime descendants",
+  "unknown": "How do source-derived coordinates and ancestry recover the conditions/forcing trace that make an already-known tool or composition necessary for a current obligation, without routine reinvention or arbitrary similarity-based selection?",
+  "construction_triad": {
+    "actor": "Typed local constituents, cached known methods and the partitioned user demand",
+    "actionable_surface": "Active derivation field and existing charts with exact source/ancestry receipts",
+    "action": "Intake -> Sort_2 and ancestry pullback -> recover comparable contracts/forcing traces -> eliminate alternatives -> recover existing tool/composition or carry a located gap"
+  },
+  "constituents": [
+    {
+      "id": "C_request",
+      "label": "request",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\USER_PRESSURE_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::request"
+      ],
+      "source_contribution": "User demand and earlier cache/ancestry requirements; not implementation evidence.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "USER_CONVERSATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_ratio",
+      "label": "ratio",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::ratio"
+      ],
+      "source_contribution": "Typed pile construction, independence, source/inference separation, and compact-without-erasure.",
+      "pie_inference": "Pressure attached to K_lineage; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_lineage"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_gauge",
+      "label": "gauge",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::gauge"
+      ],
+      "source_contribution": "Three reference charts and recoverable transitions before subtraction.",
+      "pie_inference": "Pressure attached to K_comparison; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_comparison"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature",
+        "E_reuse",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_zoo_packet",
+      "label": "zoo_packet",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::zoo_packet"
+      ],
+      "source_contribution": "Typed theory packets, eight profile axes, clause-count response heuristic.",
+      "pie_inference": "Pressure attached to K_zoo; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_zoo"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_zoo_comparator",
+      "label": "zoo_comparator",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "source_ids": [
+        "coordinate_grid::zoo_comparator"
+      ],
+      "source_contribution": "Null/readability and same-same comparator packets imported into the zoo.",
+      "pie_inference": "Pressure attached to K_comparison; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_comparison"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature",
+        "E_reuse",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_zoo_index",
+      "label": "zoo_index",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\THEORY_IMPORT_PACKET_INDEX_v0_24.json",
+      "source_ids": [
+        "coordinate_grid::zoo_index"
+      ],
+      "source_contribution": "Versioned theory packet index; exact declared packet paths and import roles.",
+      "pie_inference": "Pressure attached to K_zoo; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_zoo"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_zoo_pile",
+      "label": "zoo_pile",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::zoo_pile"
+      ],
+      "source_contribution": "Source constituents normalize to residents and joint obligations, not theory names as operators.",
+      "pie_inference": "Pressure attached to K_zoo; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_zoo"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_zoo_ledger",
+      "label": "zoo_ledger",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\CONSTITUENT_LEDGER_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::zoo_ledger"
+      ],
+      "source_contribution": "Separates source contribution, PIE inference, and user cross-connection.",
+      "pie_inference": "Pressure attached to K_zoo; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_zoo"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_staged_atlas",
+      "label": "staged_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::staged_atlas"
+      ],
+      "source_contribution": "GR admission then LambdaCDM reduction, supported coordinates and carried guard coordinates.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_staged_receipt",
+      "label": "staged_receipt",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\EPOCH_5_STAGED_THEORY_ATLAS_v0_8.md",
+      "source_ids": [
+        "coordinate_grid::staged_receipt"
+      ],
+      "source_contribution": "Records repeated residue as the reason to broaden imports; not new independent physics evidence.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_runtime_atlas",
+      "label": "runtime_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "source_ids": [
+        "coordinate_grid::runtime_atlas"
+      ],
+      "source_contribution": "Content-addressed sparse incidence coordinates; explicit ancestry; incremental exact-content Sort_2; bounded neighborhoods.",
+      "pie_inference": "Pressure attached to K_lineage; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_lineage"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_atlas_cli",
+      "label": "atlas_cli",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::atlas_cli"
+      ],
+      "source_contribution": "Executable refresh/status/neighborhood interface.",
+      "pie_inference": "Pressure attached to K_lineage; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_lineage"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_sort2",
+      "label": "sort2",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "source_ids": [
+        "coordinate_grid::sort2"
+      ],
+      "source_contribution": "Existing Sort_2 face; current atlas deliberately takes exact classes, not name/version inference.",
+      "pie_inference": "Pressure attached to K_lineage; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_lineage"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_sort_exact",
+      "label": "sort_exact",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::sort_exact"
+      ],
+      "source_contribution": "Exact SHA classes separate from same-name distinctions and version-name ancestry.",
+      "pie_inference": "Pressure attached to K_lineage; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_lineage"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cache",
+      "label": "cache",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "source_ids": [
+        "coordinate_grid::cache"
+      ],
+      "source_contribution": "Signature-to-route certificate; twin hex/decoded bytes; dependency-hash invalidation.",
+      "pie_inference": "Pressure attached to K_cache; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_cache"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_assistant",
+      "label": "assistant",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "source_ids": [
+        "coordinate_grid::assistant"
+      ],
+      "source_contribution": "Actual caller order: route-only bypass; execute-path cache before CPU/warden; route admission before Qwen validation.",
+      "pie_inference": "Pressure attached to K_cache; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_cache"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cache_readme",
+      "label": "cache_readme",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\README.md",
+      "source_ids": [
+        "coordinate_grid::cache_readme"
+      ],
+      "source_contribution": "Explicitly narrow route-lemma claim and proof-body erasure intent.",
+      "pie_inference": "Pressure attached to K_cache; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_cache"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cache_tests",
+      "label": "cache_tests",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "source_ids": [
+        "coordinate_grid::cache_tests"
+      ],
+      "source_contribution": "Three executed tests: byte recovery, changed-dependency invalidation, question-independent signature.",
+      "pie_inference": "Pressure attached to K_cache; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_cache"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cross_tool",
+      "label": "cross_tool",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::cross_tool"
+      ],
+      "source_contribution": "Matched perturbations over substantive comparator features, normalized vectors and sector-weight quadratic actions.",
+      "pie_inference": "Pressure attached to K_hessian; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_hessian"
+      ],
+      "maps_to_hyperedges": [
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cross_comparator",
+      "label": "cross_comparator",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\comparator_apparatus_C_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::cross_comparator"
+      ],
+      "source_contribution": "Common substantive basis, embedding/transport/quotient contract and witnesses.",
+      "pie_inference": "Pressure attached to K_comparison; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_comparison"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_curvature",
+        "E_reuse",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_cross_receipt",
+      "label": "cross_receipt",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_hessian_upgrade_v0_1\\cross_lane_hessian_upgrade_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::cross_receipt"
+      ],
+      "source_contribution": "Historical computed H_a,H_b,Delta_H with axis labels and source hashes.",
+      "pie_inference": "Pressure attached to K_hessian; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_hessian"
+      ],
+      "maps_to_hyperedges": [
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_response_tool",
+      "label": "response_tool",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "source_ids": [
+        "coordinate_grid::response_tool"
+      ],
+      "source_contribution": "Different seven-coordinate packet-response Hessian; fixed groups and extracted clause/token weights.",
+      "pie_inference": "Pressure attached to K_hessian; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_hessian"
+      ],
+      "maps_to_hyperedges": [
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_lane_arity",
+      "label": "lane_arity",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\lane_q_observer_recovery_v0_1\\HANDOFF_WITHIN_LANE_VS_CROSS_LANE_HESSIAN_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::lane_arity"
+      ],
+      "source_contribution": "Within-lane variance has arity one; pair collision requires a common observable and matched response.",
+      "pie_inference": "Pressure attached to K_hessian; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_hessian"
+      ],
+      "maps_to_hyperedges": [
+        "E_curvature"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_rank_atlas",
+      "label": "rank_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\How to explore\\toy_universe_operator_sandbox_2026_05_19\\iterative_r11_engine_emergence_tests_2026_05_20\\c11_rank_geometry_atlas_results\\C11_RANK_GEOMETRY_ATLAS.md",
+      "source_ids": [
+        "coordinate_grid::rank_atlas"
+      ],
+      "source_contribution": "Explicit original question: why R5 and what geometries the other ranks have.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_physics_atlas",
+      "label": "physics_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\new stuff\\physics_R11_atlas_2026_05_24\\PHYSICS_R11_ATLAS_MAP.md",
+      "source_ids": [
+        "coordinate_grid::physics_atlas"
+      ],
+      "source_contribution": "Map current R11 assignments into testable slots and stress witnesses, without closing the physics atlas.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_sector_atlas",
+      "label": "sector_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\30_cycle_4\\96_agent_integration\\sector_specific_q_Q_atlas\\sector_specific_q_Q_atlas_agent_integration_v0_2.md",
+      "source_ids": [
+        "coordinate_grid::sector_atlas"
+      ],
+      "source_contribution": "Seat q_Q effective branch while keeping chooser/projector/averaging policy external.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_field_atlas",
+      "label": "field_atlas",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\80_cycle_9\\10_generated_dab_atlas\\GENERATED_DAB_ATLAS_CONTRACT_PACKET_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::field_atlas"
+      ],
+      "source_contribution": "One generated D_ab shared field for projector observables; numeric atlas was still absent in that receipt.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_inventory",
+      "label": "inventory",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\ATLAS_REFERENCE_MANIFEST_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::inventory"
+      ],
+      "source_contribution": "All located text hits and atlas-named paths, byte offsets, file hashes, and coverage errors.",
+      "pie_inference": "Pressure attached to K_history; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_history"
+      ],
+      "maps_to_hyperedges": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_runtime_status",
+      "label": "runtime_status",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\PIE_STATUS_v0_1.json",
+      "source_ids": [
+        "coordinate_grid::runtime_status"
+      ],
+      "source_contribution": "Observed active backend: zero lemma entries; atlas and monitor running. This is one timestamped instance, not all historical caches.",
+      "pie_inference": "Pressure attached to K_cache; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_cache"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "provenance_class": "EXACT_LOCAL_SOURCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_forcing_request",
+      "label": "forcing_request",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\USER_PRESSURE_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::forcing_request"
+      ],
+      "source_contribution": "User refinement: recover why a known tool/composition is forced here; construction and runtime cache faces remain distinct. Same source as request, not independent evidence.",
+      "pie_inference": "Pressure attached to K_forcing; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_forcing"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "USER_CONVERSATION",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    },
+    {
+      "id": "C_forcing_spec",
+      "label": "forcing_spec",
+      "reference": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\FORCING_MAP_SPEC_v0_1.md",
+      "source_ids": [
+        "coordinate_grid::forcing_spec"
+      ],
+      "source_contribution": "PIE inference: typed forcing traces, current applicability, alternative elimination, composition interfaces and coordinate retrieval; specification, not implemented runtime.",
+      "pie_inference": "Pressure attached to K_forcing; no unexecuted candidate certified.",
+      "user_cross_connection": "Same-same coordinates must support recovery of why known operations/compositions are forced, with their ancestry retained.",
+      "attribution_boundary": "Source facts, executed diagnostics, and new construction demand remain separate.",
+      "maps_to_residents": [
+        "K_forcing"
+      ],
+      "maps_to_hyperedges": [
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "provenance_class": "PIE_SPECIFICATION_INFERENCE",
+      "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY"
+    }
+  ],
+  "residents": [
+    {
+      "id": "K_history",
+      "label": "history",
+      "relation": "ATLAS_DEMAND_RECOVERY",
+      "pressure": "Recover what each historical atlas was demanded to distinguish, and preserve its contract and ancestry instead of merging by its name.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::history",
+      "aptitudo": [
+        "all_located_references_retained",
+        "demand_linked_to_source",
+        "coverage_residue_explicit"
+      ],
+      "valentia": [
+        "E_grid",
+        "E_pressure",
+        "E_composition"
+      ],
+      "obligations": [
+        "all_located_references_retained",
+        "demand_linked_to_source",
+        "coverage_residue_explicit"
+      ],
+      "source_ids": [
+        "coordinate_grid::request",
+        "coordinate_grid::staged_atlas",
+        "coordinate_grid::staged_receipt",
+        "coordinate_grid::rank_atlas",
+        "coordinate_grid::physics_atlas",
+        "coordinate_grid::sector_atlas",
+        "coordinate_grid::field_atlas",
+        "coordinate_grid::inventory"
+      ]
+    },
+    {
+      "id": "K_zoo",
+      "label": "zoo",
+      "relation": "TYPED_EXTERNAL_REFERENCE_INTAKE",
+      "pressure": "Recover how theory/source packets enter comparable faces and which observations, rules, and residues actually support them.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::zoo",
+      "aptitudo": [
+        "packet_axes_and_units_explicit",
+        "source_inference_user_connection_separate"
+      ],
+      "valentia": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "obligations": [
+        "packet_axes_and_units_explicit",
+        "source_inference_user_connection_separate"
+      ],
+      "source_ids": [
+        "coordinate_grid::zoo_packet",
+        "coordinate_grid::zoo_index",
+        "coordinate_grid::zoo_pile",
+        "coordinate_grid::zoo_ledger"
+      ]
+    },
+    {
+      "id": "K_lineage",
+      "label": "lineage",
+      "relation": "ANCESTRY_COORDINATE_RECOVERY",
+      "pressure": "Recover the existing Sort_2 and ancestry pullback that can place artifacts in the active same-same field.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::lineage",
+      "aptitudo": [
+        "coordinate_id_label_and_witness_recoverable",
+        "ancestry_not_filename_guess",
+        "copied_source_not_independent_evidence"
+      ],
+      "valentia": [
+        "E_grid",
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "obligations": [
+        "coordinate_id_label_and_witness_recoverable",
+        "ancestry_not_filename_guess",
+        "copied_source_not_independent_evidence"
+      ],
+      "source_ids": [
+        "coordinate_grid::ratio",
+        "coordinate_grid::runtime_atlas",
+        "coordinate_grid::atlas_cli",
+        "coordinate_grid::sort2",
+        "coordinate_grid::sort_exact"
+      ]
+    },
+    {
+      "id": "K_cache",
+      "label": "cache",
+      "relation": "CERTIFIED_REUSE_SCOPE",
+      "pressure": "Retain the why/conditions/trace behind known methods and compositions; compare that runtime recovery demand with the narrow executable route cache and its certificate scope.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::cache",
+      "aptitudo": [
+        "intent_implementation_live_state_separate",
+        "route_certification_not_result_certification",
+        "stale_dependencies_invalidate_reuse",
+        "mechanism_contract_and_forcing_trace_retained"
+      ],
+      "valentia": [
+        "E_reuse",
+        "E_pressure",
+        "E_force"
+      ],
+      "obligations": [
+        "intent_implementation_live_state_separate",
+        "route_certification_not_result_certification",
+        "stale_dependencies_invalidate_reuse",
+        "mechanism_contract_and_forcing_trace_retained"
+      ],
+      "source_ids": [
+        "coordinate_grid::cache",
+        "coordinate_grid::assistant",
+        "coordinate_grid::cache_readme",
+        "coordinate_grid::cache_tests",
+        "coordinate_grid::runtime_status"
+      ]
+    },
+    {
+      "id": "K_hessian",
+      "label": "hessian",
+      "relation": "MATCHED_SECOND_ORDER_COMPARISON",
+      "pressure": "Recover cross-lane curvature only after common face, transport, quotient and matched perturbations; preserve each actual action and axis basis.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::hessian",
+      "aptitudo": [
+        "arity_one_not_pair_witness",
+        "actual_action_and_basis_named",
+        "perturbation_and_normalization_recoverable"
+      ],
+      "valentia": [
+        "E_curvature"
+      ],
+      "obligations": [
+        "arity_one_not_pair_witness",
+        "actual_action_and_basis_named",
+        "perturbation_and_normalization_recoverable"
+      ],
+      "source_ids": [
+        "coordinate_grid::cross_tool",
+        "coordinate_grid::cross_receipt",
+        "coordinate_grid::response_tool",
+        "coordinate_grid::lane_arity"
+      ]
+    },
+    {
+      "id": "K_comparison",
+      "label": "comparison",
+      "relation": "COORDINATE_CHART_TRANSPORT",
+      "pressure": "Give the existing high-dimensional space a recoverable coordinate grid without treating unlike charts as already aligned.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::comparison",
+      "aptitudo": [
+        "chart_and_gauge_declared",
+        "transition_or_noncomparability_retained",
+        "grid_not_already_implemented"
+      ],
+      "valentia": [
+        "E_grid",
+        "E_curvature",
+        "E_reuse",
+        "E_force"
+      ],
+      "obligations": [
+        "chart_and_gauge_declared",
+        "transition_or_noncomparability_retained",
+        "grid_not_already_implemented"
+      ],
+      "source_ids": [
+        "coordinate_grid::gauge",
+        "coordinate_grid::zoo_comparator",
+        "coordinate_grid::cross_comparator"
+      ]
+    },
+    {
+      "id": "K_forcing",
+      "label": "forcing",
+      "relation": "APPLICABILITY_BY_RECOVERED_NECESSITY",
+      "pressure": "Recover why an already-known tool or composition follows from the current obligation in the active field; do not replace routine recovery with reinvention.",
+      "scope": "source-derived coordinate-grid pile",
+      "independence_family": "source_family::history",
+      "aptitudo": [
+        "formal_context_and_unencoded_input_partitioned",
+        "current_premises_and_trace_transport_checked",
+        "elimination_scope_and_survivor_resolution_retained",
+        "composition_parts_and_interfaces_witnessed",
+        "plural_survivors_not_arbitrarily_collapsed",
+        "missing_trace_interface_or_realization_located"
+      ],
+      "valentia": [
+        "E_reuse",
+        "E_force",
+        "E_composition"
+      ],
+      "obligations": [
+        "formal_context_and_unencoded_input_partitioned",
+        "current_premises_and_trace_transport_checked",
+        "elimination_scope_and_survivor_resolution_retained",
+        "composition_parts_and_interfaces_witnessed",
+        "plural_survivors_not_arbitrarily_collapsed",
+        "missing_trace_interface_or_realization_located"
+      ],
+      "source_ids": [
+        "coordinate_grid::forcing_request",
+        "coordinate_grid::forcing_spec"
+      ]
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "E_grid",
+      "members": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Locate artifacts and reference structures through witnessed ancestry and explicit charts."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_curvature",
+      "members": [
+        "K_zoo",
+        "K_hessian",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "A theory response and a lane action require declared coordinates and lawful transport before curvature comparison."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_reuse",
+      "members": [
+        "K_lineage",
+        "K_cache",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Reuse a known realization only through recovered current conditions/forcing trace, chart transport, dependency validity and retained certificate scope."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_pressure",
+      "members": [
+        "K_history",
+        "K_cache"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Original demand, existing implementation and current return must remain distinguishable."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_force",
+      "members": [
+        "K_forcing",
+        "K_lineage",
+        "K_cache",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Coordinate lookup and ancestry pullback recover the necessary cached tool/composition from witnessed elimination, not names, proximity or past success."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_composition",
+      "members": [
+        "K_forcing",
+        "K_lineage",
+        "K_history"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Known component operations compose only with a recovered intermediate obligation, invariant-preserving interface and ordered forcing ancestry."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    }
+  ],
+  "intersection": "K_history cap K_zoo cap K_lineage cap K_cache cap K_hessian cap K_comparison cap K_forcing",
+  "coupled_target": "A coordinate grid over the existing field supporting a recovered forcing map into known tools/compositions: conditions, derivation trace, lawful transport and scoped reuse; generation only for the located missing construction, not default reinvention.",
+  "candidate_contract": {
+    "required_parts": [
+      "construction_procedure",
+      "dynamics",
+      "readout_maps",
+      "residue"
+    ],
+    "dynamics": "Changed artifact -> affected ancestry/interfaces -> existing Sort_2 -> updated coordinates/trace applicability; keep unaffected settled history cached.",
+    "readout_maps": "Export current obligation, compared contract/trace IDs, transported premises, elimination witnesses, survivor class/OR, realized tool/composition, dependency and certificate scope, and located residue.",
+    "construction_procedure": "Derive coordinate/transport bindings from retained sources; locate known contracts; recover current forcing traces; compare/eliminate at the declared aperture; reuse a lawful realization or carry its missing trace/interface/realization.",
+    "residue": "Forcing-map runtime, populated forcing traces, global coordinate basis/metric and chart transports remain unconstructed by this refinement.",
+    "forcing_map": {
+      "specification": "FORCING_MAP_SPEC_v0_1.md",
+      "world_state": "Active derivation field and admitted invariants; not supplied by the query string.",
+      "input": [
+        "formal demand",
+        "source-linked context cluster",
+        "unencoded residue"
+      ],
+      "cache_entry": [
+        "identity",
+        "realized mechanism/composition",
+        "typed applicability/consequence contract",
+        "forcing derivation trace",
+        "ancestry/receipts",
+        "dependencies",
+        "scoped certificates",
+        "residue"
+      ],
+      "trace_notation": "D_i denotes the user's forcing trace Pi_i, not PIE's projector Pi.",
+      "survivor_fiber": "K_X = U_X intersect intersection_c Sat(c); U_X coverage and comparison aperture must be declared.",
+      "necessity": "Nonempty K_X lies in one witnessed equal-force class at the requested resolution; applicable membership alone is not necessity.",
+      "composition": "Recover ordered parts and intermediate port/obligation/invariant transport; names alone do not compose.",
+      "cache_hit": "Recover/check current premises, trace transport, dependencies and scope; reuse without redoing discovery or loading the full transcript.",
+      "cache_miss": "Locate missing trace, interface or realization separately; use existing construction machinery only for the missing object.",
+      "selection": "Preserve plural survivor classes and minimal bases; no invented ranking/cost or nearest-name closure."
+    }
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidates": [],
+  "initial_residue": [
+    "Coordinate-grid realization not supplied: this is the requested pile, not a plugin implementation.",
+    "Literal atlas inventory cannot read denied vendor directories or decode archive/PDF interiors.",
+    "The retained status snapshot reports zero cache entries; the inspected ordinary route_task path bypasses it. Broader forcing-trace/composition reuse is not witnessed.",
+    "Packet response weights count textual clauses/tokens; they are not automatically measured physical response.",
+    "Fresh refresh_changed replay sorted four files but recovered no module-import ancestry edges; shared-symbol neighbors are not those missing edges.",
+    "Plugin routing returned ACTUATION_REFUSED/under_specified for the inventory; direct exact tool APIs carried this intake.",
+    "Known tool basis is an admitted premise, not a newly complete enumeration; forcing traces and their executable checker remain to be recovered/instantiated."
+  ],
+  "xi_t": {
+    "source_snapshot": "SOURCE_SNAPSHOT_v0_1.json",
+    "inventory": "ATLAS_REFERENCE_MANIFEST_v0_1.json",
+    "symbol_witnesses": "SOURCE_SYMBOL_WITNESSES_v0_1.json",
+    "execution": "EXECUTION_CHAIN_v0_1.json",
+    "solver_replay": "SOLVER_REPLAY_v0_1.py",
+    "solver_return": "evidence/refinement_0001/SOLVER_RESULT_v0_1.json",
+    "forcing_specification": "FORCING_MAP_SPEC_v0_1.md",
+    "refinement_parent": "evidence/refinement_0001/PARENT_ARTIFACTS_v0_1.json",
+    "refinement_execution": "evidence/refinement_0001/REFINEMENT_RETURN_v0_1.json"
+  },
+  "next_pressure": "Instantiate grid-supported recovery of existing tool/composition necessity from this refined pile; do not rebuild parent mechanisms or execute that implementation child during specification refinement."
+}

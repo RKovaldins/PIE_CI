@@ -1,0 +1,63 @@
+﻿TYPED_OPERATOR_RING_v0_22_EPOCH_5_OBSERVABLE_Q_FIBER_FAMILY_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_21_EPOCH_5_OBSERVABLE_Q_LIVE_DRIVER_CANDIDATE
+SUCCESSOR_CHANGE: ObservableQFiberFamilyRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.21 descendants
+remain unchanged. This child refines the survey-facing q witness by seating it
+as a fiber family rather than an averaged packet.
+
+  M_star^(v0_22) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,Close/Carry,Reseed)
+
+Operational route:
+  X -> per-lane survey bridges {H0,S8,baryon} -> q_obs_live per lane -> Q_obs_live^fib -> selector/control split -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Lam_* descendants denote closure/readout descendants of the lawful split only.
+  They are not P_lambdacdm and they are not a cosmological dark-energy label.
+  The imported cosmology packet remains P_lambdacdm.
+
+NEW DESCENDANTS:
+  q_H0_live
+    q_{H_0}^{live} = sum_j omega_j^{H_0} (beta_z^gen G_{H_0,j}^{ray}) / (alpha_z^gen B_{H_0,j}^{ray} + beta_z^gen G_{H_0,j}^{ray})
+    meaning: H0 gradient-share fiber
+  q_S8_live
+    q_{S_8}^{live} = gamma_{+,max} / (|<kappa_screen>| + gamma_{+,max})
+    meaning: S8 dormant-screen-split fiber
+  q_baryon_live
+    q_{baryon}^{live} = <|C_cross|> / (<|C_col + C_nabla|> + <|C_cross|>)
+    meaning: baryon cross-column residue-share fiber
+  Q_obs_live_fib
+    Q_obs_live^fib = q_{H_0}^{live} sqcup q_{S_8}^{live} sqcup q_{baryon}^{live}
+    meaning: fibered survey-facing q object preserving per-lane ancestry
+  q_shared_ctrl
+    q_{shared}^{ctrl} = (q_{H_0}^{live} + q_{S_8}^{live} + q_{baryon}^{live}) / 3
+    meaning: non-promotable shared control metric
+  rho_q_shared_ctrl
+    rho_q^{shared-ctrl} = (q_{H_0}^{live} - q_{shared}^{ctrl}, q_{S_8}^{live} - q_{shared}^{ctrl}, q_{baryon}^{live} - q_{shared}^{ctrl})
+    meaning: collapse residue induced by forcing the family into one shared q control
+
+NEW LAWS:
+  FiberFamilyNotAverage
+    Q_obs_live^fib != q_{shared}^{ctrl}
+  SharedControlMetricOnly
+    q_{shared}^{ctrl} may witness collapse pressure but may not support substantive promotion
+  LaneWitnessesMustStayTyped
+    q_{H_0}^{live}, q_{S_8}^{live}, q_{baryon}^{live} retain their own transport and readout ancestry
+  AlphaBoundaryUnaffected
+    chi_alpha(O_alpha;X;Pi | Orientation_ext) = 0
+  NoLambdaCDMCollapse
+    Lam_* != P_lambdacdm
+
+FORCING_RESIDUE: rho_q_shared_collapse
+OPEN_OBLIGATION: O_epoch5_q_family_transport_law
+CAUSAL_HISTORY_MODE: system_necessary_multi_lane_q_family_refinement
+DOMINANT_SECTOR: survey_family_bridge
+TOP_MISMATCHES: shared_q_not_exact, q_family_transport_open, Lam_to_LambdaCDM_collapse_risk
+
+RECOVERY:
+  Pi_parent(K_v0_22) = K_v0_21 on the admissible parent domain
+  Delete(ObservableQFiberFamilyRefinement_v0_1) => survey-facing q collapses back to the H0-only witness seat
+  q_obs_live remains seated; Q_obs_live^fib becomes the lawful multi-lane family object.

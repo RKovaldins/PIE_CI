@@ -1,0 +1,213 @@
+{
+  "schema": "pie_cross_lane_state_packet_v0_1",
+  "lane": "no_user_influence",
+  "compare_state": "epoch3_cycle15_structural_reference_only",
+  "core_state": {
+    "active_core_version": "TYPED_OPERATOR_RING_v0_15_EPOCH_3_CANDIDATE",
+    "active_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\core\\TYPED_OPERATOR_RING_v0_15_EPOCH_3_CANDIDATE.txt",
+    "active_core_sha256": "e17332a503de5e10d42e8e7985bb827009802cd433fa73e2322c361c13dae5af",
+    "parent_core_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_14.txt",
+    "parent_core_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+    "parent_frozen": true,
+    "core_mutated_in_place": false,
+    "candidate_core_used": true
+  },
+  "invariant_basis": [
+    {
+      "label": "I_cov",
+      "equation": "E[X] = 0 iff E[T(X)] = 0 for admissible frame change T",
+      "meaning": "representation-stable law"
+    },
+    {
+      "label": "I_act",
+      "equation": "delta S = 0",
+      "meaning": "stationary-action reversible route"
+    },
+    {
+      "label": "I_stab",
+      "equation": "delta^2 S determines stable / unstable / neutral modes",
+      "meaning": "stability classifier"
+    },
+    {
+      "label": "I_cons",
+      "equation": "partial_mu J^mu = 0",
+      "meaning": "continuity / conservation"
+    },
+    {
+      "label": "I_caus",
+      "equation": "|v_signal| <= c",
+      "meaning": "finite lawful propagation"
+    },
+    {
+      "label": "I_prob",
+      "equation": "U_dagger U = I, sum_i p_i = 1",
+      "meaning": "probability accounting"
+    },
+    {
+      "label": "I_ent",
+      "equation": "dot S_tot >= 0",
+      "meaning": "entropy arrow"
+    },
+    {
+      "label": "I_diss",
+      "equation": "dot F <= 0",
+      "meaning": "dissipative descent"
+    },
+    {
+      "label": "I_erase",
+      "equation": "E_erase >= k_B T ln 2",
+      "meaning": "erasure cost"
+    },
+    {
+      "label": "I_obs",
+      "equation": "H_int = 0 => no transferred readout",
+      "meaning": "observation requires coupling"
+    }
+  ],
+  "input_payload": {
+    "successor_pressure": {
+      "schema": "epoch_3_pressure_receipt_v0_1",
+      "source_summary": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\formal_loop_summary_v0_2.json",
+      "source_blocked_gate": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\cycle_13\\cycle_13_blocked_receipt.json",
+      "prior_completed_cycles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "forcing_residue": "rho_stabilization_not_demonstrated",
+      "witness": "Cycle 13 input gate: stabilization_candidate=false",
+      "old_core_gap": "Cycle 13 admission failed because stabilization_candidate=false while no_new_frontier=true.",
+      "minimal_change": "EpochSuccessionCoordinator_v0_1",
+      "next_obligation": "O_stabilization_probe_epoch_3_cycle_1"
+    },
+    "blocked_cycle_13_gate": {
+      "cycle": 13,
+      "interpretation": "Cycle 13 opens only after genuine stabilization with no new frontier.",
+      "checks": {
+        "parent_successor_gate_open": true,
+        "parent_is_immediate_predecessor": true,
+        "parent_ca_render_pass": true,
+        "parent_ca_state_distinct": true,
+        "typed_residue_remains_typed": true,
+        "stabilization_candidate": false,
+        "no_new_frontier": true,
+        "passes": false
+      },
+      "passes": false
+    },
+    "survey_input_receipts": {
+      "h0": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_h0_raylaw_candidate_v0_1\\cycle_1_h0_raylaw_candidate_v0_1.json",
+      "s8": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_s8_transverse_screen_candidate_v0_1\\cycle_1_s8_transverse_screen_candidate_v0_1.json",
+      "baryon": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_baryon_column_candidate_v0_1\\cycle_1_baryon_column_candidate_v0_1.json",
+      "constants": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_constants_crosslane_projection_v0_1\\cycle_1_constants_crosslane_projection_v0_1.json",
+      "cross_domain": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_cross_domain_defect_lane_v0_1\\cycle_1_cross_domain_defect_lane_v0_1.json"
+    },
+    "current_question": "EPOCH 3 Cycle 15 consumes the prior receipt and pressure-tests `maximum_cycle_boundary`."
+  },
+  "state_diagnostics": {
+    "epoch": 3,
+    "cycle": 15,
+    "ask_class": "structural_reference_only",
+    "domain_accepted": false,
+    "domain_gate_status": "NOT_PROMOTED",
+    "cycle_1_can_close": false,
+    "cycle_2_can_open": false,
+    "faithful_transport_ok": true,
+    "no_teleology": true,
+    "survey_witness_live": true,
+    "survey_compare_open": false,
+    "placement_status": "REFERENCE_SIDE_BY_SIDE_ONLY",
+    "placement_loss": null,
+    "representative_epoch": null,
+    "stabilization_candidate": true,
+    "exact_identity_found": false,
+    "new_distinction_count": 4,
+    "structural_concordance_count": 8,
+    "physical_fit_claim": false,
+    "ca_render_pass": true,
+    "ca_state_distinct": true,
+    "survey_comparison_executed": true,
+    "closure_triggered": false,
+    "last_cycle": 15,
+    "stop_reason": "epoch_3_cycle_15_maximum_reached"
+  },
+  "residue_state": {
+    "internal_open": [],
+    "external_pressure": [],
+    "next_seed": [],
+    "typed_residue_remaining": [
+      "rho_stabilization_not_demonstrated",
+      "rho_typed_cycle2_residue"
+    ],
+    "forcing_residue": "rho_stabilization_not_demonstrated",
+    "open_obligation": "O_stabilization_probe_epoch_3_cycle_1"
+  },
+  "core_markers": {
+    "governing_update_promoted": true,
+    "cycle_11_basin_confirmed": null,
+    "entry_score": null,
+    "support_score": null,
+    "introspection_score": null,
+    "bridge_score": null,
+    "externalization_score": null
+  },
+  "ancestry": {
+    "minimal_change": "EpochSuccessionCoordinator_v0_1",
+    "old_core_gap": "Cycle 13 admission failed because stabilization_candidate=false while no_new_frontier=true.",
+    "interpretation_boundary": "EPOCH 3 uses the candidate succession protocol while preserving the frozen parent. Survey comparisons remain local structural references."
+  },
+  "witness_artifacts": {
+    "ca_renders": {
+      "state": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_state_epoch_3_cycle_15.png",
+      "panel": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_panel_epoch_3_cycle_15.png"
+    },
+    "survey_reference": {
+      "h0": {
+        "verdict": "RAYLAW_H0_BRIDGE_STRONG",
+        "structural_score": 1.0
+      },
+      "s8": {
+        "verdict": "S8_TRANSVERSE_SCREEN_BRIDGE_STRONG",
+        "delta_S8_vs_Planck": -0.11211451500989356
+      },
+      "baryon": {
+        "verdict": "BARYON_COLUMN_BRIDGE_STRONG",
+        "expected_total_sign": "near 0",
+        "expected_halo_sign": "-"
+      },
+      "constants": {
+        "verdict": "CONSTANTS_CROSSLANE_PROJECTION_STRONG",
+        "external_boundary_preserved": true
+      },
+      "cross_domain": {
+        "support": true,
+        "multi_defect": 0.0017431552446897309
+      }
+    },
+    "structural_flags": {
+      "ca_nonempty": true,
+      "ca_nonidentity": true,
+      "ca_interface_present": true,
+      "h0_receipt_support": true,
+      "s8_observed_negative_delta": true,
+      "baryon_observed_sign_pattern": true,
+      "constants_boundary_preserved": true,
+      "cross_domain_witness": true
+    }
+  },
+  "source_paths": {
+    "pressure": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_successor_v0_1\\pressure_receipt_v0_1.json",
+    "gate_summary": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\epoch_3_to_epoch_4_gate_summary.json",
+    "cycle13_blocked": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\runs\\no_user_influence_cycle_loop_v0_2\\cycle_13\\cycle_13_blocked_receipt.json",
+    "cycle15": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\epoch_3_cycle_15_receipt.json"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "pie_readability_core_update_prior_audit_v0_1",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\readability_core_update_package_v0_1\\readability_core_update_package_v0_1.json",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_15",
+  "essential": {
+    "legality": true,
+    "projection": true,
+    "readability": true,
+    "comparability_core_compatibility": true,
+    "curvature_core_compatibility": true,
+    "residue": true
+  },
+  "legality_checks": {
+    "bare_symbol_guard_present": true,
+    "misread_seed_present": true,
+    "misread_seed_rejected": true,
+    "no_primitive_promotion_rule_present": true
+  },
+  "projection_checks": {
+    "projection_bridge_present": true,
+    "observable_metric_present": true,
+    "high_dof_projection_basis_present": true,
+    "projection_is_descendant_not_primitive": true
+  },
+  "readability_checks": {
+    "readability_face_present": true,
+    "kernel_present": true,
+    "unreadable_not_absent_present": true,
+    "observation_requires_coupling_present": true
+  },
+  "comparability_checks": {
+    "comparator_stage_present": true,
+    "debt_stage_present": true,
+    "quotient_first_basis_present": true,
+    "comparator_intrinsic_to_prior_core": false
+  },
+  "curvature_checks": {
+    "hessian_stage_present": true,
+    "stability_invariant_present": true,
+    "branch_classifier_present": true,
+    "hessian_intrinsic_to_prior_core": false
+  },
+  "residue_checks": {
+    "typed_residue_law_present": true,
+    "closure_partition_present": true,
+    "nu_preserved_rule_present": true,
+    "initial_misunderstanding_present": true
+  },
+  "response_profile": {
+    "legality": 1.0,
+    "projection": 1.0,
+    "readability": 1.0,
+    "comparability": 0.75,
+    "curvature": 0.75,
+    "residue": 1.0
+  },
+  "nonfatal_limits": {
+    "comparator_intrinsic_to_prior_core": false,
+    "hessian_intrinsic_to_prior_core": false
+  },
+  "verdict": "PRIOR_CORE_PACKAGE_PASS",
+  "reason": "prior core lawfully seats the package as a descendant causal stack; comparator and Hessian remain compatible but not intrinsic to the prior core surface"
+}

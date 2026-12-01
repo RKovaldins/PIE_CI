@@ -1,0 +1,19 @@
+{
+  "schema": "pie_v1_0_s8_survey_target_packet_v0_1",
+  "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\forward_sky_survey_test\\freos_forward_sky_survey_audit.json",
+  "observed_target": {
+    "weighted_mean_S8": 0.7378574387758567,
+    "planck_reference_S8": 0.8310277071193236,
+    "delta_S8_vs_Planck": -0.11211451500989356,
+    "family_axis": "C0+Cplus+Ccross"
+  },
+  "screen_projector_heritage": {
+    "screen_load": "I_{AB}=s_A^a s_B^b D_{ab}",
+    "measurement_object": "M_{\\rm screen}=\\sqrt{\\det(h_0+I)}",
+    "projector_kappa": "P_\\kappa^{ab}=\\frac12 T^{ab}",
+    "projector_gamma_plus": "P_{\\gamma+}^{ab}=\\frac12 \\Pi_+^{ab}",
+    "projector_gamma_cross": "P_{\\gamma\\times}^{ab}=\\frac12 \\Pi_\\times^{ab}",
+    "family_axis": "A_{S_8}: C_0 + C_+ + C_\\times"
+  },
+  "typed_statement": "S8 is admitted as a typed transverse-screen pressure; the live principal-screen witness is negative kappa with dormant plus/cross split."
+}

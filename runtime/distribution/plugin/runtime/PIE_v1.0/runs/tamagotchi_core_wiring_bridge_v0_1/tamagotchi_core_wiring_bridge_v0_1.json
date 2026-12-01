@@ -1,0 +1,27 @@
+{
+  "schema": "pie_v1_0_cycle_11_epoch_bridge_v0_5",
+  "source_cycle": 11,
+  "source_probe": "hand-seated: no running epoch cycle, so the bridge face is supplied directly from measured surface state",
+  "hand_seated": true,
+  "question": "is the tamagotchi surface wired to the core, and does any route reach it",
+  "cycle_12_can_open": true,
+  "pie_v1_0_cycle_1_can_open": false,
+  "transition_law": "The surface may open a route only where the route's action class carries both a seated operation and a seated face; a class carrying a dispatch target but no face reaches the core surface without reaching the core operation.",
+  "blocking_frontiers": [
+    "operator_derivation_never_selected: missing_operator is set only when authority_boundary reads FAIL, so PRIORITY[0] is unreachable on ordinary turns and seat_recovery is the only class that ever fires",
+    "generator_single_bound: INLINE_EXECUTORS['PrimitiveGenerator'] resolves to execute_separator_generator, so every role arriving at the generator receives the Y=separator kernel",
+    "five_action_classes_unfaced: invariant_family_audit, metric_repair, operator_compile_audit, operator_derivation, symbol_scrub_rerun carry no seated role text and therefore no face",
+    "operator_derivation_unfaced_and_unrouted: the class that would reach P|_{Y=operator} has neither a seated operation in SURFACE_INTERNAL_SEPARATORS nor a face in SURFACE_INTERNAL_FACES",
+    "three_surface_verbs_shared: bridge_recovery+ledger_recovery+metric_repair+operator_compile_audit, operator_derivation+seat_recovery+separator_generation+separator_search, and witness_search+zero_event_residue_test each collapse onto one dispatch verb"
+  ],
+  "measured_from": [
+    "orchestrator/run_tamagotchi_chat_loop_v0_1.py::collapsed_separators() executed, 8 residue items",
+    "orchestrator/run_pie_actuation_bridge_v0_1.py::INLINE_EXECUTORS read",
+    "orchestrator/run_honest_self_improvement_harness_v0_1.py::build_failure_packet read",
+    "tools/run_failure_reintegrate_v0_1.py::PRIORITY and ACTION_CLASS read",
+    "orchestrator/pie_active_instantiation_common_v0_1.py::ACTION_SCRIPT_OVERRIDES and derive_scripts read",
+    "runs/honest_self_improvement_harness_v0_1 receipts from two executed harness runs"
+  ],
+  "reaches_core_when": "seat_recovery fires with competent_authority among unseated_fields, which prepends run_aperture_interface_core_update_sequence_v0_1.py and run_aperture_interface_core_promotion_v0_1.py in derive_scripts",
+  "resolved_question": "The surface is wired to the core along exactly one live path: seat_recovery with competent_authority unseated. Every other action class either carries no face or shares a dispatch verb without one, and the primitive generator answers every role with the separator kernel."
+}

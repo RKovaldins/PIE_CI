@@ -1,0 +1,56 @@
+{
+  "lane": "refined_plan",
+  "compare_state": {
+    "kind": "SPECIFICATION_STRUCTURE_NOT_IMPLEMENTATION",
+    "epoch": 5
+  },
+  "core_state": {
+    "parent_pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+    "document_sha256": "f82478592bef8f7b70536c7482df0a5fa5575bd6d9ecb009cc44e8a191bbd888"
+  },
+  "state_diagnostics": {
+    "units": 39
+  },
+  "contract_incidence": {
+    "K_history": 16.0,
+    "K_zoo": 4.0,
+    "K_lineage": 23.0,
+    "K_cache": 25.0,
+    "K_hessian": 3.0,
+    "K_comparison": 11.0,
+    "K_forcing": 34.0,
+    "document_kind": 1.0,
+    "plan_interface::I_request_field": 1.0,
+    "plan_interface::I_admission_effect": 1.0,
+    "plan_interface::I_coordinate_trace": 1.0,
+    "plan_interface::I_part_glue": 1.0,
+    "plan_interface::I_system_domain": 1.0,
+    "plan_interface::I_gap_generation": 1.0,
+    "plan_interface::I_chart_curvature": 1.0,
+    "plan_interface::I_return_schedule": 1.0,
+    "plan_interface::I_change_restart": 1.0,
+    "plan_interface::I_install_witness": 1.0
+  },
+  "residue_state": {
+    "external_pressure": [
+      "construction obligations require implementation"
+    ],
+    "next_seed": [],
+    "typed_residue_remaining": [
+      "Program execution and world consequences are not observed by this specification-incidence comparison.",
+      "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+      "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+    ]
+  },
+  "input_payload": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\REFINED_IMPLEMENTATION_PLAN_v0_1.json",
+    "sha256": "f82478592bef8f7b70536c7482df0a5fa5575bd6d9ecb009cc44e8a191bbd888"
+  },
+  "witness_artifacts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+  ],
+  "source_paths": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\REFINED_IMPLEMENTATION_PLAN_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+  ]
+}

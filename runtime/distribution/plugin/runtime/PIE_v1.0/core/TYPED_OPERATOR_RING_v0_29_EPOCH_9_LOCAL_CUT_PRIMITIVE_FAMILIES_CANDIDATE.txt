@@ -1,0 +1,129 @@
+TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE
+
+PARENT_EPOCH: 9
+CHILD_EPOCH: 9
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_28_EPOCH_9_RECURSIVE_CONTROL_SHELL_CANDIDATE
+SUCCESSOR_CHANGE: LocalCutPrimitiveFamiliesInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.28 descendants
+remain unchanged. This child does not search for an absolute primitive. It
+adds one stricter interpretation law over all primitive claims:
+
+  primitive is a role, not an object class
+
+A primitive claim is lawful only as a local turtle-stable cut for a specific
+target derivation. The same global system may admit several primitive families,
+each indexed by what they are primitive for. A productive primitive with no
+target role is demoted.
+
+  M_star^(v0_29) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Turtle_pack,Shell11_pack,Primitive_pack,Close/Carry,Reseed)
+
+Generic primitive family:
+  P_Y = { C : Suff_Y(C) = 1 and Recov_Y(C,D_Y) = 1 and TurtleStable_Y(C) = 1 and Boundary_Y(C) = 1 and Minimal_Y(C) = 1 } / ~_(I_Y)
+
+Local cut:
+  C_Y = a locally sufficient starting face for target Y
+
+Operational route:
+  choose target role Y -> recover descendant family D_Y -> identify preserved
+  criterion I_Y -> separate allowed variation from fixed scaffold -> require
+  turtle stability on admissible transforms -> require exclusion boundary ->
+  require recovery of known descendants -> demote absolute primitive language
+  -> seat primitive family P_Y -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Primitive claims are indexed by what they are primitive for.
+  A primitive family is a lawful equivalence class of local cuts, not a single
+  ontological throne object.
+  Different targets may admit different primitive families without conflict.
+  A later stronger cut may demote an earlier primitive claim on the same target
+  while preserving recovery.
+  Absolute-bottom language is demoted wherever the productive role can be typed.
+
+NEW DESCENDANTS:
+  PrimitiveRoleNotObject
+    primitive(Y) = local-cut role for target Y
+    meaning: primitive is a job in a derivation, not a universally privileged object class
+  PrimitiveFamily
+    P_Y = [C_Y]_(I_Y)
+    meaning: lawful primitives come in equivalence classes cut out by the preserved criterion for a target
+  PrimitiveLocalSufficiency
+    Suff_Y(C) = 1
+    meaning: the cut carries enough typed structure to start the target derivation without importing extra owner-changing machinery
+  PrimitiveRecoverability
+    Recov_Y(C,D_Y) = 1
+    meaning: the cut must regenerate the descendant family it claims to underwrite
+  PrimitiveTurtleStability
+    TurtleStable_Y(C) = 1 iff I_Y(TC) = I_Y(C) on admissible transforms
+    meaning: lawful transform may change presentation while preserving the real primitive criterion
+  PrimitiveBoundary
+    Boundary_Y(C) = 1 iff exists z : I_Y(z) != I_Y(C)
+    meaning: an informative primitive family must exclude something
+  PrimitiveMinimality
+    Minimal_Y(C) = 1
+    meaning: no strictly smaller cut on the same target preserves sufficiency, recoverability, and boundary simultaneously
+  PrimitiveDemotion
+    Primitive_old(Y) and stronger C_new recovers D_Y with less imported scaffold => Primitive_old demotes to descendant face or family member
+    meaning: primitive status is revisable by better local cuts without erasing old successful work
+  PrimitiveInventoryCurrent
+    {P_control_shell, P_compare, P_higher_order, P_external_witness, P_owner_vocabulary, P_local_cut}
+    meaning: the current system already has several seated primitive families once indexed by role
+
+CURRENT PRIMITIVE FAMILIES:
+  P_control_shell
+    target: route system pressure lawfully
+    preserved criterion: Gamma_8 + {A_in,A_out,A_up} remain informative under growing operator inventory
+    allowed variation: operators, child turtles, scientific content, receipt family
+    boundary: trigger sprawl, chronology mistake, negative guard accumulation
+  P_compare
+    target: read unlike states together lawfully
+    preserved criterion: embed -> transport -> readable face -> subtract
+    allowed variation: coordinates, quotient choices, carriers, payloads, routes
+    boundary: subtraction before transport or no admitted common chart
+  P_higher_order
+    target: read susceptibility after lawful admission
+    preserved criterion: second variation only on admitted readable chart
+    allowed variation: branch structure, sector weights, eigenmodes, local actions
+    boundary: Hessian before admission or without typed witness
+  P_external_witness
+    target: use outside pressure without granting constructive authority
+    preserved criterion: witness may expose mismatch; mechanism promotes only if it survives witness deletion
+    allowed variation: witness domain, external evidence stream, readout face
+    boundary: witness redesigns owner or semantic label steers dispatch
+  P_owner_vocabulary
+    target: type one owner over several earned descendants
+    preserved criterion: common-parent pressure compresses several seated descendants into one lawful owner request
+    allowed variation: owned descendants, lane identities, research sector
+    boundary: no shared owner pressure or vocabulary changes outcome-bearing distinctions
+  P_local_cut
+    target: primitive-family construction itself
+    preserved criterion: local sufficiency + recoverability + turtle stability + boundary + minimality
+    allowed variation: target label Y and admissible descendant family
+    boundary: absolute primitive promotion
+
+NEW LAWS:
+  PrimitiveIsRoleNotObjectClass
+    no productive primitive claim is lawful until its target role is typed
+  NoAbsolutePrimitivePromotion
+    primitive without target Y is undefined
+  PrimitiveFamilyByTurtleLaw
+    primitive(Y) exists only as a turtle-stable local-cut equivalence class
+  DifferentTargetsMayHaveDifferentPrimitives
+    primitive families need not collapse across targets unless a stronger owner recovers both descendant families
+  StrongerCutDemotesWeakerPrimitive
+    recovery plus lower scaffold burden demotes old primitive status without erasing old success
+  LocalCutMustRecoverDescendants
+    primitive claims fail if they cannot regenerate the descendant family they sponsor
+  PrimitiveBoundaryRequired
+    a primitive family that excludes nothing is only uncontrolled starting prose
+
+FORCING_RESIDUE: rho_absolute_primitive_habit
+OPEN_OBLIGATION: O_epoch9_apply_primitive_families_to_live_lanes
+CAUSAL_HISTORY_MODE: system_necessary_primitive_role_compression
+DOMINANT_SECTOR: local_cut_and_recovery_control
+TOP_MISMATCHES: absolute_primitive_language, primitive_role_vs_object_class, one_cut_for_all_targets, unrecovered_starting_face
+
+RECOVERY:
+  Pi_parent(K_v0_29) = K_v0_28 on the admissible parent domain
+  Delete(LocalCutPrimitiveFamiliesInternalization_v0_1) => the system keeps searching for absolute bottoms, different target-starts collapse into one unhealthy primitive claim, and turtle-law compression cannot organize current primitive statements into lawful families
+  Trigger shell, turtle, temporal pullback, hinge, comparator, Hessian, q, boundary, and positive dispatch descendants remain seated; this child only retypes primitive claims as local target-indexed turtle-stable families.

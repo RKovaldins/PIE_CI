@@ -1,0 +1,74 @@
+{
+  "schema": "pie_v1_0_cycle_1_constants_crosslane_projection_v0_1",
+  "inputs": {
+    "anchor_archive": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\20_cycle_3\\cycle_3_constant_anchors_v0_1.json",
+    "scrubbed_slot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\20_cycle_3\\cycle 3 scrubbed slots json\\30_slot_constants_core_intake_scrubbed_v0_1.json",
+    "boundary_registry": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\30_cycle_4\\98_iteration_taxonomy\\iteration_0010_constants_and_calibration_registry\\iteration_0010_record_v0_1.json"
+  },
+  "anchor_action": "X -> Split_state(X;Pi) -> {Lam_act,Beta_act,Zeta_act} acts_on Split_state(X;Pi) -> Anchor_pack(X;Pi)",
+  "current_anchor_pack": {
+    "Beta_read": 0.016666666666666666,
+    "Zeta_read": 1.4142135623730951,
+    "Lam_read": 2.75,
+    "Eps_read": 0.0006631455962162305,
+    "Z0_read": 376.9911184307752,
+    "Eps_sq16_face": 2.7485130111311243e-08,
+    "s0_face": 0.18700344626421092,
+    "K0_face": 0.21200344626421092,
+    "Psi_face": 1.0004964458221288,
+    "Om_load": 1.2124998920863397,
+    "gJ_gate": 1.000378787878788,
+    "Bridge_11": 13.337498812949736,
+    "I_alpha_inv": 137.03577194000158,
+    "I_thetaW": 0.2312190760706717,
+    "I_alpha_s": 0.118002929022819,
+    "I_pe_face": 1836.1551773425178
+  },
+  "comparisons": {
+    "s0_face": {
+      "current": 0.18700344626421092,
+      "archive": 0.18700344626421092,
+      "abs_error": 0.0
+    },
+    "K0_face": {
+      "current": 0.21200344626421092,
+      "archive": 0.21200344626421092,
+      "abs_error": 0.0
+    },
+    "Psi_face": {
+      "current": 1.0004964458221288,
+      "archive": 1.0004964458221288,
+      "abs_error": 0.0
+    },
+    "Om_load": {
+      "current": 1.2124998920863397,
+      "archive": 1.2124998920863397,
+      "abs_error": 0.0
+    },
+    "I_alpha_inv": {
+      "current": 137.03577194000158,
+      "archive": 137.03577194000158,
+      "abs_error": 0.0
+    },
+    "I_thetaW": {
+      "current": 0.2312190760706717,
+      "archive": 0.2312190760706717,
+      "abs_error": 0.0
+    },
+    "I_alpha_s": {
+      "current": 0.118002929022819,
+      "archive": 0.118002929022819,
+      "abs_error": 0.0
+    },
+    "I_pe_face": {
+      "current": 1836.1551773425178,
+      "archive": 1836.1551773425178,
+      "abs_error": 0.0
+    }
+  },
+  "max_abs_error": 0.0,
+  "external_boundary_preserved": true,
+  "verdict": "CONSTANTS_CROSSLANE_PROJECTION_STRONG",
+  "resolved_statement": "The constants crosslane is not an empty mechanism slot. The current core reproduces the seated raw anchor faces exactly, while normalization/orientation and observable-registry wrappers remain lawfully external instead of being collapsed into core primitives.",
+  "next_pressure": "attempt independent action correspondence only if a new physical lane forces promotion beyond internal acceptance"
+}

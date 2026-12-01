@@ -1,0 +1,175 @@
+{
+  "schema": "pie_theory_witness_registry_v0_1",
+  "epoch": 5,
+  "parent_object": "M_star",
+  "quotient_fields": [
+    "scope_label",
+    "recurrence_label",
+    "interior_name",
+    "story_label"
+  ],
+  "common_witnesses": [
+    {
+      "id": "W_projection_bridge",
+      "kind": "mechanism",
+      "question": "How does the theory project full state into observable state?"
+    },
+    {
+      "id": "W_readability_null",
+      "kind": "mechanism",
+      "question": "Can unreadable structure be non-absent?"
+    },
+    {
+      "id": "W_lawful_comparator",
+      "kind": "mechanism",
+      "question": "What transport/alignment makes states lawfully comparable?"
+    },
+    {
+      "id": "W_hessian_response",
+      "kind": "curvature",
+      "question": "What local perturbation geometry does the theory induce?"
+    },
+    {
+      "id": "W_carry_residue",
+      "kind": "closure",
+      "question": "What lawful remainder persists after imperfect cancellation?"
+    },
+    {
+      "id": "W_closure_selection",
+      "kind": "closure",
+      "question": "How are stable admissible states selected?"
+    },
+    {
+      "id": "W_epoch_reseed",
+      "kind": "succession",
+      "question": "How does lawful successor state inherit or reseed prior structure?"
+    },
+    {
+      "id": "W_counterfactual_branching",
+      "kind": "branching",
+      "question": "Can the theory support alternative lawful lanes?"
+    },
+    {
+      "id": "W_sky_structure_compare",
+      "kind": "observable",
+      "question": "Can the theory face H0/S8/baryon/sky structure witnesses?"
+    },
+    {
+      "id": "W_constants_anchor_reuse",
+      "kind": "observable",
+      "question": "Can constants be seated as derived/readout-facing rather than arbitrary imports?"
+    },
+    {
+      "id": "W_constraint_admissibility",
+      "kind": "admissibility",
+      "question": "What distinguishes allowed from disallowed states?"
+    }
+  ],
+  "split_witnesses": [
+    {
+      "id": "W_background_expansion",
+      "kind": "cosmology",
+      "question": "What is the theorys explicit expansion/background law?"
+    },
+    {
+      "id": "W_dark_sector_primitive",
+      "kind": "cosmology",
+      "question": "Is dark sector primitive, effective, or derived?"
+    },
+    {
+      "id": "W_structure_growth",
+      "kind": "cosmology",
+      "question": "How does structure growth arise under perturbation?"
+    },
+    {
+      "id": "W_gauge_sector_inventory",
+      "kind": "particle",
+      "question": "How is gauge inventory and matter coupling typed?"
+    },
+    {
+      "id": "W_renormalization_flow",
+      "kind": "particle",
+      "question": "How does scale dependence / RG closure work?"
+    },
+    {
+      "id": "W_mass_generation",
+      "kind": "particle",
+      "question": "What seats mass or hierarchy generation?"
+    },
+    {
+      "id": "W_feedback_selection",
+      "kind": "systems",
+      "question": "How do feedback and selection generate lawful persistence?"
+    },
+    {
+      "id": "W_state_transition_closure",
+      "kind": "systems",
+      "question": "How is state-transition closure typed?"
+    },
+    {
+      "id": "W_error_carry",
+      "kind": "systems",
+      "question": "How does the system carry and reuse mismatch?"
+    },
+    {
+      "id": "W_quantization_primitive",
+      "kind": "gravity",
+      "question": "What exactly is quantized?"
+    },
+    {
+      "id": "W_low_energy_recovery",
+      "kind": "gravity",
+      "question": "How does low-energy classical recovery occur?"
+    },
+    {
+      "id": "W_uv_completion",
+      "kind": "gravity",
+      "question": "How is UV inconsistency resolved or deferred?"
+    },
+    {
+      "id": "W_background_independence",
+      "kind": "gravity",
+      "question": "Is the geometry background-free or background-seated?"
+    },
+    {
+      "id": "W_loop_area_spectrum",
+      "kind": "gravity",
+      "question": "Are discrete area/volume spectra structurally essential?"
+    },
+    {
+      "id": "W_continuum_recovery",
+      "kind": "gravity",
+      "question": "How does discrete structure recover continuum readout?"
+    },
+    {
+      "id": "W_extended_object",
+      "kind": "unification",
+      "question": "Are strings/branes extended primitives or derived faces?"
+    },
+    {
+      "id": "W_compactification_projection",
+      "kind": "unification",
+      "question": "How do higher-dimensional degrees project into lower readout?"
+    },
+    {
+      "id": "W_unification_support",
+      "kind": "unification",
+      "question": "What mechanism unifies sectors without mere label collapse?"
+    }
+  ],
+  "nonquotient_split_rule": "Split only when a witness survives Q_align and produces either nu > 0, Delta_M != 0, or ||Delta_H||_F > tau.",
+  "import_phases": [
+    {
+      "phase": "near_observable",
+      "goal": "seat theories already touching current constants/anomaly/sky lanes"
+    },
+    {
+      "phase": "structural_bridge",
+      "goal": "seat theories that may match the outer-half mechanism without direct physics closure"
+    },
+    {
+      "phase": "high_speculation",
+      "goal": "seat proposals that likely require stronger transport/projection witnesses"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "pie_v1_0_update_law_candidate_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "candidate_name": "causal_residue_update_action_candidate",
+  "status": "SUBMIT_TO_PIE_SELF_AUDIT",
+  "laws": [
+    {
+      "label": "ConstitutiveBookkeeping",
+      "equation": "X_{k+1}=F(X_k,\\Pi_k,\\rho_k,A_k,W_k)",
+      "meaning": "ancestry, witness, projection, and residue are state variables iff changing them changes the lawful successor"
+    },
+    {
+      "label": "CausalFaceRecovery",
+      "equation": "R_{\\rm hist}(\\Pi_C E_{n+1},\\rho_n)=[E_n]_{\\sim_C}",
+      "meaning": "recovery preserves causal necessity rather than literal full-history replay"
+    },
+    {
+      "label": "CausalOrder",
+      "equation": "A\\prec_C B\\iff B\\text{ cannot be lawfully reconstructed without }A\\text{ or residue descended from }A",
+      "meaning": "causality is the readable ordering of lawful dependencies"
+    },
+    {
+      "label": "MethodEpochCorrespondenceDefect",
+      "equation": "\\Delta_\\Phi(P)=d(\\Pi_E\\Phi(T_M(P)),\\Pi_E T_U(\\Phi(P)))",
+      "meaning": "cross-domain promotion requires low defect under lawful projection, not narrative similarity"
+    }
+  ],
+  "submission_contract": {
+    "reject": "candidate breaks invariants or destroys lawful recoverability",
+    "quarantine": "candidate language is attractive but missing executable support",
+    "accept_internal": "candidate reduces internal residue and matches project-side update behavior",
+    "promote_cross_domain": "candidate also survives independent physical-lane support under lawful projection"
+  },
+  "next_pressure_if_internal": [
+    "test S8 / baryon / constants-crosslane under the same candidate law",
+    "compare method-side and epoch-side transitions under causal-face projection"
+  ]
+}

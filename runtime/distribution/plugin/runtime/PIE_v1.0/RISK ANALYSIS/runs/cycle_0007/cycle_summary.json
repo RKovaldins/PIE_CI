@@ -1,0 +1,26 @@
+{
+  "cause_deletion_non_erasing": true,
+  "clean_closure": "ACCEPTED_WITH_RESIDUE",
+  "common_cause_bundle_seated": true,
+  "common_cause_permutation_invariance": true,
+  "cycle_id": "risk_analysis_cycle_0007",
+  "default_factorization_withheld": true,
+  "dependence_not_overclaimed": true,
+  "duplicate_descendant_rejected": true,
+  "false_control_independence_rejected": true,
+  "independent_evidence_source_preserved": true,
+  "joint_likelihood_unseated": true,
+  "next_routes": [
+    "seat_feedback_cycle_routes",
+    "seat_control_effectiveness_and_recovery_routes",
+    "seat_common_cause_joint_likelihood_adapter",
+    "replay_common_cause_across_domains"
+  ],
+  "parent_theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+  "promotion_state": "COMMON_CAUSE_ANCESTRY_SEATED_FACTORIZATION_WITHHELD",
+  "schema": "pie-risk-analysis-cycle-summary-v0.7",
+  "shared_controls_nonindependent": true,
+  "status": "PASS",
+  "theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1",
+  "unknown_descendant_rejected": true
+}

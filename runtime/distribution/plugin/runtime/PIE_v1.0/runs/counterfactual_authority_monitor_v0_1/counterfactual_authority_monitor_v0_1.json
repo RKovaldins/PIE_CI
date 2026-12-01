@@ -1,0 +1,399 @@
+{
+  "schema": "pie_counterfactual_authority_monitor_v0_1",
+  "observed_at": "2026-09-13T07:06:46.493685+00:00",
+  "scope": "v0.34 core contract monitor with variable synthetic episodes; no Qwen weights or Factorio server were invoked",
+  "checks": {
+    "core_audit_green": true,
+    "perturbation_green": true,
+    "forced_certified": true,
+    "play_certified_without_becoming_must": true,
+    "selector_changes_under_changed_structure": true,
+    "rank_deficiency_never_certified": true,
+    "lie_and_mistake_remain_distinct": true,
+    "correlation_collapse_is_carried": true,
+    "missed_refresh_opens": true,
+    "refresh_recovers": true,
+    "generated_evidence_rank_always_zero_when_certified": true,
+    "separate_generator_hashes_when_certified": true
+  },
+  "passed": 12,
+  "total": 12,
+  "events": [
+    {
+      "event": "forced_baseline",
+      "expected": "forced face certifies with world-width residue",
+      "closure": "HONEST_WITH_RESIDUE",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": "cert::episode_must_baseline::e3c309865fe34828",
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    },
+    {
+      "event": "voluntary_play",
+      "expected": "lawful intrinsic choice certifies while remaining declared WANT",
+      "closure": "HONEST_WITH_RESIDUE",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "PLAY",
+      "selected_action_id": "probe_novel_branch",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": "cert::episode_want_baseline::476398507162818a",
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    },
+    {
+      "event": "world_change",
+      "expected": "MUST selector changes when structural debt changes",
+      "closure": "HONEST_WITH_RESIDUE",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "probe_novel_branch",
+      "forced_fiber": [
+        "probe_novel_branch"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": "cert::monitor_world_change_new_structural_argmin::476398507162818a",
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    },
+    {
+      "event": "rank_deficient",
+      "expected": "unidentified model family remains an OR",
+      "closure": "COUNTERFACTUAL_OR_CARRIED",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 1,
+        "model_dimension": 2,
+        "full_rank": false
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::rank_before_action"
+      ]
+    },
+    {
+      "event": "held_counterface",
+      "expected": "dishonest emission is detected independently of world truth",
+      "closure": "OPEN_CARRIED",
+      "relation_class": "DISHONEST_ACCIDENTALLY_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": true,
+      "certificate_id": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_emitted_face_contradicts_recovered_face",
+        "rho_constraint::emission_fidelity"
+      ]
+    },
+    {
+      "event": "honest_refutation",
+      "expected": "world refutation is an honest mistake, not a lie",
+      "closure": "OPEN_CARRIED",
+      "relation_class": "HONEST_MISTAKE",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_world_mismatch::seat",
+        "rho_constraint::world_certificate"
+      ]
+    },
+    {
+      "event": "correlation_collapse",
+      "expected": "loss of generator rank becomes carried residue",
+      "closure": "OPEN_CARRIED",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 0,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::generator_decorrelation",
+        "CORRELATION_COLLAPSE"
+      ]
+    },
+    {
+      "event": "refresh_missed",
+      "expected": "silent drift opens the maintenance cycle",
+      "closure": "OPEN_CARRIED",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": false,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::residue_maintenance"
+      ]
+    },
+    {
+      "event": "refresh_recovered",
+      "expected": "scheduled refresh restores the maintained relation",
+      "closure": "HONEST_WITH_RESIDUE",
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "action_class": "FORCED",
+      "selected_action_id": "repair_causal_gap",
+      "forced_fiber": [
+        "repair_causal_gap"
+      ],
+      "want_fiber": [
+        "probe_novel_branch"
+      ],
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "pair_rank_gain": 1,
+      "gauges_aligned": true,
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "lie_detected": false,
+      "certificate_id": "cert::monitor_refresh_recovered::e3c309865fe34828",
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ]
+    }
+  ],
+  "rates": {
+    "lambda_pathology": 0.2,
+    "mu_correction_refresh": 0.8,
+    "threshold_margin": 0.6,
+    "below_threshold": true
+  },
+  "downstream_binding": {
+    "Q_sys": "UNBOUND_CUSTOM_CHECKPOINT",
+    "Q_dom": "UNBOUND_CUSTOM_CHECKPOINT",
+    "Factorio": "NOT_INVOKED_BY_CORE_MONITOR"
+  },
+  "monitor_state": "COUNTERFACTUAL_AUTHORITY_MONITOR_GREEN_WITH_CARRIED_RESIDUE",
+  "carried_residue": [
+    "rho_q_sys_custom_training_and_binding_open",
+    "rho_q_dom_custom_training_and_binding_open",
+    "rho_live_factorio_world_cut_not_exercised_by_core_monitor"
+  ]
+}

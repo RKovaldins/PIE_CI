@@ -1,0 +1,117 @@
+{
+  "schema": "pie_core_update_candidate_v0_1",
+  "candidate_name": "interface_measurement_registry",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "sequence_order": 2,
+  "prior_core_version": "PIEMainOperatorV18",
+  "operator_surface": "PIEMainOperatorV18",
+  "depends_on": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\aperture_owner_external_seat_core_update_package_v0_1\\aperture_owner_external_seat_core_update_package_v0_1.json"
+  ],
+  "frozen_parent": {
+    "runtime_parent": "F=\\operatorname{RuntimeClosure}(\\mathcal O_{\\rm ring};I)\\simeq C\\circ R\\circ S\\circ G",
+    "operator_owner": "PIEMainOperatorV18"
+  },
+  "forcing_residue": {
+    "primary_obstruction": "unseated_interface_measurements",
+    "scratchpad_child_count": 4,
+    "current_state": "TEMP_ONLY_NO_RECEIPTS",
+    "pressure": "measured interface descendants are active but parentless at the receipt layer"
+  },
+  "minimal_change": {
+    "registry_equation": "\\mathcal M_I=\\{m_k\\}_{k=1}^4,\\qquad \\operatorname{Parent}(m_k)=F",
+    "state_equation": "\\operatorname{State}(m_k)\\in\\{\\texttt{SEATED},\\texttt{CARRIED\\_UNSEATED\\_DESCENDANT}\\}",
+    "direct_read": "interface measurements must inherit runtime-closure ancestry before any closure claim or comparison compression"
+  },
+  "stages": [
+    {
+      "stage": "RuntimeOwnerParent",
+      "equation": "F=\\operatorname{RuntimeClosure}(\\mathcal O_{\\rm ring};I)\\simeq C\\circ R\\circ S\\circ G",
+      "meaning": "all interface measurements descend from the seated runtime-closure owner rather than from scratchpad locality"
+    },
+    {
+      "stage": "InterfaceLawSeat",
+      "equation": "I_X=[\\Pi,[\\Pi,X]]",
+      "meaning": "the interface block is the load-bearing measurable object"
+    },
+    {
+      "stage": "RegistryLaw",
+      "equation": "\\mathcal M_I=\\{m_k\\}_{k=1}^4,\\qquad \\operatorname{Parent}(m_k)=F",
+      "meaning": "measured interface descendants become a registered family instead of a temp pile"
+    },
+    {
+      "stage": "CarriedDescendantState",
+      "equation": "\\operatorname{State}(m_k)\\in\\{\\texttt{SEATED},\\texttt{CARRIED\\_UNSEATED\\_DESCENDANT}\\}",
+      "meaning": "results with no receipt remain carried children, never fake-closed and never parentless"
+    },
+    {
+      "stage": "MeasurementSlots",
+      "equation": "m_1=\\text{carrier partition sweep},\\;m_2=\\text{interface leverage},\\;m_3=\\mu(n,R),\\;m_4=\\text{grav-EM residual law}",
+      "meaning": "the current four orphan measurements receive explicit descendant slots"
+    },
+    {
+      "stage": "RegistryPromotionGate",
+      "equation": "\\texttt{TEMP\\_ONLY\\_NO\\_RECEIPTS}\\Rightarrow\\texttt{CARRIED\\_UNSEATED\\_DESCENDANT}",
+      "meaning": "scratchpad evidence may be carried into the registry, but never promoted to core without receipts"
+    }
+  ],
+  "descendant_slots": [
+    {
+      "name": "carrier_partition_sweep",
+      "state": "CARRIED_UNSEATED_DESCENDANT",
+      "read": "interface peaks at half, effective rank differs from raw face count"
+    },
+    {
+      "name": "interface_leverage",
+      "state": "CARRIED_UNSEATED_DESCENDANT",
+      "read": "shape leverage scales as nL/2"
+    },
+    {
+      "name": "reality_metric_mu",
+      "state": "CARRIED_UNSEATED_DESCENDANT",
+      "read": "\\mu=2n/(2R+1),\\;R^\\star=n-1/2"
+    },
+    {
+      "name": "grav_em_residual",
+      "state": "CARRIED_UNSEATED_DESCENDANT",
+      "read": "36+11\\beta/2+8\\beta^2/5 with shaped ppm residue"
+    }
+  ],
+  "package_rules": [
+    {
+      "label": "NoParentlessMeasurement",
+      "equation": "\\forall m_k\\in\\mathcal M_I,\\;\\operatorname{Parent}(m_k)=F",
+      "meaning": "a measurement may be open, but not parentless"
+    },
+    {
+      "label": "NoScratchpadPromotion",
+      "equation": "\\texttt{TEMP\\_ONLY}\\not\\Rightarrow\\texttt{CORE}",
+      "meaning": "results discovered in temp storage require receipt ancestry before any stronger claim"
+    },
+    {
+      "label": "ShapeRankResidueKept",
+      "equation": "\\text{rank quotient}\\not\\Rightarrow\\text{shape erasure}",
+      "meaning": "shape-dominates-rank findings remain explicit carried residue rather than being averaged away"
+    },
+    {
+      "label": "MeasuredChildrenNotParents",
+      "equation": "m_k\\prec F",
+      "meaning": "the four measurements are descendants of runtime closure, not candidate replacements for it"
+    }
+  ],
+  "source_cluster": {
+    "runtime_owner_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_operator_ownership_cleanup_v0_1\\epoch_10_operator_ownership_cleanup_v0_1.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_primitive_generator_evaluator_v0_4\\epoch_10_primitive_generator_evaluator_v0_4.json"
+    ],
+    "interface_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\NULL_APERTURE_OPERATOR_v0_1.md"
+    ],
+    "aperture_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_aperture_state_v0_1.py",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\APERTURE_SEATING_AND_RESIDENT_EXPANSION_HANDOFF_v0_1.md"
+    ]
+  },
+  "audit_question": "Once the external authority seat is typed, do the four active interface measurements close coherently as carried descendants of runtime-closure topology rather than as parentless scratchpad claims?"
+}

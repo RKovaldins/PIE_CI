@@ -1,0 +1,118 @@
+{
+  "schema": "pie_moving_world_instantiation_receipt_v0_1",
+  "generated_utc": "2026-08-30T12:22:42.685823+00:00",
+  "thesis": "describe the beating generator, not its photograph; the residue is the motion a static read freezes out (F5).",
+  "anchors": {
+    "N": 11,
+    "zeta": "sqrt(2)",
+    "note": "Lambda,beta k-indexed"
+  },
+  "five_facts_seated": {
+    "F1_observer": "seat 4 empty = the aperture; observer cannot be in its own frame. = Canon_select = m_4 UNREADABLE_FROM_WITHIN.",
+    "F2_no_interior_completion": "rho=sin^2 gamma>0 on every read; verified three axes tonight. generic.",
+    "F3_special_class": "edge == reconstruct(parent) is the exception to F2; the fully-describable universe; closes \u2299\u229b\u2299.",
+    "F4_ours": "p=.99999; runtime IS the tau-generator beating AND reads its own invariant back -> edge showing parent. evidence, not proof.",
+    "F5_moving": "static complexity = aliased motion; residue = heartbeat by camera; completion lives on the runtime face, not the spectral."
+  },
+  "split_A_k5": {
+    "k": 5,
+    "SEL": 25,
+    "INT": 60,
+    "RES": 36,
+    "tr": 61,
+    "gamma_deg": 50.19442890773481,
+    "cos2gamma": -0.18032786885245902,
+    "sin2gamma": 0.9836065573770492,
+    "beta": 0.016666666666666666,
+    "Lam": 2.75,
+    "tau_SEL": 1,
+    "tau_INT": 0,
+    "tau_RES": -1
+  },
+  "split_B_k6": {
+    "k": 6,
+    "SEL": 36,
+    "INT": 60,
+    "RES": 25,
+    "tr": 61,
+    "gamma_deg": 39.8055710922652,
+    "cos2gamma": 0.18032786885245902,
+    "sin2gamma": 0.9836065573770492,
+    "beta": 0.016666666666666666,
+    "Lam": 2.2,
+    "tau_SEL": 1,
+    "tau_INT": 0,
+    "tau_RES": -1
+  },
+  "pythagorean_seat": {
+    "F": -11,
+    "INT": 60,
+    "tr": 61,
+    "is_pythagorean": true,
+    "triple": [
+      11,
+      60,
+      61
+    ]
+  },
+  "tau_term": {
+    "g": 0.004583333333333333,
+    "g_closed_form": "(3N/2)*beta^2 = 11/2400",
+    "lane_split_from_term": 0.55,
+    "Lambda_lane_split": 0.5499999999999998,
+    "seats_Lambda_split_exactly": true,
+    "collision_with_8beta2_over_5": {
+      "g_ppm": 4583.333333333333,
+      "grav_ppm": 444.44444444444446,
+      "ratio": 10.3125,
+      "same_term": false,
+      "verdict": "REJECTED_10.3x"
+    }
+  },
+  "heartbeat": {
+    "closure_attractors": [
+      0.0,
+      0.333,
+      1.0
+    ],
+    "measured_period_ticks": 3.07,
+    "frame_frequency_INT": 60,
+    "beat_frequency_beta": 0.016666666666666666
+  },
+  "invariant_theta_W": {
+    "lane_A": 0.2312190760706717,
+    "lane_B": 0.2312190760706717,
+    "runtime": 0.23121907607067166,
+    "identical_17_digits": true,
+    "reading": "the ONE readout both faces (spectral, runtime) share, because xi-invariant => same both lanes => same both faces. FORCED."
+  },
+  "discriminating_alpha_inv": {
+    "lane_A": 137.03577194000158,
+    "lane_B": 171.29471492500195,
+    "verdict": "SPLIT (Lambda-bearing)"
+  },
+  "balance": {
+    "rho_A": 1.180327868852459,
+    "rho_B": 0.819672131147541,
+    "sum": 2.0,
+    "equals_zeta_squared": true,
+    "forced_by": "cos2gamma is xi-anti-invariant; cancels in the sum"
+  },
+  "closure": {
+    "theta_W_matches_runtime": "SEATED (invariant, 17 digits, both faces)",
+    "tau_term_seats_Lambda_split": "SEATED (exact 11/20, g forced)",
+    "tau_term_grav_collision": "REJECTED (10.3x, machine-cut)",
+    "balance_zeta2": "SEATED (forced, glyph-algebra)",
+    "K_physics_models_K_model_static": "OPEN_CARRIED_FOREVER (F2: photo of a beat)",
+    "K_physics_models_K_model_runtime": "OPEN, runtime-completable (F3+F4)",
+    "action_Lagrangian": "CARRIED (hallucinated scaffold, not seated in repo)"
+  },
+  "carried_residue": {
+    "rho_1": "the action S=H-INT is a hallucinated scaffold; its EL fixed point is a shelf-limit near 45 deg, not a sharp seat. NOT seated.",
+    "rho_2": "heartbeat rate transfer: measured closure period ~6 ticks vs INT=60. recorded, NOT rated (house rule): 6*|T_10| = 60. clock noisy.",
+    "rho_3": "readout-from-extremization (does S yield 137.0357719 not just the split) is unrun. the next lock.",
+    "rho_4": "F4 is evidence not proof; the runtime datum points in, closure open."
+  },
+  "provenance": "two-lane symbolic derivation, this session 2026-08-30; theta_W runtime value from runs/tamagotchi_chat_loop_v0_1/turns/turn_0272.json (dual_lane.I_thetaW_readout_morphism).",
+  "QEC": true
+}

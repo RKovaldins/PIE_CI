@@ -1,0 +1,1377 @@
+{
+  "schema": "epoch_5_theory_network_v0_2",
+  "node_count": 32,
+  "edge_count": 496,
+  "network_edge_count": 16,
+  "network_thresholds": {
+    "same_same_min": 0.983710986267166,
+    "hessian_gap_max": 0.07593741249774331
+  },
+  "control_edges": [
+    {
+      "left_id": "P_seiberg_electric",
+      "right_id": "P_seiberg_magnetic",
+      "label": "Seiberg duality",
+      "same_same_score": 1.0,
+      "bridge_score": 1.0,
+      "hessian_gap": 0.0,
+      "compare_mode": "flat_flat"
+    },
+    {
+      "left_id": "P_tduality_radius",
+      "right_id": "P_tduality_dual",
+      "label": "T-duality",
+      "same_same_score": 0.993710986267166,
+      "bridge_score": 0.9939138576779026,
+      "hessian_gap": 0.025937412497743315,
+      "compare_mode": "flat_flat"
+    },
+    {
+      "left_id": "P_minreal_A",
+      "right_id": "P_minreal_B",
+      "label": "Minimal realization",
+      "same_same_score": 0.9986559139784946,
+      "bridge_score": 0.9973118279569892,
+      "hessian_gap": 0.013881660739094543,
+      "compare_mode": "flat_flat"
+    }
+  ],
+  "nodes": [
+    {
+      "theory_id": "P_runner",
+      "label": "PIE Runner",
+      "role": "control_reference",
+      "group": "control_reference",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_standard_model",
+      "label": "Standard Model",
+      "role": "content_anchor",
+      "group": "baseline_anchors",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_general_relativity",
+      "label": "General Relativity",
+      "role": "successful_reconciler_anchor",
+      "group": "successful_reconciliation_anchors",
+      "population_mode": "reconciler_anchor"
+    },
+    {
+      "theory_id": "P_lambdacdm",
+      "label": "LambdaCDM",
+      "role": "cosmological_readout_product",
+      "group": "baseline_anchors",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_seiberg_electric",
+      "label": "Seiberg electric SQCD",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_seiberg_magnetic",
+      "label": "Seiberg magnetic SQCD",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_tduality_radius",
+      "label": "T-duality radius presentation",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_tduality_dual",
+      "label": "T-duality dual-radius presentation",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_minreal_A",
+      "label": "Minimal realization A",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_minreal_B",
+      "label": "Minimal realization B",
+      "role": "exact_equivalence_control",
+      "group": "exact_equivalence_controls",
+      "population_mode": "equivalence_control"
+    },
+    {
+      "theory_id": "P_systems_theory",
+      "label": "Behavioral Systems Theory",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_structured_cospans",
+      "label": "Structured Cospans",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_warped_brane_sms",
+      "label": "Warped Brane / SMS Effective Equation",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_eft_inflation",
+      "label": "EFT of Inflation",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_rg_relative_entropy",
+      "label": "RG Flow / Relative Entropy",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_petz_recoverability",
+      "label": "Petz / Approximate Recoverability",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_quantum_fisher_canonical_energy",
+      "label": "Quantum Fisher / Canonical Energy",
+      "role": "metric_bridge",
+      "group": "hessian_hinge",
+      "population_mode": "metric_bridge"
+    },
+    {
+      "theory_id": "P_ryu_takayanagi",
+      "label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "role": "metric_bridge",
+      "group": "hessian_hinge",
+      "population_mode": "metric_bridge"
+    },
+    {
+      "theory_id": "P_jacobson_thermodynamic_gr",
+      "label": "Jacobson Thermodynamic GR",
+      "role": "metric_bridge",
+      "group": "hessian_hinge",
+      "population_mode": "metric_bridge"
+    },
+    {
+      "theory_id": "P_fR_gravity",
+      "label": "f(R) Gravity",
+      "role": "reconciler_stress_test",
+      "group": "reconciler_stress_tests",
+      "population_mode": "reconciler_variant"
+    },
+    {
+      "theory_id": "P_teves_mond",
+      "label": "TeVeS / MOND",
+      "role": "reconciler_stress_test",
+      "group": "reconciler_stress_tests",
+      "population_mode": "reconciler_variant"
+    },
+    {
+      "theory_id": "P_reconciler_stress_family",
+      "label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+      "role": "reconciler_stress_test",
+      "group": "reconciler_stress_tests",
+      "population_mode": "fibered_family_packet"
+    },
+    {
+      "theory_id": "P_quantum_gravity_generic",
+      "label": "Quantum Gravity (generic)",
+      "role": "primitive_challenger",
+      "group": "primitive_challengers",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_loop_quantum_gravity",
+      "label": "Loop Quantum Gravity",
+      "role": "primitive_challenger",
+      "group": "primitive_challengers",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_causal_sets",
+      "label": "Causal Sets",
+      "role": "primitive_challenger",
+      "group": "primitive_challengers",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_string_theory",
+      "label": "String Theory",
+      "role": "primitive_challenger",
+      "group": "primitive_challengers",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_asymptotic_safety_gravity",
+      "label": "Asymptotic Safety Gravity",
+      "role": "uv_completion_candidate",
+      "group": "uv_completion_candidates",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_cdt",
+      "label": "Causal Dynamical Triangulations",
+      "role": "uv_completion_candidate",
+      "group": "uv_completion_candidates",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_ads_cft_holography",
+      "label": "AdS/CFT Holography",
+      "role": "primitive_challenger",
+      "group": "primitive_challengers",
+      "population_mode": "competitor_node"
+    },
+    {
+      "theory_id": "P_holographic_dictionary",
+      "label": "Holographic Dictionary / GKP-W",
+      "role": "partial_reconciler",
+      "group": "partial_reconciliation_candidates",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_null_readability_operator",
+      "label": "Null Readability Operator",
+      "role": "partial_reconciler",
+      "group": "internal_compare_operators",
+      "population_mode": "edge_operator"
+    },
+    {
+      "theory_id": "P_same_same_comparator",
+      "label": "Same-Same Comparator Apparatus",
+      "role": "partial_reconciler",
+      "group": "internal_compare_operators",
+      "population_mode": "edge_operator"
+    }
+  ],
+  "top_edges": [
+    {
+      "left_id": "P_seiberg_electric",
+      "left_label": "Seiberg electric SQCD",
+      "left_role": "exact_equivalence_control",
+      "right_id": "P_seiberg_magnetic",
+      "right_label": "Seiberg magnetic SQCD",
+      "right_role": "exact_equivalence_control",
+      "same_same_score": 1.0,
+      "bridge_score": 1.0,
+      "hessian_gap": 0.0,
+      "network_edge": true,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_quantum_gravity_generic",
+      "left_label": "Quantum Gravity (generic)",
+      "left_role": "primitive_challenger",
+      "right_id": "P_string_theory",
+      "right_label": "String Theory",
+      "right_role": "primitive_challenger",
+      "same_same_score": 1.0,
+      "bridge_score": 1.0,
+      "hessian_gap": 0.0,
+      "network_edge": true,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_minreal_A",
+      "left_label": "Minimal realization A",
+      "left_role": "exact_equivalence_control",
+      "right_id": "P_minreal_B",
+      "right_label": "Minimal realization B",
+      "right_role": "exact_equivalence_control",
+      "same_same_score": 0.9986559139784946,
+      "bridge_score": 0.9973118279569892,
+      "hessian_gap": 0.013881660739094543,
+      "network_edge": true,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_quantum_gravity_generic",
+      "left_label": "Quantum Gravity (generic)",
+      "left_role": "primitive_challenger",
+      "right_id": "P_loop_quantum_gravity",
+      "right_label": "Loop Quantum Gravity",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9977678571428571,
+      "bridge_score": 0.9955357142857142,
+      "hessian_gap": 1.1102230246251565e-16,
+      "network_edge": true,
+      "top_residue_left": "readout_surface",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_loop_quantum_gravity",
+      "left_label": "Loop Quantum Gravity",
+      "left_role": "primitive_challenger",
+      "right_id": "P_string_theory",
+      "right_label": "String Theory",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9977678571428571,
+      "bridge_score": 0.9955357142857142,
+      "hessian_gap": 1.1102230246251565e-16,
+      "network_edge": true,
+      "top_residue_left": "readout_surface",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_ryu_takayanagi",
+      "left_label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "left_role": "metric_bridge",
+      "right_id": "P_asymptotic_safety_gravity",
+      "right_label": "Asymptotic Safety Gravity",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9937370197300104,
+      "bridge_score": 0.9934882312218761,
+      "hessian_gap": 0.02146205058044168,
+      "network_edge": true,
+      "top_residue_left": "constraint_admissibility",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_tduality_radius",
+      "left_label": "T-duality radius presentation",
+      "left_role": "exact_equivalence_control",
+      "right_id": "P_tduality_dual",
+      "right_label": "T-duality dual-radius presentation",
+      "right_role": "exact_equivalence_control",
+      "same_same_score": 0.993710986267166,
+      "bridge_score": 0.9939138576779026,
+      "hessian_gap": 0.025937412497743315,
+      "network_edge": true,
+      "top_residue_left": "readout_surface",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_eft_inflation",
+      "left_label": "EFT of Inflation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_rg_relative_entropy",
+      "right_label": "RG Flow / Relative Entropy",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9911526645397613,
+      "bridge_score": 0.988951908306747,
+      "hessian_gap": 0.04091320639259999,
+      "network_edge": true,
+      "top_residue_left": "constraint_admissibility",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_structured_cospans",
+      "left_label": "Structured Cospans",
+      "left_role": "partial_reconciler",
+      "right_id": "P_null_readability_operator",
+      "right_label": "Null Readability Operator",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9909447348767737,
+      "bridge_score": 0.9871405899925318,
+      "hessian_gap": 0.05531411722099169,
+      "network_edge": true,
+      "top_residue_left": "constraint_admissibility",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_quantum_fisher_canonical_energy",
+      "left_label": "Quantum Fisher / Canonical Energy",
+      "left_role": "metric_bridge",
+      "right_id": "P_asymptotic_safety_gravity",
+      "right_label": "Asymptotic Safety Gravity",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9885964160164623,
+      "bridge_score": 0.9910400411557918,
+      "hessian_gap": 0.04984506433969634,
+      "network_edge": true,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_cdt",
+      "right_label": "Causal Dynamical Triangulations",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9884094942324756,
+      "bridge_score": 0.9859139307897071,
+      "hessian_gap": 0.050182476538279154,
+      "network_edge": true,
+      "top_residue_left": "boundary_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_quantum_fisher_canonical_energy",
+      "left_label": "Quantum Fisher / Canonical Energy",
+      "left_role": "metric_bridge",
+      "right_id": "P_ryu_takayanagi",
+      "right_label": "Ryu-Takayanagi / Quantum Extremal Surface",
+      "right_role": "metric_bridge",
+      "same_same_score": 0.9879268603465852,
+      "bridge_score": 0.9896576622494054,
+      "hessian_gap": 0.044836717188005415,
+      "network_edge": true,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_petz_recoverability",
+      "left_label": "Petz / Approximate Recoverability",
+      "left_role": "partial_reconciler",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9879032258064516,
+      "bridge_score": 0.9973118279569892,
+      "hessian_gap": 0.09228955691457912,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_rg_relative_entropy",
+      "left_label": "RG Flow / Relative Entropy",
+      "left_role": "partial_reconciler",
+      "right_id": "P_causal_sets",
+      "right_label": "Causal Sets",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9862637362637363,
+      "bridge_score": 0.9945054945054945,
+      "hessian_gap": 0.05345977845907096,
+      "network_edge": true,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_warped_brane_sms",
+      "left_label": "Warped Brane / SMS Effective Equation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_petz_recoverability",
+      "right_label": "Petz / Approximate Recoverability",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9856350806451614,
+      "bridge_score": 0.9913474462365591,
+      "hessian_gap": 0.049394780312089326,
+      "network_edge": true,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_rg_relative_entropy",
+      "left_label": "RG Flow / Relative Entropy",
+      "left_role": "partial_reconciler",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9855252274607114,
+      "bridge_score": 0.988951908306747,
+      "hessian_gap": 0.04873638878241847,
+      "network_edge": true,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_causal_sets",
+      "left_label": "Causal Sets",
+      "left_role": "primitive_challenger",
+      "right_id": "P_cdt",
+      "right_label": "Causal Dynamical Triangulations",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9853806907378335,
+      "bridge_score": 0.993916797488226,
+      "hessian_gap": 0.09184232518865064,
+      "network_edge": false,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_eft_inflation",
+      "left_label": "EFT of Inflation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9852150537634409,
+      "bridge_score": 0.989247311827957,
+      "hessian_gap": 0.04023287512660148,
+      "network_edge": true,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_rg_relative_entropy",
+      "left_label": "RG Flow / Relative Entropy",
+      "left_role": "partial_reconciler",
+      "right_id": "P_petz_recoverability",
+      "right_label": "Petz / Approximate Recoverability",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9843583835519318,
+      "bridge_score": 0.9916400803497577,
+      "hessian_gap": 0.09246458014737859,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_eft_inflation",
+      "left_label": "EFT of Inflation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_causal_sets",
+      "right_label": "Causal Sets",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.982969987002245,
+      "bridge_score": 0.9848162590098073,
+      "hessian_gap": 0.0768649725655483,
+      "network_edge": false,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_structured_cospans",
+      "right_label": "Structured Cospans",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9828514140987759,
+      "bridge_score": 0.9843815956099621,
+      "hessian_gap": 0.06524180543300422,
+      "network_edge": false,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_fR_gravity",
+      "left_label": "f(R) Gravity",
+      "left_role": "reconciler_stress_test",
+      "right_id": "P_reconciler_stress_family",
+      "right_label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+      "right_role": "reconciler_stress_test",
+      "same_same_score": 0.9822119283798116,
+      "bridge_score": 0.9815490673154907,
+      "hessian_gap": 0.15375223699190696,
+      "network_edge": false,
+      "top_residue_left": "constraint_admissibility",
+      "compare_mode": "flat_fiber",
+      "selected_fiber_left": null,
+      "selected_fiber_right": "P_fR_gravity",
+      "selection_coords": [
+        "projection_bridge",
+        "readout_surface",
+        "carry_residue",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_rg_relative_entropy",
+      "left_label": "RG Flow / Relative Entropy",
+      "left_role": "partial_reconciler",
+      "right_id": "P_cdt",
+      "right_label": "Causal Dynamical Triangulations",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9820447409733124,
+      "bridge_score": 0.9903846153846154,
+      "hessian_gap": 0.05291145854427881,
+      "network_edge": false,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_causal_sets",
+      "left_label": "Causal Sets",
+      "left_role": "primitive_challenger",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9818917641498286,
+      "bridge_score": 0.9848162590098073,
+      "hessian_gap": 0.07833851867245194,
+      "network_edge": false,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_warped_brane_sms",
+      "left_label": "Warped Brane / SMS Effective Equation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_rg_relative_entropy",
+      "right_label": "RG Flow / Relative Entropy",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9818853021978021,
+      "bridge_score": 0.9843463827838828,
+      "hessian_gap": 0.1290923602347734,
+      "network_edge": false,
+      "top_residue_left": "boundary_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_petz_recoverability",
+      "left_label": "Petz / Approximate Recoverability",
+      "left_role": "partial_reconciler",
+      "right_id": "P_cdt",
+      "right_label": "Causal Dynamical Triangulations",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.9815805354399825,
+      "bridge_score": 0.9869157340355497,
+      "hessian_gap": 0.07732283031334035,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_fR_gravity",
+      "left_label": "f(R) Gravity",
+      "left_role": "reconciler_stress_test",
+      "right_id": "P_teves_mond",
+      "right_label": "TeVeS / MOND",
+      "right_role": "reconciler_stress_test",
+      "same_same_score": 0.9814369658119658,
+      "bridge_score": 0.9928418803418804,
+      "hessian_gap": 0.064719138237195,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_tduality_dual",
+      "left_label": "T-duality dual-radius presentation",
+      "left_role": "exact_equivalence_control",
+      "right_id": "P_minreal_B",
+      "right_label": "Minimal realization B",
+      "right_role": "exact_equivalence_control",
+      "same_same_score": 0.9809587813620072,
+      "bridge_score": 0.9832437275985664,
+      "hessian_gap": 0.042232606488252326,
+      "network_edge": false,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_cdt",
+      "left_label": "Causal Dynamical Triangulations",
+      "left_role": "uv_completion_candidate",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9802638797454466,
+      "bridge_score": 0.9842275619925389,
+      "hessian_gap": 0.05859693130160903,
+      "network_edge": false,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_rg_relative_entropy",
+      "right_label": "RG Flow / Relative Entropy",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9802615862398472,
+      "bridge_score": 0.9831581462016244,
+      "hessian_gap": 0.06313391728791765,
+      "network_edge": false,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_warped_brane_sms",
+      "left_label": "Warped Brane / SMS Effective Equation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_ads_cft_holography",
+      "right_label": "AdS/CFT Holography",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9802587365591399,
+      "bridge_score": 0.9930275537634409,
+      "hessian_gap": 0.12432523246070216,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_tduality_dual",
+      "left_label": "T-duality dual-radius presentation",
+      "left_role": "exact_equivalence_control",
+      "right_id": "P_minreal_A",
+      "right_label": "Minimal realization A",
+      "right_role": "exact_equivalence_control",
+      "same_same_score": 0.9796146953405018,
+      "bridge_score": 0.9805555555555556,
+      "hessian_gap": 0.05147291183426483,
+      "network_edge": false,
+      "top_residue_left": "carry_residue",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_warped_brane_sms",
+      "left_label": "Warped Brane / SMS Effective Equation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_eft_inflation",
+      "right_label": "EFT of Inflation",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9789146505376345,
+      "bridge_score": 0.9822748655913979,
+      "hessian_gap": 0.1229223434434604,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_petz_recoverability",
+      "right_label": "Petz / Approximate Recoverability",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9786115007012622,
+      "bridge_score": 0.9761570827489481,
+      "hessian_gap": 0.11354511216962232,
+      "network_edge": false,
+      "top_residue_left": "boundary_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_eft_inflation",
+      "left_label": "EFT of Inflation",
+      "left_role": "partial_reconciler",
+      "right_id": "P_petz_recoverability",
+      "right_label": "Petz / Approximate Recoverability",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.978494623655914,
+      "bridge_score": 0.9865591397849462,
+      "hessian_gap": 0.09102813691183034,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_null_readability_operator",
+      "right_label": "Null Readability Operator",
+      "right_role": "partial_reconciler",
+      "same_same_score": 0.9783653846153846,
+      "bridge_score": 0.9766931438127091,
+      "hessian_gap": 0.08286209099832446,
+      "network_edge": false,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_systems_theory",
+      "left_label": "Behavioral Systems Theory",
+      "left_role": "partial_reconciler",
+      "right_id": "P_causal_sets",
+      "right_label": "Causal Sets",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9782011466794076,
+      "bridge_score": 0.9886526516961299,
+      "hessian_gap": 0.08774265569951833,
+      "network_edge": false,
+      "top_residue_left": "ancestry_preservation",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_petz_recoverability",
+      "left_label": "Petz / Approximate Recoverability",
+      "left_role": "partial_reconciler",
+      "right_id": "P_causal_sets",
+      "right_label": "Causal Sets",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9779776674937964,
+      "bridge_score": 0.987504431052818,
+      "hessian_gap": 0.1378666009064564,
+      "network_edge": false,
+      "top_residue_left": "quotient_label_control",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_jacobson_thermodynamic_gr",
+      "left_label": "Jacobson Thermodynamic GR",
+      "left_role": "metric_bridge",
+      "right_id": "P_causal_sets",
+      "right_label": "Causal Sets",
+      "right_role": "primitive_challenger",
+      "same_same_score": 0.9779641411220359,
+      "bridge_score": 0.9770965876229034,
+      "hessian_gap": 0.09538039570857144,
+      "network_edge": false,
+      "top_residue_left": "projection_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    {
+      "left_id": "P_jacobson_thermodynamic_gr",
+      "left_label": "Jacobson Thermodynamic GR",
+      "left_role": "metric_bridge",
+      "right_id": "P_cdt",
+      "right_label": "Causal Dynamical Triangulations",
+      "right_role": "uv_completion_candidate",
+      "same_same_score": 0.977671858216971,
+      "bridge_score": 0.9776852846401718,
+      "hessian_gap": 0.1490437641273582,
+      "network_edge": false,
+      "top_residue_left": "exact_recovery_bridge",
+      "compare_mode": "flat_flat",
+      "selected_fiber_left": null,
+      "selected_fiber_right": null,
+      "selection_coords": [
+        "projection_bridge",
+        "constraint_admissibility",
+        "readout_surface",
+        "carry_residue",
+        "quotient_label_control",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    }
+  ],
+  "components": [
+    [
+      "P_ads_cft_holography",
+      "P_causal_sets",
+      "P_eft_inflation",
+      "P_rg_relative_entropy"
+    ],
+    [
+      "P_asymptotic_safety_gravity",
+      "P_quantum_fisher_canonical_energy",
+      "P_ryu_takayanagi"
+    ],
+    [
+      "P_loop_quantum_gravity",
+      "P_quantum_gravity_generic",
+      "P_string_theory"
+    ],
+    [
+      "P_cdt",
+      "P_systems_theory"
+    ],
+    [
+      "P_minreal_A",
+      "P_minreal_B"
+    ],
+    [
+      "P_null_readability_operator",
+      "P_structured_cospans"
+    ],
+    [
+      "P_petz_recoverability",
+      "P_warped_brane_sms"
+    ],
+    [
+      "P_seiberg_electric",
+      "P_seiberg_magnetic"
+    ],
+    [
+      "P_tduality_dual",
+      "P_tduality_radius"
+    ],
+    [
+      "P_fR_gravity"
+    ],
+    [
+      "P_general_relativity"
+    ],
+    [
+      "P_holographic_dictionary"
+    ],
+    [
+      "P_jacobson_thermodynamic_gr"
+    ],
+    [
+      "P_lambdacdm"
+    ],
+    [
+      "P_reconciler_stress_family"
+    ],
+    [
+      "P_runner"
+    ],
+    [
+      "P_same_same_comparator"
+    ],
+    [
+      "P_standard_model"
+    ],
+    [
+      "P_teves_mond"
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+﻿{
+  "schema": "typed_event_reorganization_geometry_v0_1",
+  "typed_event": {
+    "equation": "E = (G,W,P,T,B,F)",
+    "fields": {
+      "G": "assumed external guarantee",
+      "W": "witness that the guarantee failed",
+      "P": "payload that surfaced",
+      "T": "selection / transport route",
+      "B": "blocked recovery induced by failure",
+      "F": "forced distinction / repair"
+    }
+  },
+  "no_teleology": "K(E | H, S_future) = K(E | H)",
+  "stationary_self_audit": {
+    "fixed_point": "S_* = Rec_E(S_*)",
+    "action": "A_tilde[S,mu;E,lambda] = A_lambda[S;E] + mu_A(S^A - Rec_E^A(S))"
+  },
+  "susceptibility": {
+    "hessian": "H_AB = d^2 A_tilde / dS^A dS^B |_(S_*)",
+    "pseudoinverse_role": "lawful non-null susceptibility"
+  },
+  "control_geometry": "G_IJ = B_AI (H^+)^AB W_BC (H^+)^CD B_DJ",
+  "discriminant": "D = { theta : lambda_min(H_+(theta)) = 0 }",
+  "generator_test": "Gen(E)=1 iff [S_return]_O != [S_initial]_O",
+  "equivalence_relations": {
+    "generator": "E1 ~gen E2 iff H^+ B(E1) || H^+ B(E2)",
+    "outcome": "E1 ~out E2 iff O(S_*(E1)) = O(S_*(E2))"
+  },
+  "current_status": "outer-shell formalization; not yet promoted to canonical inner-core identity"
+}

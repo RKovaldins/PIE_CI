@@ -1,0 +1,417 @@
+{
+  "ancestry_assessments": [
+    {
+      "cycle_id": "risk_analysis_cycle_0001",
+      "next_routes": [
+        "add_dependency_and_compound_pressure_generation",
+        "calibrate_likelihood",
+        "promote_theorem_only_after_cross_domain_replay",
+        "test_second_domain_binding"
+      ],
+      "parent_theorem_id": null,
+      "promotion_state": null,
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "4960f904b599a982712d7d4019c2d3785abc17b5763c3312c946e8ae28ca1561",
+      "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0002",
+      "next_routes": [
+        "expand_dependency_cycle_and_common_cause_controls",
+        "seat_likelihood_calibration_adapter",
+        "seat_observation_and_evidence_contract",
+        "test_non_numeric_and_multi_label_invariants"
+      ],
+      "parent_theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+      "promotion_state": "CROSS_DOMAIN_PORTABILITY_VALIDATED_FOR_TWO_EXECUTED_PACKS_GLOBAL_PROMOTION_OPEN",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "4818050a1691f15681c611a9e04a95689e562218dc50c37d6625d0845af54d64",
+      "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0003",
+      "next_routes": [
+        "expand_common_cause_and_feedback_cycle_controls",
+        "expand_set_valued_and_multi_label_invariant_predicates",
+        "seat_likelihood_calibration_adapter",
+        "test_conflicting_evidence_reconciliation"
+      ],
+      "parent_theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+      "promotion_state": "EVIDENCE_READOUT_SEATED_LIKELIHOOD_ADAPTER_OPEN",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "129dada4b9afabcc179103c07cbbaaee905991f2307767b9d0c709efc7fa33f4",
+      "theorem_id": "evidence_as_non_creative_risk_readout_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0004",
+      "next_routes": [
+        "expand_likelihood_validation_across_independent_domains",
+        "expand_set_valued_and_multi_label_invariant_predicates",
+        "seat_common_cause_feedback_and_control_routes",
+        "seat_conflicting_evidence_reconciliation"
+      ],
+      "parent_theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+      "promotion_state": "LIKELIHOOD_ADAPTER_FAMILY_SEATED_CROSS_MEASURE_AGGREGATION_WITHHELD",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "8b6d3e0371009caeab4867f97a3b64805dabc156e321461dee2387abbfb39bdb",
+      "theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0005",
+      "next_routes": [
+        "expand_conflict_routes_beyond_independent_adjudication",
+        "expand_set_valued_and_multi_label_invariant_predicates",
+        "replay_likelihood_and_conflict_across_independent_domains",
+        "seat_common_cause_feedback_and_control_routes"
+      ],
+      "parent_theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+      "promotion_state": "CONFLICT_RECONCILIATION_SEATED_RAW_DISAGREEMENT_PRESERVED",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "3a84f2b7bcf8aefd798049ef7483d579bcbc1332870f2eb04e8f37fd48a68169",
+      "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0006",
+      "next_routes": [
+        "expand_conflict_and_likelihood_adapters_to_set_valued_evidence",
+        "expand_weighted_and_cardinality_predicates",
+        "replay_generalized_predicates_across_independent_domains",
+        "seat_common_cause_feedback_and_control_routes"
+      ],
+      "parent_theorem_id": "wrong_parent",
+      "promotion_state": "FINITE_SET_PREDICATE_FAMILY_SEATED_SCALAR_CORE_PRESERVED",
+      "residue_codes": [
+        "theorem_ancestry_broken"
+      ],
+      "state": "REJECTED",
+      "status": "PASS",
+      "summary_digest": "6b71de633a7281c6e12e7f496d08e6861d1e4c39e4ddd9d944aea409d9b7265f",
+      "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1"
+    },
+    {
+      "cycle_id": "risk_analysis_cycle_0007",
+      "next_routes": [
+        "replay_common_cause_across_domains",
+        "seat_common_cause_joint_likelihood_adapter",
+        "seat_control_effectiveness_and_recovery_routes",
+        "seat_feedback_cycle_routes"
+      ],
+      "parent_theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+      "promotion_state": "COMMON_CAUSE_ANCESTRY_SEATED_FACTORIZATION_WITHHELD",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "status": "PASS",
+      "summary_digest": "1d5ae03ef876f0df8d3013a160573d8db9de63910ff2870743b8e6c63f359fb3",
+      "theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1"
+    }
+  ],
+  "carried_residue": [
+    {
+      "code": "risk_enumeration_relative_to_admitted_routes"
+    },
+    {
+      "code": "universal_probability_and_ranking_withheld"
+    },
+    {
+      "code": "causal_completeness_withheld"
+    },
+    {
+      "code": "control_effectiveness_and_joint_likelihood_domain_bound"
+    },
+    {
+      "code": "finite_termination_not_claimed"
+    }
+  ],
+  "cross_domain_witness": {
+    "domain_replays": {
+      "community_water_service": "ACCEPTED_WITH_RESIDUE",
+      "monthly_payment_viability": "ACCEPTED_WITH_RESIDUE"
+    },
+    "state": "ADMITTED"
+  },
+  "declared_owner_projection": {
+    "law_ids": [
+      "common_cause_non_erasure",
+      "disagreement_non_erasure",
+      "domain_binding_interface_commutation",
+      "evidence_non_creation",
+      "operational_invariant_primacy",
+      "predicate_family_extensibility",
+      "recoverable_risk_ancestry",
+      "residue_driven_next_route",
+      "typed_measure_noncollapse",
+      "unlicensed_closure_obstruction"
+    ],
+    "operator_identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phase_ids": [
+      "COMPILE",
+      "GENERATE",
+      "RECOVER",
+      "SORT"
+    ],
+    "runtime_factorization": "C_o_R_o_S_o_G",
+    "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+    "universality_boundaries": {
+      "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+      "causal_completeness": false,
+      "complete_risk_enumeration": false,
+      "guaranteed_finite_termination": false,
+      "unique_best_method": false,
+      "universal_probability_model": false,
+      "universal_risk_ranking": false
+    },
+    "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+  },
+  "description_id": "risk_analysis_runtime_closure_self_description_v0_1",
+  "fatal_residue": [
+    {
+      "code": "theorem_ancestry_broken",
+      "object_id": "risk_analysis_cycle_0006",
+      "read": "ancestor assessment failed for risk_analysis_cycle_0006"
+    },
+    {
+      "code": "self_description_law_witness_not_closed",
+      "object_id": "predicate_family_extensibility",
+      "read": "law assessment failed for predicate_family_extensibility"
+    },
+    {
+      "code": "self_description_law_witness_not_closed",
+      "object_id": "residue_driven_next_route",
+      "read": "law assessment failed for residue_driven_next_route"
+    },
+    {
+      "code": "runtime_phase_witness_not_closed",
+      "object_id": "GENERATE",
+      "read": "phase assessment failed for GENERATE"
+    },
+    {
+      "code": "runtime_phase_witness_not_closed",
+      "object_id": "SORT",
+      "read": "phase assessment failed for SORT"
+    },
+    {
+      "code": "runtime_phase_witness_not_closed",
+      "object_id": "COMPILE",
+      "read": "phase assessment failed for COMPILE"
+    },
+    {
+      "code": "self_description_fixed_point_failure",
+      "read": "descendant ledger did not recover the declared owner class"
+    }
+  ],
+  "law_assessments": [
+    {
+      "law_id": "common_cause_non_erasure",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "law_id": "disagreement_non_erasure",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0005"
+      ]
+    },
+    {
+      "law_id": "domain_binding_interface_commutation",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0002"
+      ]
+    },
+    {
+      "law_id": "evidence_non_creation",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0003"
+      ]
+    },
+    {
+      "law_id": "operational_invariant_primacy",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001"
+      ]
+    },
+    {
+      "law_id": "predicate_family_extensibility",
+      "residue_codes": [
+        "self_description_law_witness_not_closed"
+      ],
+      "state": "REJECTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0006"
+      ]
+    },
+    {
+      "law_id": "recoverable_risk_ancestry",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002"
+      ]
+    },
+    {
+      "law_id": "residue_driven_next_route",
+      "residue_codes": [
+        "self_description_law_witness_not_closed"
+      ],
+      "state": "REJECTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0003",
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "law_id": "typed_measure_noncollapse",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0004"
+      ]
+    },
+    {
+      "law_id": "unlicensed_closure_obstruction",
+      "residue_codes": [],
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0007"
+      ]
+    }
+  ],
+  "next_routes": [
+    "instantiate_feedback_cycle_graphs",
+    "seat_control_effectiveness_and_recovery_adapters",
+    "seat_common_cause_joint_likelihood_adapters",
+    "replay_self_description_against_new_domains_and_future_cycles"
+  ],
+  "owner_class_digest": "4be205372423ad04da2c7d4716644db053447f85b4c60f6b7365757c34b293ec",
+  "phase_assessments": [
+    {
+      "phase": "COMPILE",
+      "residue_codes": [
+        "runtime_phase_witness_not_closed"
+      ],
+      "role": "seat executable catalogs and receipts while emitting carried residue and next admissible routes",
+      "state": "REJECTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0003",
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "phase": "GENERATE",
+      "residue_codes": [
+        "runtime_phase_witness_not_closed"
+      ],
+      "role": "project operational invariants through admitted pressure routes into possible boundary-violation descendants",
+      "state": "REJECTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "phase": "RECOVER",
+      "residue_codes": [],
+      "role": "reconstruct invariant owners, ancestry, reconciliation scope, and shared parents from descendants",
+      "state": "ADMITTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0007"
+      ]
+    },
+    {
+      "phase": "SORT",
+      "residue_codes": [
+        "runtime_phase_witness_not_closed"
+      ],
+      "role": "preserve real separators while classifying evidence, likelihood kinds, conflicts, predicates, common causes, and residue",
+      "state": "REJECTED",
+      "witness_cycle_ids": [
+        "risk_analysis_cycle_0003",
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ]
+    }
+  ],
+  "recovered_owner_projection": {
+    "law_ids": [
+      "common_cause_non_erasure",
+      "disagreement_non_erasure",
+      "domain_binding_interface_commutation",
+      "evidence_non_creation",
+      "operational_invariant_primacy",
+      "recoverable_risk_ancestry",
+      "typed_measure_noncollapse",
+      "unlicensed_closure_obstruction"
+    ],
+    "operator_identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phase_ids": [
+      "RECOVER"
+    ],
+    "runtime_factorization": "C_o_R_o_S_o_G",
+    "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+    "universality_boundaries": {
+      "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+      "causal_completeness": false,
+      "complete_risk_enumeration": false,
+      "guaranteed_finite_termination": false,
+      "unique_best_method": false,
+      "universal_probability_model": false,
+      "universal_risk_ranking": false
+    },
+    "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+  },
+  "schema": "pie-risk-analysis-recovered-self-description-v0.1",
+  "self_description_fixed_point": false,
+  "source_spec_digest": "c1ee450cdcaff2f28f2e386e04aca4e4d2d6dc839b1487a52c8574099dbb63d7",
+  "state": "REJECTED",
+  "theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "typed_reorganization_witness": {
+    "cause_deletion_non_erasing": true,
+    "common_cause_bundle_seated": true,
+    "default_factorization_withheld": true,
+    "dependence_not_overclaimed": true,
+    "false_control_independence_rejected": true,
+    "read": "the sorted obstruction profile recovered a common-cause owner without erasing descendant risks",
+    "state": "ADMITTED"
+  },
+  "universality_read": "conditional domain-neutral instantiation interface; all factual risk claims remain domain-bound"
+}

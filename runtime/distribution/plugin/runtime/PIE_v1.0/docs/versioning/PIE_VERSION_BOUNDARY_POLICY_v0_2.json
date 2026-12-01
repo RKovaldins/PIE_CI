@@ -1,0 +1,10 @@
+﻿{
+  "schema": "pie_version_boundary_policy_v0_2",
+  "version_question": "Has the governing update object changed enough that the framework must be promoted to PIE_v1.1?",
+  "promotion_rule": {
+    "symbolic_continuity": "split grammar, ten-operator ring, anchor descent, and residue route are preserved",
+    "operational_promotion": "governing update authority is promoted into the lawful analytic-completion sector",
+    "ontological_promotion": "typed incident intake, no-teleology, branch discriminant, and quotient-first generator equivalence become first-class descendants",
+    "decision": "PROMOTE_TO_PIE_V1_1 iff symbolic continuity = 1 and operational_promotion = 1 and ontological_promotion = 1"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema": "pie_core_update_integration_marker_v0_1",
+  "update_id": "core::ReflexivePilePlanDevelopment::v0_1",
+  "date": "2026-10-07",
+  "status": "CORE_SPECIFICATION_AND_SUPPORTED_PLUGIN_RUNTIME_INTEGRATED",
+  "path_base": "PIE_v2.0 workspace; staged_source is relative to this marker's directory",
+  "authority": "DIRECT_USER_REQUEST_TO_UPDATE_CORE_AND_DEFER_PLUGIN_INTEGRATION",
+  "authorization_excerpt": "yes the one you already typed as a core update candidate. it goes. it updates the core. but that creates mismatch-with plugins. but fuck it. finish the update. just mark the files and lets move on.",
+  "transaction_identity": "pie-tx::19387e9b639c565143903945",
+  "inventory_attempt_parent": "pie-tx::6c8e8f0b4d08a0f772cf9c37",
+  "inventory_correction": "Core target and all source/output paths are declared relative to PIE_v1.0, including the new core file outside the PIE_v2.0 workspace.",
+  "core_successor": {
+    "path": "../core/TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+    "staged_source": "CORE_SUCCESSOR_v0_35.txt",
+    "sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+    "parent_path": "../core/TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+    "parent_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5",
+    "installed": true,
+    "kind": "ADDITIVE_CORE_SPECIFICATION_SUCCESSOR",
+    "historical_candidate_suffix": "Preserves the existing core ring's filename convention; user-authorized specification seating is recorded separately from executable integration."
+  },
+  "marked_artifacts": [
+    {
+      "path": "../core/TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+      "role": "CORE_SUCCESSOR_SPECIFICATION",
+      "sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a",
+      "integration": [
+        "PLUGIN_ZP",
+        "DOMAIN_ZS",
+        "PLUGIN_RUNTIME"
+      ]
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+      "role": "TYPED_META_PROCESS_SOURCE",
+      "sha256": "ab2a7d1112064d3af476327ef2c2200d0e361f1f10b5ca5ecd470d62f39c5e38",
+      "integration": [
+        "PLUGIN_ZP",
+        "DOMAIN_ZS",
+        "PLUGIN_RUNTIME"
+      ],
+      "interpretation": "Use the initial-description ancestry correction recorded in the successor and reasoning record; do not require a not-yet-created steps-1-to-5 trace."
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/META_PROCESS_REASONING_RECORD_v0_1.json",
+      "role": "DESCRIPTION_ANCESTRY_AND_CORRECTIONS",
+      "sha256": "90432020c16e56c1ed065263fba86120553961d1691a5146ba724e821f42ce7c",
+      "integration": [
+        "PLUGIN_ZP",
+        "DOMAIN_ZS",
+        "PLUGIN_RUNTIME"
+      ]
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/GENERATION_LINEAGE_RECOVERY_v0_1.json",
+      "role": "GEN2_PARENT_AND_CONSTRUCTION_BINDING",
+      "sha256": "590f4d3123c186e9a6bbfdc397bca1317f9f2e0b481395485370eb799727c19d",
+      "integration": [
+        "PLUGIN_ZP",
+        "DOMAIN_ZS",
+        "PLUGIN_RUNTIME"
+      ]
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/STEP_6_CORE_PATH_RETURN_v0_1.json",
+      "role": "HISTORICAL_DESCRIPTION_SEATING_RECEIPT",
+      "sha256": "3fa116343a96a3c31c01fcdce1fc1079b833b90ce85c0f746a9b087b91fa16f3",
+      "integration": [
+        "PLUGIN_RUNTIME_LINEAGE"
+      ],
+      "interpretation": "Evidence of the earlier candidate-seating action, not execution of the described process."
+    }
+  ],
+  "deferred_integration": {
+    "PLUGIN_ZP": "Supported v35 candidate routing, description/enactment and actual-return laws now execute in the frozen backend reference and recover in fresh pie-plugin-solver startup. Full core translation remains outside this scope.",
+    "DOMAIN_ZS": "Actual typed domain models and recoverable parent heads retained; a namespaced current premise projection also appended to the older standalone MCP store without replacing its parent.",
+    "PLUGIN_RUNTIME": "Typed forcing recovery, located composition compilation, actual intermediate transport, Ratio return binding, cache admission, monitor deltas and durable hook referents execute.",
+    "synchronization": "Supported shared protected coordinates checked; same core/operator byte anchors retained. Whole-model identity not imposed.",
+    "remaining": [
+      "Full v35 laws beyond the recorded supported projection",
+      "Inherited untyped v34 router rebase",
+      "Codex app restart to reload MCP tools/startup"
+    ],
+    "execute_now": false
+  },
+  "known_mismatch": {
+    "expected_core": "TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE",
+    "observed_backend_core_before_update": "TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE",
+    "operators_sha256_unchanged": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+    "resolved": true,
+    "resolution_scope": "Backend and supported forcing projection now use the recorded v35 core; this is not a claim that every inherited untyped actuation rule has been rebased.",
+    "legacy_untyped_router": "Still v0.34 and explicitly reported as inherited."
+  },
+  "verification": {
+    "source_hashes_checked": true,
+    "installed_core_equals_staged_bytes": true,
+    "core_parent_unchanged": true,
+    "operator_parent_unchanged": true,
+    "original_pile_unchanged": true,
+    "original_candidate_unchanged": true,
+    "typed_relations_present": true,
+    "candidate_description_execution": false,
+    "steps_1_to_5_executed": false,
+    "new_core_model_integrated": "SUPPORTED_PROJECTION_ONLY",
+    "plugins_modified": true,
+    "live_runtime_activated": true,
+    "focused_tests_passed": 66,
+    "actual_mcp_cold_warm_changed_interface_passed": true,
+    "generated_composition_executed_bound_and_reused": true,
+    "native_zoo_and_matched_hessian_returns_passed": true,
+    "cache_and_domain_parent_recovered_after_restart": true,
+    "fresh_protected_process_solve_checked": true,
+    "full_core_projection_claimed": false,
+    "new_core_successor_promoted_in_this_implementation": false
+  },
+  "historical_initial_deferral": {
+    "date": "2026-10-06",
+    "status": "CORE_SPECIFICATION_UPDATED_PLUGIN_INTEGRATION_PENDING",
+    "deferred_integration": {
+      "PLUGIN_ZP": "PENDING: project the successor's actual typed process/meta routing and reflexive development relations into the frozen system model, retaining the prior generation.",
+      "DOMAIN_ZS": "PENDING: rebase the mutable development-domain descendant against that new system reference through its typed comparison interface; do not equate its structure with Z^P.",
+      "PLUGIN_RUNTIME": "PENDING: bind candidate-level dispatch, typed plan/result re-admission and description-refinement return to callable tools and retained ancestry. Preserve the process/meta split.",
+      "synchronization": "PENDING: verify the integrated system/domain projections and runtime against the same successor and retained source hashes.",
+      "execute_now": false
+    },
+    "verification": {
+      "source_hashes_checked": true,
+      "installed_core_equals_staged_bytes": true,
+      "core_parent_unchanged": true,
+      "operator_parent_unchanged": true,
+      "original_pile_unchanged": true,
+      "original_candidate_unchanged": true,
+      "typed_relations_present": true,
+      "candidate_description_execution": false,
+      "steps_1_to_5_executed": false,
+      "new_core_model_integrated": false,
+      "plugins_modified": false,
+      "live_runtime_activated": false
+    }
+  },
+  "latest_implementation_authority": "User GO: implement the existing pile-collision update and install its supported runtime",
+  "implementation_return": {
+    "path": "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_RETURN_v0_1.json",
+    "sha256": "04b5d9eb8cd4ffa138a4bac97ce135a18a2d11670bde856b48283f7d9aeeb099"
+  }
+}

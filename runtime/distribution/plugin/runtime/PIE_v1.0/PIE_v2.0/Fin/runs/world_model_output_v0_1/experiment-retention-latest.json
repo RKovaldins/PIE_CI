@@ -1,0 +1,185 @@
+{
+  "blueprint_name": "copy-3d03a9319999403be1a55a3a",
+  "close": {
+    "action": "BLUEPRINT",
+    "blueprint_name": "copy-3d03a9319999403be1a55a3a",
+    "built_units": [
+      4826,
+      4827,
+      4828,
+      4829,
+      4830,
+      4831,
+      4832,
+      4833,
+      4834,
+      4835,
+      4836,
+      4837
+    ],
+    "construction_outcome": "PARTIAL",
+    "decision": "SEATED",
+    "evaluation_state": "OBSERVING",
+    "experiment_index": 1,
+    "proposal_id": "088d229166bf0e7bb5754fd668c6ac5f",
+    "structural_residue": "candidate cells did not form one interaction component",
+    "structurally_connected": false,
+    "tick": 2655090
+  },
+  "entity_count_after": 142,
+  "entity_count_before": 130,
+  "missing_units": [],
+  "opened": {
+    "admitted": true,
+    "decision": "PENDING",
+    "effect": {
+      "blueprint_name": "copy-3d03a9319999403be1a55a3a",
+      "ghosts": 13,
+      "kind": "BLUEPRINT",
+      "phase": "PREVIEW",
+      "preview_until_tick": 2653277,
+      "projected_cells": [
+        {
+          "direction": 0,
+          "entity_name": "burner-mining-drill",
+          "item_name": "burner-mining-drill",
+          "position": {
+            "x": -103,
+            "y": 13
+          }
+        },
+        {
+          "direction": 4,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -102.5,
+            "y": 12.5
+          }
+        },
+        {
+          "direction": 4,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -103.5,
+            "y": 12.5
+          }
+        },
+        {
+          "direction": 0,
+          "entity_name": "small-electric-pole",
+          "item_name": "small-electric-pole",
+          "position": {
+            "x": -104.5,
+            "y": 14.5
+          }
+        },
+        {
+          "direction": 4,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -101.5,
+            "y": 12.5
+          }
+        },
+        {
+          "direction": 0,
+          "entity_name": "inserter",
+          "item_name": "inserter",
+          "position": {
+            "x": -105.5,
+            "y": 14.5
+          }
+        },
+        {
+          "direction": 4,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -104.5,
+            "y": 12.5
+          }
+        },
+        {
+          "direction": 8,
+          "entity_name": "inserter",
+          "item_name": "inserter",
+          "position": {
+            "x": -102.5,
+            "y": 11.5
+          }
+        },
+        {
+          "direction": 4,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -105.5,
+            "y": 12.5
+          }
+        },
+        {
+          "direction": 8,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -105.5,
+            "y": 11.5
+          }
+        },
+        {
+          "direction": 0,
+          "entity_name": "small-electric-pole",
+          "item_name": "small-electric-pole",
+          "position": {
+            "x": -101.5,
+            "y": 11.5
+          }
+        },
+        {
+          "direction": 8,
+          "entity_name": "transport-belt",
+          "item_name": "transport-belt",
+          "position": {
+            "x": -106.5,
+            "y": 11.5
+          }
+        },
+        {
+          "direction": 12,
+          "entity_name": "inserter",
+          "item_name": "inserter",
+          "position": {
+            "x": -101.5,
+            "y": 10.5
+          }
+        }
+      ],
+      "unavailable_materials": {}
+    },
+    "generation": 804,
+    "proposal_id": "088d229166bf0e7bb5754fd668c6ac5f",
+    "protocol": "fin-factorio-v0.1"
+  },
+  "post_close_ticks": 243,
+  "proposal_id": "088d229166bf0e7bb5754fd668c6ac5f",
+  "retained_units": [
+    4826,
+    4827,
+    4828,
+    4829,
+    4830,
+    4831,
+    4832,
+    4833,
+    4834,
+    4835,
+    4836,
+    4837
+  ],
+  "schema": "fin-experiment-retention-proof-v0.1",
+  "source_q_dom_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\runs\\world_model_output_v0_1\\live-latest.json",
+  "status": "PERSISTENCE_WITNESSED"
+}

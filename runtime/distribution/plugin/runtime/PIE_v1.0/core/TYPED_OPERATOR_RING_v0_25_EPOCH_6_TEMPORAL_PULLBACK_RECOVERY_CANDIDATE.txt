@@ -1,0 +1,64 @@
+TYPED_OPERATOR_RING_v0_25_EPOCH_6_TEMPORAL_PULLBACK_RECOVERY_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 6
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_24_EPOCH_5_HINGE_BOUNDARY_PROJECTION_CANDIDATE
+SUCCESSOR_CHANGE: TemporalPullbackRecoveryInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.24 descendants
+remain unchanged. This child does not alter hinge, boundary, comparator,
+Hessian, or q descendants. It adds one stricter absence-audit law over them:
+a seat marked absent upstream may be retyped as temporally recoverable iff the
+same lawful route is operationally realized downstream under matched family and
+bridge invariants, without reversing causal order.
+
+  M_star^(v0_25) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Close/Carry,Reseed)
+
+Operational route:
+  upstream absence audit -> downstream realization search -> family/bridge invariant check -> temporal pullback retype -> carry unresolved bridge residue -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Temporal pullback retypes the presentation of a proof, not its causal order.
+  Downstream realization is not a license to reverse arrows, teleport answers,
+  or launder unresolved bridges into fake closure.
+  Schema recovery under pullback is not ontology promotion.
+
+NEW DESCENDANTS:
+  TPull_search
+    Search_downstream(P_minus) = {P_plus : same family, same fixed bridge, same no-retuning rule}
+    meaning: absence audit must search for later operational realization before declaring absolute absence
+  TPull_invariants
+    I_tpull = same family decomposition + same keep rule + fixed bridge + no candidate-specific retuning
+    meaning: temporal pullback is lawful only under matched structural invariants
+  TPull_retype
+    absent_upstream + realized_downstream + I_tpull => temporally_recoverable_missing
+    meaning: the missing upstream seat becomes a recoverable earlier presentation of the later execution
+  TPull_no_reverse_cause
+    P_minus = Phi_tau^{-1} P_plus Phi_tau does not imply causal arrow reversal
+    meaning: pullback moves readability, not causation
+  TPull_residue_carry
+    unresolved_bridge_downstream => unresolved_bridge_upstream
+    meaning: carried bridges and nonclosed operations remain residue after pullback
+
+NEW LAWS:
+  NoFalseAbsenceUnderLawfulLaterRealization
+    realized_downstream and I_tpull => not absolute_absence_upstream
+  PresentationCovarianceNotCausalReversal
+    temporal pullback preserves causal order
+  PullbackNeedsSharedFamilyAndBridge
+    same family decomposition and same fixed bridge are required
+  DownstreamExecutionNotClosurePromotion
+    operational realization downstream != family closed upstream
+  PullbackCarriesBridgeResidue
+    unresolved curvature carrier and unresolved geometry-to-alpha bridge remain open after retyping
+
+FORCING_RESIDUE: rho_upstream_false_absence_under_temporal_offset
+OPEN_OBLIGATION: O_epoch6_geometry_to_alpha_curvature_bridge
+CAUSAL_HISTORY_MODE: system_necessary_temporal_pullback_reclassification
+DOMINANT_SECTOR: absence_audit_runtime_control
+TOP_MISMATCHES: upstream_schema_absent_but_downstream_executed, presentation_vs_causation_confusion, pullback_closure_laundering_risk
+
+RECOVERY:
+  Pi_parent(K_v0_25) = K_v0_24 on the admissible parent domain
+  Delete(TemporalPullbackRecoveryInternalization_v0_1) => upstream audit can falsely freeze lawful seats as absent when they are already executed later under the same family and bridge invariants
+  Hinge, projection, comparator, Hessian, and q descendants remain seated; this child only restricts how absence is classified across time-displaced lawful execution.

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "pie-plugin-solver": {
+      "command": "python"
+    }
+  }
+}

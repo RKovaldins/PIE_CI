@@ -1,0 +1,195 @@
+{
+  "schema": "pie-example-constraint-record-v0.1",
+  "pile_id": "tamagotchi_trace_morph_runtime_pile_v0_1",
+  "unknown": {
+    "question": "What smallest source-bound composition turns a premade virtual-pet shell into a PIE-driven Trace Morph game where Epoch 5 theory traces become collectible evidence-bearing cards?",
+    "status": "OPEN_CONSTRUCTION_TARGET",
+    "unresolved": [
+      "Exact donor UI/event contract has not been locally imported or executed.",
+      "Exact wire-to-eight-coordinate transfer function and recognition criterion are not yet witnessed.",
+      "No sprite morphology implementation or player test has been run.",
+      "The existing Lane B theory-card deck is a schema donor, not an Epoch 5 card conversion."
+    ]
+  },
+  "residents": [
+    {
+      "aptitudo": [
+        "already supplies ordinary pet-game organs",
+        "event-driven seam can carry input and readout"
+      ],
+      "id": "R_premade_pet_shell",
+      "independence_family": "external_virtual_pet_shell",
+      "obligations": [
+        "recover and verify the actual donor contract and license at implementation time",
+        "do not retain its semantic state-transition loop as authority"
+      ],
+      "relation": "proposed external body and presentation carrier",
+      "scope": "UI, EventBus, timers, PWA/offline shell, mini-games, rendering, and persistence retained from a donor such as Meowniverse",
+      "source_ids": [
+        "user_design_capsule"
+      ],
+      "valentia": [
+        "minimizes custom non-semantic game infrastructure"
+      ]
+    },
+    {
+      "aptitudo": [
+        "begin_question returns an action plan with typed closure and carried residue",
+        "observe_step binds before/after state, delta, witness, and transition status",
+        "audit_witness checks presence-recovers-child and deletion-recovers-parent"
+      ],
+      "id": "R_cabbage_world_first_runtime",
+      "independence_family": "installed_world_runtime",
+      "obligations": [
+        "adapt pet-domain events and snapshots without conflating UI state with PIE authority",
+        "retain its nonterminal inquiry and closure distinctions"
+      ],
+      "relation": "installed persistent causal carrier and witness ledger",
+      "scope": "question/campaign continuity, action derivation, begin/observe ordering, structural delta, residue carry, receipts, and causal audit",
+      "source_ids": [
+        "cabbage_runtime_readme",
+        "cabbage_world_first_runtime"
+      ],
+      "valentia": [
+        "can serve as the installed runtime ancestor instead of inventing a new ledger"
+      ]
+    },
+    {
+      "aptitudo": [
+        "supplies card identities and characteristic morph traces",
+        "supplies ancestry and comparison evidence for card backs"
+      ],
+      "id": "R_epoch5_theory_zoo",
+      "independence_family": "epoch5_scientific_atlas",
+      "obligations": [
+        "treat atlas bands and admission as properties of this installed comparison route, not universal scientific rankings",
+        "preserve packet and pair-receipt ancestry"
+      ],
+      "relation": "installed scientific trace population and staged comparison ancestry",
+      "scope": "22 entries, eight shared coordinates, roles, support/delta vectors, residues, Hessian gaps, GR and LambdaCDM stages, packet ancestry, and pair receipts",
+      "source_ids": [
+        "epoch5_theory_atlas"
+      ],
+      "valentia": [
+        "avoids manually authoring disconnected science trivia"
+      ]
+    },
+    {
+      "aptitudo": [
+        "unifies wiring, morphology, theory recognition, and collection in one loop",
+        "turns mismatch into visible residue instead of generic failure"
+      ],
+      "id": "R_trace_morph_projection",
+      "independence_family": "player_interaction_projection",
+      "obligations": [
+        "the socket-to-body mapping is game design, not a scientific claim",
+        "define a witnessed recognition rule and feedback dynamics",
+        "keep every zoo entry collectible regardless of installed admitted/eligible flags"
+      ],
+      "relation": "user-proposed single gameplay mechanic and game-domain projection",
+      "scope": "eight theory coordinates projected to pet sockets; wire graph becomes morph vector; recognized trace becomes collectible card",
+      "source_ids": [
+        "user_design_capsule",
+        "epoch5_theory_atlas"
+      ],
+      "valentia": [
+        "supports intuition-first discovery before theory vocabulary is revealed"
+      ]
+    },
+    {
+      "aptitudo": [
+        "demonstrates that theory state and unresolved residue can already be exported as cards"
+      ],
+      "id": "R_cabbage_theory_card_schema",
+      "independence_family": "installed_card_export",
+      "obligations": [
+        "do not present the Epoch 11 Lane B deck as the Epoch 5 zoo",
+        "define an explicit schema adapter and preserve source version"
+      ],
+      "relation": "existing evidence-bearing card/deck schema donor",
+      "scope": "card closure display, comparison translation, theory identity/version, support weight, and unresolved residue",
+      "source_ids": [
+        "cabbage_theory_card_deck"
+      ],
+      "valentia": [
+        "reduces the new card system to an adapter from Epoch 5 entries and player traces"
+      ]
+    },
+    {
+      "aptitudo": [
+        "supplies acceptance pressures without forcing exact art, toolkit, story, or reward schedule"
+      ],
+      "id": "R_cabbage_game_pressure",
+      "independence_family": "game_design_constraints",
+      "obligations": [
+        "resolve typed absences through witnessed implementations rather than marking them complete in the pile"
+      ],
+      "relation": "existing player-facing constraint set and typed absence ledger",
+      "scope": "readout, input, feedback, progress, carry, export, readable state, low friction, playable intervention, local consequence, recoverable failure, curiosity, and progressive depth",
+      "source_ids": [
+        "cabbage_game_pressure"
+      ],
+      "valentia": [
+        "keeps player-facing requirements visible during runtime composition"
+      ]
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "H_event_to_world_transition",
+      "joint_obligations": [
+        "bind feed/play/clean/sleep/medicine/time and wire events to typed begin/observe packets, then return witnessed deltas and residue through the shell event surface"
+      ],
+      "members": [
+        "R_premade_pet_shell",
+        "R_cabbage_world_first_runtime"
+      ]
+    },
+    {
+      "id": "H_wire_to_morph_trace",
+      "joint_obligations": [
+        "define and witness the wire-graph to eight-coordinate morph-vector map while retaining open and mismatched wires as residue"
+      ],
+      "members": [
+        "R_trace_morph_projection",
+        "R_epoch5_theory_zoo",
+        "R_cabbage_world_first_runtime"
+      ]
+    },
+    {
+      "id": "H_trace_to_card_crystallization",
+      "joint_obligations": [
+        "recover a distinct theory trace without converting atlas fit into universal truth, then emit a versioned card with ancestry, player wiring, and unresolved residue"
+      ],
+      "members": [
+        "R_trace_morph_projection",
+        "R_epoch5_theory_zoo",
+        "R_cabbage_theory_card_schema"
+      ]
+    },
+    {
+      "id": "H_player_visible_causal_loop",
+      "joint_obligations": [
+        "make each player connection produce an immediate locally visible morph/readout and a recoverable trace-backed consequence"
+      ],
+      "members": [
+        "R_premade_pet_shell",
+        "R_cabbage_world_first_runtime",
+        "R_trace_morph_projection",
+        "R_cabbage_game_pressure"
+      ]
+    },
+    {
+      "id": "H_ancestry_persistence_and_audit",
+      "joint_obligations": [
+        "persist observation, action, consequence, residue, atlas source identity, pair-receipt ancestry, and card version so later replay can distinguish source contribution from game projection"
+      ],
+      "members": [
+        "R_cabbage_world_first_runtime",
+        "R_epoch5_theory_zoo",
+        "R_cabbage_theory_card_schema"
+      ]
+    }
+  ],
+  "scope": "PORTABLE_DEMAND_PROJECTION_NOT_A_NEW_FACTORY_RECEIPT"
+}

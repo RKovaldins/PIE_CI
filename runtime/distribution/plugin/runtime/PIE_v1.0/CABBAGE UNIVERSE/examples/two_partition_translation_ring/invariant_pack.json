@@ -1,0 +1,42 @@
+﻿{
+  "schema": "pie-invariant-pack-v0.1",
+  "pack_id": "two_partition_translation_ring_v0_1",
+  "target_runtime": "binary_periodic_transport",
+  "invariants": {
+    "state_domain": "binary",
+    "topology": "periodic_1d_ring",
+    "conserved_quantities": ["occupied_cell_count"],
+    "causal_radius": 1,
+    "deterministic": true,
+    "recovery": {
+      "kind": "exact_state",
+      "after_steps": 32
+    },
+    "partitioning": {
+      "shared_support": "same_periodic_ring",
+      "translation_family": "affine_mod_n",
+      "trace_budget_kind": "global_full_state_per_tick"
+    }
+  },
+  "initial_conditions": {
+    "cell_count": 32,
+    "occupied_cells": [0, 3, 9],
+    "orientation": 1,
+    "partitions": [
+      {
+        "id": "A",
+        "anchor": 0,
+        "orientation": 1,
+        "readout_kind": "binary_index_frame",
+        "local_view": "full_ring"
+      },
+      {
+        "id": "B",
+        "anchor": 8,
+        "orientation": -1,
+        "readout_kind": "binary_index_frame",
+        "local_view": "full_ring"
+      }
+    ]
+  }
+}

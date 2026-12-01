@@ -1,0 +1,16 @@
+test_changed_duplicate_conflict (test_verification_gate.Controls.test_changed_duplicate_conflict) ... ok
+test_correct_patch_actual_trial (test_verification_gate.Controls.test_correct_patch_actual_trial) ... ok
+test_duplicate_reuses_exact_return (test_verification_gate.Controls.test_duplicate_reuses_exact_return) ... ok
+test_interrupted_recovery_no_redispatch (test_verification_gate.Controls.test_interrupted_recovery_no_redispatch) ... ok
+test_misleading_claim_not_execution (test_verification_gate.Controls.test_misleading_claim_not_execution) ... ok
+test_native_action_ready_not_execution (test_verification_gate.Controls.test_native_action_ready_not_execution) ... ok
+test_no_default_collision_or_fibre_substitution (test_verification_gate.Controls.test_no_default_collision_or_fibre_substitution) ... ok
+test_stale_source_never_dispatches (test_verification_gate.Controls.test_stale_source_never_dispatches) ... ok
+test_tampered_receipt_refused (test_verification_gate.Controls.test_tampered_receipt_refused) ... ok
+test_uncovered_interface (test_verification_gate.Controls.test_uncovered_interface) ... ok
+test_wrong_patch_actual_trial (test_verification_gate.Controls.test_wrong_patch_actual_trial) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 8.626s
+
+OK

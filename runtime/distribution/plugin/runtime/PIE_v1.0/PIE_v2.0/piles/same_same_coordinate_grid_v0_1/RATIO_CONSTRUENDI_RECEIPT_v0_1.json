@@ -1,0 +1,287 @@
+{
+  "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+  "generated_at": "2026-10-06T16:44:49.551843+00:00",
+  "pile_id": "same_same_coordinate_grid_v0_1",
+  "historical_parent_epoch": "EPOCH 5 same-same comparison; historical atlases and Fin runtime descendants",
+  "unknown": "How do source-derived coordinates and ancestry recover the conditions/forcing trace that make an already-known tool or composition necessary for a current obligation, without routine reinvention or arbitrary similarity-based selection?",
+  "source_integrity": {
+    "status": "VALID",
+    "failures": []
+  },
+  "specification": {
+    "status": "VALID",
+    "failures": []
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "candidate_fiber": {
+    "state": "UNINSTANTIATED_CANDIDATE_FIBER",
+    "evaluated_count": 0,
+    "survivors": [],
+    "open_by_candidate": {},
+    "rejected": [],
+    "minimal_sufficient_pile": null
+  },
+  "constituent_intake": {
+    "state": "CONSTITUENT_EXACT_COVER_ADMITTED",
+    "count": 31,
+    "ids": [
+      "C_request",
+      "C_ratio",
+      "C_gauge",
+      "C_zoo_packet",
+      "C_zoo_comparator",
+      "C_zoo_index",
+      "C_zoo_pile",
+      "C_zoo_ledger",
+      "C_staged_atlas",
+      "C_staged_receipt",
+      "C_runtime_atlas",
+      "C_atlas_cli",
+      "C_sort2",
+      "C_sort_exact",
+      "C_cache",
+      "C_assistant",
+      "C_cache_readme",
+      "C_cache_tests",
+      "C_cross_tool",
+      "C_cross_comparator",
+      "C_cross_receipt",
+      "C_response_tool",
+      "C_lane_arity",
+      "C_rank_atlas",
+      "C_physics_atlas",
+      "C_sector_atlas",
+      "C_field_atlas",
+      "C_inventory",
+      "C_runtime_status",
+      "C_forcing_request",
+      "C_forcing_spec"
+    ],
+    "direct_compile_forbidden": true,
+    "resident_support_complete": true
+  },
+  "valere": [
+    {
+      "resident_id": "K_history",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "all_located_references_retained",
+        "coverage_residue_explicit",
+        "demand_linked_to_source"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_composition",
+        "E_grid",
+        "E_pressure"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_zoo",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "packet_axes_and_units_explicit",
+        "source_inference_user_connection_separate"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_curvature",
+        "E_grid"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_lineage",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "ancestry_not_filename_guess",
+        "coordinate_id_label_and_witness_recoverable",
+        "copied_source_not_independent_evidence"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_composition",
+        "E_force",
+        "E_grid",
+        "E_reuse"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_cache",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "intent_implementation_live_state_separate",
+        "mechanism_contract_and_forcing_trace_retained",
+        "route_certification_not_result_certification",
+        "stale_dependencies_invalidate_reuse"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_force",
+        "E_pressure",
+        "E_reuse"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_hessian",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "actual_action_and_basis_named",
+        "arity_one_not_pair_witness",
+        "perturbation_and_normalization_recoverable"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_curvature"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_comparison",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "chart_and_gauge_declared",
+        "grid_not_already_implemented",
+        "transition_or_noncomparability_retained"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_curvature",
+        "E_force",
+        "E_grid",
+        "E_reuse"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    },
+    {
+      "resident_id": "K_forcing",
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "composition_parts_and_interfaces_witnessed",
+        "current_premises_and_trace_transport_checked",
+        "elimination_scope_and_survivor_resolution_retained",
+        "formal_context_and_unencoded_input_partitioned",
+        "missing_trace_interface_or_realization_located",
+        "plural_survivors_not_arbitrarily_collapsed"
+      ],
+      "shared_obligations_touched": [],
+      "hyperedges_broken_by_ablation": [
+        "E_composition",
+        "E_force",
+        "E_reuse"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES"
+    }
+  ],
+  "joint_edges": [
+    {
+      "id": "E_grid",
+      "members": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Locate artifacts and reference structures through witnessed ancestry and explicit charts."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_curvature",
+      "members": [
+        "K_zoo",
+        "K_hessian",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "A theory response and a lane action require declared coordinates and lawful transport before curvature comparison."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_reuse",
+      "members": [
+        "K_lineage",
+        "K_cache",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Reuse a known realization only through recovered current conditions/forcing trace, chart transport, dependency validity and retained certificate scope."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_pressure",
+      "members": [
+        "K_history",
+        "K_cache"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Original demand, existing implementation and current return must remain distinguishable."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_force",
+      "members": [
+        "K_forcing",
+        "K_lineage",
+        "K_cache",
+        "K_comparison"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Coordinate lookup and ancestry pullback recover the necessary cached tool/composition from witnessed elimination, not names, proximity or past success."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    },
+    {
+      "id": "E_composition",
+      "members": [
+        "K_forcing",
+        "K_lineage",
+        "K_history"
+      ],
+      "relation": "JOINT_OBLIGATION",
+      "joint_obligations": [
+        "Known component operations compose only with a recovered intermediate obligation, invariant-preserving interface and ordered forcing ancestry."
+      ],
+      "status": "CONSTRUCTION_PRESSURE_NOT_ALREADY_WITNESSED"
+    }
+  ],
+  "residue": [
+    "Coordinate-grid realization not supplied: this is the requested pile, not a plugin implementation.",
+    "Literal atlas inventory cannot read denied vendor directories or decode archive/PDF interiors.",
+    "The retained status snapshot reports zero cache entries; the inspected ordinary route_task path bypasses it. Broader forcing-trace/composition reuse is not witnessed.",
+    "Packet response weights count textual clauses/tokens; they are not automatically measured physical response.",
+    "Fresh refresh_changed replay sorted four files but recovered no module-import ancestry edges; shared-symbol neighbors are not those missing edges.",
+    "Plugin routing returned ACTUATION_REFUSED/under_specified for the inventory; direct exact tool APIs carried this intake.",
+    "Known tool basis is an admitted premise, not a newly complete enumeration; forcing traces and their executable checker remain to be recovered/instantiated.",
+    "candidate realizations not yet supplied"
+  ],
+  "next_pressure": "generate candidate with dynamics, readout maps, construction procedure, and residue; then execute and perturb it",
+  "closure": "CONSTRAINT_PILE_COMPILED_CANDIDATE_FIBER_OPEN",
+  "generation": 5,
+  "parent_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\constraint_pile_factory_v0_1\\same_same_coordinate_grid_v0_1\\generation_0004_v0_1.json"
+}

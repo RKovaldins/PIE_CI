@@ -1,0 +1,148 @@
+{
+  "schema": "pie_translation_scrub_gate_v0_1",
+  "date": "2026-08-20",
+  "tool_surface": "Scrub",
+  "direct_read": "typed intake legality gate for symbols before core admission",
+  "ledger": "instructions\\translation_correction_ledger_v0_1.json",
+  "entry_count": 37,
+  "enforced": [
+    "class -> orchestrator/run_pie_actuation_bridge_v0_1.py::SURFACE_INTERNAL_FACES",
+    "promote -> tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES",
+    "seat -> tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES",
+    "residue -> tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES",
+    "failure -> tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES",
+    "operation -> orchestrator/run_pie_actuation_bridge_v0_1.py::SURFACE_INTERNAL_SEPARATORS",
+    "receipt -> tools/run_translation_scrub_gate_v0_1.py::aspect_violations"
+  ],
+  "enforced_count": 7,
+  "unenforced": [
+    "ancestor",
+    "axiom",
+    "carry",
+    "close",
+    "constraint",
+    "cut",
+    "derive",
+    "equal",
+    "face",
+    "field",
+    "force",
+    "forced",
+    "generate",
+    "identity",
+    "invariant",
+    "is",
+    "key",
+    "law",
+    "open",
+    "owner",
+    "parent",
+    "pressure",
+    "primitive",
+    "read",
+    "recover",
+    "route",
+    "run",
+    "state",
+    "what",
+    "witness"
+  ],
+  "unenforced_count": 30,
+  "broken_enforcement_claims": [],
+  "aspect_violations": [],
+  "value_face_scan": {
+    "faced": {
+      "failure_kind": 1,
+      "state": 595,
+      "governor_stage": 1029,
+      "closure": 1763
+    },
+    "empty": {
+      "closure": 478
+    },
+    "foreign": {
+      "state": {
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_state_epoch_3_cycle_15.png": {
+          "count": 2,
+          "first_seen": "runs\\cross_lane_comparator_apparatus_v0_1\\comparator_apparatus_C_v0_1.json"
+        },
+        "missing": {
+          "count": 99,
+          "first_seen": "runs\\external_random_paper_intake_v0_1\\sorted\\sort_receipt_v0_4\\empty_seats_v0_4.json"
+        },
+        "PASS": {
+          "count": 39,
+          "first_seen": "runs\\honest_self_improvement_harness_v0_1\\honest_self_improvement_harness_receipt_v0_1.json"
+        },
+        "occupied": {
+          "count": 85,
+          "first_seen": "runs\\pie_repository_sort_v0_1\\pie_repository_sort_receipt_v0_1.json"
+        },
+        "empty": {
+          "count": 24,
+          "first_seen": "runs\\pie_repository_sort_v0_4\\empty_seats_v0_4.json"
+        }
+      },
+      "governor_stage": {
+        "ACTIVE_FOLLOW_ON_OPEN": {
+          "count": 9,
+          "first_seen": "runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_ablation_read_v0_1.json"
+        }
+      },
+      "closure": {
+        "proof_admitted_route_v0_1": {
+          "count": 2,
+          "first_seen": "runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_source_turn_v0_1.json"
+        }
+      }
+    }
+  },
+  "unwritten_faces": [
+    "is_tau_-1_unwritten"
+  ],
+  "typed_read": "a split written only in prose does not gate anything; the token still quotients its faces at every occurrence until a site-keyed map in code carries the face",
+  "next_action_class": "symbol_scrub_rerun",
+  "closure": "OPEN_CARRIED",
+  "carried_residue": [
+    "split_unenforced_for_ancestor",
+    "split_unenforced_for_axiom",
+    "split_unenforced_for_carry",
+    "split_unenforced_for_close",
+    "split_unenforced_for_constraint",
+    "split_unenforced_for_cut",
+    "split_unenforced_for_derive",
+    "split_unenforced_for_equal",
+    "split_unenforced_for_face",
+    "split_unenforced_for_field",
+    "split_unenforced_for_force",
+    "split_unenforced_for_forced",
+    "split_unenforced_for_generate",
+    "split_unenforced_for_identity",
+    "split_unenforced_for_invariant",
+    "split_unenforced_for_is",
+    "split_unenforced_for_key",
+    "split_unenforced_for_law",
+    "split_unenforced_for_open",
+    "split_unenforced_for_owner",
+    "split_unenforced_for_parent",
+    "split_unenforced_for_pressure",
+    "split_unenforced_for_primitive",
+    "split_unenforced_for_read",
+    "split_unenforced_for_recover",
+    "split_unenforced_for_route",
+    "split_unenforced_for_run",
+    "split_unenforced_for_state",
+    "split_unenforced_for_what",
+    "split_unenforced_for_witness",
+    "unfaced_value_closure=proof_admitted_route_v0_1_x2",
+    "unfaced_value_governor_stage=ACTIVE_FOLLOW_ON_OPEN_x9",
+    "unfaced_value_state=C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\ca_state_epoch_3_cycle_15.png_x2",
+    "unfaced_value_state=PASS_x39",
+    "unfaced_value_state=empty_x24",
+    "unfaced_value_state=missing_x99",
+    "unfaced_value_state=occupied_x85",
+    "empty_faced_field_closure_x478",
+    "is_tau_-1_unwritten"
+  ],
+  "verdict": "TRANSLATION_SCRUB_OPEN_CARRIED"
+}

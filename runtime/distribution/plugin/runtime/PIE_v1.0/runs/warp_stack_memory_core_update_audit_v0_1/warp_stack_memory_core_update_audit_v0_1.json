@@ -1,0 +1,90 @@
+{
+  "schema": "pie_registry_extension_audit_v0_1",
+  "generated_at": "2026-08-20T16:32:02.375868+00:00",
+  "candidate": "interface_measurement_registry_extension",
+  "extends": "interface_measurement_registry_v0_1",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE",
+  "audit_question": "Can the seated interface measurement registry extend from four slots to six -- adding a built depth warp whose imported constants are carried as residue rather than as content, and a built ten-layer line element whose layer count is the ring count and whose zero-depth limit returns it -- without editing a seated slot, without promoting any measurement above runtime closure, without restoring Lambda to primitive status, with each new status assigned by the seated receipt gate rather than by the package, and with the forced descendants named and excluded?",
+  "checks": {
+    "seated_registry_file_exists": true,
+    "seated_registry_verdict_is_seated": true,
+    "seated_registry_has_four_slots": true,
+    "reality_metric_already_seated_as_m3": true,
+    "package_declares_extension_not_founding": true,
+    "package_uses_core_schema": true,
+    "m3_equation_verbatim_from_seated_registry": true,
+    "m3_status_not_upgraded_by_package": true,
+    "seated_slots_not_redefined": true,
+    "children_not_parents_rule_carried": true,
+    "descendants_without_promotion_declared": true,
+    "new_slots_inherit_seated_ancestry_parent": true,
+    "runtime_parent_unchanged": true,
+    "m5_has_no_stored_receipt": true,
+    "m5_status_matches_gate_outcome": true,
+    "m5_source_mode_admits_no_check": true,
+    "m6_source_mode_admits_built_origin": true,
+    "no_slot_claims_derived_standing": true,
+    "three_slots_readable": true,
+    "slot_equations_pairwise_distinct": true,
+    "m3_is_a_ratio_not_a_warp": true,
+    "m5_is_single_exponential": true,
+    "m6_is_sum_of_exponentials": true,
+    "distinctness_stage_present": true,
+    "imported_constants_absent_from_m5_slot": true,
+    "imported_constants_kept_as_residue": true,
+    "shape_survives_the_rank_quotient": true,
+    "shape_rule_carried": true,
+    "no_theory_names_in_slot_content": true,
+    "no_invented_ordinal_labels": true,
+    "symbol_bindings_declared": true,
+    "stack_form_in_source": true,
+    "crystalline_becomes_background": true,
+    "warp_form_in_source": true,
+    "layer_count_parsed_from_ring": true,
+    "current_core_preserves_ring": true,
+    "no_eleventh_layer": true,
+    "lambda_seated_in_ring": true,
+    "lambda_stays_demoted": true,
+    "depth_scale_seated": true,
+    "m3_crossover_holds_for_all_n": true,
+    "m6_zero_depth_returns_ring_count": true,
+    "m6_decays_with_depth": true,
+    "harmonic_rates_ordered": true,
+    "descendant_declaration_present": true,
+    "descendant_slots_carried_unseated": true,
+    "no_descendant_content_leaked": true,
+    "pullback_stage_present": true
+  },
+  "failed_checks": [],
+  "gate_outcome": {
+    "m_5": {
+      "stored_receipts": [],
+      "gate_status": "CARRIED_UNSEATED_DESCENDANT",
+      "declared_status": "CARRIED_UNSEATED_DESCENDANT"
+    },
+    "m_6": {
+      "stored_receipts": [],
+      "declared_status": "CARRIED_BUILT_SOURCE",
+      "executed_check": "zero_depth_pullback"
+    }
+  },
+  "leaked_descendant_terms": [],
+  "computed": {
+    "layers_parsed_from_ring": 10,
+    "W_at_0": 10.0,
+    "W_at_1_recurrence": 3.291778,
+    "m3_crossovers": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0
+    }
+  },
+  "verdict": "CORE_UPDATE_CANDIDATE_PASS",
+  "direct_read": "48/48 checks pass; registry extends 4 -> 6 slots; m_3 verbatim from the seated registry; W(0)=10.0 against 10 ring operators; m_5 held unseated by the gate on 0 stored receipts",
+  "carried_residue": [
+    "m_5_unreceipted_built_form",
+    "m_3_session_source_not_derived_receipt"
+  ]
+}

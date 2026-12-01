@@ -1,0 +1,238 @@
+{
+  "catalog_id": "risk_catalog__controlled_access_service_v0_1",
+  "domain_binding": {
+    "binding_note": "A nonnumeric replay domain for Cycle 0003 evidence admission.",
+    "domain_id": "controlled_access_service_example",
+    "domain_label": "generic controlled-access service"
+  },
+  "evidence_assessment": {
+    "assessment_time": "2026-08-11T12:05:00+03:00",
+    "default_max_age_seconds": 900,
+    "invariant_states": [
+      {
+        "current_evidence_ids": [],
+        "invariant_id": "authorized_access_enabled",
+        "state": "NO_CURRENT_ADMISSIBLE_EVIDENCE",
+        "withheld_or_rejected_evidence_ids": [
+          "fresh_authorization_hold",
+          "stale_authorization_breach"
+        ]
+      },
+      {
+        "current_evidence_ids": [
+          "fresh_mode_breach"
+        ],
+        "invariant_id": "service_mode_supported",
+        "state": "BREACH_OBSERVED",
+        "withheld_or_rejected_evidence_ids": []
+      }
+    ],
+    "records": [
+      {
+        "evidence_id": "fresh_authorization_hold",
+        "invariant_id": "authorized_access_enabled",
+        "read": "source identity, original record, capture method, and transformation chain are required",
+        "record_digest": "b26ca7c00f2b18af54c0ac9f9db1675b144a15bcc4c7174eae037de2b579d39e",
+        "residue_code": "evidence_provenance_missing",
+        "state": "REJECTED_EVIDENCE_PROVENANCE_MISSING"
+      },
+      {
+        "age_seconds": 120.0,
+        "evidence_id": "fresh_mode_breach",
+        "invariant_id": "service_mode_supported",
+        "observable_id": "operating_mode_signal",
+        "observed_at": "2026-08-11T12:03:00+03:00",
+        "provenance_edge": "source::mode_monitor_b::mode-b-120300->evidence::fresh_mode_breach",
+        "read": "fresh typed observation admitted against the oriented invariant boundary",
+        "record_digest": "7aa299d26e0d5dddf7dd29f2affb1e2b1653943f3679fec2d308d28d58463f41",
+        "residue_code": null,
+        "state": "ADMITTED_BREACH"
+      },
+      {
+        "age_seconds": 7500.0,
+        "evidence_id": "stale_authorization_breach",
+        "historical_predicate_read": "BREACH",
+        "invariant_id": "authorized_access_enabled",
+        "observable_id": "authorization_state_signal",
+        "observed_at": "2026-08-11T10:00:00+03:00",
+        "provenance_edge": "source::access_monitor_a::access-a-100000->evidence::stale_authorization_breach",
+        "read": "typed historical evidence is withheld from current-state authority",
+        "record_digest": "7b274085cae809f804237473e584ec8bce518277cd02030b545c9f6b47971f88",
+        "residue_code": "evidence_stale",
+        "state": "WITHHELD_STALE"
+      }
+    ]
+  },
+  "relative_completeness_domain": {
+    "claim": "complete_only_if_admitted_pressure_family_covers_all_admitted_reachable_violation_routes",
+    "invariant_ids": [
+      "authorized_access_enabled",
+      "service_mode_supported"
+    ],
+    "pressure_ids": [
+      "authorization_route_revocation",
+      "unsupported_mode_transition"
+    ]
+  },
+  "residue": [
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation"
+    },
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "the catalog is complete only relative to the admitted pressure family"
+    },
+    {
+      "code": "evidence_provenance_missing",
+      "evidence_id": "fresh_authorization_hold",
+      "read": "source identity, original record, capture method, and transformation chain are required"
+    },
+    {
+      "code": "evidence_stale",
+      "evidence_id": "stale_authorization_breach",
+      "read": "typed historical evidence is withheld from current-state authority"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "authorized_access_enabled->risk__authorized_access_enabled__authorization_route_revocation",
+      "category": {
+        "category_id": "access_control__authorized_route_unavailable",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared controlled-access operation cannot be provided.",
+        "end_state_id": "authorized_route_unavailable",
+        "severity_ordinal": 4
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [],
+        "invariant_id": "authorized_access_enabled",
+        "state": "NO_CURRENT_ADMISSIBLE_EVIDENCE",
+        "structural_risk_identity_unchanged": true,
+        "withheld_or_rejected_evidence_ids": [
+          "fresh_authorization_hold",
+          "stale_authorization_breach"
+        ]
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "authorization_state_signal"
+      ],
+      "parent_invariant_digest": "6a61f8456a0078fa6651a5dd79655628c4cf0970e2c0e553c0e1c410ce5ef261",
+      "parent_invariant_id": "authorized_access_enabled",
+      "pressure_id": "authorization_route_revocation",
+      "pressure_kind": "boolean_state_loss",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      }
+    },
+    {
+      "ancestry_edge": "service_mode_supported->risk__service_mode_supported__unsupported_mode_transition",
+      "category": {
+        "category_id": "service_operation__unsupported_operating_state",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared service operation is outside its supported state.",
+        "end_state_id": "unsupported_operating_state",
+        "severity_ordinal": 3
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "fresh_mode_breach"
+        ],
+        "invariant_id": "service_mode_supported",
+        "state": "BREACH_OBSERVED",
+        "structural_risk_identity_unchanged": true,
+        "withheld_or_rejected_evidence_ids": []
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "operating_mode_signal"
+      ],
+      "parent_invariant_digest": "a01251049edb49db4ed76344be1d68f3db248b7f0f254279951c395df21a935d",
+      "parent_invariant_id": "service_mode_supported",
+      "pressure_id": "unsupported_mode_transition",
+      "pressure_kind": "categorical_state_transition",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      }
+    }
+  ],
+  "route_inventory": {
+    "compound": 0,
+    "dependency": 0,
+    "direct": 2,
+    "explicit_seed": 0
+  },
+  "schema": "pie-derived-risk-catalog-v0.3",
+  "source_pack_digest": "e5801c791c2829b386e25adedc83a269142d8021cc449a5db0c55093c9095d3b",
+  "source_pack_id": "controlled_access_service_v0_1",
+  "theorem_id": "evidence_as_non_creative_risk_readout_v0_1"
+}

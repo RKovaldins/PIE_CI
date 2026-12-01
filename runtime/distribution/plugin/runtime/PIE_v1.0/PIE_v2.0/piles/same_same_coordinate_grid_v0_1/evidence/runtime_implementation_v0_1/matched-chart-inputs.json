@@ -1,0 +1,226 @@
+{
+  "parents": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json",
+      "sha256": "83b54ab8a49d9b8316e838a3508baa5a217a9346a044cf49856a3d6d274b87ee"
+    }
+  ],
+  "derivation": "len(chart.incidence_a/b[axis]) in retained native Ratio-stage order",
+  "a": {
+    "axes": [
+      {
+        "id": "intake",
+        "label": "intake",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "admit",
+        "label": "admit",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "attach",
+        "label": "attach",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "intersect",
+        "label": "intersect",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "classify_fiber",
+        "label": "classify_fiber",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "recover_minimal_basis",
+        "label": "recover_minimal_basis",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "compile",
+        "label": "compile",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "execute",
+        "label": "execute",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "bind",
+        "label": "bind",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "perturb",
+        "label": "perturb",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "carry",
+        "label": "carry",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      }
+    ],
+    "values": [
+      2,
+      1,
+      4,
+      2,
+      3,
+      1,
+      2,
+      2,
+      4,
+      1,
+      2
+    ],
+    "gauge": "ratio_stage_incidence",
+    "invariant": "same declared Ratio stage"
+  },
+  "b": {
+    "axes": [
+      {
+        "id": "intake",
+        "label": "intake",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "admit",
+        "label": "admit",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "attach",
+        "label": "attach",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "intersect",
+        "label": "intersect",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "classify_fiber",
+        "label": "classify_fiber",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "recover_minimal_basis",
+        "label": "recover_minimal_basis",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "compile",
+        "label": "compile",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "execute",
+        "label": "execute",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "bind",
+        "label": "bind",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "perturb",
+        "label": "perturb",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      },
+      {
+        "id": "carry",
+        "label": "carry",
+        "type": "Real",
+        "unit": "authored source-binding incidence",
+        "value_convention": "number of explicit source bindings to this Ratio stage"
+      }
+    ],
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "gauge": "ratio_stage_incidence",
+    "invariant": "same declared Ratio stage"
+  },
+  "parameters": {
+    "sectors": {
+      "typed_admission": [
+        "intake",
+        "admit",
+        "attach"
+      ],
+      "survivor_recovery": [
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis"
+      ],
+      "realization": [
+        "compile",
+        "execute",
+        "bind"
+      ],
+      "return": [
+        "perturb",
+        "carry"
+      ]
+    },
+    "biases": {},
+    "step": 0.01
+  }
+}

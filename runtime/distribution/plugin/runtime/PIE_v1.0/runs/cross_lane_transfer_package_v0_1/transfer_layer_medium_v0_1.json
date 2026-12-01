@@ -1,0 +1,60 @@
+{
+  "schema": "cross_lane_transfer_layer_medium_v0_1",
+  "object": "transported_susceptibility_guidance",
+  "order": 2,
+  "carrier": "sector-projected transported probe delta",
+  "dominant_sector": "admission_externalization",
+  "alignment_quotient": {
+    "quotient_features": [
+      "cycle_index"
+    ],
+    "delta": {
+      "cycle_index": -13.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "sector_blocks_substantive": {
+    "admission": {
+      "survey_compare_open": 1.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0
+    },
+    "identity_transport": {
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "typed_residue_count": -2.0,
+      "internal_open_count": 0.0
+    },
+    "stabilization": {},
+    "survey_witness": {
+      "survey_witness_live": 0.0
+    },
+    "core_ancestry": {
+      "epoch": 0.0,
+      "parent_frozen": 0.0,
+      "candidate_core_used": 0.0,
+      "core_mutated_in_place": 0.0,
+      "invariant_count": 0.0
+    }
+  },
+  "user_only_features": [
+    "representative_epoch",
+    "placement_loss"
+  ],
+  "no_user_only_features": [
+    "stabilization_candidate",
+    "exact_identity_found",
+    "new_distinction_count",
+    "structural_concordance_count",
+    "ca_render_pass",
+    "ca_state_distinct",
+    "survey_comparison_executed"
+  ],
+  "descent_question": {
+    "prompt": "Which predecessor/admission-class discrepancy could generate this sector geometry without handing over the direct lower-order answer?",
+    "preferred_sector": "admission_externalization"
+  }
+}

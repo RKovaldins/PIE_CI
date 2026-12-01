@@ -1,0 +1,285 @@
+{
+  "schema": "pie-public-assisted-plan-projection-v0.1",
+  "title": "Create an interactive Tamagotchi-world simulation",
+  "intent": "Generate a plan-only example; do not build or include the donor game.",
+  "summary": "Use Meowniverse's public project as presentation-shell reference. Preserve user-authored care/world/event/readout and Trace Morph/card directions; recover the smallest adapter interfaces and actual checks before any game build. Public references only; no donor code or assets travel.",
+  "user_inputs": [
+    {
+      "id": "U_demand",
+      "text": "create interactive Tamagotchi-world simulation"
+    },
+    {
+      "id": "U_scope",
+      "text": "IT ONLY A PLAN. moewniverse obviously doesnt go into the transfer"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "C_R_0_0",
+      "kind": "source_claim",
+      "text": "recover and verify the actual donor contract and license at implementation time",
+      "basis": [
+        "S_R_0"
+      ]
+    },
+    {
+      "id": "C_R_0_1",
+      "kind": "source_claim",
+      "text": "do not retain its semantic state-transition loop as authority",
+      "basis": [
+        "S_R_0"
+      ]
+    },
+    {
+      "id": "C_R_1_0",
+      "kind": "source_claim",
+      "text": "adapt pet-domain events and snapshots without conflating UI state with PIE authority",
+      "basis": [
+        "S_R_1"
+      ]
+    },
+    {
+      "id": "C_R_1_1",
+      "kind": "source_claim",
+      "text": "retain its nonterminal inquiry and closure distinctions",
+      "basis": [
+        "S_R_1"
+      ]
+    },
+    {
+      "id": "C_R_2_0",
+      "kind": "source_claim",
+      "text": "treat atlas bands and admission as properties of this installed comparison route, not universal scientific rankings",
+      "basis": [
+        "S_R_2"
+      ]
+    },
+    {
+      "id": "C_R_2_1",
+      "kind": "source_claim",
+      "text": "preserve packet and pair-receipt ancestry",
+      "basis": [
+        "S_R_2"
+      ]
+    },
+    {
+      "id": "C_R_3_0",
+      "kind": "source_claim",
+      "text": "the socket-to-body mapping is game design, not a scientific claim",
+      "basis": [
+        "S_R_3"
+      ]
+    },
+    {
+      "id": "C_R_3_1",
+      "kind": "source_claim",
+      "text": "define a witnessed recognition rule and feedback dynamics",
+      "basis": [
+        "S_R_3"
+      ]
+    },
+    {
+      "id": "C_R_3_2",
+      "kind": "source_claim",
+      "text": "keep every zoo entry collectible regardless of installed admitted/eligible flags",
+      "basis": [
+        "S_R_3"
+      ]
+    },
+    {
+      "id": "C_R_4_0",
+      "kind": "source_claim",
+      "text": "do not present the Epoch 11 Lane B deck as the Epoch 5 zoo",
+      "basis": [
+        "S_R_4"
+      ]
+    },
+    {
+      "id": "C_R_4_1",
+      "kind": "source_claim",
+      "text": "define an explicit schema adapter and preserve source version",
+      "basis": [
+        "S_R_4"
+      ]
+    },
+    {
+      "id": "C_R_5_0",
+      "kind": "source_claim",
+      "text": "resolve typed absences through witnessed implementations rather than marking them complete in the pile",
+      "basis": [
+        "S_R_5"
+      ]
+    },
+    {
+      "id": "C_E_0_0",
+      "kind": "source_claim",
+      "text": "bind feed/play/clean/sleep/medicine/time and wire events to typed begin/observe packets, then return witnessed deltas and residue through the shell event surface",
+      "basis": [
+        "S_pile"
+      ]
+    },
+    {
+      "id": "C_E_1_0",
+      "kind": "source_claim",
+      "text": "define and witness the wire-graph to eight-coordinate morph-vector map while retaining open and mismatched wires as residue",
+      "basis": [
+        "S_pile"
+      ]
+    },
+    {
+      "id": "C_E_2_0",
+      "kind": "source_claim",
+      "text": "recover a distinct theory trace without converting atlas fit into universal truth, then emit a versioned card with ancestry, player wiring, and unresolved residue",
+      "basis": [
+        "S_pile"
+      ]
+    },
+    {
+      "id": "C_E_3_0",
+      "kind": "source_claim",
+      "text": "make each player connection produce an immediate locally visible morph/readout and a recoverable trace-backed consequence",
+      "basis": [
+        "S_pile"
+      ]
+    },
+    {
+      "id": "C_E_4_0",
+      "kind": "source_claim",
+      "text": "persist observation, action, consequence, residue, atlas source identity, pair-receipt ancestry, and card version so later replay can distinguish source contribution from game projection",
+      "basis": [
+        "S_pile"
+      ]
+    },
+    {
+      "id": "C_U_0",
+      "kind": "user_intent",
+      "text": "create interactive Tamagotchi-world simulation",
+      "basis": [
+        "U_demand"
+      ]
+    },
+    {
+      "id": "C_U_1",
+      "kind": "user_intent",
+      "text": "IT ONLY A PLAN. moewniverse obviously doesnt go into the transfer",
+      "basis": [
+        "U_scope"
+      ]
+    }
+  ],
+  "declared_compositions": [
+    {
+      "operation_id": "ConstructPile",
+      "state": "DECLARATION_RECOVERED_APPLICABILITY_OPEN",
+      "steps": [
+        "P_0_0"
+      ]
+    }
+  ],
+  "implementation_outline": [
+    {
+      "id": "P1",
+      "title": "Recover the presentation seam",
+      "work": "Inspect public Meowniverse event, rendering and save contracts; retain the shell, not an independent competing semantic update loop.",
+      "observable_return": "A versioned event/readout interface and an explicit missing-join list.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P2",
+      "title": "Declare the pet world",
+      "work": "Type care, time and wire events; define authoritative state, timing, units, event order and invalid-action behavior.",
+      "observable_return": "A domain packet and discriminating valid/invalid event cases.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P3",
+      "title": "Construct the smallest adapter",
+      "work": "Connect observation -> checked transition -> visible readout, preserving identities, authority and explicit loss/residue.",
+      "observable_return": "A checked construction and actual bounded execution, not just a proposal.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P4",
+      "title": "Make care visible",
+      "work": "A future feed/play/care action changes the pet and the readable world state; retain cause and consequence.",
+      "observable_return": "A player-visible local consequence plus its returned trace.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P5",
+      "title": "Persist and recover",
+      "work": "Record campaign state, actions, consequences and residue; save/reload and interrupt/reconnect the same construction.",
+      "observable_return": "Replay/recovery evidence, including stale or mismatched-state discrimination.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P6",
+      "title": "Add Trace Morph",
+      "work": "Map the user-designed wire graph to eight morphology coordinates; show unsupported connections as located open structure.",
+      "observable_return": "A witnessed transfer function, morph response and mismatch case.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P7",
+      "title": "Crystallize evidence-bearing cards",
+      "work": "Recognize only through a declared comparison face; retain player wiring, theory identity, ancestry and unresolved residue.",
+      "observable_return": "A versioned card; game recognition is not certification of a physical theory.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    },
+    {
+      "id": "P8",
+      "title": "Verify and review the experience",
+      "work": "Compare with unchanged requirements, correct incident defects and reverify; evaluate accessibility, pacing, curiosity and fun with a human.",
+      "observable_return": "Scoped verification plus attributed player feedback; no invented satisfaction score.",
+      "attribution": "COORDINATOR_INTERPRETATION_NOT_EXECUTED_OR_COMPILER_DERIVED"
+    }
+  ],
+  "comparison": {
+    "status": "NEEDS_BINDINGS",
+    "required_relation": "BIND_PILE_PLAN_TYPED_COMMON_FACE"
+  },
+  "open_questions": [
+    "Meowniverse https://github.com/akash098p/Meowniverse is a reference, not bundled code.",
+    "User design is unpublished and is not attributed to a paper.",
+    "Memory/reflection research: https://arxiv.org/abs/2304.03442v2 ; executable skill reuse research: https://arxiv.org/abs/2305.16291v2 . Neither paper proves this game implementation.",
+    "Domain adapter and typed pile-plan comparison face remain to construct.",
+    "Candidate selection and coverage are coordinator interpretations, not semantic entailment.",
+    "Different operation candidates are not an approved cross-operation sequence.",
+    "Current applicability, missing runtime arguments and semantic adequacy remain open."
+  ],
+  "sources": [
+    {
+      "id": "meowniverse",
+      "title": "Meowniverse upstream project",
+      "url": "https://github.com/akash098p/Meowniverse",
+      "role": "DONOR_REFERENCE_ONLY_NOT_BUNDLED",
+      "version": "downloaded package reports 1.0.0; commit unknown"
+    },
+    {
+      "id": "generative_agents",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "url": "https://arxiv.org/abs/2304.03442v2",
+      "role": "OPTIONAL_MEMORY_REFLECTION_RESEARCH_NOT_IMPLEMENTATION_PROOF"
+    },
+    {
+      "id": "voyager",
+      "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "url": "https://arxiv.org/abs/2305.16291v2",
+      "role": "OPTIONAL_SKILL_REUSE_RESEARCH_NOT_IMPLEMENTATION_PROOF"
+    },
+    {
+      "id": "user_design",
+      "title": "User-authored PIE/CABBAGE pet-world and Trace Morph design",
+      "url": null,
+      "role": "UNPUBLISHED_USER_DESIGN_NOT_ATTRIBUTED_TO_A_PAPER"
+    }
+  ],
+  "origin": {
+    "operation": "PIE_v2.0.Fin.tools.run_pie_assisted_plan_v0_1::CLI::f450efc38e7933796ce1",
+    "execution_mode": "DECLARED_CLI_SOURCE_DERIVATION_NOT_NATIVE_AUTHORPLAN_GATEWAY",
+    "execution_witness_sha256": "0bf331325bf96b290c7a667f85c62549c7db2d000b537c86a42797c0337fe351",
+    "projection": "Public role-preserving view; sender paths and raw source bindings intentionally not exported."
+  },
+  "execution_authorized": false,
+  "human_acceptance": "NOT_RECORDED"
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "pie-public-plan-example-v0.1",
+  "files": [
+    {
+      "path": "AUTHOR_REQUEST.json",
+      "sha256": "d928bf7c649ce2bc1b14f867680f4a41040ae03e23ee90757b360d3175f98010"
+    },
+    {
+      "path": "PILE_SPEC.json",
+      "sha256": "60888f503de2efb0caa17264cd7b0f5c1fdb69cc0efadf0aa2ee3e26d146b656"
+    },
+    {
+      "path": "PLAN.json",
+      "sha256": "b870df430aacd984ca4e7ce1f9b46e8fe0be7b482709eade0254d23202307ac8"
+    },
+    {
+      "path": "PLAN.md",
+      "sha256": "7e479ae6e5975c8be7dce6bc15fd1bbccb3cbb62302b89264f7b67fa1dc953ab"
+    },
+    {
+      "path": "SOURCES.json",
+      "sha256": "6f03dfe9f10eb4c999641c893f26450d6a7ae46d42dea201b75383f8574ddc87"
+    }
+  ],
+  "origin_witness_sha256": "0bf331325bf96b290c7a667f85c62549c7db2d000b537c86a42797c0337fe351",
+  "scope": "PLAN_ONLY_NOT_GAME_OR_RELEASE_CERTIFICATION"
+}

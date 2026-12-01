@@ -1,0 +1,1979 @@
+{
+  "carried_residue": [
+    {
+      "code": "domain_inputs_unseated",
+      "count": 9
+    },
+    {
+      "code": "live_evidence_unseated"
+    },
+    {
+      "code": "likelihood_and_global_ranking_withheld"
+    },
+    {
+      "code": "control_effectiveness_unseated"
+    },
+    {
+      "code": "pressure_and_causal_completeness_relative_to_declared_pack"
+    }
+  ],
+  "catalog_id": "risk_catalog__cbrn_hazmat_medical_mission_v0_1",
+  "common_cause_bundles": [
+    {
+      "cause_id": "loss_of_hazard_picture",
+      "descendant_pressure_ids": [
+        "delayed_or_unrecognized_exposure_effect",
+        "ppe_breach_or_configuration_error",
+        "unknown_or_changing_idlh_atmosphere",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "descendant_risk_ids": [
+        "risk__agent_specific_exposure_within_authorized_limit__ppe_breach_or_configuration_error",
+        "risk__casualty_care_and_transfer_contamination_safe__delayed_or_unrecognized_exposure_effect",
+        "risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+        "risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure",
+        "risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere",
+        "risk__radiological_monitoring_and_dose_record_current__delayed_or_unrecognized_exposure_effect",
+        "risk__respiratory_and_skin_protection_compatible__ppe_breach_or_configuration_error",
+        "risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere",
+        "risk__responder_fitness_and_rehabilitation_maintained__delayed_or_unrecognized_exposure_effect",
+        "risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    },
+    {
+      "cause_id": "mission_command_and_communications_failure",
+      "descendant_pressure_ids": [
+        "command_communications_or_buddy_loss",
+        "unknown_or_changing_idlh_atmosphere",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "descendant_risk_ids": [
+        "risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+        "risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure",
+        "risk__pre_entry_hazard_characterization_complete__command_communications_or_buddy_loss",
+        "risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere",
+        "risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere",
+        "risk__team_accountability_buddy_and_escape_available__command_communications_or_buddy_loss",
+        "risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    }
+  ],
+  "control_assessments": [
+    {
+      "control_id": "approved_ppe_program",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "chemical_dermal_or_ocular_contact",
+        "ppe_breach_or_configuration_error"
+      ],
+      "target_risk_ids": [
+        "risk__agent_specific_exposure_within_authorized_limit__chemical_dermal_or_ocular_contact",
+        "risk__agent_specific_exposure_within_authorized_limit__ppe_breach_or_configuration_error",
+        "risk__contamination_control_zones_preserved__chemical_dermal_or_ocular_contact",
+        "risk__respiratory_and_skin_protection_compatible__chemical_dermal_or_ocular_contact",
+        "risk__respiratory_and_skin_protection_compatible__ppe_breach_or_configuration_error"
+      ]
+    },
+    {
+      "control_id": "decontamination_and_receiving_facility_interface",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "decontamination_delay_failure_or_incompatibility",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "target_risk_ids": [
+        "risk__casualty_care_and_transfer_contamination_safe__decontamination_delay_failure_or_incompatibility",
+        "risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+        "risk__contamination_control_zones_preserved__decontamination_delay_failure_or_incompatibility",
+        "risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure"
+      ]
+    },
+    {
+      "control_id": "hazard_monitoring_and_zone_control",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "airborne_chemical_inhalation",
+        "external_ionizing_radiation_field",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "target_risk_ids": [
+        "risk__agent_specific_exposure_within_authorized_limit__airborne_chemical_inhalation",
+        "risk__agent_specific_exposure_within_authorized_limit__external_ionizing_radiation_field",
+        "risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+        "risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure",
+        "risk__radiological_monitoring_and_dose_record_current__external_ionizing_radiation_field"
+      ]
+    },
+    {
+      "control_id": "incident_command_entry_gate",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "physical_scene_hazard",
+        "unknown_or_changing_idlh_atmosphere"
+      ],
+      "target_risk_ids": [
+        "risk__pre_entry_hazard_characterization_complete__physical_scene_hazard",
+        "risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere",
+        "risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere",
+        "risk__responder_fitness_and_rehabilitation_maintained__physical_scene_hazard",
+        "risk__team_accountability_buddy_and_escape_available__physical_scene_hazard",
+        "risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere"
+      ]
+    },
+    {
+      "control_id": "responder_rehab_and_medical_surveillance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "delayed_or_unrecognized_exposure_effect",
+        "ppe_amplified_heat_and_exertion"
+      ],
+      "target_risk_ids": [
+        "risk__casualty_care_and_transfer_contamination_safe__delayed_or_unrecognized_exposure_effect",
+        "risk__radiological_monitoring_and_dose_record_current__delayed_or_unrecognized_exposure_effect",
+        "risk__responder_fitness_and_rehabilitation_maintained__delayed_or_unrecognized_exposure_effect",
+        "risk__responder_fitness_and_rehabilitation_maintained__ppe_amplified_heat_and_exertion",
+        "risk__team_accountability_buddy_and_escape_available__ppe_amplified_heat_and_exertion"
+      ]
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "cbrn_hazmat_medical_mission",
+    "domain_label": "CBRN defence or hazardous-material mission medical risk analysis",
+    "mission_type": "time-critical responder entry, casualty care, decontamination, and transfer"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_MISSION_HAZARDS_ONLY",
+    "jurisdiction_boundary": "sources provide a defensible reference structure; the governing national law and mission authority must be supplied",
+    "medical_boundary": "not a substitute for incident command, occupational-health, radiation-protection, toxicology, infectious-disease, or emergency-medical direction",
+    "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before operational deployment"
+  },
+  "evidence_policy": {
+    "required_channels": [
+      "atmosphere monitoring",
+      "radiation survey and dosimetry",
+      "PPE inspection and air supply",
+      "accountability and communications",
+      "physiological and symptom monitoring",
+      "contamination survey",
+      "medical and exposure record"
+    ],
+    "rule": "mission-specific live evidence may annotate but cannot create the risk structure",
+    "state": "DESIGN_TIME_NO_LIVE_INCIDENT_EVIDENCE"
+  },
+  "fatal_residue": [
+    {
+      "code": "pressure_target_invariant_unknown",
+      "object_id": "airborne_chemical_inhalation",
+      "read": "unknown invariants: ['unknown_invariant']"
+    }
+  ],
+  "invariant_count": 8,
+  "likelihood_policy": {
+    "global_ranking": "WITHHELD",
+    "rule": "agent-specific probability, exposure dose, and control effectiveness require declared data and models",
+    "state": "UNSEATED_UNTIL_INCIDENT_AND_ORGANIZATION_DATA"
+  },
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "owner_theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "pressure_count": 13,
+  "required_input_count": 9,
+  "risks": [
+    {
+      "ancestry_edges": [
+        "invariant::agent_specific_exposure_within_authorized_limit->risk::risk__agent_specific_exposure_within_authorized_limit__airborne_chemical_inhalation",
+        "pressure::airborne_chemical_inhalation->risk::risk__agent_specific_exposure_within_authorized_limit__airborne_chemical_inhalation"
+      ],
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "filter or canister breakthrough",
+        "inhalation",
+        "oxygen deficiency",
+        "respirator leakage"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent airway or eye irritation",
+        "death",
+        "impaired escape",
+        "incapacitation",
+        "systemic toxicity"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "c1ca94e3b2bf6888bf78c66d924e8919436959ed7c718e5e358cc4a29864e3cf",
+      "parent_invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "pressure_id": "airborne_chemical_inhalation",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__agent_specific_exposure_within_authorized_limit__airborne_chemical_inhalation",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_cbrn_respirators",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": ">",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::agent_specific_exposure_within_authorized_limit->risk::risk__agent_specific_exposure_within_authorized_limit__biological_aerosol_droplet_contact_or_inoculation",
+        "pressure::biological_aerosol_droplet_contact_or_inoculation->risk::risk__agent_specific_exposure_within_authorized_limit__biological_aerosol_droplet_contact_or_inoculation"
+      ],
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "droplet",
+        "ingestion",
+        "inhalation",
+        "needlestick or wound inoculation",
+        "skin or mucosal contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent infection",
+        "delayed or presymptomatic transmission",
+        "secondary cases",
+        "workforce degradation"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "c1ca94e3b2bf6888bf78c66d924e8919436959ed7c718e5e358cc4a29864e3cf",
+      "parent_invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "pressure_id": "biological_aerosol_droplet_contact_or_inoculation",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__agent_specific_exposure_within_authorized_limit__biological_aerosol_droplet_contact_or_inoculation",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": ">",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::agent_specific_exposure_within_authorized_limit->risk::risk__agent_specific_exposure_within_authorized_limit__chemical_dermal_or_ocular_contact",
+        "pressure::chemical_dermal_or_ocular_contact->risk::risk__agent_specific_exposure_within_authorized_limit__chemical_dermal_or_ocular_contact"
+      ],
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "eye contact",
+        "mucosal contact",
+        "skin absorption",
+        "skin contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent irritation or burns",
+        "secondary contamination",
+        "systemic absorption",
+        "visual impairment"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "c1ca94e3b2bf6888bf78c66d924e8919436959ed7c718e5e358cc4a29864e3cf",
+      "parent_invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "pressure_id": "chemical_dermal_or_ocular_contact",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__agent_specific_exposure_within_authorized_limit__chemical_dermal_or_ocular_contact",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": ">",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::agent_specific_exposure_within_authorized_limit->risk::risk__agent_specific_exposure_within_authorized_limit__external_ionizing_radiation_field",
+        "pressure::external_ionizing_radiation_field->risk::risk__agent_specific_exposure_within_authorized_limit__external_ionizing_radiation_field"
+      ],
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "localized external irradiation",
+        "whole-body external irradiation"
+      ],
+      "health_or_mission_effects": [
+        "dose-dependent tissue reactions",
+        "increased long-term stochastic risk",
+        "mission withdrawal when authorized constraints are reached"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "c1ca94e3b2bf6888bf78c66d924e8919436959ed7c718e5e358cc4a29864e3cf",
+      "parent_invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "pressure_id": "external_ionizing_radiation_field",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__agent_specific_exposure_within_authorized_limit__external_ionizing_radiation_field",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": ">",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::agent_specific_exposure_within_authorized_limit->risk::risk__agent_specific_exposure_within_authorized_limit__ppe_breach_or_configuration_error",
+        "pressure::ppe_breach_or_configuration_error->risk::risk__agent_specific_exposure_within_authorized_limit__ppe_breach_or_configuration_error"
+      ],
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "eye or mucosal contact",
+        "inhalation",
+        "skin contact"
+      ],
+      "health_or_mission_effects": [
+        "emergency withdrawal",
+        "rapid overexposure",
+        "rescuer exposure",
+        "unrecognized exposure"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "c1ca94e3b2bf6888bf78c66d924e8919436959ed7c718e5e358cc4a29864e3cf",
+      "parent_invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "pressure_id": "ppe_breach_or_configuration_error",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__agent_specific_exposure_within_authorized_limit__ppe_breach_or_configuration_error",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": ">",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::casualty_care_and_transfer_contamination_safe->risk::risk__casualty_care_and_transfer_contamination_safe__biological_aerosol_droplet_contact_or_inoculation",
+        "pressure::biological_aerosol_droplet_contact_or_inoculation->risk::risk__casualty_care_and_transfer_contamination_safe__biological_aerosol_droplet_contact_or_inoculation"
+      ],
+      "consequence": {
+        "description": "medical benefit is lost or contamination is transferred into the care chain",
+        "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "droplet",
+        "ingestion",
+        "inhalation",
+        "needlestick or wound inoculation",
+        "skin or mucosal contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent infection",
+        "delayed or presymptomatic transmission",
+        "secondary cases",
+        "workforce degradation"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "2fbce26f5abb0691d68473d115e59ecd4e7e46977c7d999f5b68c36f6a7bbd52",
+      "parent_invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "pressure_id": "biological_aerosol_droplet_contact_or_inoculation",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "risk_id": "risk__casualty_care_and_transfer_contamination_safe__biological_aerosol_droplet_contact_or_inoculation",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_decontamination",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::casualty_care_and_transfer_contamination_safe->risk::risk__casualty_care_and_transfer_contamination_safe__decontamination_delay_failure_or_incompatibility",
+        "pressure::decontamination_delay_failure_or_incompatibility->risk::risk__casualty_care_and_transfer_contamination_safe__decontamination_delay_failure_or_incompatibility"
+      ],
+      "consequence": {
+        "description": "medical benefit is lost or contamination is transferred into the care chain",
+        "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contaminated runoff",
+        "continued skin contact",
+        "responder cross-contamination",
+        "transfer on clothing or equipment"
+      ],
+      "health_or_mission_effects": [
+        "chemical or thermal injury from an unsuitable method",
+        "continued absorption or irradiation",
+        "receiving-facility contamination",
+        "treatment delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "2fbce26f5abb0691d68473d115e59ecd4e7e46977c7d999f5b68c36f6a7bbd52",
+      "parent_invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "pressure_id": "decontamination_delay_failure_or_incompatibility",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "risk_id": "risk__casualty_care_and_transfer_contamination_safe__decontamination_delay_failure_or_incompatibility",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_decontamination",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::casualty_care_and_transfer_contamination_safe->risk::risk__casualty_care_and_transfer_contamination_safe__delayed_or_unrecognized_exposure_effect",
+        "pressure::delayed_or_unrecognized_exposure_effect->risk::risk__casualty_care_and_transfer_contamination_safe__delayed_or_unrecognized_exposure_effect"
+      ],
+      "consequence": {
+        "description": "medical benefit is lost or contamination is transferred into the care chain",
+        "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "delayed chemical effects",
+        "latent biological illness",
+        "secondary transmission",
+        "unrecorded radiation dose"
+      ],
+      "health_or_mission_effects": [
+        "continued work while impaired or infectious",
+        "delayed diagnosis",
+        "missed surveillance",
+        "unattributed long-term harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "2fbce26f5abb0691d68473d115e59ecd4e7e46977c7d999f5b68c36f6a7bbd52",
+      "parent_invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "pressure_id": "delayed_or_unrecognized_exposure_effect",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "risk_id": "risk__casualty_care_and_transfer_contamination_safe__delayed_or_unrecognized_exposure_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "osha_decontamination",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::casualty_care_and_transfer_contamination_safe->risk::risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+        "pressure::zone_or_transfer_boundary_failure->risk::risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure"
+      ],
+      "consequence": {
+        "description": "medical benefit is lost or contamination is transferred into the care chain",
+        "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contaminated personnel movement",
+        "equipment transfer",
+        "unwarned receiving facility",
+        "vehicle contamination"
+      ],
+      "health_or_mission_effects": [
+        "facility shutdown",
+        "loss of medical capacity",
+        "public exposure",
+        "secondary responder exposure"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "2fbce26f5abb0691d68473d115e59ecd4e7e46977c7d999f5b68c36f6a7bbd52",
+      "parent_invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "pressure_id": "zone_or_transfer_boundary_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "risk_id": "risk__casualty_care_and_transfer_contamination_safe__zone_or_transfer_boundary_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_decontamination",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "decontamination_decision",
+          "life_saving_care",
+          "medical_direction",
+          "receiving_warning",
+          "safe_packaging"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::contamination_control_zones_preserved->risk::risk__contamination_control_zones_preserved__chemical_dermal_or_ocular_contact",
+        "pressure::chemical_dermal_or_ocular_contact->risk::risk__contamination_control_zones_preserved__chemical_dermal_or_ocular_contact"
+      ],
+      "consequence": {
+        "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+        "end_state_id": "secondary_contamination_spread"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "eye contact",
+        "mucosal contact",
+        "skin absorption",
+        "skin contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent irritation or burns",
+        "secondary contamination",
+        "systemic absorption",
+        "visual impairment"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f723b1b3a5f935852cb4e18ad3a41d18c45be1356e879e1059c7b620a2fdf0e1",
+      "parent_invariant_id": "contamination_control_zones_preserved",
+      "pressure_id": "chemical_dermal_or_ocular_contact",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__contamination_control_zones_preserved__chemical_dermal_or_ocular_contact",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::contamination_control_zones_preserved->risk::risk__contamination_control_zones_preserved__decontamination_delay_failure_or_incompatibility",
+        "pressure::decontamination_delay_failure_or_incompatibility->risk::risk__contamination_control_zones_preserved__decontamination_delay_failure_or_incompatibility"
+      ],
+      "consequence": {
+        "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+        "end_state_id": "secondary_contamination_spread"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contaminated runoff",
+        "continued skin contact",
+        "responder cross-contamination",
+        "transfer on clothing or equipment"
+      ],
+      "health_or_mission_effects": [
+        "chemical or thermal injury from an unsuitable method",
+        "continued absorption or irradiation",
+        "receiving-facility contamination",
+        "treatment delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f723b1b3a5f935852cb4e18ad3a41d18c45be1356e879e1059c7b620a2fdf0e1",
+      "parent_invariant_id": "contamination_control_zones_preserved",
+      "pressure_id": "decontamination_delay_failure_or_incompatibility",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__contamination_control_zones_preserved__decontamination_delay_failure_or_incompatibility",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::contamination_control_zones_preserved->risk::risk__contamination_control_zones_preserved__radioactive_material_internal_contamination",
+        "pressure::radioactive_material_internal_contamination->risk::risk__contamination_control_zones_preserved__radioactive_material_internal_contamination"
+      ],
+      "consequence": {
+        "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+        "end_state_id": "secondary_contamination_spread"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ingestion",
+        "inhalation",
+        "skin contamination",
+        "wound uptake"
+      ],
+      "health_or_mission_effects": [
+        "internal committed dose",
+        "localized contamination injury",
+        "secondary contamination of transport or care facilities"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f723b1b3a5f935852cb4e18ad3a41d18c45be1356e879e1059c7b620a2fdf0e1",
+      "parent_invariant_id": "contamination_control_zones_preserved",
+      "pressure_id": "radioactive_material_internal_contamination",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__contamination_control_zones_preserved__radioactive_material_internal_contamination",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::contamination_control_zones_preserved->risk::risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure",
+        "pressure::zone_or_transfer_boundary_failure->risk::risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure"
+      ],
+      "consequence": {
+        "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+        "end_state_id": "secondary_contamination_spread"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contaminated personnel movement",
+        "equipment transfer",
+        "unwarned receiving facility",
+        "vehicle contamination"
+      ],
+      "health_or_mission_effects": [
+        "facility shutdown",
+        "loss of medical capacity",
+        "public exposure",
+        "secondary responder exposure"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f723b1b3a5f935852cb4e18ad3a41d18c45be1356e879e1059c7b620a2fdf0e1",
+      "parent_invariant_id": "contamination_control_zones_preserved",
+      "pressure_id": "zone_or_transfer_boundary_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__contamination_control_zones_preserved__zone_or_transfer_boundary_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::pre_entry_hazard_characterization_complete->risk::risk__pre_entry_hazard_characterization_complete__command_communications_or_buddy_loss",
+        "pressure::command_communications_or_buddy_loss->risk::risk__pre_entry_hazard_characterization_complete__command_communications_or_buddy_loss"
+      ],
+      "consequence": {
+        "description": "responders enter without a defensible protection or withdrawal basis",
+        "end_state_id": "entry_under_unbounded_hazard"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "delayed rescue",
+        "isolated responder",
+        "missed withdrawal signal",
+        "unreported exposure"
+      ],
+      "health_or_mission_effects": [
+        "failure to escape",
+        "prolonged exposure",
+        "rescuer cascade",
+        "unbounded personnel location"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "fbef1709025622705f37b2770c23df948ebda2e966426cfc968ba2c5743b2b18",
+      "parent_invariant_id": "pre_entry_hazard_characterization_complete",
+      "pressure_id": "command_communications_or_buddy_loss",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity",
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__pre_entry_hazard_characterization_complete__command_communications_or_buddy_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::pre_entry_hazard_characterization_complete->risk::risk__pre_entry_hazard_characterization_complete__physical_scene_hazard",
+        "pressure::physical_scene_hazard->risk::risk__pre_entry_hazard_characterization_complete__physical_scene_hazard"
+      ],
+      "consequence": {
+        "description": "responders enter without a defensible protection or withdrawal basis",
+        "end_state_id": "entry_under_unbounded_hazard"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blast",
+        "collapse",
+        "collision",
+        "entrapment",
+        "noise",
+        "penetrating injury",
+        "thermal"
+      ],
+      "health_or_mission_effects": [
+        "PPE breach",
+        "burns",
+        "entrapment",
+        "fatality",
+        "hearing injury",
+        "trauma"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "fbef1709025622705f37b2770c23df948ebda2e966426cfc968ba2c5743b2b18",
+      "parent_invariant_id": "pre_entry_hazard_characterization_complete",
+      "pressure_id": "physical_scene_hazard",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity",
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__pre_entry_hazard_characterization_complete__physical_scene_hazard",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::pre_entry_hazard_characterization_complete->risk::risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere",
+        "pressure::unknown_or_changing_idlh_atmosphere->risk::risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere"
+      ],
+      "consequence": {
+        "description": "responders enter without a defensible protection or withdrawal basis",
+        "end_state_id": "entry_under_unbounded_hazard"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "confined-space atmosphere",
+        "instrument blind spot",
+        "plume shift",
+        "rapid release escalation",
+        "reaction product"
+      ],
+      "health_or_mission_effects": [
+        "acute toxicity",
+        "asphyxiation",
+        "loss of consciousness",
+        "loss of escape capability"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "fbef1709025622705f37b2770c23df948ebda2e966426cfc968ba2c5743b2b18",
+      "parent_invariant_id": "pre_entry_hazard_characterization_complete",
+      "pressure_id": "unknown_or_changing_idlh_atmosphere",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity",
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__pre_entry_hazard_characterization_complete__unknown_or_changing_idlh_atmosphere",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::radiological_monitoring_and_dose_record_current->risk::risk__radiological_monitoring_and_dose_record_current__delayed_or_unrecognized_exposure_effect",
+        "pressure::delayed_or_unrecognized_exposure_effect->risk::risk__radiological_monitoring_and_dose_record_current__delayed_or_unrecognized_exposure_effect"
+      ],
+      "consequence": {
+        "description": "external dose or internal contamination cannot be bounded, assigned, or medically followed",
+        "end_state_id": "unbounded_or_unattributed_radiation_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "delayed chemical effects",
+        "latent biological illness",
+        "secondary transmission",
+        "unrecorded radiation dose"
+      ],
+      "health_or_mission_effects": [
+        "continued work while impaired or infectious",
+        "delayed diagnosis",
+        "missed surveillance",
+        "unattributed long-term harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "60d255e6b0311e3455b1123bc50256a661b1648c4c290207b6ff9a988abf7cce",
+      "parent_invariant_id": "radiological_monitoring_and_dose_record_current",
+      "pressure_id": "delayed_or_unrecognized_exposure_effect",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__radiological_monitoring_and_dose_record_current__delayed_or_unrecognized_exposure_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::radiological_monitoring_and_dose_record_current->risk::risk__radiological_monitoring_and_dose_record_current__external_ionizing_radiation_field",
+        "pressure::external_ionizing_radiation_field->risk::risk__radiological_monitoring_and_dose_record_current__external_ionizing_radiation_field"
+      ],
+      "consequence": {
+        "description": "external dose or internal contamination cannot be bounded, assigned, or medically followed",
+        "end_state_id": "unbounded_or_unattributed_radiation_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "localized external irradiation",
+        "whole-body external irradiation"
+      ],
+      "health_or_mission_effects": [
+        "dose-dependent tissue reactions",
+        "increased long-term stochastic risk",
+        "mission withdrawal when authorized constraints are reached"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "60d255e6b0311e3455b1123bc50256a661b1648c4c290207b6ff9a988abf7cce",
+      "parent_invariant_id": "radiological_monitoring_and_dose_record_current",
+      "pressure_id": "external_ionizing_radiation_field",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__radiological_monitoring_and_dose_record_current__external_ionizing_radiation_field",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::radiological_monitoring_and_dose_record_current->risk::risk__radiological_monitoring_and_dose_record_current__radioactive_material_internal_contamination",
+        "pressure::radioactive_material_internal_contamination->risk::risk__radiological_monitoring_and_dose_record_current__radioactive_material_internal_contamination"
+      ],
+      "consequence": {
+        "description": "external dose or internal contamination cannot be bounded, assigned, or medically followed",
+        "end_state_id": "unbounded_or_unattributed_radiation_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ingestion",
+        "inhalation",
+        "skin contamination",
+        "wound uptake"
+      ],
+      "health_or_mission_effects": [
+        "internal committed dose",
+        "localized contamination injury",
+        "secondary contamination of transport or care facilities"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "60d255e6b0311e3455b1123bc50256a661b1648c4c290207b6ff9a988abf7cce",
+      "parent_invariant_id": "radiological_monitoring_and_dose_record_current",
+      "pressure_id": "radioactive_material_internal_contamination",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity"
+      ],
+      "risk_id": "risk__radiological_monitoring_and_dose_record_current__radioactive_material_internal_contamination",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "osha_decontamination"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "contamination_check",
+          "dose_record",
+          "field_monitoring",
+          "personal_monitoring"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::respiratory_and_skin_protection_compatible->risk::risk__respiratory_and_skin_protection_compatible__biological_aerosol_droplet_contact_or_inoculation",
+        "pressure::biological_aerosol_droplet_contact_or_inoculation->risk::risk__respiratory_and_skin_protection_compatible__biological_aerosol_droplet_contact_or_inoculation"
+      ],
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "droplet",
+        "ingestion",
+        "inhalation",
+        "needlestick or wound inoculation",
+        "skin or mucosal contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent infection",
+        "delayed or presymptomatic transmission",
+        "secondary cases",
+        "workforce degradation"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "033dcdfbdb7dcf893faf39779b22528bd59de11ae1ad5f3a3267396c989394c1",
+      "parent_invariant_id": "respiratory_and_skin_protection_compatible",
+      "pressure_id": "biological_aerosol_droplet_contact_or_inoculation",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "risk_id": "risk__respiratory_and_skin_protection_compatible__biological_aerosol_droplet_contact_or_inoculation",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::respiratory_and_skin_protection_compatible->risk::risk__respiratory_and_skin_protection_compatible__chemical_dermal_or_ocular_contact",
+        "pressure::chemical_dermal_or_ocular_contact->risk::risk__respiratory_and_skin_protection_compatible__chemical_dermal_or_ocular_contact"
+      ],
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "eye contact",
+        "mucosal contact",
+        "skin absorption",
+        "skin contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent irritation or burns",
+        "secondary contamination",
+        "systemic absorption",
+        "visual impairment"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "033dcdfbdb7dcf893faf39779b22528bd59de11ae1ad5f3a3267396c989394c1",
+      "parent_invariant_id": "respiratory_and_skin_protection_compatible",
+      "pressure_id": "chemical_dermal_or_ocular_contact",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "risk_id": "risk__respiratory_and_skin_protection_compatible__chemical_dermal_or_ocular_contact",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_decontamination"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::respiratory_and_skin_protection_compatible->risk::risk__respiratory_and_skin_protection_compatible__ppe_breach_or_configuration_error",
+        "pressure::ppe_breach_or_configuration_error->risk::risk__respiratory_and_skin_protection_compatible__ppe_breach_or_configuration_error"
+      ],
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "eye or mucosal contact",
+        "inhalation",
+        "skin contact"
+      ],
+      "health_or_mission_effects": [
+        "emergency withdrawal",
+        "rapid overexposure",
+        "rescuer exposure",
+        "unrecognized exposure"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "033dcdfbdb7dcf893faf39779b22528bd59de11ae1ad5f3a3267396c989394c1",
+      "parent_invariant_id": "respiratory_and_skin_protection_compatible",
+      "pressure_id": "ppe_breach_or_configuration_error",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "risk_id": "risk__respiratory_and_skin_protection_compatible__ppe_breach_or_configuration_error",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::respiratory_and_skin_protection_compatible->risk::risk__respiratory_and_skin_protection_compatible__radioactive_material_internal_contamination",
+        "pressure::radioactive_material_internal_contamination->risk::risk__respiratory_and_skin_protection_compatible__radioactive_material_internal_contamination"
+      ],
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ingestion",
+        "inhalation",
+        "skin contamination",
+        "wound uptake"
+      ],
+      "health_or_mission_effects": [
+        "internal committed dose",
+        "localized contamination injury",
+        "secondary contamination of transport or care facilities"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "033dcdfbdb7dcf893faf39779b22528bd59de11ae1ad5f3a3267396c989394c1",
+      "parent_invariant_id": "respiratory_and_skin_protection_compatible",
+      "pressure_id": "radioactive_material_internal_contamination",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "risk_id": "risk__respiratory_and_skin_protection_compatible__radioactive_material_internal_contamination",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_decontamination"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::respiratory_and_skin_protection_compatible->risk::risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere",
+        "pressure::unknown_or_changing_idlh_atmosphere->risk::risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere"
+      ],
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "confined-space atmosphere",
+        "instrument blind spot",
+        "plume shift",
+        "rapid release escalation",
+        "reaction product"
+      ],
+      "health_or_mission_effects": [
+        "acute toxicity",
+        "asphyxiation",
+        "loss of consciousness",
+        "loss of escape capability"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "033dcdfbdb7dcf893faf39779b22528bd59de11ae1ad5f3a3267396c989394c1",
+      "parent_invariant_id": "respiratory_and_skin_protection_compatible",
+      "pressure_id": "unknown_or_changing_idlh_atmosphere",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "risk_id": "risk__respiratory_and_skin_protection_compatible__unknown_or_changing_idlh_atmosphere",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::responder_fitness_and_rehabilitation_maintained->risk::risk__responder_fitness_and_rehabilitation_maintained__delayed_or_unrecognized_exposure_effect",
+        "pressure::delayed_or_unrecognized_exposure_effect->risk::risk__responder_fitness_and_rehabilitation_maintained__delayed_or_unrecognized_exposure_effect"
+      ],
+      "consequence": {
+        "description": "heat, exertion, medical condition, or exposure symptoms impair safe mission execution",
+        "end_state_id": "responder_incapacitation_or_illness"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "delayed chemical effects",
+        "latent biological illness",
+        "secondary transmission",
+        "unrecorded radiation dose"
+      ],
+      "health_or_mission_effects": [
+        "continued work while impaired or infectious",
+        "delayed diagnosis",
+        "missed surveillance",
+        "unattributed long-term harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "452b100c361dff37c699e0fb8486533fda572f9123d394d84e71dc7ce1777de9",
+      "parent_invariant_id": "responder_fitness_and_rehabilitation_maintained",
+      "pressure_id": "delayed_or_unrecognized_exposure_effect",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "mission_entry_profile",
+        "responder_medical_clearance_and_rehab_limits"
+      ],
+      "risk_id": "risk__responder_fitness_and_rehabilitation_maintained__delayed_or_unrecognized_exposure_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::responder_fitness_and_rehabilitation_maintained->risk::risk__responder_fitness_and_rehabilitation_maintained__physical_scene_hazard",
+        "pressure::physical_scene_hazard->risk::risk__responder_fitness_and_rehabilitation_maintained__physical_scene_hazard"
+      ],
+      "consequence": {
+        "description": "heat, exertion, medical condition, or exposure symptoms impair safe mission execution",
+        "end_state_id": "responder_incapacitation_or_illness"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blast",
+        "collapse",
+        "collision",
+        "entrapment",
+        "noise",
+        "penetrating injury",
+        "thermal"
+      ],
+      "health_or_mission_effects": [
+        "PPE breach",
+        "burns",
+        "entrapment",
+        "fatality",
+        "hearing injury",
+        "trauma"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "452b100c361dff37c699e0fb8486533fda572f9123d394d84e71dc7ce1777de9",
+      "parent_invariant_id": "responder_fitness_and_rehabilitation_maintained",
+      "pressure_id": "physical_scene_hazard",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "mission_entry_profile",
+        "responder_medical_clearance_and_rehab_limits"
+      ],
+      "risk_id": "risk__responder_fitness_and_rehabilitation_maintained__physical_scene_hazard",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::responder_fitness_and_rehabilitation_maintained->risk::risk__responder_fitness_and_rehabilitation_maintained__ppe_amplified_heat_and_exertion",
+        "pressure::ppe_amplified_heat_and_exertion->risk::risk__responder_fitness_and_rehabilitation_maintained__ppe_amplified_heat_and_exertion"
+      ],
+      "consequence": {
+        "description": "heat, exertion, medical condition, or exposure symptoms impair safe mission execution",
+        "end_state_id": "responder_incapacitation_or_illness"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "dehydration",
+        "environmental heat",
+        "exertion",
+        "metabolic heat",
+        "restricted evaporative cooling"
+      ],
+      "health_or_mission_effects": [
+        "PPE removal and secondary exposure",
+        "dizziness",
+        "fatigue",
+        "heat exhaustion",
+        "heat stroke",
+        "rhabdomyolysis"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "452b100c361dff37c699e0fb8486533fda572f9123d394d84e71dc7ce1777de9",
+      "parent_invariant_id": "responder_fitness_and_rehabilitation_maintained",
+      "pressure_id": "ppe_amplified_heat_and_exertion",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "mission_entry_profile",
+        "responder_medical_clearance_and_rehab_limits"
+      ],
+      "risk_id": "risk__responder_fitness_and_rehabilitation_maintained__ppe_amplified_heat_and_exertion",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::team_accountability_buddy_and_escape_available->risk::risk__team_accountability_buddy_and_escape_available__command_communications_or_buddy_loss",
+        "pressure::command_communications_or_buddy_loss->risk::risk__team_accountability_buddy_and_escape_available__command_communications_or_buddy_loss"
+      ],
+      "consequence": {
+        "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+        "end_state_id": "isolated_or_unrecoverable_responder"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "delayed rescue",
+        "isolated responder",
+        "missed withdrawal signal",
+        "unreported exposure"
+      ],
+      "health_or_mission_effects": [
+        "failure to escape",
+        "prolonged exposure",
+        "rescuer cascade",
+        "unbounded personnel location"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b5a6f5ee0e615e081511ca5a678fe18db7613098521189e1175938e229877c13",
+      "parent_invariant_id": "team_accountability_buddy_and_escape_available",
+      "pressure_id": "command_communications_or_buddy_loss",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__team_accountability_buddy_and_escape_available__command_communications_or_buddy_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::team_accountability_buddy_and_escape_available->risk::risk__team_accountability_buddy_and_escape_available__physical_scene_hazard",
+        "pressure::physical_scene_hazard->risk::risk__team_accountability_buddy_and_escape_available__physical_scene_hazard"
+      ],
+      "consequence": {
+        "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+        "end_state_id": "isolated_or_unrecoverable_responder"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blast",
+        "collapse",
+        "collision",
+        "entrapment",
+        "noise",
+        "penetrating injury",
+        "thermal"
+      ],
+      "health_or_mission_effects": [
+        "PPE breach",
+        "burns",
+        "entrapment",
+        "fatality",
+        "hearing injury",
+        "trauma"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b5a6f5ee0e615e081511ca5a678fe18db7613098521189e1175938e229877c13",
+      "parent_invariant_id": "team_accountability_buddy_and_escape_available",
+      "pressure_id": "physical_scene_hazard",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__team_accountability_buddy_and_escape_available__physical_scene_hazard",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::team_accountability_buddy_and_escape_available->risk::risk__team_accountability_buddy_and_escape_available__ppe_amplified_heat_and_exertion",
+        "pressure::ppe_amplified_heat_and_exertion->risk::risk__team_accountability_buddy_and_escape_available__ppe_amplified_heat_and_exertion"
+      ],
+      "consequence": {
+        "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+        "end_state_id": "isolated_or_unrecoverable_responder"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "dehydration",
+        "environmental heat",
+        "exertion",
+        "metabolic heat",
+        "restricted evaporative cooling"
+      ],
+      "health_or_mission_effects": [
+        "PPE removal and secondary exposure",
+        "dizziness",
+        "fatigue",
+        "heat exhaustion",
+        "heat stroke",
+        "rhabdomyolysis"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b5a6f5ee0e615e081511ca5a678fe18db7613098521189e1175938e229877c13",
+      "parent_invariant_id": "team_accountability_buddy_and_escape_available",
+      "pressure_id": "ppe_amplified_heat_and_exertion",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__team_accountability_buddy_and_escape_available__ppe_amplified_heat_and_exertion",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::team_accountability_buddy_and_escape_available->risk::risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere",
+        "pressure::unknown_or_changing_idlh_atmosphere->risk::risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere"
+      ],
+      "consequence": {
+        "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+        "end_state_id": "isolated_or_unrecoverable_responder"
+      },
+      "domain_id": "cbrn_hazmat_medical_mission",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "confined-space atmosphere",
+        "instrument blind spot",
+        "plume shift",
+        "rapid release escalation",
+        "reaction product"
+      ],
+      "health_or_mission_effects": [
+        "acute toxicity",
+        "asphyxiation",
+        "loss of consciousness",
+        "loss of escape capability"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b5a6f5ee0e615e081511ca5a678fe18db7613098521189e1175938e229877c13",
+      "parent_invariant_id": "team_accountability_buddy_and_escape_available",
+      "pressure_id": "unknown_or_changing_idlh_atmosphere",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "risk_id": "risk__team_accountability_buddy_and_escape_available__unknown_or_changing_idlh_atmosphere",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      }
+    }
+  ],
+  "route_inventory": {
+    "common_cause_descendant": 2,
+    "compound": 3,
+    "dependency": 3,
+    "direct": 5
+  },
+  "runtime_operator": {
+    "law_ids": [
+      "common_cause_non_erasure",
+      "disagreement_non_erasure",
+      "domain_binding_interface_commutation",
+      "evidence_non_creation",
+      "operational_invariant_primacy",
+      "predicate_family_extensibility",
+      "recoverable_risk_ancestry",
+      "residue_driven_next_route",
+      "typed_measure_noncollapse",
+      "unlicensed_closure_obstruction"
+    ],
+    "operator_identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phase_ids": [
+      "COMPILE",
+      "GENERATE",
+      "RECOVER",
+      "SORT"
+    ],
+    "runtime_factorization": "C_o_R_o_S_o_G",
+    "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+    "universality_boundaries": {
+      "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+      "causal_completeness": false,
+      "complete_risk_enumeration": false,
+      "guaranteed_finite_termination": false,
+      "unique_best_method": false,
+      "universal_probability_model": false,
+      "universal_risk_ranking": false
+    },
+    "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+  },
+  "schema": "pie-domain-instantiated-risk-catalog-v0.9",
+  "source_count": 8,
+  "source_pack_digest": "88cdb4cbfa5eff1b0b9a3c62a3ef300d92ffb81707a557c11b074b7c3cb53673",
+  "source_pack_id": "cbrn_hazmat_medical_mission_v0_1",
+  "theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "uncovered_invariant_ids": []
+}

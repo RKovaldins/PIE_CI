@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-domain-instantiation-pack-schema-v0.9",
+  "title": "PIE Universal Risk Analysis Domain Instantiation Pack",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "pack_id",
+    "domain_binding",
+    "source_register",
+    "required_domain_inputs",
+    "operational_invariants",
+    "pressure_routes",
+    "controls",
+    "common_causes",
+    "evidence_policy",
+    "likelihood_policy",
+    "domain_boundary"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-domain-instantiation-pack-v0.9"},
+    "pack_id": {"type": "string", "minLength": 1},
+    "domain_binding": {
+      "type": "object",
+      "required": ["domain_id", "domain_label", "mission_type"],
+      "properties": {
+        "domain_id": {"type": "string"},
+        "domain_label": {"type": "string"},
+        "mission_type": {"type": "string"}
+      }
+    },
+    "source_register": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_id", "authority", "title", "url", "scope"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "authority": {"type": "string"},
+          "title": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "scope": {"type": "string"}
+        }
+      }
+    },
+    "required_domain_inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["input_id", "state", "description", "required_for"],
+        "properties": {
+          "input_id": {"type": "string"},
+          "state": {"const": "REQUIRED_UNSEATED"},
+          "description": {"type": "string"},
+          "required_for": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "operational_invariants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["invariant_id", "statement", "scope", "predicate", "horizon", "consequence", "source_ids", "input_ids"],
+        "properties": {
+          "invariant_id": {"type": "string"},
+          "statement": {"type": "string"},
+          "scope": {"type": "string"},
+          "predicate": {
+            "type": "object",
+            "required": ["value_type", "operator", "target"],
+            "properties": {
+              "value_type": {"type": "string"},
+              "operator": {"type": "string"},
+              "target": {},
+              "target_input_id": {"type": "string"}
+            }
+          },
+          "horizon": {"type": "object"},
+          "consequence": {"type": "object", "required": ["end_state_id", "description"]},
+          "source_ids": {"type": "array", "items": {"type": "string"}},
+          "input_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "pressure_routes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["pressure_id", "kind", "description", "target_invariant_ids", "exposure_or_failure_routes", "source_ids"],
+        "properties": {
+          "pressure_id": {"type": "string"},
+          "kind": {"enum": ["direct", "dependency", "compound", "common_cause_descendant"]},
+          "description": {"type": "string"},
+          "target_invariant_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "exposure_or_failure_routes": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "health_or_mission_effects": {"type": "array", "items": {"type": "string"}},
+          "source_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "controls": {"type": "array"},
+    "common_causes": {"type": "array"},
+    "evidence_policy": {"type": "object"},
+    "likelihood_policy": {"type": "object"},
+    "domain_boundary": {"type": "object"}
+  }
+}
+

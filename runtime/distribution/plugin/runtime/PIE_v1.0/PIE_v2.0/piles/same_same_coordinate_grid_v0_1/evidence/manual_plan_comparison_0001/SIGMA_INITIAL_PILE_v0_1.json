@@ -1,0 +1,77 @@
+{
+  "lane": "initial_pile",
+  "compare_state": {
+    "kind": "SPECIFICATION_STRUCTURE_NOT_IMPLEMENTATION",
+    "epoch": 5
+  },
+  "core_state": {
+    "parent_pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+    "document_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "state_diagnostics": {
+    "units": 31
+  },
+  "contract_incidence": {
+    "K_history": 8.0,
+    "K_zoo": 4.0,
+    "K_lineage": 5.0,
+    "K_cache": 5.0,
+    "K_hessian": 4.0,
+    "K_comparison": 3.0,
+    "K_forcing": 2.0,
+    "document_kind": 0.0,
+    "pile_constituent::C_request": 1.0,
+    "pile_constituent::C_ratio": 1.0,
+    "pile_constituent::C_gauge": 1.0,
+    "pile_constituent::C_zoo_packet": 1.0,
+    "pile_constituent::C_zoo_comparator": 1.0,
+    "pile_constituent::C_zoo_index": 1.0,
+    "pile_constituent::C_zoo_pile": 1.0,
+    "pile_constituent::C_zoo_ledger": 1.0,
+    "pile_constituent::C_staged_atlas": 1.0,
+    "pile_constituent::C_staged_receipt": 1.0,
+    "pile_constituent::C_runtime_atlas": 1.0,
+    "pile_constituent::C_atlas_cli": 1.0,
+    "pile_constituent::C_sort2": 1.0,
+    "pile_constituent::C_sort_exact": 1.0,
+    "pile_constituent::C_cache": 1.0,
+    "pile_constituent::C_assistant": 1.0,
+    "pile_constituent::C_cache_readme": 1.0,
+    "pile_constituent::C_cache_tests": 1.0,
+    "pile_constituent::C_cross_tool": 1.0,
+    "pile_constituent::C_cross_comparator": 1.0,
+    "pile_constituent::C_cross_receipt": 1.0,
+    "pile_constituent::C_response_tool": 1.0,
+    "pile_constituent::C_lane_arity": 1.0,
+    "pile_constituent::C_rank_atlas": 1.0,
+    "pile_constituent::C_physics_atlas": 1.0,
+    "pile_constituent::C_sector_atlas": 1.0,
+    "pile_constituent::C_field_atlas": 1.0,
+    "pile_constituent::C_inventory": 1.0,
+    "pile_constituent::C_runtime_status": 1.0,
+    "pile_constituent::C_forcing_request": 1.0,
+    "pile_constituent::C_forcing_spec": 1.0
+  },
+  "residue_state": {
+    "external_pressure": [
+      "construction obligations require implementation"
+    ],
+    "next_seed": [],
+    "typed_residue_remaining": [
+      "Program execution and world consequences are not observed by this specification-incidence comparison.",
+      "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+      "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+    ]
+  },
+  "input_payload": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\initial_pile_v0_1.json",
+    "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "witness_artifacts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+  ],
+  "source_paths": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\initial_pile_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+  ]
+}

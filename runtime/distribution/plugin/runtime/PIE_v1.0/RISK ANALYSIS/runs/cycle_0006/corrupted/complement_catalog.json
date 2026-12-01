@@ -1,0 +1,326 @@
+{
+  "catalog_id": "risk_catalog__multi_label_service_v0_1",
+  "domain_binding": {
+    "binding_note": "Finite-set replay domain for Cycle 0006.",
+    "domain_id": "multi_label_service_example",
+    "domain_label": "generic multi-label service continuity"
+  },
+  "evidence_assessment": {
+    "assessment_time": "2026-08-11T13:00:00+03:00",
+    "invariant_states": [
+      {
+        "current_evidence_ids": [
+          "outside_region_active"
+        ],
+        "invariant_id": "active_regions_allowed",
+        "state": "BREACH_OBSERVED"
+      },
+      {
+        "current_evidence_ids": [
+          "backup_route_available"
+        ],
+        "invariant_id": "one_recovery_route_available",
+        "state": "HOLD_OBSERVED"
+      },
+      {
+        "current_evidence_ids": [
+          "channel_labels_missing_text"
+        ],
+        "invariant_id": "required_channels_available",
+        "state": "BREACH_OBSERVED"
+      }
+    ],
+    "records": [
+      {
+        "age_seconds": 90.0,
+        "canonical_observed_value": [
+          "backup"
+        ],
+        "evidence_id": "backup_route_available",
+        "invariant_id": "one_recovery_route_available",
+        "predicate_witness": {
+          "admitted_alternatives": [
+            "backup",
+            "primary"
+          ],
+          "matching_labels": [
+            "backup"
+          ]
+        },
+        "provenance_edge": "source::recovery_route_monitor::routes-125830->evidence::backup_route_available",
+        "record_digest": "3fdb2aaf81d3708d0f8dc306892719f527ea4b1ca24ee484f6a73a81f48898c6",
+        "residue_code": null,
+        "state": "ADMITTED_HOLD"
+      },
+      {
+        "age_seconds": 60.0,
+        "canonical_observed_value": [
+          "voice"
+        ],
+        "evidence_id": "channel_labels_missing_text",
+        "invariant_id": "required_channels_available",
+        "predicate_witness": {
+          "missing_labels": [
+            "text"
+          ]
+        },
+        "provenance_edge": "source::channel_inventory_monitor::channels-125900->evidence::channel_labels_missing_text",
+        "record_digest": "e9a5951cddbd8dc133927f7c9d9f06a385440c4f2a6835db9def8b18d07a950e",
+        "residue_code": null,
+        "state": "ADMITTED_BREACH"
+      },
+      {
+        "age_seconds": 120.0,
+        "canonical_observed_value": [
+          "external",
+          "north"
+        ],
+        "evidence_id": "outside_region_active",
+        "invariant_id": "active_regions_allowed",
+        "predicate_witness": {
+          "outside_labels": [
+            "external"
+          ]
+        },
+        "provenance_edge": "source::region_activity_monitor::regions-125800->evidence::outside_region_active",
+        "record_digest": "10ed9253a4c37c403784d262e2a323cf9e3e6c8a47f325853c67d8df3a74dddf",
+        "residue_code": null,
+        "state": "ADMITTED_BREACH"
+      }
+    ]
+  },
+  "residue": [
+    {
+      "code": "category_auto_derived",
+      "risk_id": "risk__required_channels_available__required_channel_loss"
+    },
+    {
+      "code": "likelihood_unseated",
+      "risk_id": "risk__required_channels_available__required_channel_loss"
+    },
+    {
+      "code": "category_auto_derived",
+      "risk_id": "risk__one_recovery_route_available__recovery_route_isolation"
+    },
+    {
+      "code": "likelihood_unseated",
+      "risk_id": "risk__one_recovery_route_available__recovery_route_isolation"
+    },
+    {
+      "code": "category_auto_derived",
+      "risk_id": "risk__active_regions_allowed__outside_region_activation"
+    },
+    {
+      "code": "likelihood_unseated",
+      "risk_id": "risk__active_regions_allowed__outside_region_activation"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "catalog completeness remains relative to admitted pressures"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "active_regions_allowed->risk__active_regions_allowed__outside_region_activation",
+      "category": {
+        "category_id": "regional_operation__operation_outside_allowed_region",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "An active operation exists outside the allowed region set.",
+        "end_state_id": "operation_outside_allowed_region",
+        "severity_ordinal": 4
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "outside_region_active"
+        ],
+        "invariant_id": "active_regions_allowed",
+        "state": "BREACH_OBSERVED"
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_active_region_labels"
+      ],
+      "parent_invariant_digest": "b6f8a26c6ca86225dd80b5223f46e556df48cb83aeb4901800ed19676195d2c4",
+      "parent_invariant_id": "active_regions_allowed",
+      "pressure_id": "outside_region_activation",
+      "pressure_kind": "set_member_addition",
+      "protected_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "active_regions",
+        "operator": "subset_of",
+        "target_labels": [
+          "central",
+          "north"
+        ],
+        "unit": "region_label_set",
+        "value_type": "set[string]"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__active_regions_allowed__outside_region_activation",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "active_regions",
+        "operator": "disjoint_from",
+        "target_labels": [
+          "central",
+          "north"
+        ],
+        "unit": "region_label_set",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edge": "one_recovery_route_available->risk__one_recovery_route_available__recovery_route_isolation",
+      "category": {
+        "category_id": "recovery_route_coverage__recovery_route_isolation",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "No admitted recovery route remains available.",
+        "end_state_id": "recovery_route_isolation",
+        "severity_ordinal": 5
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "backup_route_available"
+        ],
+        "invariant_id": "one_recovery_route_available",
+        "state": "HOLD_OBSERVED"
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_recovery_route_labels"
+      ],
+      "parent_invariant_digest": "f317168bf70548dad00916a693512608cd66129619d7af61b4e03b1da3cb47d1",
+      "parent_invariant_id": "one_recovery_route_available",
+      "pressure_id": "recovery_route_isolation",
+      "pressure_kind": "set_disjointing_pressure",
+      "protected_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "available_recovery_routes",
+        "operator": "contains_any",
+        "target_labels": [
+          "backup",
+          "primary"
+        ],
+        "unit": "route_label_set",
+        "value_type": "set[string]"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__one_recovery_route_available__recovery_route_isolation",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "available_recovery_routes",
+        "operator": "disjoint_from",
+        "target_labels": [
+          "backup",
+          "primary"
+        ],
+        "unit": "route_label_set",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edge": "required_channels_available->risk__required_channels_available__required_channel_loss",
+      "category": {
+        "category_id": "communication_coverage__required_channel_coverage_loss",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "At least one required communication channel is unavailable.",
+        "end_state_id": "required_channel_coverage_loss",
+        "severity_ordinal": 4
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "channel_labels_missing_text"
+        ],
+        "invariant_id": "required_channels_available",
+        "state": "BREACH_OBSERVED"
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_available_channel_labels"
+      ],
+      "parent_invariant_digest": "ede805f748c922411672bdd265afd0685cf7a7721f4279f26f502590818cd021",
+      "parent_invariant_id": "required_channels_available",
+      "pressure_id": "required_channel_loss",
+      "pressure_kind": "set_member_removal",
+      "protected_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "available_channels",
+        "operator": "contains_all",
+        "target_labels": [
+          "text",
+          "voice"
+        ],
+        "unit": "channel_label_set",
+        "value_type": "set[string]"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__required_channels_available__required_channel_loss",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "kind": "finite_set_relation",
+        "metric": "available_channels",
+        "operator": "missing_any",
+        "target_labels": [
+          "text",
+          "voice"
+        ],
+        "unit": "channel_label_set",
+        "value_type": "set[string]"
+      }
+    }
+  ],
+  "route_inventory": {
+    "compound": 0,
+    "dependency": 0,
+    "direct": 3,
+    "explicit_seed": 0
+  },
+  "schema": "pie-derived-risk-catalog-v0.6",
+  "source_pack_digest": "f517bd48960de62b3bf1fb10447299e0246f2524d8c2f1c7cd8446453381c69c",
+  "source_pack_id": "multi_label_service_v0_1",
+  "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1"
+}

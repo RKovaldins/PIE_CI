@@ -1,0 +1,326 @@
+{
+  "schema": "pie-entire-system-dag-internal-model-v0.1",
+  "created": "2026-09-10",
+  "purpose": "A recoverable internal model used to render one comprehensible PNG of PIE as one temporally unrolled generation.",
+  "epistemic_status": {
+    "claim": "This is an evidence-bound operational synthesis of the repository, not an absolute description of what PIE or reality is.",
+    "unknowns_are_retained": true,
+    "model_is_revisionable": true,
+    "scope_rule": "Only relations supported by recoverable repository traces are drawn as solid edges. Interpretive compression is marked as synthesis. Open boundaries remain explicit residue."
+  },
+  "scope": {
+    "inside": "PIE v1.0's frozen operator/recovery machinery, PIE v2.0's constraint-pile construction system, and Fin as a downstream domain instantiation.",
+    "outside": "Any implementation below the currently recoverable turtle sphere, undocumented relations, and any claim that a candidate mechanism is absolute truth.",
+    "dag_rule": "Self-audit is temporally unrolled: generation t produces an immutable receipt used by generation t+1. Each generation is a DAG; 11-dagger re-instantiates the next generation instead of creating a same-state graph cycle.",
+    "boundary_rule": "The operational boundary is where the chain returns to its own admitted domain and treats the implementation beneath that return as primitive for this scope."
+  },
+  "source_artifacts": [
+    {
+      "id": "S01",
+      "path": "../README.md",
+      "role": "V1 repository system roles, stable/transient carriers, lanes, runs, exports, and general build route"
+    },
+    {
+      "id": "S02",
+      "path": "../PIE_V1_0_MISSION_STATEMENT.md",
+      "role": "typed core, split, action, readout, residue, update, rerun, epoch recovery"
+    },
+    {
+      "id": "S03",
+      "path": "../PIE_LLM_CYCLE_README_v0_1.md",
+      "role": "Expand -> Select -> Project -> Close and factual file-transfer path"
+    },
+    {
+      "id": "S04",
+      "path": "../docs/architecture/PIE_V1_SYSTEM_MAP_v0_1.md",
+      "role": "inner core versus outer pressure/audit/update shell and folder-layer stack"
+    },
+    {
+      "id": "S05",
+      "path": "../docs/architecture/PIE_OPERATOR_CLUSTER_CLOSURE_v0_1.md",
+      "role": "Sort_2, recoverable compare, law break, abstraction, temporal pullback, Hessian integration, and core update"
+    },
+    {
+      "id": "S06",
+      "path": "../core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+      "role": "ten operator body and hidden 11 return seat"
+    },
+    {
+      "id": "S07",
+      "path": "../theorems/README.md",
+      "role": "active theorem spine and derive-the-tool axiom"
+    },
+    {
+      "id": "S08",
+      "path": "../theorems/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+      "role": "OPEN / CLOSED_WITH_RESIDUE / CLOSED_EXACT and operative stopping quotient"
+    },
+    {
+      "id": "S09",
+      "path": "../theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "role": "recovery of the generative law from sorted descendant history"
+    },
+    {
+      "id": "S10",
+      "path": "../lane_q_observer_recovery_v0_1/HANDOFF_WITHIN_LANE_VS_CROSS_LANE_HESSIAN_v0_1.md",
+      "role": "one-lane versus cross-lane Hessian arity and collision ordering"
+    },
+    {
+      "id": "S11",
+      "path": "../EPOCH 8/notes/OUR_REAL_WORLD_TURTLE_SPHERE_FORMALIZATION_v0_1.md",
+      "role": "least recoverability fixed point and dynamic scope boundary"
+    },
+    {
+      "id": "S12",
+      "path": "README.md",
+      "role": "V2 generator-centered workspace and active spine"
+    },
+    {
+      "id": "S13",
+      "path": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "role": "typed pile, developmental construction grammar, compiler surface, generational DAG rule"
+    },
+    {
+      "id": "S14",
+      "path": "architecture/GEOMETRIC_GENERATOR_SYSTEM_MAP_v0_1.md",
+      "role": "P_local_cut -> P_self_projection, three-face split, runtime cycle, descendant families"
+    },
+    {
+      "id": "S15",
+      "path": "Fin/spec/FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "role": "QXQ world-zero, inferred PiXPi, multi-faced I_X, opposite action/information directions"
+    },
+    {
+      "id": "S16",
+      "path": "Fin/spec/FIN_FACTORIO_PLAYS_ITSELF_v0_1.md",
+      "role": "Fin's world, observer/training, self-cut, memory, and open Factorio boundary"
+    },
+    {
+      "id": "S17",
+      "path": "Fin/spec/FIN_RESIDENT_DEVELOPMENT_RECOVERY_MODEL_v0_1.md",
+      "role": "three nested runtime/development loops, QEC mapping, resident recovery automation"
+    },
+    {
+      "id": "S18",
+      "path": "Fin/spec/FIN_STATIONARY_SELF_ACTION_v0_1.md",
+      "role": "Factorio field/world law and self-cut as a downstream instantiated domain model"
+    }
+  ],
+  "chains": [
+    {
+      "id": "construction",
+      "label": "WORLD / ACTION LANE",
+      "sequence": ["expand", "select", "project", "world_close"],
+      "meaning": "Open a typed possibility space, select one admissible face, act through the interface into a consequence-bearing world, then seat/pull back by world fact.",
+      "evidence": ["S03", "S14", "S15", "S16"]
+    },
+    {
+      "id": "recovery",
+      "label": "OBSERVER / RECOVERY LANE",
+      "sequence": ["sort_2", "generate_2", "hessian_audit", "observer_close"],
+      "meaning": "Sort retained descendants, recover/generate a model family, collide prediction with world evidence at second order, then retain a resolved model or an explicit OR/residue.",
+      "evidence": ["S05", "S09", "S10", "S13", "S16"]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pressure_t",
+      "label": "rho_t / PRESSURE",
+      "plain": "A question, mismatch, failed descendant, observation, or demand that has not been lawfully erased.",
+      "kind": "residue",
+      "confidence": "seated",
+      "evidence": ["S02", "S03", "S13"]
+    },
+    {
+      "id": "expand_pile",
+      "label": "EXPAND / TYPED PILE",
+      "plain": "Intake preserves type, scope, provenance, relations, rejected alternatives, and residue. The pile describes what remains unresolved, not what absolutely is.",
+      "kind": "construction",
+      "confidence": "seated",
+      "evidence": ["S03", "S13"]
+    },
+    {
+      "id": "sort_2",
+      "label": "SORT_2",
+      "plain": "Group same operations while preserving real separators, ancestry, and carried residue.",
+      "kind": "observer",
+      "confidence": "seated",
+      "evidence": ["S05", "S09"]
+    },
+    {
+      "id": "generate_2",
+      "label": "GENERATE_2 / CAT",
+      "plain": "Recover or generate a family of sufficient candidate laws/models from the typed pile and descendant history; do not silently collapse alternatives.",
+      "kind": "generator",
+      "confidence": "seated-with-open-domain-realization",
+      "evidence": ["S09", "S13", "S16"]
+    },
+    {
+      "id": "select_pi",
+      "label": "SELECT PiXPi_t",
+      "plain": "Choose one face from the currently inherited/admitted candidate surface by canonical selection/argmin. PiXPi is an inferred generator sufficient for the current observation, never absolute truth.",
+      "kind": "generator",
+      "confidence": "seated",
+      "evidence": ["S06", "S14", "S15"]
+    },
+    {
+      "id": "freeze_prediction",
+      "label": "FREEZE PREDICTION",
+      "plain": "Record what the selected model expects before the world answers. Without this owned before-state, discrepancy cannot become genuine model failure.",
+      "kind": "witness",
+      "confidence": "synthesis-required-by-recoverability",
+      "evidence": ["S02", "S05", "S13", "S16"]
+    },
+    {
+      "id": "project_ix",
+      "label": "PROJECT THROUGH I_X",
+      "plain": "P_local_cut -> P_self_projection exposes the multi-part product of the cut: partitions, crossing relations, omissions, provenance, and debt. I_X is not a scalar.",
+      "kind": "interface",
+      "confidence": "seated",
+      "evidence": ["S14", "S15"]
+    },
+    {
+      "id": "world_q",
+      "label": "QXQ = WORLD / RESERVOIR (0)",
+      "plain": "The consequence-bearing common chart. It evolves under its own admitted domain laws rather than under the model's wish.",
+      "kind": "world",
+      "confidence": "seated",
+      "evidence": ["S14", "S15", "S16", "S18"]
+    },
+    {
+      "id": "world_close",
+      "label": "WORLD CLOSE",
+      "plain": "The acted structure is materially seated, pulled back, or left open with typed residue. A receipt alone is not a world postcondition.",
+      "kind": "close",
+      "confidence": "seated",
+      "evidence": ["S03", "S08", "S16", "S17"]
+    },
+    {
+      "id": "observe_return",
+      "label": "OBSERVE / RENDER / RECOVER",
+      "plain": "Read the world without writing the observation back into it. Information travels QXQ -> I_X -> inferred PiXPi, opposite the action direction.",
+      "kind": "observer",
+      "confidence": "seated",
+      "evidence": ["S03", "S15", "S16"]
+    },
+    {
+      "id": "hessian_audit",
+      "label": "H^(2) COLLISION / AUDIT",
+      "plain": "Compare frozen prediction and world consequence only after common-chart admission. Full rank can identify; rank deficiency forces an OR/fiber to remain.",
+      "kind": "collision",
+      "confidence": "seated-math-and-runtime-scaffold",
+      "evidence": ["S05", "S09", "S10", "S13"]
+    },
+    {
+      "id": "observer_close",
+      "label": "OBSERVER CLOSE",
+      "plain": "SEAT a witnessed revision, PULL BACK an illegal inference, or keep OPEN/CARRY when recovery is insufficient. Close never means erase residue.",
+      "kind": "close",
+      "confidence": "seated",
+      "evidence": ["S08", "S13", "S16"]
+    },
+    {
+      "id": "persistent_memory",
+      "label": "TRANSPORT WITHOUT ERASURE",
+      "plain": "World saves, immutable receipts, ancestry, runs/exports, theorem objects, provenance, and removable model checkpoints preserve distinct kinds of memory.",
+      "kind": "memory",
+      "confidence": "implemented-with-open-integration-boundaries",
+      "evidence": ["S01", "S03", "S06", "S16", "S17"]
+    },
+    {
+      "id": "qec_recovery",
+      "label": "RECOVERY / QEC",
+      "plain": "Protect the admitted parent class while environmental/domain change remains confined to recoverable descendants and a distinct lineage/syndrome record.",
+      "kind": "recovery",
+      "confidence": "implemented-in-fin-with-open-long-horizon-proof",
+      "evidence": ["S07", "S11", "S16", "S17"]
+    },
+    {
+      "id": "return_11",
+      "label": "11-dagger / RETURN",
+      "plain": "Carry the non-erased floor, seated descendants, and unresolved residue into a new instantiation. This creates generation t+1 without a same-state self-cycle.",
+      "kind": "return",
+      "confidence": "seated-operator-role",
+      "evidence": ["S06", "S08", "S13"]
+    },
+    {
+      "id": "pressure_t1",
+      "label": "rho_(t+1) / NEXT SCOPE",
+      "plain": "The next generation begins with inherited structure plus the distinction that did not close.",
+      "kind": "residue",
+      "confidence": "seated",
+      "evidence": ["S02", "S06", "S13"]
+    }
+  ],
+  "edges": [
+    {"from": "pressure_t", "to": "expand_pile", "label": "type and admit", "class": "construction", "evidence": ["S03", "S13"]},
+    {"from": "expand_pile", "to": "select_pi", "label": "inherited/admitted candidate surface", "class": "construction", "evidence": ["S03", "S06", "S13"]},
+    {"from": "select_pi", "to": "freeze_prediction", "label": "owned model-before", "class": "witness", "evidence": ["S13", "S16"]},
+    {"from": "select_pi", "to": "project_ix", "label": "action forward", "class": "action", "evidence": ["S15"]},
+    {"from": "project_ix", "to": "world_q", "label": "project / enact", "class": "action", "evidence": ["S14", "S15"]},
+    {"from": "world_q", "to": "world_close", "label": "domain law + time", "class": "world", "evidence": ["S16", "S18"]},
+    {"from": "world_close", "to": "observe_return", "label": "actual postcondition", "class": "recovery", "evidence": ["S15", "S16"]},
+    {"from": "observe_return", "to": "sort_2", "label": "retained descendant history", "class": "recovery", "evidence": ["S05", "S13", "S15"]},
+    {"from": "sort_2", "to": "generate_2", "label": "preserved classes + separators", "class": "recovery", "evidence": ["S09"]},
+    {"from": "generate_2", "to": "hessian_audit", "label": "recovered/revised model family", "class": "collision", "evidence": ["S09", "S10"]},
+    {"from": "freeze_prediction", "to": "hessian_audit", "label": "predicted consequence", "class": "collision", "evidence": ["S10", "S13"]},
+    {"from": "observe_return", "to": "hessian_audit", "label": "observed consequence", "class": "collision", "evidence": ["S10", "S15"]},
+    {"from": "hessian_audit", "to": "observer_close", "label": "witness / rank / typed mismatch", "class": "audit", "evidence": ["S05", "S08", "S10"]},
+    {"from": "observer_close", "to": "persistent_memory", "label": "seat, pull back, or carry", "class": "memory", "evidence": ["S03", "S08"]},
+    {"from": "persistent_memory", "to": "qec_recovery", "label": "recover parent + distinct lineage", "class": "recovery", "evidence": ["S07", "S16", "S17"]},
+    {"from": "qec_recovery", "to": "return_11", "label": "non-erased sufficient packet", "class": "return", "evidence": ["S06", "S11"]},
+    {"from": "observer_close", "to": "return_11", "label": "typed residue", "class": "residue", "evidence": ["S06", "S08"]},
+    {"from": "return_11", "to": "pressure_t1", "label": "instantiate generation t+1", "class": "return", "evidence": ["S06", "S13"]}
+  ],
+  "operator_body": [
+    {"seat": 1, "name": "Triad_sort"},
+    {"seat": 2, "name": "All_split"},
+    {"seat": 3, "name": "Face_cat", "compressed_role": "materialize candidate faces"},
+    {"seat": 4, "name": "Canon_select"},
+    {"seat": 5, "name": "Pack_face"},
+    {"seat": 6, "name": "Two_split", "compressed_role": "self-observation turn"},
+    {"seat": 7, "name": "Fer", "compressed_role": "recover/recompose"},
+    {"seat": 8, "name": "Close_one"},
+    {"seat": 9, "name": "Render_face"},
+    {"seat": 10, "name": "Transport_nonerase"},
+    {"seat": "11-dagger", "name": "EpochClose / Instantiate_1", "compressed_role": "return/reproduce"}
+  ],
+  "repository_bodies": [
+    {"label": "PRESSURE", "paths": ["notes", "research", "intake", "piles"]},
+    {"label": "MODEL + LAW", "paths": ["core", "operators", "theorems", "architecture"]},
+    {"label": "ACTION", "paths": ["tools", "runner", "orchestrator"]},
+    {"label": "FACTUAL DESCENDANTS", "paths": ["runs", "exports", "receipts", "provenance"]},
+    {"label": "WORLD INSTANCES", "paths": ["CABBAGE UNIVERSE", "sim/ca", "natural_constants", "Fin/Factorio"]},
+    {"label": "MEMORY", "paths": ["world saves", "ancestry", "checkpoints", "immutable source hashes"]}
+  ],
+  "domain_instantiations": [
+    {
+      "label": "CABBAGE UNIVERSE",
+      "status": "stable runtime/play carrier",
+      "evidence": ["S01", "S03"]
+    },
+    {
+      "label": "Natural constants / geometry / theorem zoo",
+      "status": "readout and witness descendants with explicit open residue",
+      "evidence": ["S01", "S12", "S14"]
+    },
+    {
+      "label": "Fin / Factorio",
+      "status": "live downstream world plus observer/training scaffold; full playing competence remains open",
+      "evidence": ["S16", "S17", "S18"]
+    },
+    {
+      "label": "Future specialized cortexes",
+      "status": "language, physics, music, and other domains are proposed descendants, not yet claimed as closed here",
+      "evidence": []
+    }
+  ],
+  "carried_residue": [
+    "The diagram cannot expose an absolute implementation outside the recoverable turtle sphere; it can only show the currently recoverable operational quotient.",
+    "PiXPi is a sufficient inferred generator within a declared scope, never the absolute generator.",
+    "I_X is multi-faceted and cannot be replaced by a scalar reward or one label without loss.",
+    "Fin's Factorio representation and long-horizon self-playing competence remain open; the current domain cortex is a scaffold, not closure.",
+    "Natural-constant and physical realization claims remain constrained by their own witness and residue registries.",
+    "The compact node order is a visual synthesis across several repository charts; it does not overwrite the authoritative source order of the ten-operator ring."
+  ]
+}

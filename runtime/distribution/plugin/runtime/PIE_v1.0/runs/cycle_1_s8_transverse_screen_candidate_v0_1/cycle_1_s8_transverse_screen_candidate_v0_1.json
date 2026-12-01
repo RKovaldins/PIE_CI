@@ -1,0 +1,80 @@
+{
+  "schema": "pie_v1_0_cycle_1_s8_transverse_screen_candidate_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "target_packet": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\sim\\survey_compare\\S8_SURVEY_TARGET_PACKET_v0_1.json",
+  "live_seed": "Y_seed_delta",
+  "screen_projector_heritage": {
+    "screen_load": "I_{AB}=s_A^a s_B^b D_{ab}",
+    "measurement_object": "M_{\\rm screen}=\\sqrt{\\det(h_0+I)}",
+    "projector_kappa": "P_\\kappa^{ab}=\\frac12 T^{ab}",
+    "projector_gamma_plus": "P_{\\gamma+}^{ab}=\\frac12 \\Pi_+^{ab}",
+    "projector_gamma_cross": "P_{\\gamma\\times}^{ab}=\\frac12 \\Pi_\\times^{ab}",
+    "family_axis": "A_{S_8}: C_0 + C_+ + C_\\times"
+  },
+  "transported_screen_law": {
+    "kappa_screen": "\\kappa_{\\rm screen}(p)=\\frac12\\left(d_{{\\rm neg}1,p}+d_{{\\rm neg}2,p}\\right)",
+    "gamma_plus": "\\gamma_+(p)=\\frac12\\left(d_{{\\rm neg}1,p}-d_{{\\rm neg}2,p}\\right)",
+    "principal_screen_rule": "d_{{\\rm neg}1,p}\\approx d_{{\\rm neg}2,p}\\Rightarrow \\gamma_+\\approx 0,\\ \\gamma_\\times\\approx 0",
+    "native_export": "\\Delta S_8^{\\rm gen,current}=J_{S_8}^{\\rm eff,current}\\,\\langle\\kappa_{\\rm screen}\\rangle"
+  },
+  "observed_target": {
+    "weighted_mean_S8": 0.7378574387758567,
+    "planck_reference_S8": 0.8310277071193236,
+    "delta_S8_vs_Planck": -0.11211451500989356,
+    "family_axis": "C0+Cplus+Ccross"
+  },
+  "seed_summaries": {
+    "Y_seed_delta": {
+      "sample_count": 2304,
+      "kappa_screen_mean": -0.013262013879736172,
+      "gamma_plus_mean": -2.535717339106898e-07,
+      "gamma_plus_abs_max": 2.7741298859532137e-06,
+      "q_kappa_screen_mean": -0.01322477083529015,
+      "screen_sign_matches_observed": true,
+      "principal_screen_dormant": true,
+      "J_S8_effective_current": 8.45380769667268
+    },
+    "Y_seed_div": {
+      "sample_count": 2304,
+      "kappa_screen_mean": -0.013103147668697595,
+      "gamma_plus_mean": -1.8774964666525572e-07,
+      "gamma_plus_abs_max": 2.0544112890666377e-06,
+      "q_kappa_screen_mean": -0.013066373205403136,
+      "screen_sign_matches_observed": true,
+      "principal_screen_dormant": true,
+      "J_S8_effective_current": 8.55630401523494
+    },
+    "Y_seed_mix": {
+      "sample_count": 2304,
+      "kappa_screen_mean": -0.013182580774216883,
+      "gamma_plus_mean": -2.2045826080730026e-07,
+      "gamma_plus_abs_max": 2.4120884103938367e-06,
+      "q_kappa_screen_mean": -0.013145572020346642,
+      "screen_sign_matches_observed": true,
+      "principal_screen_dormant": true,
+      "J_S8_effective_current": 8.504747054474526
+    }
+  },
+  "live_seed_verdict": {
+    "seed": "Y_seed_delta",
+    "summary": {
+      "sample_count": 2304,
+      "kappa_screen_mean": -0.013262013879736172,
+      "gamma_plus_mean": -2.535717339106898e-07,
+      "gamma_plus_abs_max": 2.7741298859532137e-06,
+      "q_kappa_screen_mean": -0.01322477083529015,
+      "screen_sign_matches_observed": true,
+      "principal_screen_dormant": true,
+      "J_S8_effective_current": 8.45380769667268
+    },
+    "promoted_witness_class": "native_transported_screen_replay"
+  },
+  "predicates": {
+    "negative_kappa": true,
+    "principal_screen_dormant": true,
+    "screen_sign_matches_observed": true
+  },
+  "verdict": "S8_TRANSVERSE_SCREEN_BRIDGE_STRONG",
+  "resolved_statement": "The current PIE_v1.0 toy epoch family already supports a native S8 screen replay: the live principal-screen seed produces negative kappa aligned with the observed negative S8 delta while the plus/cross split stays dormant.",
+  "next_pressure": "keep S8 seated, then join it with baryon and constants under one update-law self-audit"
+}

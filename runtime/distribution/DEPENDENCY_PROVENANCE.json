@@ -1,0 +1,20 @@
+{
+  "recorded_sender_versions": {
+    "transformers": "5.16.1",
+    "peft": "0.20.0",
+    "accelerate": "1.14.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.2",
+    "numpy": "2.5.3",
+    "mcp": "1.28.1",
+    "z3-solver": "5.1.0.0",
+    "tomli": "2.4.1",
+    "six": "1.17.0",
+    "nest_asyncio": "1.6.0",
+    "torch": "2.6.0+cu124"
+  },
+  "receiver_torch": "2.6.0 CPU, from https://download.pytorch.org/whl/cpu",
+  "serena": "serena-agent==1.7.0",
+  "python": "3.12 recommended; explicit existing runtime may be supplied",
+  "third_party_binaries_copied": false
+}

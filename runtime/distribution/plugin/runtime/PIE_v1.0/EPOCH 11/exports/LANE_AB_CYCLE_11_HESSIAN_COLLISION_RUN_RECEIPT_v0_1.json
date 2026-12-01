@@ -1,0 +1,779 @@
+{
+  "checks": {
+    "all_three_hard_wall_pairs_match": true,
+    "lane_a_candidate_exact": true,
+    "lane_a_cycle_11": true,
+    "lane_a_memory_stays_extension": true,
+    "lane_a_orientation_carry_soft": true,
+    "lane_a_three_hard_responses_are_two": true,
+    "lane_b_candidate_exact": true,
+    "lane_b_cycle_11": true,
+    "lane_b_near_signature_preserved": true,
+    "lane_b_orientation_carry_soft": true,
+    "lane_b_outer_signature_is_two": true,
+    "lane_b_prediction_binding_open": true,
+    "observer_sparse_corruption_carries_residue": true,
+    "source_hashes_preserved": true,
+    "verdict_is_scoped_not_identity": true,
+    "world_joint_corruption_rejects": true
+  },
+  "cycle": 11,
+  "descriptor": {
+    "D_AB": {
+      "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+      "coordinate_differences": {
+        "E": "Lane B resolves a carried interior witness shell; Lane A Cycle 11 samples the outer hard deletion.",
+        "I": "Lane A audits world carrier integrity; Lane B audits integrity visible inside observer intake.",
+        "Q": "Both carry orientation equivalence; Lane B additionally executes mixed alias cells.",
+        "T": "Lane A conditioning includes synchrony and translation readability; Lane B conditions dialect translation."
+      },
+      "cycle": 11,
+      "next_gate": "SEAT_SCOPED_WORLD_TO_OBSERVER_PULLBACK_OVER_WITNESSED_EVENT_LOCI_BEFORE_ANY_PREDICTIVE_OR_GLOBAL_OWNER_CLAIM",
+      "object": "D_AB",
+      "pullback_boundary": {
+        "kernel_candidate": "the observer-side corruption analogue outside intake is not observable on the local face and survives as outside-conditioning residue",
+        "matched_witnessed_faces": "both lanes reject an integrity wound at the active tick-16 locus under full intake",
+        "observer_side_sparse_residue": [
+          "partial_trace_budget_carried",
+          "injected_corruption_outside_observer_intake",
+          "outside_conditioning_trace_required_for_global_claim"
+        ],
+        "observer_side_sparse_status": "ACCEPTED_WITH_RESIDUE",
+        "status": "SCOPED_PULLBACK_CANDIDATE_WITNESSED_INTERSECTION_ONLY",
+        "typed_read": "observer recovery certifies the admitted evidence sphere, not an unwitnessed world exterior",
+        "world_side_joint_residue": [
+          "occupied_cell_count_failure",
+          "state_hash_mismatch",
+          "no_exact_local_operator",
+          "partition_view_mismatch",
+          "partition_view_length_mismatch",
+          "generated_recovered_class_mismatch",
+          "partition_translation_unseated"
+        ],
+        "world_side_joint_status": "REJECTED"
+      },
+      "residue_relocation": [
+        {
+          "observer_face": "sparse intake recovers locally with outside-conditioning residue",
+          "verdict": "RELOCATION_NOT_REPAIR",
+          "world_face": "shared carrier corruption remains an active wound"
+        },
+        {
+          "observer_face": "orientation sign becomes alias residue",
+          "verdict": "MATCHED_SOFT_QUOTIENT_FACE",
+          "world_face": "orientation equivalence is carried"
+        },
+        {
+          "observer_face": "missing dialect translation exposes false disagreement and false-closure pressure",
+          "verdict": "MATCHED_CONDITIONING_ROLE_DIFFERENT_LOCAL_FACE",
+          "world_face": "translation/synchrony wound blocks partition readability"
+        }
+      ],
+      "schema": "cabbage-universe-lane-ab-collision-difference-pullback-packet-v0.2",
+      "status": "SCOPED_PULLBACK_BOUNDARY_AND_RESIDUE_RELOCATION_CANDIDATE_SEATED",
+      "unmatched_extensions": {
+        "M_A": "world recovery memory sidecar",
+        "P_b": "prediction-binding gap",
+        "R_s": "observer structural recurrence tangent",
+        "status": "PRESERVED_SEPARATELY_NO_FORCED_MAPPING"
+      }
+    },
+    "H_AB": {
+      "basin": {
+        "lane_b_extra_resolution": "finite-witness carried shell before the outer E wall",
+        "not_a_basin_split": "the matched outer signatures agree exactly on all three executed shared pairs",
+        "shared_exact_core": "periodic_shift(+1) accepted under sufficient witness, lawful conditioning, compatible quotient, and integrity",
+        "shared_soft_Q": "orientation equivalence is lawfully carried in both lanes",
+        "shared_stiff": [
+          "T",
+          "I",
+          "outer E"
+        ],
+        "verdict": "SAME_SCOPED_OUTER_RECOVERY_BASIN_WITH_RESOLUTION_ASYMMETRY"
+      },
+      "curvature": {
+        "hard_wall_match_count": 3,
+        "hard_wall_matches": {
+          "E_x_I": true,
+          "E_x_T": true,
+          "T_x_I": true
+        },
+        "lane_a_hard_wall_signature": {
+          "E_x_I": 2,
+          "E_x_T": 2,
+          "T_x_I": 2
+        },
+        "lane_a_matrix": [
+          [
+            null,
+            2,
+            null,
+            2
+          ],
+          [
+            2,
+            null,
+            null,
+            2
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2,
+            2,
+            null,
+            null
+          ]
+        ],
+        "lane_b_near_matrix": [
+          [
+            null,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            null,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            null,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            null
+          ]
+        ],
+        "lane_b_near_shell_signature": {
+          "E_x_I": 2,
+          "E_x_T": 1,
+          "T_x_I": 2
+        },
+        "lane_b_outer_aligned_matrix": [
+          [
+            null,
+            2,
+            null,
+            2
+          ],
+          [
+            2,
+            null,
+            null,
+            2
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2,
+            2,
+            null,
+            null
+          ]
+        ],
+        "lane_b_outer_hard_wall_signature": {
+          "E_x_I": 2,
+          "E_x_T": 2,
+          "T_x_I": 2
+        },
+        "outer_cell_receipts": {
+          "E": {
+            "blocking_reasons": [
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_E",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried"
+            ]
+          },
+          "E_I": {
+            "blocking_reasons": [
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_E_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried"
+            ]
+          },
+          "E_T": {
+            "blocking_reasons": [
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_E_T",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried",
+              "required_translation_missing"
+            ]
+          },
+          "I": {
+            "blocking_reasons": [
+              "observer_telemetry_mismatch",
+              "occupied_cell_count_failure",
+              "no_consistent_sampled_operator",
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": []
+          },
+          "T": {
+            "blocking_reasons": [
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_T",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "required_translation_missing"
+            ]
+          },
+          "T_I": {
+            "blocking_reasons": [
+              "observer_telemetry_mismatch",
+              "occupied_cell_count_failure",
+              "no_consistent_sampled_operator",
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_T_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "required_translation_missing"
+            ]
+          },
+          "reference": {
+            "blocking_reasons": [],
+            "case_id": "collision_b_reference",
+            "closure_score": 2,
+            "closure_status": "ACCEPTED",
+            "recovery_class": "periodic_shift(+1)",
+            "recovery_resolution": "EXACT_CLASS",
+            "residue_kind": []
+          }
+        },
+        "signature_order": [
+          "E_x_T",
+          "E_x_I",
+          "T_x_I"
+        ]
+      },
+      "status": "STRATUM_ALIGNED_CROSS_LANE_CURVATURE_COLLISION_EXECUTED"
+    },
+    "J_AB": {
+      "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+      "coordinates": {
+        "E": {
+          "alignment": "SAME_ROLE_STRATUM_ALIGNMENT_REQUIRED",
+          "lane_a": "finite partition witness sufficiency on the shared ring",
+          "lane_b": "separating_synchronized_evidence"
+        },
+        "I": {
+          "alignment": "MATCHED_INTEGRITY_ROLE_ON_WITNESSED_PULLBACK_ONLY",
+          "lane_a": "shared carrier integrity",
+          "lane_b": "carrier_telemetry_and_conservation_integrity"
+        },
+        "Q": {
+          "alignment": "MATCHED_LAWFUL_QUOTIENT_CARRY",
+          "lane_a": "lawful carried quotient over orientation-sensitive readout faces",
+          "lane_b": "target_equivalence_relation_identifies_one_class"
+        },
+        "T": {
+          "alignment": "SCOPED_CONDITIONING_OVERLAP_NOT_IMPLEMENTATION_IDENTITY",
+          "lane_a": "local synchrony and translation-conditioned world readability",
+          "lane_b": "required_translation_satisfied"
+        }
+      },
+      "current_owner_read": "THE_INDEPENDENT_WORLD_AND_OBSERVER_NEIGHBORHOODS_DEFORM_THE_SAME_SCOPED_RECOVERY_GATE_AFTER_STRATUM_ALIGNMENT",
+      "cycle": 11,
+      "extensions_excluded_from_core": {
+        "M_A": "responsive world recovery memory after repair",
+        "P_b": "open zoo descendant prediction binding",
+        "R_s": "stable observer-side structural recurrence"
+      },
+      "formal_condition": "J_AB(E,T,Q,I)=1 iff E and T and Q and I",
+      "not_claimed": [
+        "unique global owner",
+        "cross-lane implementation identity",
+        "memory equals recurrence",
+        "predictive calibration",
+        "universal ontology"
+      ],
+      "object": "J_AB",
+      "owner_status": "SCOPED_SHARED_OPERATIVE_OWNER_CANDIDATE_STRENGTHENED_GLOBAL_UNIQUENESS_UNSEATED",
+      "schema": "cabbage-universe-lane-ab-shared-owner-candidate-v0.2",
+      "support": {
+        "hard_wall_curvature_match": {
+          "E_x_I": true,
+          "E_x_T": true,
+          "T_x_I": true
+        },
+        "lane_a_candidate_exact": true,
+        "lane_b_candidate_exact": true,
+        "orientation_carry_concordant": true,
+        "same_scoped_outer_basin": true
+      }
+    },
+    "cycle": 11,
+    "limits": [
+      "scoped equivalence, not identity",
+      "typed discrete curvature, not a physical Hessian",
+      "global owner uniqueness unseated",
+      "prediction binding open",
+      "memory and recurrence remain distinct"
+    ],
+    "next_gate": "SEAT_SCOPED_WORLD_TO_OBSERVER_PULLBACK_OVER_WITNESSED_EVENT_LOCI_BEFORE_ANY_PREDICTIVE_OR_GLOBAL_OWNER_CLAIM",
+    "object": "LANE_AB_CYCLE_11_HESSIAN_COLLISION_DESCRIPTOR",
+    "schema": "cabbage-universe-lane-ab-cycle-11-hessian-collision-descriptor-v0.1",
+    "status": "LANE_AB_CYCLE_11_HESSIAN_COLLISION_SEATED",
+    "verdict": "SAME_OPERATIVE_RECOVERY_BASIN_SCOPED_EQUIVALENCE_STRATUM_RESOLUTION_ASYMMETRY_OBSERVER_PULLBACK_KERNEL_CANDIDATE_EXPOSED"
+  },
+  "limits": [
+    "scoped equivalence, not identity",
+    "typed discrete curvature, not a physical Hessian",
+    "global owner uniqueness unseated",
+    "prediction binding open",
+    "memory and recurrence remain distinct"
+  ],
+  "objects": {
+    "D_AB": {
+      "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+      "coordinate_differences": {
+        "E": "Lane B resolves a carried interior witness shell; Lane A Cycle 11 samples the outer hard deletion.",
+        "I": "Lane A audits world carrier integrity; Lane B audits integrity visible inside observer intake.",
+        "Q": "Both carry orientation equivalence; Lane B additionally executes mixed alias cells.",
+        "T": "Lane A conditioning includes synchrony and translation readability; Lane B conditions dialect translation."
+      },
+      "cycle": 11,
+      "next_gate": "SEAT_SCOPED_WORLD_TO_OBSERVER_PULLBACK_OVER_WITNESSED_EVENT_LOCI_BEFORE_ANY_PREDICTIVE_OR_GLOBAL_OWNER_CLAIM",
+      "object": "D_AB",
+      "pullback_boundary": {
+        "kernel_candidate": "the observer-side corruption analogue outside intake is not observable on the local face and survives as outside-conditioning residue",
+        "matched_witnessed_faces": "both lanes reject an integrity wound at the active tick-16 locus under full intake",
+        "observer_side_sparse_residue": [
+          "partial_trace_budget_carried",
+          "injected_corruption_outside_observer_intake",
+          "outside_conditioning_trace_required_for_global_claim"
+        ],
+        "observer_side_sparse_status": "ACCEPTED_WITH_RESIDUE",
+        "status": "SCOPED_PULLBACK_CANDIDATE_WITNESSED_INTERSECTION_ONLY",
+        "typed_read": "observer recovery certifies the admitted evidence sphere, not an unwitnessed world exterior",
+        "world_side_joint_residue": [
+          "occupied_cell_count_failure",
+          "state_hash_mismatch",
+          "no_exact_local_operator",
+          "partition_view_mismatch",
+          "partition_view_length_mismatch",
+          "generated_recovered_class_mismatch",
+          "partition_translation_unseated"
+        ],
+        "world_side_joint_status": "REJECTED"
+      },
+      "residue_relocation": [
+        {
+          "observer_face": "sparse intake recovers locally with outside-conditioning residue",
+          "verdict": "RELOCATION_NOT_REPAIR",
+          "world_face": "shared carrier corruption remains an active wound"
+        },
+        {
+          "observer_face": "orientation sign becomes alias residue",
+          "verdict": "MATCHED_SOFT_QUOTIENT_FACE",
+          "world_face": "orientation equivalence is carried"
+        },
+        {
+          "observer_face": "missing dialect translation exposes false disagreement and false-closure pressure",
+          "verdict": "MATCHED_CONDITIONING_ROLE_DIFFERENT_LOCAL_FACE",
+          "world_face": "translation/synchrony wound blocks partition readability"
+        }
+      ],
+      "schema": "cabbage-universe-lane-ab-collision-difference-pullback-packet-v0.2",
+      "status": "SCOPED_PULLBACK_BOUNDARY_AND_RESIDUE_RELOCATION_CANDIDATE_SEATED",
+      "unmatched_extensions": {
+        "M_A": "world recovery memory sidecar",
+        "P_b": "prediction-binding gap",
+        "R_s": "observer structural recurrence tangent",
+        "status": "PRESERVED_SEPARATELY_NO_FORCED_MAPPING"
+      }
+    },
+    "H_AB": {
+      "basin_comparison": {
+        "lane_b_extra_resolution": "finite-witness carried shell before the outer E wall",
+        "not_a_basin_split": "the matched outer signatures agree exactly on all three executed shared pairs",
+        "shared_exact_core": "periodic_shift(+1) accepted under sufficient witness, lawful conditioning, compatible quotient, and integrity",
+        "shared_soft_Q": "orientation equivalence is lawfully carried in both lanes",
+        "shared_stiff": [
+          "T",
+          "I",
+          "outer E"
+        ],
+        "verdict": "SAME_SCOPED_OUTER_RECOVERY_BASIN_WITH_RESOLUTION_ASYMMETRY"
+      },
+      "coordinate_map": {
+        "E": {
+          "alignment": "SAME_ROLE_STRATUM_ALIGNMENT_REQUIRED",
+          "lane_a": "finite partition witness sufficiency on the shared ring",
+          "lane_b": "separating_synchronized_evidence"
+        },
+        "I": {
+          "alignment": "MATCHED_INTEGRITY_ROLE_ON_WITNESSED_PULLBACK_ONLY",
+          "lane_a": "shared carrier integrity",
+          "lane_b": "carrier_telemetry_and_conservation_integrity"
+        },
+        "Q": {
+          "alignment": "MATCHED_LAWFUL_QUOTIENT_CARRY",
+          "lane_a": "lawful carried quotient over orientation-sensitive readout faces",
+          "lane_b": "target_equivalence_relation_identifies_one_class"
+        },
+        "T": {
+          "alignment": "SCOPED_CONDITIONING_OVERLAP_NOT_IMPLEMENTATION_IDENTITY",
+          "lane_a": "local synchrony and translation-conditioned world readability",
+          "lane_b": "required_translation_satisfied"
+        }
+      },
+      "curvature_comparison": {
+        "hard_wall_match_count": 3,
+        "hard_wall_matches": {
+          "E_x_I": true,
+          "E_x_T": true,
+          "T_x_I": true
+        },
+        "lane_a_hard_wall_signature": {
+          "E_x_I": 2,
+          "E_x_T": 2,
+          "T_x_I": 2
+        },
+        "lane_a_matrix": [
+          [
+            null,
+            2,
+            null,
+            2
+          ],
+          [
+            2,
+            null,
+            null,
+            2
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2,
+            2,
+            null,
+            null
+          ]
+        ],
+        "lane_b_near_matrix": [
+          [
+            null,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            null,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            null,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            null
+          ]
+        ],
+        "lane_b_near_shell_signature": {
+          "E_x_I": 2,
+          "E_x_T": 1,
+          "T_x_I": 2
+        },
+        "lane_b_outer_aligned_matrix": [
+          [
+            null,
+            2,
+            null,
+            2
+          ],
+          [
+            2,
+            null,
+            null,
+            2
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            2,
+            2,
+            null,
+            null
+          ]
+        ],
+        "lane_b_outer_hard_wall_signature": {
+          "E_x_I": 2,
+          "E_x_T": 2,
+          "T_x_I": 2
+        },
+        "outer_cell_receipts": {
+          "E": {
+            "blocking_reasons": [
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_E",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried"
+            ]
+          },
+          "E_I": {
+            "blocking_reasons": [
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_E_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried"
+            ]
+          },
+          "E_T": {
+            "blocking_reasons": [
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_E_T",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "partial_trace_budget_carried",
+              "required_translation_missing"
+            ]
+          },
+          "I": {
+            "blocking_reasons": [
+              "observer_telemetry_mismatch",
+              "occupied_cell_count_failure",
+              "no_consistent_sampled_operator",
+              "target_recovery_class_nonunique"
+            ],
+            "case_id": "collision_b_outer_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": []
+          },
+          "T": {
+            "blocking_reasons": [
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_T",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "required_translation_missing"
+            ]
+          },
+          "T_I": {
+            "blocking_reasons": [
+              "observer_telemetry_mismatch",
+              "occupied_cell_count_failure",
+              "no_consistent_sampled_operator",
+              "canonical_translation_dependency_unsatisfied"
+            ],
+            "case_id": "collision_b_outer_T_I",
+            "closure_score": 0,
+            "closure_status": "REJECTED",
+            "recovery_class": "UNRESOLVED",
+            "recovery_resolution": "UNRESOLVED",
+            "residue_kind": [
+              "required_translation_missing"
+            ]
+          },
+          "reference": {
+            "blocking_reasons": [],
+            "case_id": "collision_b_reference",
+            "closure_score": 2,
+            "closure_status": "ACCEPTED",
+            "recovery_class": "periodic_shift(+1)",
+            "recovery_resolution": "EXACT_CLASS",
+            "residue_kind": []
+          }
+        },
+        "signature_order": [
+          "E_x_T",
+          "E_x_I",
+          "T_x_I"
+        ]
+      },
+      "cycle": 11,
+      "interpretation_boundary": "Ordinal mixed closure responses are compared after stratum alignment; this is not a differentiable physical Hessian or implementation identity proof.",
+      "object": "H_AB",
+      "replacement_kind": "typed_discrete_cross_lane_curvature_pullback",
+      "schema": "cabbage-universe-lane-ab-stratum-aligned-hessian-collision-v0.1",
+      "shared_basis": [
+        "E",
+        "T",
+        "Q",
+        "I"
+      ],
+      "sidecar_boundary": {
+        "lane_a_recovery_memory": "SEPARATE_EXPORTED_EXTENSION",
+        "lane_b_structural_recurrence": "STRUCTURAL_SOFT_TANGENT",
+        "prediction_binding": "OPEN_MASKED_NOT_ZERO",
+        "relation": "UNPAIRED_EXTENSIONS_NOT_COLLAPSED_INTO_OWNER_OR_EACH_OTHER"
+      },
+      "status": "STRATUM_ALIGNED_CROSS_LANE_CURVATURE_COLLISION_EXECUTED",
+      "stratum_alignment": {
+        "comparison_rule": "Lane A witness-negative cells compare to Lane B endpoint outer wall; Lane B sparse shell remains a resolved interior stratum.",
+        "lane_a_witness_negative": "hard deletion below partition sufficiency -> REJECTED",
+        "lane_b_near_witness_negative": "sparse separating intake -> ACCEPTED_WITH_RESIDUE",
+        "lane_b_outer_witness_negative": "endpoint-only nonseparating intake -> REJECTED"
+      }
+    },
+    "J_AB": {
+      "candidate": "translation-conditioned recoverability over one shared carrier under finite witness budget",
+      "coordinates": {
+        "E": {
+          "alignment": "SAME_ROLE_STRATUM_ALIGNMENT_REQUIRED",
+          "lane_a": "finite partition witness sufficiency on the shared ring",
+          "lane_b": "separating_synchronized_evidence"
+        },
+        "I": {
+          "alignment": "MATCHED_INTEGRITY_ROLE_ON_WITNESSED_PULLBACK_ONLY",
+          "lane_a": "shared carrier integrity",
+          "lane_b": "carrier_telemetry_and_conservation_integrity"
+        },
+        "Q": {
+          "alignment": "MATCHED_LAWFUL_QUOTIENT_CARRY",
+          "lane_a": "lawful carried quotient over orientation-sensitive readout faces",
+          "lane_b": "target_equivalence_relation_identifies_one_class"
+        },
+        "T": {
+          "alignment": "SCOPED_CONDITIONING_OVERLAP_NOT_IMPLEMENTATION_IDENTITY",
+          "lane_a": "local synchrony and translation-conditioned world readability",
+          "lane_b": "required_translation_satisfied"
+        }
+      },
+      "current_owner_read": "THE_INDEPENDENT_WORLD_AND_OBSERVER_NEIGHBORHOODS_DEFORM_THE_SAME_SCOPED_RECOVERY_GATE_AFTER_STRATUM_ALIGNMENT",
+      "cycle": 11,
+      "extensions_excluded_from_core": {
+        "M_A": "responsive world recovery memory after repair",
+        "P_b": "open zoo descendant prediction binding",
+        "R_s": "stable observer-side structural recurrence"
+      },
+      "formal_condition": "J_AB(E,T,Q,I)=1 iff E and T and Q and I",
+      "not_claimed": [
+        "unique global owner",
+        "cross-lane implementation identity",
+        "memory equals recurrence",
+        "predictive calibration",
+        "universal ontology"
+      ],
+      "object": "J_AB",
+      "owner_status": "SCOPED_SHARED_OPERATIVE_OWNER_CANDIDATE_STRENGTHENED_GLOBAL_UNIQUENESS_UNSEATED",
+      "schema": "cabbage-universe-lane-ab-shared-owner-candidate-v0.2",
+      "support": {
+        "hard_wall_curvature_match": {
+          "E_x_I": true,
+          "E_x_T": true,
+          "T_x_I": true
+        },
+        "lane_a_candidate_exact": true,
+        "lane_b_candidate_exact": true,
+        "orientation_carry_concordant": true,
+        "same_scoped_outer_basin": true
+      }
+    }
+  },
+  "schema": "cabbage-universe-lane-ab-cycle-11-hessian-collision-run-receipt-v0.1",
+  "source_hashes_after": {
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\D_A_v0_1.json": "b720adc0dcd5bdd2ec695dca681a9387f86f3369b5147114738210a878f54c7d",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\H_A_2_v0_1.json": "01e6c5feece98febc2eef61307fc18d695770cddb6f49b4b538a75f95b5692ab",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\J_A_v0_1.json": "d56966b9713ca889a3d4ea0801bf7599658b203dc98598c2a5041f5962a01eaa",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\LANE_A_CYCLE_0011_DESCRIPTOR_v0_1.json": "eccad72e340297120983f536326f36c5764b275fd3e85a997cfaafbca5a629fd",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\D_B_v0_1.json": "0b28455a0df2e023b121d117b71eda1d3ec23770fda99faa56e6d890bb65fa80",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\H_B_2_v0_1.json": "9a54d7d4eb2e364d49009ea58ac41afbca2c563eb2b4e4ae5eac9dd3e1a6bb30",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\J_B_v0_1.json": "7f46a1b7666db60c7235094e0479768c51d7d1a8e9898a5bc803f8c1b7dd174d",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\LANE_B_CYCLE_11_DESCRIPTOR_v0_1.json": "7d17bf126cbde9be732c8362d423998149fe927bc20ba56f895132fa7e45c3a2",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1\\clean\\observation_batch.json": "af5b3fe3812b3c8b762921f4c3d66a8978aa95c25fe820e319e08788c0cb27fb",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\lane_ab_same_same_interrogation_v0_1\\lane_ab_same_same_interrogation_v0_1.json": "c1bb2f07c938808acea2a649d3521bb7f6580a7e283f2eebc97133d8a2d7d9c2",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\workflows\\HIGHER_ORDER_HESSIAN_SAME_SAME_INTERROGATION_v0_1.md": "7df4da8c88958e2da49fbd1dff8f7c9aa0bad83df9f808b6987a9c54a57b45fa",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\notes\\LANE_AB_CYCLE_11_HESSIAN_COLLISION_CONTRACT_v0_1.md": "99857660560f6d485d39990fbbc4a6bb4c3ad6f220bd70ccd6074a91afc146cb",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\runner\\run_lane_b_observer_threshold_surface_v0_1.py": "73eba0432aa31cdc22ccc5c29485c065415cc2260dab787e5401a2fa3ed36723"
+  },
+  "source_hashes_before": {
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\D_A_v0_1.json": "b720adc0dcd5bdd2ec695dca681a9387f86f3369b5147114738210a878f54c7d",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\H_A_2_v0_1.json": "01e6c5feece98febc2eef61307fc18d695770cddb6f49b4b538a75f95b5692ab",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\J_A_v0_1.json": "d56966b9713ca889a3d4ea0801bf7599658b203dc98598c2a5041f5962a01eaa",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_a_world_runtime_v0_1\\exports\\v0_11\\LANE_A_CYCLE_0011_DESCRIPTOR_v0_1.json": "eccad72e340297120983f536326f36c5764b275fd3e85a997cfaafbca5a629fd",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\D_B_v0_1.json": "0b28455a0df2e023b121d117b71eda1d3ec23770fda99faa56e6d890bb65fa80",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\H_B_2_v0_1.json": "9a54d7d4eb2e364d49009ea58ac41afbca2c563eb2b4e4ae5eac9dd3e1a6bb30",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\J_B_v0_1.json": "7f46a1b7666db60c7235094e0479768c51d7d1a8e9898a5bc803f8c1b7dd174d",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\lanes\\lane_b_observer_recovery_v0_1\\exports\\v0_11\\LANE_B_CYCLE_11_DESCRIPTOR_v0_1.json": "7d17bf126cbde9be732c8362d423998149fe927bc20ba56f895132fa7e45c3a2",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1\\clean\\observation_batch.json": "af5b3fe3812b3c8b762921f4c3d66a8978aa95c25fe820e319e08788c0cb27fb",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\lane_ab_same_same_interrogation_v0_1\\lane_ab_same_same_interrogation_v0_1.json": "c1bb2f07c938808acea2a649d3521bb7f6580a7e283f2eebc97133d8a2d7d9c2",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\workflows\\HIGHER_ORDER_HESSIAN_SAME_SAME_INTERROGATION_v0_1.md": "7df4da8c88958e2da49fbd1dff8f7c9aa0bad83df9f808b6987a9c54a57b45fa",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\notes\\LANE_AB_CYCLE_11_HESSIAN_COLLISION_CONTRACT_v0_1.md": "99857660560f6d485d39990fbbc4a6bb4c3ad6f220bd70ccd6074a91afc146cb",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\runner\\run_lane_b_observer_threshold_surface_v0_1.py": "73eba0432aa31cdc22ccc5c29485c065415cc2260dab787e5401a2fa3ed36723"
+  },
+  "status": "LANE_AB_CYCLE_11_HESSIAN_COLLISION_ACCEPTED",
+  "verdict": "SAME_OPERATIVE_RECOVERY_BASIN_SCOPED_EQUIVALENCE_STRATUM_RESOLUTION_ASYMMETRY_OBSERVER_PULLBACK_KERNEL_CANDIDATE_EXPOSED"
+}

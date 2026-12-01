@@ -1,0 +1,202 @@
+{
+  "catalog_id": "risk_catalog__monthly_payment_viability_v0_1",
+  "domain_binding": {
+    "binding_note": "The theorem is domain neutral; this pack supplies one domain vocabulary.",
+    "domain_id": "household_cashflow_example",
+    "domain_label": "monthly payment viability"
+  },
+  "relative_completeness_domain": {
+    "claim": "complete_only_if_admitted_pressure_family_covers_all_admitted_reachable_violation_routes",
+    "invariant_ids": [
+      "monthly_income_floor",
+      "liquid_reserve_floor"
+    ],
+    "pressure_ids": [
+      "income_reduction",
+      "unplanned_liquid_expense",
+      "temporary_contract_loss"
+    ]
+  },
+  "residue": [
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__monthly_income_floor__income_reduction"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__monthly_income_floor__income_reduction"
+    },
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__monthly_income_floor__temporary_contract_loss"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__monthly_income_floor__temporary_contract_loss"
+    },
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__liquid_reserve_floor__unplanned_liquid_expense"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__liquid_reserve_floor__unplanned_liquid_expense"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "the catalog is complete only relative to the admitted pressure family"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "monthly_income_floor->risk__monthly_income_floor__income_reduction",
+      "category": {
+        "category_id": "household_cashflow__required_payment_failure",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "Required bank payments or essential expenses cannot all be paid.",
+        "end_state_id": "required_payment_failure",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "month",
+        "value": 1
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_monthly_income",
+        "required_monthly_payment_total"
+      ],
+      "parent_invariant_digest": "5921e118ba7ef5e1b7e4c6b7f99d426a4151d40489b43540bf97d2f8c81c3bdf",
+      "parent_invariant_id": "monthly_income_floor",
+      "pressure_id": "income_reduction",
+      "pressure_kind": "negative_level_shift",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "monthly_income",
+        "threshold": 2500,
+        "unit": "EUR_per_month"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__monthly_income_floor__income_reduction",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "monthly_income",
+        "threshold": 2500,
+        "unit": "EUR_per_month"
+      }
+    },
+    {
+      "ancestry_edge": "monthly_income_floor->risk__monthly_income_floor__temporary_contract_loss",
+      "category": {
+        "category_id": "household_cashflow__required_payment_failure",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "Required bank payments or essential expenses cannot all be paid.",
+        "end_state_id": "required_payment_failure",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "month",
+        "value": 1
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_monthly_income",
+        "required_monthly_payment_total"
+      ],
+      "parent_invariant_digest": "5921e118ba7ef5e1b7e4c6b7f99d426a4151d40489b43540bf97d2f8c81c3bdf",
+      "parent_invariant_id": "monthly_income_floor",
+      "pressure_id": "temporary_contract_loss",
+      "pressure_kind": "negative_level_shift",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "monthly_income",
+        "threshold": 2500,
+        "unit": "EUR_per_month"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__monthly_income_floor__temporary_contract_loss",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "monthly_income",
+        "threshold": 2500,
+        "unit": "EUR_per_month"
+      }
+    },
+    {
+      "ancestry_edge": "liquid_reserve_floor->risk__liquid_reserve_floor__unplanned_liquid_expense",
+      "category": {
+        "category_id": "household_resilience__recovery_capacity_loss",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared reserve-based recovery route is no longer available.",
+        "end_state_id": "recovery_capacity_loss",
+        "severity_ordinal": 3
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "day",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_liquid_reserve"
+      ],
+      "parent_invariant_digest": "45793ca96f3816dfaa8b6869221587d3d3e8afc12cec130ece8ae3e3360d313c",
+      "parent_invariant_id": "liquid_reserve_floor",
+      "pressure_id": "unplanned_liquid_expense",
+      "pressure_kind": "negative_level_shift",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "liquid_reserve",
+        "threshold": 3000,
+        "unit": "EUR"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__liquid_reserve_floor__unplanned_liquid_expense",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "liquid_reserve",
+        "threshold": 3000,
+        "unit": "EUR"
+      }
+    }
+  ],
+  "schema": "pie-derived-risk-catalog-v0.1",
+  "source_pack_digest": "4d04e44830d987dcad7df6e7b1f6637798b77394920f5b53f3324673d32c7847",
+  "source_pack_id": "monthly_payment_viability_v0_1",
+  "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+}

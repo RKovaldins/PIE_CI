@@ -1,0 +1,45 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+  "title": "On Risk as Recoverable Operational-Invariant Violation",
+  "status": "CYCLE_0001_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral",
+  "inputs": [
+    "typed_operational_invariants",
+    "admitted_pressure_family_or_seed_risks",
+    "computable_predicate_complements",
+    "preserved_ancestry_and_provenance"
+  ],
+  "claims": {
+    "soundness": "every emitted risk witnesses violation of one declared operational invariant",
+    "relative_completeness": "complete only over the declared invariant and admitted pressure families",
+    "recoverability": "each risk receipt recovers its parent invariant by identifier, digest, accepted side, and violation boundary",
+    "category_non_erasure": "classification cannot erase risk identity or distinct ancestry",
+    "domain_label_invariance": "structure-preserving relabeling commutes with risk generation",
+    "possibility_likelihood_separation": "possible risk does not imply calibrated probability"
+  },
+  "pie_mapping": {
+    "parent": "operational_invariant_family",
+    "projection": "derived_risk_catalog",
+    "residue": [
+      "unmodeled_pressure",
+      "likelihood_unseated",
+      "category_auto_derived",
+      "observation_debt"
+    ],
+    "recovery": "recover_parent_invariant_from_risk_receipt",
+    "runtime_route": [
+      "Generate",
+      "Sort",
+      "Recover",
+      "Compile"
+    ]
+  },
+  "nonclaims": [
+    "absolute completeness over unknown pressures",
+    "probability without an admitted measure",
+    "categories are ontologically fundamental",
+    "an operational invariant is an absolute truth"
+  ],
+  "required_negative_control": "remove one parent invariant identity and require REJECTED closure"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Fin isolated carrier test",
+  "description": "Local Factorio 2.0.20 mod verification",
+  "visibility": {"public": false, "lan": false},
+  "require_user_verification": false,
+  "max_players": 1,
+  "auto_pause": false,
+  "autosave_interval": 2,
+  "allow_commands": "true"
+}

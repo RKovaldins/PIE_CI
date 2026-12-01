@@ -1,0 +1,13 @@
+{
+  "phase": "warm_reuse",
+  "cache": "FORCING_CACHE_HIT",
+  "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+  "survivors": [
+    "pilot::incremental_atlas"
+  ],
+  "cell": "pie-cell::91f07826238c8d70432a35bd",
+  "actual": null,
+  "domain_memory_head": "732d70cc6021db90421d29b18eb404303f3aa9a2fde85dff43713345c6a16ff6",
+  "qwen_faces_generated": false,
+  "activity_source": "typed branch explicitly bypasses CPU; no old transaction receipt is opened"
+}

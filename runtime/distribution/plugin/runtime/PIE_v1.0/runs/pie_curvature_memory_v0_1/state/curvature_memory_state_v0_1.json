@@ -1,0 +1,4746 @@
+{
+  "schema": "pie_curvature_memory_state_v0_1",
+  "created_at": "2026-08-18T21:15:01.674058+00:00",
+  "updated_at": "2026-08-30T13:23:30.191273+00:00",
+  "mode": "SHADOW_WRITE",
+  "phase": "SHADOW_WRITE",
+  "chart": {
+    "chart_id": "epoch_13_curvature_memory_chart_v0_3",
+    "phase": "SHADOW_WRITE",
+    "aperture_version": "run_pie_aperture_state_v0_1",
+    "selection_insertion": "after_expand_before_select",
+    "write_insertion": "after_close_before_persist",
+    "feature_order": [
+      "triad_phase",
+      "carrier_law",
+      "governor_stage",
+      "primary_obstruction",
+      "next_action_class",
+      "routed_surface",
+      "separator_role",
+      "missing_role",
+      "residue_count",
+      "obstruction_run",
+      "stop_reason"
+    ],
+    "orientation": {
+      "selection_axis": "bounded route bias only",
+      "write_authority": "post-close provenance gate",
+      "read_mode": "shadow_read_parent_only_shadow_child_hidden",
+      "write_mode": "provenance_gated_shadow_child"
+    },
+    "shape_sensitive_requirements": [
+      "rank_signature",
+      "interface_signature",
+      "pi_x_q_signature",
+      "q_x_pi_signature",
+      "chart_id",
+      "orientation",
+      "provenance_signature"
+    ]
+  },
+  "frozen_parent": {
+    "state_hash": "71f01fa08fca21e491001d5af18dab9c6c43267f9049bb4cbc40ac05687ad56d",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\snapshots\\turn_0274_71f01fa08fca_parent_v0_1.json",
+    "reason": "phase_3_shadow_write_parent",
+    "append_only": true
+  },
+  "memories": [
+    {
+      "memory_id": "memory_shadow_authority_resolution_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A1",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "seat a named missing role",
+        "missing_role": "competent_authority",
+        "stop_reason": "cycle_fixed_point"
+      },
+      "rank_signature": {
+        "feature_count": 9,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "separator_role",
+          "missing_role",
+          "stop_reason"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        }
+      },
+      "interface_signature": {
+        "triad_phase": "A1",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "seat a named missing role",
+        "missing_role": "competent_authority"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "none",
+        "vector": [],
+        "norm": 0.0
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\external_authority_seat_v0_1.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow basin for externally seated authority promotion"
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "seat a named missing role",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point"
+      },
+      "rank_signature": {
+        "feature_count": 9,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "separator_role",
+          "missing_role",
+          "stop_reason"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        }
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "seat a named missing role",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "none",
+        "vector": [],
+        "norm": 0.0
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow basin for comparison-scale consequence seating"
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_shadow_pending_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "96"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.12,
+        "last_write_turn": "turn_0098"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000"
+        ],
+        "norm": 3.44
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0098.json"
+      ],
+      "status": "shadow_pending",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0098",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0098",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.12,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0098.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "97"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.12,
+        "last_write_turn": "turn_0099"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000"
+        ],
+        "norm": 3.48
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0099",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0099",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.12,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "98"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0100"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 3.6
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0100",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0100",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 3.72
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 3.84
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 3.96
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.08
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.2
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.32
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.44
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.56
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.68
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.8
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 4.92
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 5.04
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "11",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 5.16
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_child_child_child_child_child_child_child_child_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_g1_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "99"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0101"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.040000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 5.28
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0101",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0101",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_g2_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "144"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0147"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.03999999999999998,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 10.8
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0147.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0147",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_g1_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0147",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0147.json"
+      }
+    },
+    {
+      "memory_id": "memory_shadow_consequence_scale_child_child_child_g3_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale",
+        "stop_reason": "cycle_fixed_point",
+        "residue_count": "12",
+        "obstruction_run": "100"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "missing_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0
+          ],
+          "null": [
+            "residue_count",
+            "obstruction_run"
+          ],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.2,
+        "last_write_turn": "turn_0103"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "missing_seat",
+        "next_action_class": "seat_recovery",
+        "routed_surface": "Sort_2",
+        "separator_role": "",
+        "missing_role": "consequence_comparison_scale"
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.12,
+      "decay": {
+        "kind": "phase_2_none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000",
+          "write_overflow:0.120000"
+        ],
+        "norm": 5.52
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_promotion_v0_1\\interface_measurement_registry_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0099.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0100.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0101.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0102.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0103.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "seat_recovery",
+      "read_note": "shadow write parked from executed_receipt on turn_0103",
+      "shadow_parent_memory_id": "memory_shadow_consequence_scale_child_child_child_g2_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0103",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.2,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0103.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g1_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A1",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_separator",
+        "next_action_class": "separator_generation",
+        "routed_surface": "PrimitiveGenerator",
+        "separator_role": "partition surviving classes",
+        "missing_role": "",
+        "stop_reason": "cross_aperture_saturation",
+        "residue_count": "12",
+        "obstruction_run": "2"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "separator_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.0,
+        "requested_norm": 0.0,
+        "last_write_turn": "turn_0208"
+      },
+      "interface_signature": {
+        "triad_phase": "A1",
+        "primary_obstruction": "missing_separator",
+        "next_action_class": "separator_generation",
+        "routed_surface": "PrimitiveGenerator",
+        "separator_role": "partition surviving classes",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.13999999999999999,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000"
+        ],
+        "norm": 15.56
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0208.json"
+      ],
+      "status": "active",
+      "selection_hint": "separator_generation",
+      "read_note": "shadow write parked from executed_receipt on turn_0208",
+      "shadow_parent_memory_id": "",
+      "shadow_write": {
+        "turn_id": "turn_0208",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.0,
+        "applied_norm": 0.0,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0208.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g2_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A1",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "missing_separator",
+        "next_action_class": "separator_generation",
+        "routed_surface": "PrimitiveGenerator",
+        "separator_role": "partition surviving classes",
+        "missing_role": "",
+        "stop_reason": "cross_aperture_saturation",
+        "residue_count": "17",
+        "obstruction_run": "7"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 10,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "separator_role",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.18,
+        "last_write_turn": "turn_0271"
+      },
+      "interface_signature": {
+        "triad_phase": "A1",
+        "primary_obstruction": "missing_separator",
+        "next_action_class": "separator_generation",
+        "routed_surface": "PrimitiveGenerator",
+        "separator_role": "partition surviving classes",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.04,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.100000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.100000"
+        ],
+        "norm": 15.98
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0208.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0271.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "separator_generation",
+      "read_note": "shadow write parked from executed_receipt on turn_0271",
+      "shadow_parent_memory_id": "memory_unknown_g1_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0271",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.18,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0271.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g3_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": "",
+        "stop_reason": "closed",
+        "residue_count": "12",
+        "obstruction_run": "31"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.04,
+        "requested_norm": 0.04,
+        "last_write_turn": "turn_0219"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.02,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000"
+        ],
+        "norm": 15.56
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0187.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0189.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json"
+      ],
+      "status": "shadow_active",
+      "selection_hint": "close",
+      "read_note": "shadow write parked from executed_receipt on turn_0219",
+      "shadow_parent_memory_id": "memory_unknown_g2_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0219",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.04,
+        "applied_norm": 0.04,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g4_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": "",
+        "stop_reason": "closed",
+        "residue_count": "18",
+        "obstruction_run": "80"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.08,
+        "last_write_turn": "turn_0273"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.0,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.100000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.100000"
+        ],
+        "norm": 15.98
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0187.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0189.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0273.json"
+      ],
+      "status": "shadow_pending",
+      "selection_hint": "close",
+      "read_note": "shadow write parked from executed_receipt on turn_0273",
+      "shadow_parent_memory_id": "memory_unknown_g3_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0273",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.08,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0273.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g5_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A2",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": "",
+        "stop_reason": "closed",
+        "residue_count": "18",
+        "obstruction_run": "81"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.08,
+        "requested_norm": 0.08,
+        "last_write_turn": "turn_0274"
+      },
+      "interface_signature": {
+        "triad_phase": "A2",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.0,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.100000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.100000"
+        ],
+        "norm": 15.98
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0187.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0189.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0273.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0274.json"
+      ],
+      "status": "shadow_pending",
+      "selection_hint": "close",
+      "read_note": "shadow write parked from executed_receipt on turn_0274",
+      "shadow_parent_memory_id": "memory_unknown_g4_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0274",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.08,
+        "applied_norm": 0.08,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0274.json"
+      }
+    },
+    {
+      "memory_id": "memory_unknown_g6_v0_1",
+      "kind": "method",
+      "anchor": {
+        "triad_phase": "A1",
+        "carrier_law": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "governor_stage": "SHADOW_COMPARE",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": "",
+        "stop_reason": "closed",
+        "residue_count": "18",
+        "obstruction_run": "79"
+      },
+      "rank_signature": {
+        "feature_count": 11,
+        "nonempty_count": 9,
+        "populated_keys": [
+          "triad_phase",
+          "carrier_law",
+          "governor_stage",
+          "primary_obstruction",
+          "next_action_class",
+          "routed_surface",
+          "stop_reason",
+          "residue_count",
+          "obstruction_run"
+        ]
+      },
+      "curvature_kind": "typed_discrete_neighborhood",
+      "curvature": {
+        "feature_weights": {
+          "missing_role": 3.0,
+          "next_action_class": 2.0,
+          "routed_surface": 2.0,
+          "separator_role": 2.0,
+          "primary_obstruction": 1.5,
+          "triad_phase": 1.0,
+          "governor_stage": 1.0,
+          "carrier_law": 1.0,
+          "stop_reason": 0.5,
+          "residue_count": 0.5,
+          "obstruction_run": 0.5
+        },
+        "hvp_probes": [
+          {
+            "probe": "missing_role",
+            "response": 3.0
+          },
+          {
+            "probe": "next_action_class",
+            "response": 2.0
+          },
+          {
+            "probe": "routed_surface",
+            "response": 2.0
+          }
+        ],
+        "eigen_signature": {
+          "positive": [
+            3.0,
+            2.0,
+            2.0,
+            0.5,
+            0.5
+          ],
+          "null": [],
+          "negative": []
+        },
+        "write_norm": 0.04,
+        "requested_norm": 0.04,
+        "last_write_turn": "turn_0272"
+      },
+      "interface_signature": {
+        "triad_phase": "A1",
+        "primary_obstruction": "none",
+        "next_action_class": "close",
+        "routed_surface": "Close_one",
+        "separator_role": "",
+        "missing_role": ""
+      },
+      "read_threshold": 0.22,
+      "influence_bound": 0.04,
+      "decay": {
+        "kind": "none",
+        "delta": 0.0,
+        "last_decay_turn": null
+      },
+      "quantization_residue": {
+        "kind": "shadow_write_overflow",
+        "vector": [
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.060000",
+          "write_overflow:0.100000",
+          "write_overflow:0.080000",
+          "write_overflow:0.080000",
+          "write_overflow:0.100000"
+        ],
+        "norm": 15.98
+      },
+      "source_receipts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0187.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0189.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0269.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0270.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0272.json"
+      ],
+      "status": "active",
+      "selection_hint": "close",
+      "read_note": "shadow write parked from executed_receipt on turn_0272",
+      "shadow_parent_memory_id": "memory_unknown_g5_v0_1",
+      "shadow_write": {
+        "turn_id": "turn_0272",
+        "provenance_type": "EXECUTED_RECEIPT",
+        "requested_norm": 0.04,
+        "applied_norm": 0.04,
+        "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0272.json"
+      }
+    }
+  ],
+  "quantization_residue": {
+    "kind": "shadow_write_overflow",
+    "vector": [
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.080000",
+      "write_overflow:0.080000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.060000",
+      "write_overflow:0.100000",
+      "write_overflow:0.080000",
+      "write_overflow:0.080000",
+      "write_overflow:0.100000"
+    ],
+    "norm": 15.98
+  },
+  "limits": {
+    "mode_bound": "SHADOW_WRITE",
+    "max_memory_count": 64,
+    "max_per_write_norm": 0.08,
+    "max_total_curvature_norm": 0.24,
+    "max_selection_influence": 0.2,
+    "ablation_supported": true
+  },
+  "provenance_ledger": [
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0211",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0211_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0211",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0211.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0212",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0212_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0212",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0212.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0213",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0213_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0213",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0213.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0214",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0214_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0214",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0214.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0215",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0215_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0215",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0215.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0216",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0216_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0216",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0216.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0217",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0217_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0217",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0217.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0218",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0218_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0218",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0218.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0219",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0219_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0219",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g3_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0219.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0220",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0220_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0220",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0220.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0221",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0221_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0221",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0221.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0222",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0222_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0222",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0222.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0223",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0223_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0223",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0223.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0224",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0224_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0224",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0224.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0225",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0225_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0225",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0225.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0226",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0226_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0226",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0226.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0227",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0227_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0227",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0227.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0228",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0228_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0228",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0228.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0229",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0229_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0229",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0229.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0230",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0230_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0230",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0230.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0231",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0231_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0231",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0231.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0232",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0232_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0232",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0232.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0233",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0233_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0233",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0233.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0234",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0234_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0234",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0234.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0235",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0235_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0235",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0235.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0236",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0236_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0236",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0236.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0237",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0237_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0237",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0237.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0238",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0238_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0238",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0238.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0239",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0239_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0239",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0239.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0240",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0240_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0240",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0240.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0241",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0241_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0241",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0241.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0242",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0242_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0242",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0242.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0243",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0243_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0243",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0243.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0244",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0244_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0244",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0244.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0245",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0245_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0245",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0245.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0246",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0246_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0246",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0246.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0247",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0247_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0247",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0247.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0248",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0248_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0248",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0248.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0249",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0249_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0249",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0249.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0250",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0250_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0250",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0250.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0251",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0251_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0251",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0251.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0252",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0252_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0252",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0252.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0253",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0253_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0253",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0253.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0254",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0254_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0254",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0254.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0255",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0255_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0255",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0255.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0256",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0256_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0256",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0256.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0257",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0257_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0257",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0257.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0258",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0258_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0258",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0258.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0259",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0259_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0259",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0259.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0260",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0260_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0260",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0260.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0261",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0261_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0261",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0261.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0262",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0262_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0262",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0262.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0263",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0263_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0263",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0263.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0264",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0264_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0264",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0264.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0265",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0265_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0265",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0265.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0266",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0266_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0266",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0266.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0267",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0267_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0267",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0267.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0268",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0268_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0268",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0268.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0269",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0269_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0269",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0269.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0270",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0270_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0270",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0270.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0271",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0271_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0271",
+      "result_category": "flat",
+      "affected_memory_ids": [
+        "memory_unknown_g2_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0271.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0272",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g6_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0272_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0272",
+      "result_category": "improved",
+      "affected_memory_ids": [
+        "memory_unknown_g6_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0272.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0273",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0273_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0273",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g4_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0273.json"
+    },
+    {
+      "event": "memory_write",
+      "turn_id": "turn_0274",
+      "provenance_type": "EXECUTED_RECEIPT",
+      "admission": "ADMITTED",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0274_memory_pre_reply_write_v0_1.json"
+    },
+    {
+      "event": "completion_feedback",
+      "turn_id": "turn_0274",
+      "result_category": "worse",
+      "affected_memory_ids": [
+        "memory_unknown_g5_v0_1"
+      ],
+      "receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\tamagotchi_chat_loop_v0_1\\turns\\turn_0274.json"
+    }
+  ],
+  "last_read": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0274_memory_pre_reply_reread_v0_1.json",
+    "verdict": "CURVATURE_MEMORY_ACTIVE_SELECTION_READY"
+  },
+  "last_write": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\turn_0274_memory_pre_reply_write_v0_1.json",
+    "verdict": "CURVATURE_MEMORY_SHADOW_WRITE_ADMITTED"
+  },
+  "state_hash": "381c3f02343625d37c3b00124610cf54374dddd3d566098750b4090b126a133f"
+}

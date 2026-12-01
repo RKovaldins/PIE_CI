@@ -1,0 +1,78 @@
+{
+  "admitted_pressures": [
+    {
+      "affected_invariants": [
+        "monthly_income_floor"
+      ],
+      "description": "Income decreases far enough to cross the operational floor.",
+      "kind": "negative_level_shift",
+      "pressure_id": "income_reduction",
+      "target_metric": "monthly_income"
+    },
+    {
+      "affected_invariants": [
+        "liquid_reserve_floor"
+      ],
+      "description": "An unplanned expense decreases liquid reserves below the recovery floor.",
+      "kind": "negative_level_shift",
+      "pressure_id": "unplanned_liquid_expense",
+      "target_metric": "liquid_reserve"
+    }
+  ],
+  "domain_binding": {
+    "binding_note": "The theorem is domain neutral; this pack supplies one domain vocabulary.",
+    "domain_id": "household_cashflow_example",
+    "domain_label": "monthly payment viability"
+  },
+  "likelihood_models": [],
+  "operational_invariants": [
+    {
+      "comparator": ">=",
+      "consequence": {
+        "description": "Required bank payments or essential expenses cannot all be paid.",
+        "end_state_id": "required_payment_failure",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "month",
+        "value": 1
+      },
+      "invariant_id": "monthly_income_floor",
+      "metric": "monthly_income",
+      "observables": [
+        "verified_monthly_income",
+        "required_monthly_payment_total"
+      ],
+      "scope": "household_cashflow",
+      "statement": "Monthly income must remain at or above 2500 EUR for required bank payments and essential expenses to remain affordable.",
+      "threshold": 2500,
+      "unit": "EUR_per_month"
+    },
+    {
+      "comparator": ">=",
+      "consequence": {
+        "description": "The declared reserve-based recovery route is no longer available.",
+        "end_state_id": "recovery_capacity_loss",
+        "severity_ordinal": 3
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "day",
+        "value": 0
+      },
+      "invariant_id": "liquid_reserve_floor",
+      "metric": "liquid_reserve",
+      "observables": [
+        "verified_liquid_reserve"
+      ],
+      "scope": "household_resilience",
+      "statement": "Liquid reserves must remain at or above 3000 EUR to preserve one admitted recovery route after an income interruption.",
+      "threshold": 3000,
+      "unit": "EUR"
+    }
+  ],
+  "pack_id": "monthly_payment_viability_v0_1",
+  "risk_categories": [],
+  "schema": "pie-risk-operational-invariant-pack-v0.1"
+}

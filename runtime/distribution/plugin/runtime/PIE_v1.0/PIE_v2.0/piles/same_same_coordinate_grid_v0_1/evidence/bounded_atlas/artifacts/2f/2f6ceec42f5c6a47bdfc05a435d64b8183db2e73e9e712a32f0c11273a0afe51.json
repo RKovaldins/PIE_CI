@@ -1,0 +1,169 @@
+{
+  "ancestor_distances": {},
+  "ancestry_children": [],
+  "ancestry_parents": [],
+  "artifact_id": "artifact::cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+  "content_sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+  "coordinate_labels": {
+    "coord::code-symbol::0bf689723ab4b6e5a05b9051": {
+      "kind": "code-symbol",
+      "label": "ArgumentParser"
+    },
+    "coord::code-symbol::207239206a0aa4825f1a96e9": {
+      "kind": "code-symbol",
+      "label": "atlas"
+    },
+    "coord::code-symbol::4653e709affb0652c865f96a": {
+      "kind": "code-symbol",
+      "label": "argparse"
+    },
+    "coord::code-symbol::4dbbea667205b5a6536fd412": {
+      "kind": "code-symbol",
+      "label": "parser"
+    },
+    "coord::code-symbol::526bce3a31393dc3907a5997": {
+      "kind": "code-symbol",
+      "label": "insert"
+    },
+    "coord::code-symbol::55dc254a15d8cacb02382fb6": {
+      "kind": "code-symbol",
+      "label": "add_argument"
+    },
+    "coord::code-symbol::5d5661ae1db1025b694621e3": {
+      "kind": "code-symbol",
+      "label": "sys"
+    },
+    "coord::code-symbol::665eebeaaa585f20174f1249": {
+      "kind": "code-symbol",
+      "label": "pie_runtime.derivation_atlas"
+    },
+    "coord::code-symbol::7d50d9ac18da18e0e3ff988e": {
+      "kind": "code-symbol",
+      "label": "add_parser"
+    },
+    "coord::code-symbol::80094986ebb45c1949714e52": {
+      "kind": "code-symbol",
+      "label": "PIEDerivationAtlas"
+    },
+    "coord::code-symbol::8e44c24bde435d7150449651": {
+      "kind": "code-symbol",
+      "label": "print"
+    },
+    "coord::code-symbol::9ae99ded5eb511030c0bf985": {
+      "kind": "code-symbol",
+      "label": "add_subparsers"
+    },
+    "coord::code-symbol::a4b6654874bd109052f13dc6": {
+      "kind": "code-symbol",
+      "label": "resolve"
+    },
+    "coord::code-symbol::a84448d08d9850843f49d73d": {
+      "kind": "code-symbol",
+      "label": "pathlib"
+    },
+    "coord::code-symbol::b1a58db863cd8ac7df1441e2": {
+      "kind": "code-symbol",
+      "label": "set_defaults"
+    },
+    "coord::code-symbol::b54ba2711dbae23c6a41dcbe": {
+      "kind": "code-symbol",
+      "label": "status"
+    },
+    "coord::code-symbol::b90a5bcbacb8ca9cab5879e5": {
+      "kind": "code-symbol",
+      "label": "json"
+    },
+    "coord::code-symbol::bd5b0460071caf77d469224b": {
+      "kind": "code-symbol",
+      "label": "func"
+    },
+    "coord::code-symbol::c1bd56bc15e0897994a1dcdc": {
+      "kind": "code-symbol",
+      "label": "str"
+    },
+    "coord::code-symbol::c7c463686e86ac3d71877fa4": {
+      "kind": "code-symbol",
+      "label": "parse_args"
+    },
+    "coord::code-symbol::d3207f6d8372097368beda8a": {
+      "kind": "code-symbol",
+      "label": "refresh"
+    },
+    "coord::code-symbol::d32e6ae582fed88ce05448b0": {
+      "kind": "code-symbol",
+      "label": "__future__"
+    },
+    "coord::code-symbol::e590a35d3b9d51536acaee66": {
+      "kind": "code-symbol",
+      "label": "dumps"
+    },
+    "coord::code-symbol::e9a4ae2c1b2921b875f784c8": {
+      "kind": "code-symbol",
+      "label": "main"
+    },
+    "coord::code-symbol::f2df66296af0668423a9d451": {
+      "kind": "code-symbol",
+      "label": "Path"
+    },
+    "coord::code-symbol::f74ab3c5b20a21764b011b8d": {
+      "kind": "code-symbol",
+      "label": "neighborhood"
+    },
+    "coord::code-symbol::f89d0952ba39255deb9d5b82": {
+      "kind": "code-symbol",
+      "label": "len"
+    },
+    "coord::exact-content::59e7aa241d5de93d8f786c67": {
+      "kind": "exact-content",
+      "label": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333"
+    },
+    "coord::suffix::56a29b21c5ca692ad4c349e3": {
+      "kind": "suffix",
+      "label": ".py"
+    }
+  },
+  "coordinates": {
+    "coord::code-symbol::0bf689723ab4b6e5a05b9051": 1,
+    "coord::code-symbol::207239206a0aa4825f1a96e9": 1,
+    "coord::code-symbol::4653e709affb0652c865f96a": 1,
+    "coord::code-symbol::4dbbea667205b5a6536fd412": 1,
+    "coord::code-symbol::526bce3a31393dc3907a5997": 1,
+    "coord::code-symbol::55dc254a15d8cacb02382fb6": 1,
+    "coord::code-symbol::5d5661ae1db1025b694621e3": 1,
+    "coord::code-symbol::665eebeaaa585f20174f1249": 1,
+    "coord::code-symbol::7d50d9ac18da18e0e3ff988e": 1,
+    "coord::code-symbol::80094986ebb45c1949714e52": 1,
+    "coord::code-symbol::8e44c24bde435d7150449651": 1,
+    "coord::code-symbol::9ae99ded5eb511030c0bf985": 1,
+    "coord::code-symbol::a4b6654874bd109052f13dc6": 1,
+    "coord::code-symbol::a84448d08d9850843f49d73d": 1,
+    "coord::code-symbol::b1a58db863cd8ac7df1441e2": 1,
+    "coord::code-symbol::b54ba2711dbae23c6a41dcbe": 1,
+    "coord::code-symbol::b90a5bcbacb8ca9cab5879e5": 1,
+    "coord::code-symbol::bd5b0460071caf77d469224b": 1,
+    "coord::code-symbol::c1bd56bc15e0897994a1dcdc": 1,
+    "coord::code-symbol::c7c463686e86ac3d71877fa4": 1,
+    "coord::code-symbol::d3207f6d8372097368beda8a": 1,
+    "coord::code-symbol::d32e6ae582fed88ce05448b0": 1,
+    "coord::code-symbol::e590a35d3b9d51536acaee66": 1,
+    "coord::code-symbol::e9a4ae2c1b2921b875f784c8": 1,
+    "coord::code-symbol::f2df66296af0668423a9d451": 1,
+    "coord::code-symbol::f74ab3c5b20a21764b011b8d": 1,
+    "coord::code-symbol::f89d0952ba39255deb9d5b82": 1,
+    "coord::exact-content::59e7aa241d5de93d8f786c67": 1,
+    "coord::suffix::56a29b21c5ca692ad4c349e3": 1
+  },
+  "fingerprint": "2874:1789543206218878600",
+  "hash_state": "HASHED_CURRENT",
+  "intake_role": "EXECUTABLE",
+  "mtime_ns": 1789543206218878600,
+  "path": "PIE_v2.0/Fin/tools/run_derivation_atlas_v0_1.py",
+  "payload_state": "TEXT_COMPLETE",
+  "reference_strings": [
+    "pie_repository_sort_receipt_v0_4.json"
+  ],
+  "references_out": [],
+  "size": 2874,
+  "sort_seed_sha256": null,
+  "sort_state": "SORTED_INCREMENTALLY"
+}

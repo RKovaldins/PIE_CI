@@ -1,0 +1,23 @@
+{
+  "schema": "pie_residue_packet_v0_1",
+  "residue_id": "rho_lang_operator_gap",
+  "source_domain": "language",
+  "residue_text": "generic request maps to several surviving classes and no seated operator closes them",
+  "legacy_residue": "rho_choice",
+  "failure_kind": "label_collapse",
+  "forced_roles": [
+    "carrier",
+    "distinction",
+    "witness",
+    "comparison"
+  ],
+  "next_legality_pressure": "recover the lawful separator or operator without naming the expected ontology",
+  "surviving_classes_gt_one": true,
+  "operator_not_found": true,
+  "repeated_residue_pattern": true,
+  "indicators": {
+    "missing_separator": true,
+    "missing_operator": true,
+    "label_bias": true
+  }
+}

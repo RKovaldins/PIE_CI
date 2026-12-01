@@ -1,0 +1,17 @@
+{
+  "schema": "pie-calibration-examples-v0.1",
+  "cases": [
+    {
+      "id": "music_identity_and_closure",
+      "file": "music_case.json",
+      "synthetic": false,
+      "source_scope": "source-tab-derived harmonic model, no recording"
+    },
+    {
+      "id": "recognition_premise",
+      "file": "premise_case.json",
+      "synthetic": true,
+      "source_scope": "finite logical demonstration with relevant and irrelevant premise removals"
+    }
+  ]
+}

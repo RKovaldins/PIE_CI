@@ -1,0 +1,64 @@
+{
+  "cycle": 14,
+  "monitor_outputs": [
+    "route state progression",
+    "raw and normalized values",
+    "external comparison value",
+    "signed and absolute ppm residue",
+    "route closure status",
+    "multiroute agreement receipt",
+    "world constants signature packet"
+  ],
+  "non_controls": [
+    "constant values",
+    "normalization orientation",
+    "route topology",
+    "external comparison witnesses"
+  ],
+  "object": "LANE_B_TO_LANE_A_CONSTANTS_MONITOR_PACKET",
+  "player_actions": [
+    "inspect_triad",
+    "pulse_declared_route",
+    "pin_constant_gauge",
+    "compare_allowed_routes",
+    "toggle_raw_normalized_comparison_residual_provenance_faces",
+    "stress_normalization_as_counterfactual_without_mutating_route",
+    "export_world_constants_signature"
+  ],
+  "public_graph_summary": {
+    "component_count": 18,
+    "declared_route_count": 8,
+    "edge_count": 32
+  },
+  "registry_binding": {
+    "current_registry_id": "CONSTANTS_ROUTE_REGISTRY_CURRENT_SEATED_COMPATIBILITY_v0_1",
+    "current_scope": "CURRENT_SEATED_CONSTANTS_COMPATIBILITY_ROUTES",
+    "future_slot": "B_constants_allowed_reconciliation_route_registry"
+  },
+  "render_contract": {
+    "candidate": "visible capped rail with no executable socket",
+    "constant": "raw-normalized-comparison gauge",
+    "graph": "LANE_B_CONSTANTS_MONITOR_PUBLIC_GRAPH_v0_1.json",
+    "multiroute": "braided rails that merge or separate at one gauge",
+    "normalization": "one-way turnstile with visible fixed orientation",
+    "residue": "signed tail whose length follows absolute ppm residue",
+    "route": "fixed rail with ordered pulse checkpoints",
+    "triad": "three immutable source prisms"
+  },
+  "runtime_event_required_fields": [
+    "event_id",
+    "route_id",
+    "triad_id",
+    "source_member_ids",
+    "step_receipts",
+    "normalization",
+    "world_id",
+    "invariant_contract_id"
+  ],
+  "schema": "epoch-11-lane-b-to-lane-a-constants-monitor-packet-v0.1",
+  "status": "CONSTANTS_MONITOR_MECHANICS_READY_FOR_GUI_BINDING",
+  "unlock_condition": [
+    "core seated ID triad packet validates",
+    "route registry declares all allowed routes for its scope"
+  ]
+}

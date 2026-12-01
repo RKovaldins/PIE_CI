@@ -1,0 +1,816 @@
+{
+  "common_causes": [
+    {
+      "cause_id": "weak_front_end_definition_and_due_diligence",
+      "descendant_pressure_ids": [
+        "incomplete_site_due_diligence",
+        "cost_inflation_scope_growth_or_estimate_error",
+        "permit_or_eia_gate_delay",
+        "design_coordination_or_change_failure",
+        "finance_contract_condition_failure"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    },
+    {
+      "cause_id": "promoter_capacity_and_governance_shortfall",
+      "descendant_pressure_ids": [
+        "governance_reporting_or_capacity_failure",
+        "procurement_noncompliance_or_challenge",
+        "stakeholder_opposition_or_rights_harm",
+        "cost_inflation_scope_growth_or_estimate_error"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "project_management_unit_and_governance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "governance_reporting_or_capacity_failure",
+        "finance_contract_condition_failure"
+      ]
+    },
+    {
+      "control_id": "integrated_cost_schedule_risk_and_change_control",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "design_coordination_or_change_failure"
+      ]
+    },
+    {
+      "control_id": "eib_compliant_procurement_assurance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "procurement_noncompliance_or_challenge",
+        "contractor_or_supplier_failure"
+      ]
+    },
+    {
+      "control_id": "site_es_and_permit_due_diligence",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "incomplete_site_due_diligence",
+        "permit_or_eia_gate_delay",
+        "stakeholder_opposition_or_rights_harm"
+      ]
+    },
+    {
+      "control_id": "independent_design_review_and_commissioning",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "design_coordination_or_change_failure",
+        "energy_or_climate_design_noncompliance"
+      ]
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "eib_financed_university_campus",
+    "domain_label": "construction of a university campus using European Investment Bank financing",
+    "mission_type": "multi-year public infrastructure financing, design, procurement, construction, commissioning, and repayment"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_PROJECT_LIFECYCLE_HAZARDS_ONLY",
+    "finance_boundary": "the executed EIB finance contract and appraisal conditions govern; public EIB material cannot predict project-specific terms",
+    "legal_boundary": "EU directives require national implementation and project-specific screening; competent legal, procurement, technical, and environmental advice remains required",
+    "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before investment or procurement decisions"
+  },
+  "evidence_policy": {
+    "required_channels": [
+      "finance contract condition register",
+      "cost and schedule baseline",
+      "procurement plan and audit trail",
+      "permit and EIA register",
+      "environmental and social action plan",
+      "design review and commissioning records",
+      "risk and change register",
+      "stakeholder and grievance log"
+    ],
+    "rule": "actual appraisal, contract, national law, surveys, and project records must replace the unseated inputs",
+    "state": "DESIGN_TIME_NO_PROJECT_SPECIFIC_EVIDENCE"
+  },
+  "likelihood_policy": {
+    "global_ranking": "WITHHELD",
+    "rule": "cost and schedule probability, contractor default, and control effectiveness require declared models and project data",
+    "state": "UNSEATED_UNTIL_PROJECT_BASELINE_AND_REFERENCE_DATA"
+  },
+  "operational_invariants": [
+    {
+      "consequence": {
+        "description": "costs become ineligible, disbursement is blocked, or contractual remedies become available",
+        "end_state_id": "financing_ineligible_or_contract_breached"
+      },
+      "horizon": {
+        "from": "appraisal",
+        "kind": "project_lifecycle",
+        "to": "repayment"
+      },
+      "input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "invariant_id": "project_remains_eib_eligible_and_contract_aligned",
+      "predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "boolean"
+      },
+      "scope": "financing_eligibility_and_contract",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "The campus scope, objectives, expenditures, implementation, and material changes remain within the project approved and contracted for EIB financing."
+    },
+    {
+      "consequence": {
+        "description": "required financing is unavailable when the project needs it",
+        "end_state_id": "signature_or_disbursement_blocked"
+      },
+      "horizon": {
+        "before": "signature and each disbursement",
+        "kind": "gate"
+      },
+      "input_ids": [
+        "eib_product_and_finance_contract",
+        "promoter_borrower_and_governance"
+      ],
+      "invariant_id": "conditions_for_signature_and_disbursement_satisfied",
+      "predicate": {
+        "operator": "contains_all",
+        "target": "contract_specific_conditions",
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "set[string]"
+      },
+      "scope": "financing_gates",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Every condition applicable to signature or each requested disbursement is evidenced and satisfied before commitment or drawdown."
+    },
+    {
+      "consequence": {
+        "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+        "end_state_id": "funding_gap_or_debt_service_failure"
+      },
+      "horizon": {
+        "kind": "rolling",
+        "through": "construction and repayment"
+      },
+      "input_ids": [
+        "project_scope_cost_schedule_and_contingency",
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract"
+      ],
+      "invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "predicate": {
+        "operator": ">=",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      },
+      "scope": "financial_viability",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Committed finance, eligible expenditure, contingency, cashflow, and debt-service capacity remain sufficient for the authorized campus scope and schedule."
+    },
+    {
+      "consequence": {
+        "description": "award is delayed, annulled, challenged, excluded from financing, or exposed to prohibited-conduct remedies",
+        "end_state_id": "procurement_challenge_or_ineligible_contract"
+      },
+      "horizon": {
+        "kind": "procurement_lifecycle"
+      },
+      "input_ids": [
+        "campus_location_and_applicable_law",
+        "procurement_strategy_and_plan"
+      ],
+      "invariant_id": "procurement_remains_lawful_competitive_and_project_eligible",
+      "predicate": {
+        "operator": "contains_all",
+        "target": [
+          "lawful_procedure",
+          "competition",
+          "equal_treatment",
+          "transparency",
+          "integrity",
+          "complaint_route",
+          "audit_record"
+        ],
+        "value_type": "set[string]"
+      },
+      "scope": "procurement",
+      "source_ids": [
+        "eib_procurement_guide_2024"
+      ],
+      "statement": "Every financed works, goods, and services package follows the applicable EU or national law and EIB procurement guide, with transparent competition, integrity, records, and complaint handling."
+    },
+    {
+      "consequence": {
+        "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+        "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+      },
+      "horizon": {
+        "before": "authorization, disbursement, construction, and operation as applicable",
+        "kind": "gate"
+      },
+      "input_ids": [
+        "campus_location_and_applicable_law",
+        "site_title_surveys_and_existing_conditions",
+        "environmental_social_and_eia_determination"
+      ],
+      "invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "predicate": {
+        "operator": "contains_all",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      },
+      "scope": "environmental_social_and_authorization",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_due_diligence_2025",
+        "eu_eia_directive"
+      ],
+      "statement": "Required EIA or screening, permits, EIB environmental and social conditions, mitigation plans, consultation, and disclosure are complete before the activity they govern."
+    },
+    {
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "horizon": {
+        "kind": "design_to_operation"
+      },
+      "input_ids": [
+        "technical_brief_and_performance_requirements",
+        "campus_location_and_applicable_law"
+      ],
+      "invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "scope": "technical_and_operational_performance",
+      "source_ids": [
+        "eib_project_cycle",
+        "eib_environmental_social_standards"
+      ],
+      "statement": "The delivered campus meets the authorized educational, research, accessibility, fire and life safety, security, utility, ICT, maintainability, and commissioning requirements."
+    },
+    {
+      "consequence": {
+        "description": "approval, financing acceptability, operating cost, indoor quality, or climate objectives fail",
+        "end_state_id": "energy_or_climate_noncompliant_asset"
+      },
+      "horizon": {
+        "kind": "design_commissioning_and_operation"
+      },
+      "input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements",
+        "environmental_social_and_eia_determination"
+      ],
+      "invariant_id": "energy_climate_and_indoor_environment_requirements_met",
+      "predicate": {
+        "operator": "contains_all",
+        "target": "location_and_project_specific_energy_requirements",
+        "target_input_id": "campus_location_and_applicable_law",
+        "value_type": "set[string]"
+      },
+      "scope": "building_energy_and_climate",
+      "source_ids": [
+        "eu_epbd_2024",
+        "eib_due_diligence_2025"
+      ],
+      "statement": "The design and completed buildings meet applicable national energy-performance, emissions, certification, solar, mobility, and indoor-environment requirements derived from EU and national law and the EIB appraisal."
+    },
+    {
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "horizon": {
+        "kind": "continuous",
+        "through": "completion"
+      },
+      "input_ids": [
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance",
+        "eib_product_and_finance_contract"
+      ],
+      "invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "scope": "project_controls",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "statement": "Forecast cost, schedule, scope, contingency, procurement, permits, and financing remain mutually coherent, and every material departure is approved and reported through the required routes."
+    },
+    {
+      "consequence": {
+        "description": "workers or affected people are harmed and project continuity or legitimacy fails",
+        "end_state_id": "injury_disruption_rights_harm_or_social_opposition"
+      },
+      "horizon": {
+        "during": "construction and transition",
+        "kind": "continuous"
+      },
+      "input_ids": [
+        "stakeholder_and_campus_continuity_plan",
+        "environmental_social_and_eia_determination"
+      ],
+      "invariant_id": "campus_operations_and_affected_people_protected",
+      "predicate": {
+        "operator": "within",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      },
+      "scope": "construction_and_social_interface",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_due_diligence_2025"
+      ],
+      "statement": "Construction logistics, labour conditions, access, noise, dust, traffic, safeguarding, grievances, and phasing remain within the approved plan so existing teaching, research, neighbours, workers, and rights-holders are protected."
+    }
+  ],
+  "pack_id": "eib_financed_university_campus_v0_1",
+  "pressure_routes": [
+    {
+      "description": "a condition precedent, undertaking, evidence requirement, or approved-project boundary is not satisfied",
+      "exposure_or_failure_routes": [
+        "signature delay",
+        "drawdown refusal or delay",
+        "ineligible expenditure",
+        "contractual remedy"
+      ],
+      "health_or_mission_effects": [
+        "cashflow interruption",
+        "works delay",
+        "refinancing pressure",
+        "scope loss"
+      ],
+      "kind": "direct",
+      "pressure_id": "finance_contract_condition_failure",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "target_invariant_ids": [
+        "project_remains_eib_eligible_and_contract_aligned",
+        "conditions_for_signature_and_disbursement_satisfied",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "procedure, competition, equal-treatment, transparency, integrity, notice, evaluation, record, or complaint handling fails",
+      "exposure_or_failure_routes": [
+        "bid challenge",
+        "standstill delay",
+        "award cancellation",
+        "contract ineligibility",
+        "excluded supplier or prohibited conduct"
+      ],
+      "health_or_mission_effects": [
+        "schedule delay",
+        "cost escalation",
+        "loss of financing eligibility",
+        "reputational damage"
+      ],
+      "kind": "direct",
+      "pressure_id": "procurement_noncompliance_or_challenge",
+      "source_ids": [
+        "eib_procurement_guide_2024"
+      ],
+      "target_invariant_ids": [
+        "procurement_remains_lawful_competitive_and_project_eligible",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "screening, assessment, consultation, design information, permit, or competent-authority decision is late, incomplete, or adverse",
+      "exposure_or_failure_routes": [
+        "authorization delay",
+        "design revision",
+        "construction injunction",
+        "additional mitigation"
+      ],
+      "health_or_mission_effects": [
+        "critical-path delay",
+        "cost increase",
+        "unusable design",
+        "environmental harm if bypassed"
+      ],
+      "kind": "direct",
+      "pressure_id": "permit_or_eia_gate_delay",
+      "source_ids": [
+        "eu_eia_directive",
+        "eib_environmental_social_standards"
+      ],
+      "target_invariant_ids": [
+        "environmental_social_and_permit_gates_satisfied",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "title, easement, utility, geotechnical, contamination, archaeology, ecology, flood, or existing-condition information is absent or wrong",
+      "exposure_or_failure_routes": [
+        "redesign",
+        "remediation",
+        "utility relocation",
+        "land dispute",
+        "permit change",
+        "unforeseen ground condition"
+      ],
+      "health_or_mission_effects": [
+        "multi-contract delay",
+        "cost overrun",
+        "environmental liability",
+        "scope reduction"
+      ],
+      "kind": "common_cause_descendant",
+      "pressure_id": "incomplete_site_due_diligence",
+      "source_ids": [
+        "eib_project_cycle",
+        "eib_due_diligence_2025"
+      ],
+      "target_invariant_ids": [
+        "environmental_social_and_permit_gates_satisfied",
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "price escalation, design development, omitted scope, contingency exhaustion, or estimate error raises the forecast beyond committed funding",
+      "exposure_or_failure_routes": [
+        "tender prices exceed budget",
+        "variation accumulation",
+        "contingency depletion",
+        "value engineering removes required function"
+      ],
+      "health_or_mission_effects": [
+        "funding gap",
+        "delayed completion",
+        "unsafe or underperforming scope",
+        "additional borrowing"
+      ],
+      "kind": "compound",
+      "pressure_id": "cost_inflation_scope_growth_or_estimate_error",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "target_invariant_ids": [
+        "funding_and_liquidity_cover_authorized_project",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "campus_function_safety_accessibility_and_quality_met"
+      ]
+    },
+    {
+      "description": "a designer, contractor, specialist supplier, utility, or commissioning agent becomes insolvent, unavailable, late, or nonperforming",
+      "exposure_or_failure_routes": [
+        "insolvency",
+        "capacity shortage",
+        "quality failure",
+        "critical equipment delay",
+        "replacement procurement"
+      ],
+      "health_or_mission_effects": [
+        "work stoppage",
+        "delay",
+        "cost escalation",
+        "defects",
+        "incomplete commissioning"
+      ],
+      "kind": "dependency",
+      "pressure_id": "contractor_or_supplier_failure",
+      "source_ids": [
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "cost_schedule_scope_and_change_control_remain_coherent",
+        "funding_and_liquidity_cover_authorized_project"
+      ]
+    },
+    {
+      "description": "requirements, disciplines, interfaces, configuration, approvals, or changes are inconsistent or uncontrolled",
+      "exposure_or_failure_routes": [
+        "clash",
+        "late redesign",
+        "noncompliant detail",
+        "omitted interface",
+        "unapproved substitution"
+      ],
+      "health_or_mission_effects": [
+        "unsafe asset",
+        "energy noncompliance",
+        "rework",
+        "delay",
+        "operational dysfunction"
+      ],
+      "kind": "common_cause_descendant",
+      "pressure_id": "design_coordination_or_change_failure",
+      "source_ids": [
+        "eib_project_cycle",
+        "eu_epbd_2024"
+      ],
+      "target_invariant_ids": [
+        "campus_function_safety_accessibility_and_quality_met",
+        "energy_climate_and_indoor_environment_requirements_met",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "national energy-performance, emissions, certification, indoor-environment, solar, mobility, or EIB climate requirements are missed or change without design response",
+      "exposure_or_failure_routes": [
+        "failed compliance calculation",
+        "failed commissioning",
+        "transposition change",
+        "unmodeled physical climate risk"
+      ],
+      "health_or_mission_effects": [
+        "permit or certification failure",
+        "high operating cost",
+        "poor indoor environment",
+        "stranded or prematurely obsolete asset"
+      ],
+      "kind": "direct",
+      "pressure_id": "energy_or_climate_design_noncompliance",
+      "source_ids": [
+        "eu_epbd_2024",
+        "eib_due_diligence_2025"
+      ],
+      "target_invariant_ids": [
+        "energy_climate_and_indoor_environment_requirements_met",
+        "campus_function_safety_accessibility_and_quality_met"
+      ]
+    },
+    {
+      "description": "contractor health and safety, labour, safeguarding, traffic, lifting, excavation, fire, or hazardous-material controls fail",
+      "exposure_or_failure_routes": [
+        "worker injury",
+        "public interface",
+        "unsafe excavation or lifting",
+        "labour-rights breach",
+        "stop-work order"
+      ],
+      "health_or_mission_effects": [
+        "injury or fatality",
+        "legal enforcement",
+        "social harm",
+        "schedule and reputation loss"
+      ],
+      "kind": "direct",
+      "pressure_id": "construction_safety_or_labour_failure",
+      "source_ids": [
+        "eib_environmental_social_standards"
+      ],
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "environmental_social_and_permit_gates_satisfied"
+      ]
+    },
+    {
+      "description": "affected people are not identified, informed, consulted, protected, or provided an effective grievance route",
+      "exposure_or_failure_routes": [
+        "complaint",
+        "protest",
+        "legal challenge",
+        "access or livelihood impact",
+        "discrimination or exclusion"
+      ],
+      "health_or_mission_effects": [
+        "rights harm",
+        "authorization delay",
+        "redesign",
+        "loss of social licence"
+      ],
+      "kind": "dependency",
+      "pressure_id": "stakeholder_opposition_or_rights_harm",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_due_diligence_2025"
+      ],
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "environmental_social_and_permit_gates_satisfied",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "noise, dust, vibration, access closure, utility interruption, traffic, security, or hazardous work disrupts active teaching and research",
+      "exposure_or_failure_routes": [
+        "utility outage",
+        "unsafe access",
+        "noise or vibration",
+        "laboratory interruption",
+        "semester conflict"
+      ],
+      "health_or_mission_effects": [
+        "lost teaching or research",
+        "safety event",
+        "relocation cost",
+        "programme delay"
+      ],
+      "kind": "compound",
+      "pressure_id": "existing_campus_operations_disruption",
+      "source_ids": [
+        "eib_environmental_social_standards"
+      ],
+      "target_invariant_ids": [
+        "campus_operations_and_affected_people_protected",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    },
+    {
+      "description": "the promoter lacks timely decisions, project controls, competent staffing, records, monitoring, or reporting of significant departures",
+      "exposure_or_failure_routes": [
+        "late approval",
+        "unreported variance",
+        "missing evidence",
+        "weak contract administration",
+        "audit failure"
+      ],
+      "health_or_mission_effects": [
+        "systemic delay",
+        "financing block",
+        "procurement error",
+        "uncontrolled change"
+      ],
+      "kind": "common_cause_descendant",
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "target_invariant_ids": [
+        "project_remains_eib_eligible_and_contract_aligned",
+        "conditions_for_signature_and_disbursement_satisfied",
+        "procurement_remains_lawful_competitive_and_project_eligible",
+        "cost_schedule_scope_and_change_control_remain_coherent"
+      ]
+    }
+  ],
+  "required_domain_inputs": [
+    {
+      "description": "Member State, municipality, planning regime, building code, procurement law, environmental law, labour law, and national EPBD transposition",
+      "input_id": "campus_location_and_applicable_law",
+      "required_for": [
+        "permits",
+        "procurement route",
+        "technical design",
+        "energy compliance"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "legal borrower, promoter, university governance, project-management unit, decision rights, reporting, and accountable officers",
+      "input_id": "promoter_borrower_and_governance",
+      "required_for": [
+        "EIB appraisal",
+        "contract authority",
+        "monitoring"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "loan or framework product, approved project definition, eligible expenditure, conditions precedent, covenants, undertakings, drawdown mechanics, events of default, and reporting",
+      "input_id": "eib_product_and_finance_contract",
+      "required_for": [
+        "disbursement",
+        "use of proceeds",
+        "repayment",
+        "change control"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "campus functional scope, work breakdown, cost baseline, inflation basis, contingency, schedule, phasing, and commissioning milestones",
+      "input_id": "project_scope_cost_schedule_and_contingency",
+      "required_for": [
+        "feasibility",
+        "funding sufficiency",
+        "procurement",
+        "delivery control"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "EIB share, own funds, grants, other lenders, VAT and ineligible cost treatment, drawdown timing, liquidity, interest, and repayment sources",
+      "input_id": "cofinancing_and_cashflow_plan",
+      "required_for": [
+        "funding sufficiency",
+        "treasury",
+        "debt service"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "land control, easements, utilities, geotechnical survey, contamination, archaeology, ecology, flood and climate exposure, and existing campus interfaces",
+      "input_id": "site_title_surveys_and_existing_conditions",
+      "required_for": [
+        "site feasibility",
+        "design",
+        "environmental screening",
+        "cost and schedule"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "competent-authority EIA screening or decision, EIB environmental and social categorization, required assessments, mitigation plans, stakeholder plan, and permits",
+      "input_id": "environmental_social_and_eia_determination",
+      "required_for": [
+        "authorization",
+        "EIB acceptability",
+        "construction start"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "applicable procurement regime, packaging, procedures, notices, selection and award criteria, standstill and complaint route, integrity controls, and timetable",
+      "input_id": "procurement_strategy_and_plan",
+      "required_for": [
+        "contract eligibility",
+        "competition",
+        "schedule"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "capacity, laboratories, teaching, accessibility, fire and life safety, security, ICT, utilities, energy, indoor environment, maintainability, and commissioning requirements",
+      "input_id": "technical_brief_and_performance_requirements",
+      "required_for": [
+        "design acceptance",
+        "functional campus",
+        "whole-life performance"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "students, staff, neighbours, rights-holders, consultation, grievances, construction logistics, noise, dust, access, and continuity of teaching and research",
+      "input_id": "stakeholder_and_campus_continuity_plan",
+      "required_for": [
+        "social acceptance",
+        "safe construction",
+        "operational continuity"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    }
+  ],
+  "schema": "pie-risk-domain-instantiation-pack-v0.9",
+  "source_register": [
+    {
+      "authority": "European Investment Bank",
+      "scope": "proposal, appraisal, approval, signature, disbursement, monitoring, repayment, due diligence, and significant-departure reporting",
+      "source_id": "eib_project_cycle",
+      "title": "EIB Project Cycle",
+      "url": "https://www.eib.org/en/projects/cycle/index"
+    },
+    {
+      "authority": "European Investment Bank",
+      "scope": "environmental, climate, social, labour, health, safety, stakeholder, and human-rights requirements",
+      "source_id": "eib_environmental_social_standards",
+      "title": "EIB Environmental and Social Standards",
+      "url": "https://www.eib.org/en/attachments/publications/eib_environmental_and_social_standards_en.pdf"
+    },
+    {
+      "authority": "European Investment Bank",
+      "scope": "assessment, management, and monitoring of environmental, climate, and social risks throughout the project cycle",
+      "source_id": "eib_due_diligence_2025",
+      "title": "Environmental, climate and social due diligence procedures",
+      "url": "https://www.eib.org/en/publications/20250035-eib-environmental-climate-and-social-due-diligence-procedures"
+    },
+    {
+      "authority": "European Investment Bank",
+      "scope": "procurement of EIB-financed works, goods, and services and overall project feasibility",
+      "source_id": "eib_procurement_guide_2024",
+      "title": "Guide to Procurement for Projects Financed by the EIB",
+      "url": "https://www.eib.org/en/publications/20240132-guide-to-procurement-for-projects-financed-by-the-eib"
+    },
+    {
+      "authority": "European Union",
+      "scope": "screening and assessment before authorization for projects likely to have significant environmental effects",
+      "source_id": "eu_eia_directive",
+      "title": "Directive 2011/92/EU on environmental impact assessment",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0092"
+    },
+    {
+      "authority": "European Union",
+      "scope": "new-building energy performance, emissions, indoor environmental quality, solar energy, mobility infrastructure, and certification subject to national transposition",
+      "source_id": "eu_epbd_2024",
+      "title": "Directive (EU) 2024/1275 on the energy performance of buildings",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1275"
+    }
+  ]
+}

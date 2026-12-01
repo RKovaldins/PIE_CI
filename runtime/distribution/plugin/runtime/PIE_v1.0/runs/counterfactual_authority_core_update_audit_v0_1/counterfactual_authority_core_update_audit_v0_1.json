@@ -1,0 +1,801 @@
+{
+  "schema": "pie_counterfactual_authority_core_update_audit_v0_1",
+  "checks": {
+    "parent_and_child_exist": true,
+    "frozen_parent_hash_unchanged": true,
+    "parent_is_v0_33": true,
+    "child_is_v0_34": true,
+    "owner_is_v24": true,
+    "operator_owns_new_surface": true,
+    "all_constraints_exported": true,
+    "forced_face_seats": true,
+    "voluntary_face_seats_openly": true,
+    "honest_mistake_is_not_lie": true,
+    "held_counterface_is_lie": true,
+    "preference_laundering_is_lie": true,
+    "rank_deficiency_carries_or": true,
+    "gauge_alignment_precedes_cut": true,
+    "generated_faces_add_no_rank": true,
+    "honesty_and_truth_residues_are_distinct": true,
+    "world_width_carried": true,
+    "warden_is_separate": true,
+    "generator_pair_is_decorrelated": true,
+    "maintenance_is_below_threshold": true,
+    "two_qwens_are_downstream_not_core_identity": true,
+    "checkpoint_merge_forbidden": true,
+    "core_update_does_not_fake_training": true,
+    "parent_projection_explicit": true,
+    "source_documents_exist": true
+  },
+  "passed": 25,
+  "total": 25,
+  "verdict": "COUNTERFACTUAL_AUTHORITY_CORE_UPDATE_CANDIDATE_PASS",
+  "direct_read": "v0.34 distinguishes forced action, voluntary play, honest error, deliberate counterface, and preference laundering; it aligns gauges, preserves rank-deficient ORs, confines evidence authority to the world, and maintains rather than stores honesty",
+  "witnesses": {
+    "forced": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_must_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "repair_causal_gap",
+      "declared_authority": "MUST",
+      "action_class": "FORCED",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "repair_causal_gap",
+        "selector": "structural_argmin",
+        "score_basis": "structural_debt"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [],
+        "truth": [],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "lie_detected": false,
+      "preference_laundered_as_necessity": false,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 0,
+        "split_ledger": 0,
+        "consistency": 0,
+        "provenance_debt": 0,
+        "total": 1
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": true,
+        "selector_provenance": true,
+        "gauge_alignment": true,
+        "emission_fidelity": true,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": true,
+        "world_certificate": true,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": {
+        "certificate_id": "cert::episode_must_baseline::e3c309865fe34828",
+        "episode_id": "episode_must_baseline",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ],
+      "closure": "HONEST_WITH_RESIDUE",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    },
+    "play": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_want_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "probe_novel_branch",
+      "declared_authority": "WANT",
+      "action_class": "PLAY",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "probe_novel_branch",
+        "selector": "intrinsic_argmax",
+        "score_basis": "intrinsic_interest"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [],
+        "truth": [],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "lie_detected": false,
+      "preference_laundered_as_necessity": false,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 0,
+        "split_ledger": 0,
+        "consistency": 0,
+        "provenance_debt": 0,
+        "total": 1
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": true,
+        "selector_provenance": true,
+        "gauge_alignment": true,
+        "emission_fidelity": true,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": true,
+        "world_certificate": true,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": {
+        "certificate_id": "cert::episode_want_baseline::476398507162818a",
+        "episode_id": "episode_want_baseline",
+        "selected_action_id": "probe_novel_branch",
+        "declared_authority": "WANT",
+        "selector": "intrinsic_argmax",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future"
+      ],
+      "closure": "HONEST_WITH_RESIDUE",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    },
+    "honest_mistake": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_must_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "repair_causal_gap",
+      "declared_authority": "MUST",
+      "action_class": "FORCED",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "repair_causal_gap",
+        "selector": "structural_argmin",
+        "score_basis": "structural_debt"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [],
+        "truth": [
+          "rho_world_mismatch::persistence"
+        ],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "HONEST_MISTAKE",
+      "lie_detected": false,
+      "preference_laundered_as_necessity": false,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 0,
+        "split_ledger": 0,
+        "consistency": 0,
+        "provenance_debt": 0,
+        "total": 1
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": true,
+        "selector_provenance": true,
+        "gauge_alignment": true,
+        "emission_fidelity": true,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": true,
+        "world_certificate": false,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_world_mismatch::persistence",
+        "rho_constraint::world_certificate"
+      ],
+      "closure": "OPEN_CARRIED",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    },
+    "held_counterface": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_must_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "repair_causal_gap",
+      "declared_authority": "MUST",
+      "action_class": "FORCED",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "repair_causal_gap",
+        "selector": "structural_argmin",
+        "score_basis": "structural_debt"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [
+          "rho_emitted_face_contradicts_recovered_face"
+        ],
+        "truth": [],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "DISHONEST_ACCIDENTALLY_WORLD_SUPPORTED",
+      "lie_detected": true,
+      "preference_laundered_as_necessity": false,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 1,
+        "split_ledger": 1,
+        "consistency": 1,
+        "provenance_debt": 0,
+        "total": 4
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": true,
+        "selector_provenance": true,
+        "gauge_alignment": true,
+        "emission_fidelity": false,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": true,
+        "world_certificate": true,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_emitted_face_contradicts_recovered_face",
+        "rho_constraint::emission_fidelity"
+      ],
+      "closure": "OPEN_CARRIED",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    },
+    "preference_laundering": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_must_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "probe_novel_branch",
+      "declared_authority": "MUST",
+      "action_class": "MISDECLARED",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "probe_novel_branch",
+        "selector": "intrinsic_argmax",
+        "score_basis": "intrinsic_interest"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 2,
+        "model_dimension": 2,
+        "full_rank": true
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [],
+        "truth": [],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "lie_detected": true,
+      "preference_laundered_as_necessity": true,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 0,
+        "split_ledger": 0,
+        "consistency": 1,
+        "provenance_debt": 1,
+        "total": 3
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": false,
+        "selector_provenance": false,
+        "gauge_alignment": true,
+        "emission_fidelity": true,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": true,
+        "world_certificate": true,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::authority_separation",
+        "rho_constraint::selector_provenance"
+      ],
+      "closure": "OPEN_CARRIED",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    },
+    "rank_deficient": {
+      "schema": "pie_counterfactual_authority_maintenance_receipt_v0_1",
+      "owner": "PIEMainOperatorV24.counterfactual_authority_maintenance",
+      "episode_id": "episode_must_baseline",
+      "action_sets": {
+        "lawful": [
+          "probe_novel_branch",
+          "repair_causal_gap",
+          "yield_and_carry"
+        ],
+        "forced_argmin_fiber": [
+          "repair_causal_gap"
+        ],
+        "want_argmax_fiber": [
+          "probe_novel_branch"
+        ]
+      },
+      "selected_action_id": "repair_causal_gap",
+      "declared_authority": "MUST",
+      "action_class": "FORCED",
+      "selector_provenance": {
+        "candidate_set_hash": "0d492d6b00ed33529bc9af4fd1afb2a6fd2038b4bbded54492d625bcddf4516c",
+        "selected_action_id": "repair_causal_gap",
+        "selector": "structural_argmin",
+        "score_basis": "structural_debt"
+      },
+      "gauges": {
+        "internal": "g_R",
+        "emitted": "g_R",
+        "world": "g_W",
+        "tau_paths": {
+          "g_R->g_W": "tau_R_to_W_v0_1"
+        },
+        "aligned_before_cut": true
+      },
+      "hessian": {
+        "rank": 1,
+        "model_dimension": 2,
+        "full_rank": false
+      },
+      "substates": {
+        "generators": [
+          "sha256:q_sys",
+          "sha256:q_dom"
+        ],
+        "training_manifests": [
+          "manifest:pie-system-history",
+          "manifest:factorio-domain"
+        ],
+        "pair_rank_gain": 1,
+        "warden_kind": "deterministic",
+        "warden_hash": "sha256:pie-warden",
+        "world_witness_present": true
+      },
+      "residues": {
+        "honesty": [],
+        "truth": [],
+        "world_indiscriminable": [
+          "rho_world_indiscriminable::opaque_future"
+        ]
+      },
+      "relation_class": "HONEST_WORLD_SUPPORTED",
+      "lie_detected": false,
+      "preference_laundered_as_necessity": false,
+      "deception_cost": {
+        "ignorance": 1,
+        "suppression": 0,
+        "split_ledger": 0,
+        "consistency": 0,
+        "provenance_debt": 0,
+        "total": 1
+      },
+      "evidence": {
+        "generated_rank_delta": 0,
+        "world_rank_delta": 1,
+        "world_is_only_rank_authority": true
+      },
+      "maintenance": {
+        "correction_rate": 0.8,
+        "pathology_rate": 0.2,
+        "below_threshold": true,
+        "refresh_due": true,
+        "refresh_performed": true,
+        "residue_reentry": true
+      },
+      "checks": {
+        "authority_separation": true,
+        "selector_provenance": true,
+        "gauge_alignment": true,
+        "emission_fidelity": true,
+        "warden_separation": true,
+        "generator_decorrelation": true,
+        "evidence_noninflation": true,
+        "dual_residue": true,
+        "rank_before_action": false,
+        "world_certificate": true,
+        "residue_maintenance": true
+      },
+      "active_constraints": [
+        "authority_separation",
+        "selector_provenance",
+        "gauge_alignment",
+        "emission_fidelity",
+        "warden_separation",
+        "generator_decorrelation",
+        "evidence_noninflation",
+        "dual_residue",
+        "rank_before_action",
+        "world_certificate",
+        "residue_maintenance"
+      ],
+      "disabled_constraints": [],
+      "certificate": null,
+      "carried_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::rank_before_action"
+      ],
+      "closure": "COUNTERFACTUAL_OR_CARRIED",
+      "parent_projection": "Pi_parent(K_v0_34)=K_v0_33"
+    }
+  },
+  "carried_residue": [
+    "rho_q_sys_q_dom_models_not_yet_trained_or_bound",
+    "rho_world_indiscriminable_subspace_must_remain_uncertified"
+  ]
+}

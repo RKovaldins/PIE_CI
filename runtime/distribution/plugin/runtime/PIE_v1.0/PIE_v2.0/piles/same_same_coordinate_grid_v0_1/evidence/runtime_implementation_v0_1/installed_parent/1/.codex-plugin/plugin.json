@@ -1,0 +1,36 @@
+{
+  "name": "pie-host-runtime",
+  "version": "0.1.0+codex.20260928180854",
+  "description": "Compile PIE plans, carry ENGINE transactions, and maintain recoverable Codex hook-thread orchestration across restarts.",
+  "author": {
+    "name": "PIE / Lane B"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "pie",
+    "bounded-development",
+    "context-control",
+    "factorio",
+    "derivation-atlas"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PIE Host Runtime",
+    "shortDescription": "Plan and carry a recoverable PIE ENGINE transaction",
+    "longDescription": "A host binding over a Codex-owned PIE development assistant at 127.0.0.1:27631. SessionStart launches it with plugin-owned persistent state, separate from other clients. It transports exact Serena inventory into the aperture, compiles request plus lineage into an executable isotropic/anisotropic conjugate plan, advances the PIE v1 ENGINE path, keeps frozen ZP and mutable domain ZS distinct, persists Xi transaction and hook-thread heads, and continues only through one uniquely authorized edge.",
+    "developerName": "PIE / Lane B",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Route this task through PIE before touching the repository.",
+      "Compile a conjugate plan from this request and its recovered lineage before starting ENGINE.",
+      "Start a staged PIE ENGINE update for this core, operator, plugin, solver, or continuity change.",
+      "Check whether the PIE backend is running."
+    ]
+  }
+}

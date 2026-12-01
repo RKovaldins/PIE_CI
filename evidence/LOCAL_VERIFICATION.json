@@ -1,0 +1,90 @@
+{
+  "schema": "pie-ci-published-local-evidence-v0.1",
+  "software_controls": {
+    "runtime": {
+      "passed": 10,
+      "failed": 0
+    },
+    "github_adapter": {
+      "passed": 47,
+      "failed": 0
+    },
+    "verification_gate": {
+      "passed": 11,
+      "failed": 0
+    }
+  },
+  "actual_native_local_trial": {
+    "passed": true,
+    "checks": [
+      {
+        "id": "actual_native_execution",
+        "passed": true
+      },
+      {
+        "id": "duplicate_no_redispatch",
+        "passed": true
+      },
+      {
+        "id": "process_failure_after_real_native_return",
+        "passed": true
+      },
+      {
+        "id": "restart_does_not_repeat_uncertain_work",
+        "passed": true
+      },
+      {
+        "id": "explicit_recovery_reuses_actual_consequence",
+        "passed": true
+      },
+      {
+        "id": "recovered_consequence_changes_durable_event_state",
+        "passed": true
+      },
+      {
+        "id": "only_recovery_audit_is_new_execution",
+        "passed": true
+      }
+    ],
+    "reports": {
+      "crash": {
+        "reason": "FILE_ABSENT_OR_OUTSIDE_SIZE_LIMIT",
+        "status": "INTERRUPTED"
+      },
+      "duplicate": {
+        "reason": "EXISTING_EVENT_NOT_REEXECUTED",
+        "status": "DUPLICATE"
+      },
+      "normal": {
+        "reason": "ACTUAL_RUNTIME_RETURN",
+        "status": "EXECUTED"
+      },
+      "recover": {
+        "reason": "ACTUAL_RUNTIME_RETURN",
+        "status": "RECOVERED_EXECUTED"
+      },
+      "restart-duplicate": {
+        "reason": "EXISTING_EVENT_NOT_REEXECUTED",
+        "status": "DUPLICATE"
+      }
+    },
+    "raw_receipt_sha256": [
+      "d312208b5321f555ed70b412e6b3314516bbc3140f7fd50f9aebfebe9bed6021",
+      "7a56997c9ea5e7346696dec683b9fda0ea8cbd8afefb485d9a0053ad8dc2dfe0",
+      "2b5a5c660be1b2825cfb13995288f9621458d85a9afb88c7890e25abe79ed1d8"
+    ],
+    "scope": "LOCAL_CONTROLLED_EVENT_STIMULI_AND_ACTUAL_RESIDENT_PIE"
+  },
+  "github_issued_event": "PENDING_SEPARATE_WORKFLOW_RUN",
+  "full_local_trial_result_sha256": "169f0d58fb4bb64d23e18cc79385b6e42042451b89a95c46c88c1be1714372d0",
+  "generator": {
+    "actual_model_invocations": 2,
+    "generated_tokens": [
+      128,
+      128
+    ],
+    "raw_alternatives_preserved": true,
+    "meaningful_new_tests_established": false,
+    "executable_candidate_admission": "OPEN"
+  }
+}

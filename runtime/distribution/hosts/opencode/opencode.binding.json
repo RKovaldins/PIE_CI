@@ -1,0 +1,13 @@
+{
+  "schema": "pie-opencode-local-binding-v0.1",
+  "receiver_setup_required": true,
+  "bundle_root": null,
+  "python": null,
+  "repository_root": null,
+  "data_root": null,
+  "register_solvers": true,
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 27631
+  }
+}

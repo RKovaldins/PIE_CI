@@ -1,0 +1,171 @@
+{
+  "schema": "pie_v1_0_cycle_1_recurrent_epoch_family_v0_2",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "epochs": 10,
+  "steps_per_epoch": 18,
+  "observable_band": 0.04162597505617649,
+  "q_q_band": 0.43963130346288004,
+  "late_window": 4,
+  "late_observable_band": 0.0002699163678117622,
+  "late_q_q_band": 0.006060063627949641,
+  "exact_identity_found": false,
+  "late_family_recurrence": true,
+  "tail_contraction": false,
+  "nonidentity_supported": true,
+  "min_full_distance": 0.0015685643618230218,
+  "max_full_distance": 0.011747856629892457,
+  "epoch_records": [
+    {
+      "epoch": 1,
+      "selected_mean": 0.32508358485623584,
+      "interface_mean": 0.007696211466063401,
+      "reservoir_mean": 0.022586733445952314,
+      "q_q_mean": 0.8777732573627989,
+      "lambda_eff_mean": 2.255397194522729,
+      "full_distance_from_prev": null,
+      "observable_signature": [
+        0.325084,
+        0.877773,
+        2.255397
+      ],
+      "carried_residue_mass": 0.034094545687760776
+    },
+    {
+      "epoch": 2,
+      "selected_mean": 0.31264965966626823,
+      "interface_mean": 0.0027231263441104703,
+      "reservoir_mean": 0.004825588214729507,
+      "q_q_mean": 0.8475349312397066,
+      "lambda_eff_mean": 2.2696847663183086,
+      "full_distance_from_prev": 0.011747856629892457,
+      "observable_signature": [
+        0.31265,
+        0.847535,
+        2.269685
+      ],
+      "carried_residue_mass": 0.009169187918086942
+    },
+    {
+      "epoch": 3,
+      "selected_mean": 0.28874850418249864,
+      "interface_mean": 0.00347401870272473,
+      "reservoir_mean": 0.0031876581558029095,
+      "q_q_mean": 0.5233459201037316,
+      "lambda_eff_mean": 2.433611475653036,
+      "full_distance_from_prev": 0.0089814890893177,
+      "observable_signature": [
+        0.288749,
+        0.523346,
+        2.433611
+      ],
+      "carried_residue_mass": 0.008343007208666773
+    },
+    {
+      "epoch": 4,
+      "selected_mean": 0.2854174728667423,
+      "interface_mean": 0.003185461723008551,
+      "reservoir_mean": 0.0028135331269784707,
+      "q_q_mean": 0.47022666229503374,
+      "lambda_eff_mean": 2.4619112642306042,
+      "full_distance_from_prev": 0.0022534857800080486,
+      "observable_signature": [
+        0.285417,
+        0.470227,
+        2.461911
+      ],
+      "carried_residue_mass": 0.0075035734858583435
+    },
+    {
+      "epoch": 5,
+      "selected_mean": 0.2842904544309221,
+      "interface_mean": 0.00305641316748141,
+      "reservoir_mean": 0.0026172083820570373,
+      "q_q_mean": 0.4577971185015611,
+      "lambda_eff_mean": 2.4687163404564774,
+      "full_distance_from_prev": 0.001803649168375136,
+      "observable_signature": [
+        0.28429,
+        0.457797,
+        2.468716
+      ],
+      "carried_residue_mass": 0.00720471464688853
+    },
+    {
+      "epoch": 6,
+      "selected_mean": 0.28351380015756034,
+      "interface_mean": 0.003040040811734977,
+      "reservoir_mean": 0.0026304822610133316,
+      "q_q_mean": 0.44143317803379106,
+      "lambda_eff_mean": 2.477794616672362,
+      "full_distance_from_prev": 0.0016262577055082856,
+      "observable_signature": [
+        0.283514,
+        0.441433,
+        2.477795
+      ],
+      "carried_residue_mass": 0.007173258246370452
+    },
+    {
+      "epoch": 7,
+      "selected_mean": 0.2837275261678711,
+      "interface_mean": 0.0029680487068523215,
+      "reservoir_mean": 0.002599498566979771,
+      "q_q_mean": 0.44329514574102136,
+      "lambda_eff_mean": 2.4767699727819266,
+      "full_distance_from_prev": 0.001583984488712317,
+      "observable_signature": [
+        0.283728,
+        0.443295,
+        2.47677
+      ],
+      "carried_residue_mass": 0.007054683846074976
+    },
+    {
+      "epoch": 8,
+      "selected_mean": 0.28345760980005935,
+      "interface_mean": 0.0030630918043708646,
+      "reservoir_mean": 0.0026573828264155257,
+      "q_q_mean": 0.43814195389991883,
+      "lambda_eff_mean": 2.4796856467926247,
+      "full_distance_from_prev": 0.0016401837996155063,
+      "observable_signature": [
+        0.283458,
+        0.438142,
+        2.479686
+      ],
+      "carried_residue_mass": 0.007250617775341927
+    },
+    {
+      "epoch": 9,
+      "selected_mean": 0.2834730265817907,
+      "interface_mean": 0.003079695356677242,
+      "reservoir_mean": 0.00265621556030486,
+      "q_q_mean": 0.44260935273720925,
+      "lambda_eff_mean": 2.4771837443802607,
+      "full_distance_from_prev": 0.0015685643618230218,
+      "observable_signature": [
+        0.283473,
+        0.442609,
+        2.477184
+      ],
+      "carried_residue_mass": 0.007237427670472158
+    },
+    {
+      "epoch": 10,
+      "selected_mean": 0.2836471288712572,
+      "interface_mean": 0.0030545234670997564,
+      "reservoir_mean": 0.0026430658206717883,
+      "q_q_mean": 0.4442020175278685,
+      "lambda_eff_mean": 2.4762678929658746,
+      "full_distance_from_prev": 0.0015800647244637196,
+      "observable_signature": [
+        0.283647,
+        0.444202,
+        2.476268
+      ],
+      "carried_residue_mass": 0.00721132491897181
+    }
+  ],
+  "montage_png": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_recurrent_epoch_family_v0_2\\cycle_1_recurrent_epoch_family_v0_2.png",
+  "resolved_statement": "The longer recurring epoch run shows transient drift, then late-epoch family recurrence with nonzero carried residue, strict nonidentity, and contraction toward a family rather than exact repetition."
+}

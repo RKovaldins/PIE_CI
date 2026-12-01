@@ -1,0 +1,740 @@
+{
+  "action_seat": {
+    "audit_coordinates": {
+      "coordinates": [
+        "Xi",
+        "rho"
+      ],
+      "rule": "not varied unless an independent constraint makes them dynamical"
+    },
+    "candidate_coordinate": {
+      "role": "minimally occupied action coordinate required by the unified-field-equation demand",
+      "status": "SEAT_OCCUPIED_BY_CONSTRAINED_VARIATIONAL_ACTION",
+      "symbol": "S_star"
+    },
+    "functional": {
+      "adjoint_equation": "delta_Z S_G^c=0 => dot(Lambda)=-(D F_G(Z))^dagger Lambda",
+      "choice_inversion": "ChoiceOpen(Z,A_adm) => a_star in ArgStationary_(a in A_adm) S_G^c[Z,a]",
+      "construction": "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+      "integrability_gate": "not required for the extended constrained action; Helmholtz conditions apply only to multiplier-free native reduction",
+      "native_reduction": "recover a multiplier-free physical action on the original coordinates only if an independent demand requires it",
+      "projector_action": "S_Pi^c=integral dt Tr[Lambda_Pi(dot(Pi)-[B,Pi])]",
+      "projector_equation": "delta_(Lambda_Pi) S_Pi^c=0 => dot(Pi)=[B,Pi]",
+      "signature": "S_G^c:(Z,Lambda)->R",
+      "stationarity": "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)",
+      "status": "CONSTRAINED_VARIATIONAL_ACTION_SEATED_NATIVE_REDUCTION_OPEN",
+      "symbol": "S_G"
+    },
+    "linguistic_vacancy": {
+      "status": "PROVENANCE_ONLY_ZERO_DERIVATIONAL_FORCE",
+      "symbol": "S_empty"
+    }
+  },
+  "claim_boundary": "the pile forces this architecture and a constrained variational action; it does not yet force a unique multiplier-free physical Lagrangian, field solution, particle spectrum, or numerical constants",
+  "component_ablations": [
+    {
+      "broken_constraints": [
+        "K_generator_recovery"
+      ],
+      "perturbation": "remove::C_parent_generator",
+      "removed_component": "C_parent_generator",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_axiomatic_realization",
+        "K_background_independence"
+      ],
+      "perturbation": "remove::C_dynamic_carrier",
+      "removed_component": "C_dynamic_carrier",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_axiomatic_realization",
+        "K_background_independence",
+        "K_compatible_exactness",
+        "K_conservation"
+      ],
+      "perturbation": "remove::C_variational_balance",
+      "removed_component": "C_variational_balance",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_source"
+      ],
+      "perturbation": "remove::C_source_exchange",
+      "removed_component": "C_source_exchange",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_observer_inclusion"
+      ],
+      "perturbation": "remove::C_observer_aperture",
+      "removed_component": "C_observer_aperture",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_consequence_transport",
+        "K_definite_readout"
+      ],
+      "perturbation": "remove::C_readout_certificate_transport",
+      "removed_component": "C_readout_certificate_transport",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_LRD",
+        "K_constants",
+        "K_cosmology",
+        "K_particles"
+      ],
+      "perturbation": "remove::C_domain_readout_family",
+      "removed_component": "C_domain_readout_family",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    },
+    {
+      "broken_constraints": [
+        "K_adaptive_construction",
+        "K_computational_accounting",
+        "K_formal_open_boundary"
+      ],
+      "perturbation": "remove::C_adaptive_open_constructor",
+      "removed_component": "C_adaptive_open_constructor",
+      "verdict": "REJECTED_AS_INSUFFICIENT_G"
+    }
+  ],
+  "components": [
+    {
+      "equations": [
+        "P_self-projection=[Phi_ID/G/D o tau_split o W_(Lambda,beta,zeta)]_(~I)",
+        "P_local_cut -> P_self_projection -> G_star"
+      ],
+      "forced_by": [
+        "K_generator_recovery"
+      ],
+      "id": "C_parent_generator",
+      "realization": "SEATED_PARENT_EXTENDED",
+      "role": "inherit the seated local-cut/self-projection primitive instead of postulating a fresh primitive"
+    },
+    {
+      "equations": [
+        "Z_t=(g_t,Phi_t,chi_t,Pi_t,Ob_t,M_t,Xi_t,rho_t)",
+        "Z_t -> Z_(t+1)"
+      ],
+      "forced_by": [
+        "K_background_independence",
+        "K_axiomatic_realization"
+      ],
+      "id": "C_dynamic_carrier",
+      "realization": "TYPE_SIGNATURE_COMPILED_DYNAMICS_OPEN",
+      "role": "place matter, reservoir, geometry, aperture, observer, construction state, provenance, and residue inside one evolving carrier"
+    },
+    {
+      "equations": [
+        "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+        "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)",
+        "delta_Z S_G^c=0 => dot(Lambda)=-(D F_G(Z))^dagger Lambda",
+        "S_Pi^c=integral dt Tr[Lambda_Pi(dot(Pi)-[B,Pi])]",
+        "a_star in ArgStationary_(a in A_adm) S_G^c[Z,a]",
+        "Helmholtz conditions are owed only by a demanded multiplier-free reduction on the original coordinates",
+        "nabla_mu(T_matter^(mu nu)+T_reservoir^(mu nu))=0",
+        "Delta A Delta B >= abs(<[A,B]>)/(2)",
+        "Xi and rho are not varied without independent dynamical admission"
+      ],
+      "forced_by": [
+        "K_conservation",
+        "K_compatible_exactness",
+        "K_axiomatic_realization",
+        "K_background_independence"
+      ],
+      "id": "C_variational_balance",
+      "realization": "CONSTRAINED_VARIATIONAL_ACTION_SEATED_NATIVE_REDUCTION_OPEN",
+      "role": "recover admitted motion and exchange from one action criterion without promoting audit coordinates into physical fields"
+    },
+    {
+      "equations": [
+        "nabla_mu T_matter^(mu nu)=Q^nu",
+        "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+      ],
+      "forced_by": [
+        "K_source"
+      ],
+      "id": "C_source_exchange",
+      "realization": "BALANCE_SEATED_CONVERSION_MECHANISM_OPEN",
+      "role": "couple reservoir loss to matter gain through one typed conversion current"
+    },
+    {
+      "equations": [
+        "Pi_(t+1)=U_t Pi_t U_t^(-1)",
+        "X=Pi X Pi+[Pi,[Pi,X]]+Q_Pi X Q_Pi",
+        "y_(i,t)=R_i(Z_t,Ob_t,Pi_t)"
+      ],
+      "forced_by": [
+        "K_observer_inclusion"
+      ],
+      "id": "C_observer_aperture",
+      "realization": "SEATED_GEOMETRIC_PARENT_OBSERVER_PHYSICS_OPEN",
+      "role": "include the observer and moving cut in the carrier and derive only aperture-relative effective readouts"
+    },
+    {
+      "equations": [
+        "source_state != observation_event != certification_receipt",
+        "T_boundary(source_residue)=observable_effect+carried_unread_residue"
+      ],
+      "forced_by": [
+        "K_definite_readout",
+        "K_consequence_transport"
+      ],
+      "id": "C_readout_certificate_transport",
+      "realization": "EXECUTABLE_LEDGER_PHYSICAL_MEASUREMENT_OPEN",
+      "role": "separate source, observation, and certification while preserving consequences that cross a boundary"
+    },
+    {
+      "equations": [
+        "R={R_constants,R_cosmology,R_particles,R_LRD}",
+        "shared generator parent does not imply shared readout",
+        "projector spectral invariants reduce to rank and cannot encode natural constants"
+      ],
+      "forced_by": [
+        "K_constants",
+        "K_cosmology",
+        "K_particles",
+        "K_LRD"
+      ],
+      "id": "C_domain_readout_family",
+      "realization": "READOUT_TYPES_BOUND_DOMAIN_EQUATIONS_AND_WITNESSES_OPEN",
+      "role": "project one carrier into distinct constants, cosmology, particle, and LRD readout contracts without conflating them"
+    },
+    {
+      "equations": [
+        "M_(t+1)=Refine_D(M_t,rho_t) when essential variables leave viable bounds",
+        "rho_t -> GenerateCondition -> Intersect -> Compile -> Execute -> Bind -> Perturb -> rho_(t+1)",
+        "task-relative sufficiency != exhaustive self-certification"
+      ],
+      "forced_by": [
+        "K_computational_accounting",
+        "K_adaptive_construction",
+        "K_formal_open_boundary"
+      ],
+      "id": "C_adaptive_open_constructor",
+      "realization": "EXECUTABLE_CONSTRUCTION_OPERATOR",
+      "role": "execute the full construction trajectory, refine organization under failed bounds, and carry non-totalized ancestry"
+    }
+  ],
+  "constraint_results": {
+    "K_LRD": {
+      "evidence": [
+        "C_domain_readout_family",
+        "C_source_exchange",
+        "C_observer_aperture"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "LRD source-entry dynamics and matched spectral trajectory not executed"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_SOURCE_AND_READOUT_OPEN",
+      "structural_pass": true
+    },
+    "K_adaptive_construction": {
+      "evidence": [
+        "C_adaptive_open_constructor",
+        "organization-refinement guard"
+      ],
+      "physical_witness": true,
+      "residue": [],
+      "status": "EXECUTABLY_SATISFIED",
+      "structural_pass": true
+    },
+    "K_axiomatic_realization": {
+      "evidence": [
+        "C_dynamic_carrier",
+        "C_variational_balance"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "formal action shell is not yet a physical field realization"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_PHYSICAL_BINDING_OPEN",
+      "structural_pass": true
+    },
+    "K_background_independence": {
+      "evidence": [
+        "C_dynamic_carrier",
+        "C_observer_aperture"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "dynamical geometry action and continuum limit owed"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_GEOMETRIC_DYNAMICS_OPEN",
+      "structural_pass": true
+    },
+    "K_compatible_exactness": {
+      "evidence": [
+        "C_variational_balance",
+        "incompatible-exactness guard"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "domain-specific conjugate operators and states owed"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_DOMAIN_OPERATORS_OPEN",
+      "structural_pass": true
+    },
+    "K_computational_accounting": {
+      "evidence": [
+        "C_adaptive_open_constructor",
+        "Ratio Construendi parent compiler receipt"
+      ],
+      "physical_witness": true,
+      "residue": [],
+      "status": "EXECUTABLY_SATISFIED",
+      "structural_pass": true
+    },
+    "K_consequence_transport": {
+      "evidence": [
+        "C_readout_certificate_transport",
+        "boundary consequence ledger"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "cat-robin cross-connection has no physical transport witness"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_TRANSPORT_WITNESS_OPEN",
+      "structural_pass": true
+    },
+    "K_conservation": {
+      "evidence": [
+        "C_variational_balance",
+        "C_source_exchange"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "explicit Lagrangian density and solved field equations owed"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_PHYSICAL_ACTION_OPEN",
+      "structural_pass": true
+    },
+    "K_constants": {
+      "evidence": [
+        "C_domain_readout_family",
+        "existing V2 constants route registry"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "independent constant readout ancestry and K_physics remain open"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_DOMAIN_WITNESSES_OPEN",
+      "structural_pass": true
+    },
+    "K_cosmology": {
+      "evidence": [
+        "C_domain_readout_family",
+        "distinct cosmological role contract"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "clustering, lensing, and expansion equations not derived"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_DOMAIN_EQUATIONS_OPEN",
+      "structural_pass": true
+    },
+    "K_definite_readout": {
+      "evidence": [
+        "C_readout_certificate_transport",
+        "three-seat separation"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "definite-record dynamics not supplied"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_MEASUREMENT_DYNAMICS_OPEN",
+      "structural_pass": true
+    },
+    "K_formal_open_boundary": {
+      "evidence": [
+        "C_adaptive_open_constructor",
+        "typed residue retained"
+      ],
+      "physical_witness": true,
+      "residue": [],
+      "status": "EXECUTABLY_SATISFIED",
+      "structural_pass": true
+    },
+    "K_generator_recovery": {
+      "evidence": [
+        "C_parent_generator",
+        "P_local_cut -> P_self_projection"
+      ],
+      "physical_witness": true,
+      "residue": [],
+      "status": "SEATED_PARENT_SATISFIED",
+      "structural_pass": true
+    },
+    "K_observer_inclusion": {
+      "evidence": [
+        "C_dynamic_carrier",
+        "C_observer_aperture"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "observer dynamics and capacity map not derived"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_OBSERVER_MODEL_OPEN",
+      "structural_pass": true
+    },
+    "K_particles": {
+      "evidence": [
+        "C_domain_readout_family",
+        "generated-mode property recovery contract"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "charge, spin, mass, and interaction spectrum not recovered"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_MODE_SPECTRUM_OPEN",
+      "structural_pass": true
+    },
+    "K_source": {
+      "evidence": [
+        "C_source_exchange",
+        "two-sided Q^nu balance"
+      ],
+      "physical_witness": false,
+      "residue": [
+        "reservoir-to-matter conversion mechanism not supplied"
+      ],
+      "status": "STRUCTURALLY_SATISFIED_CONVERSION_OPEN",
+      "structural_pass": true
+    }
+  },
+  "generator_parent": "P_self_projection",
+  "historical_parent_epoch": "EPOCH 5",
+  "hyperedge_bindings": {
+    "E_adaptive_factory": [
+      "C_adaptive_open_constructor",
+      "C_variational_balance"
+    ],
+    "E_common_generator": [
+      "C_parent_generator",
+      "C_domain_readout_family"
+    ],
+    "E_confinement_consequence": [
+      "C_observer_aperture",
+      "C_readout_certificate_transport"
+    ],
+    "E_cosmology_source": [
+      "C_source_exchange",
+      "C_domain_readout_family"
+    ],
+    "E_exactness_axiom_boundary": [
+      "C_dynamic_carrier",
+      "C_variational_balance",
+      "C_adaptive_open_constructor"
+    ],
+    "E_generator_representation": [
+      "C_parent_generator",
+      "C_domain_readout_family"
+    ],
+    "E_geometry_constructor": [
+      "C_dynamic_carrier",
+      "C_observer_aperture",
+      "C_adaptive_open_constructor"
+    ],
+    "E_invariant_ceiling_self_audit": [
+      "C_parent_generator",
+      "C_adaptive_open_constructor",
+      "C_observer_aperture",
+      "C_readout_certificate_transport"
+    ],
+    "E_lrd_observer": [
+      "C_observer_aperture",
+      "C_readout_certificate_transport",
+      "C_domain_readout_family"
+    ],
+    "E_observability": [
+      "C_observer_aperture",
+      "C_domain_readout_family"
+    ],
+    "E_observer_readout": [
+      "C_dynamic_carrier",
+      "C_observer_aperture",
+      "C_readout_certificate_transport"
+    ],
+    "E_particle_source": [
+      "C_source_exchange",
+      "C_domain_readout_family"
+    ],
+    "E_self_constructor": [
+      "C_parent_generator",
+      "C_adaptive_open_constructor"
+    ],
+    "E_source_conservation": [
+      "C_variational_balance",
+      "C_source_exchange",
+      "C_domain_readout_family"
+    ],
+    "E_variational_unification": [
+      "C_parent_generator",
+      "C_dynamic_carrier",
+      "C_variational_balance",
+      "C_source_exchange",
+      "C_observer_aperture"
+    ]
+  },
+  "id": "G_ratio_construendi_forced_v0_1",
+  "invariant_ceiling": {
+    "acyclicity_rule": "each generation is a DAG; recursion exists only across append-only generations",
+    "closed_universe_rule": "manufactured by internal partition; no metaphysical exterior is inferred",
+    "gamma_alias_guard": "do not identify C_star with correction angle gamma without a physical morphism",
+    "kind": "PARTITIONED_INTERNAL_AUDIT_COMPARATOR",
+    "meta_audit": "C_t audits Z_t; immutable receipt Xi_(t+1) permits C_t to be audited when constructing C_(t+1)",
+    "separation": "C_star is not the active object it certifies",
+    "status": "STRUCTURAL_RELATION_FORCED_PHYSICAL_CALIBRATION_OPEN",
+    "symbol": "C_star",
+    "temporal_unrolling": "(Z_t,C_t)->Xi_(t+1); (C_t,Xi_(t+1))->C_(t+1)"
+  },
+  "kind": "MINIMAL_FORCED_GENERATOR_ARCHITECTURE",
+  "open_realization_coordinates": [
+    "K_LRD",
+    "K_axiomatic_realization",
+    "K_background_independence",
+    "K_compatible_exactness",
+    "K_consequence_transport",
+    "K_conservation",
+    "K_constants",
+    "K_cosmology",
+    "K_definite_readout",
+    "K_observer_inclusion",
+    "K_particles",
+    "K_source"
+  ],
+  "pile_id": "epoch_5_theory_zoo_generative_structure_v0_1",
+  "primitive_parent": "P_local_cut",
+  "provenance": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\core\\geometric_generator_binding_v0_1.json"
+  ],
+  "receipt_id": "forced_generator_g_v0_1",
+  "required_parts": {
+    "construction_procedure": [
+      "intake",
+      "admit",
+      "attach",
+      "intersect",
+      "classify_fiber",
+      "recover_minimal_basis",
+      "compile",
+      "execute",
+      "bind",
+      "perturb",
+      "carry"
+    ],
+    "dynamics": {
+      "action_shell": "S_G^c[Z,Lambda]=integral dt <Lambda,dot(Z)-F_G(Z)>",
+      "action_signature": "S_G^c:(Z,Lambda)->R",
+      "native_reduction_problem": "if independently required, eliminate auxiliary multipliers and test the resulting original-coordinate equations against Helmholtz conditions",
+      "projector_flow": "dot(Pi)=[B,Pi]=-[Pi,[Pi,X]]",
+      "source_exchange": [
+        "nabla_mu T_matter^(mu nu)=Q^nu",
+        "nabla_mu T_reservoir^(mu nu)=-Q^nu"
+      ],
+      "state": "Z_t=(g_t,Phi_t,chi_t,Pi_t,Ob_t,M_t,Xi_t,rho_t)",
+      "variational_realization": "delta_Lambda S_G^c=0 => dot(Z)=F_G(Z)"
+    },
+    "readout_maps": {
+      "domains": [
+        "R_constants",
+        "R_cosmology",
+        "R_particles",
+        "R_LRD"
+      ],
+      "generic": "y_(i,t)=R_i(Z_t,Ob_t,Pi_t)",
+      "three_seat": [
+        "source_state",
+        "observation_event",
+        "certification_receipt"
+      ]
+    },
+    "residue": [
+      "K_LRD",
+      "K_axiomatic_realization",
+      "K_background_independence",
+      "K_compatible_exactness",
+      "K_consequence_transport",
+      "K_conservation",
+      "K_constants",
+      "K_cosmology",
+      "K_definite_readout",
+      "K_observer_inclusion",
+      "K_particles",
+      "K_source"
+    ]
+  },
+  "schema": "pie_v2_forced_generator_candidate_v0_1",
+  "semantic_perturbations": [
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_conservation",
+        "K_source"
+      ],
+      "id": "P_Q_SIGN",
+      "operation": "replace exchange coefficients (+1,-1) with (+1,+1)",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_observer_inclusion",
+        "K_definite_readout"
+      ],
+      "id": "P_DELETE_OBSERVER",
+      "operation": "remove Ob_t from Z_t",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_definite_readout",
+        "K_consequence_transport"
+      ],
+      "id": "P_COLLAPSE_CERTIFICATE",
+      "operation": "identify source_state, observation_event, and certification_receipt",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_formal_open_boundary",
+        "K_adaptive_construction"
+      ],
+      "id": "P_ERASE_RESIDUE",
+      "operation": "replace typed residue with an empty global state",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_computational_accounting",
+        "K_adaptive_construction"
+      ],
+      "id": "P_SHORTCUT_TRAJECTORY",
+      "operation": "delete execution stages between generator and readout",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_constants",
+        "K_generator_recovery"
+      ],
+      "id": "P_PROJECTOR_SPECTRUM_CONSTANTS",
+      "operation": "promote tr(Pi^n) as the natural-constant inventory",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_background_independence",
+        "K_axiomatic_realization"
+      ],
+      "id": "P_EXTERNAL_BACKGROUND",
+      "operation": "freeze g_t as an unexplained external stage",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_compatible_exactness"
+      ],
+      "id": "P_FORCE_CONJUGATE_EXACTNESS",
+      "operation": "demand exact simultaneous values for an incompatible observable pair",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_formal_open_boundary",
+        "K_definite_readout",
+        "K_adaptive_construction"
+      ],
+      "id": "P_SELF_CERTIFY_ACTIVE_STATE",
+      "operation": "identify the active object with the comparator that certifies it",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_generator_recovery",
+        "K_axiomatic_realization"
+      ],
+      "id": "P_PROMOTE_LINGUISTIC_S",
+      "operation": "use the missing letter S as evidence for the action functional",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_formal_open_boundary",
+        "K_axiomatic_realization"
+      ],
+      "id": "P_VARY_AUDIT_COORDINATES",
+      "operation": "include Xi and rho in the Euler-Lagrange variation without independent dynamical admission",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_conservation",
+        "K_source",
+        "K_background_independence"
+      ],
+      "id": "P_SPLIT_UNIFIED_ACTION",
+      "operation": "replace one action criterion with unrelated sector equations",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_computational_accounting",
+        "K_formal_open_boundary"
+      ],
+      "id": "P_SAME_TICK_META_AUDIT",
+      "operation": "let the comparator certify itself in the same generation",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    },
+    {
+      "baseline": true,
+      "broken_constraints": [
+        "K_axiomatic_realization",
+        "K_conservation",
+        "K_generator_recovery"
+      ],
+      "id": "P_ASSUME_VARIATIONAL_INTEGRABILITY",
+      "operation": "name the projector residual an Euler-Lagrange equation without multiplier and Helmholtz checks",
+      "perturbed": false,
+      "verdict": "EXPECTED_CONSTRAINT_FAILURE"
+    }
+  ],
+  "status": "FORCED_GENERATOR_ARCHITECTURE_CONSTRUCTED_PHYSICAL_REALIZATION_OPEN",
+  "symbol": "G_star",
+  "type_signature": "G_star=(Z,S_G,Pi,Q,R,U,M,Xi,rho)"
+}

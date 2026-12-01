@@ -1,0 +1,73 @@
+{
+  "schema": "epoch_5_theory_label_reality_audit_v0_1",
+  "packet_count": 35,
+  "theory_admitted_count": 12,
+  "non_theory_typed_count": 23,
+  "blocked_theory_label_count": 0,
+  "untyped_count": 0,
+  "type_counts": {
+    "control_reference": 1,
+    "theory": 12,
+    "readout_product": 1,
+    "equivalence_control": 6,
+    "partial_reconciler": 6,
+    "metric_bridge": 3,
+    "ancestry_guardian": 3,
+    "dictionary_operator": 1,
+    "null_operator": 1,
+    "comparator_apparatus": 1
+  },
+  "theory_admitted_packets": [
+    "P_standard_model",
+    "P_general_relativity",
+    "P_fR_gravity",
+    "P_teves_mond",
+    "P_reconciler_stress_family",
+    "P_quantum_gravity_generic",
+    "P_loop_quantum_gravity",
+    "P_causal_sets",
+    "P_string_theory",
+    "P_asymptotic_safety_gravity",
+    "P_cdt",
+    "P_ads_cft_holography"
+  ],
+  "non_theory_typed_packets": [
+    "P_runner",
+    "P_lambdacdm",
+    "P_seiberg_electric",
+    "P_seiberg_magnetic",
+    "P_tduality_radius",
+    "P_tduality_dual",
+    "P_minreal_A",
+    "P_minreal_B",
+    "P_systems_theory",
+    "P_structured_cospans",
+    "P_warped_brane_sms",
+    "P_eft_inflation",
+    "P_rg_relative_entropy",
+    "P_petz_recoverability",
+    "P_quantum_fisher_canonical_energy",
+    "P_ryu_takayanagi",
+    "P_jacobson_thermodynamic_gr",
+    "P_anomaly_matching",
+    "P_generalized_symmetry",
+    "P_topology_invariant_matching",
+    "P_holographic_dictionary",
+    "P_null_readability_operator",
+    "P_same_same_comparator"
+  ],
+  "blocked_theory_label_packets": [],
+  "label_audit": {
+    "law_forward": "T(x)\\Rightarrow C(x)",
+    "law_backward": "C(x)\\Rightarrow T(x)",
+    "LabelAuditOK": true
+  },
+  "reality_audit": {
+    "question": "\\text{Why } C?",
+    "criteria_do_not_collapse_alt_types": true,
+    "criteria_still_admit_theories": true,
+    "no_untyped_packets": true,
+    "RealityAuditOK": true
+  },
+  "verdict": "THEORY_LABEL_AND_REALITY_AUDIT_INTEGRATED"
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "epoch_5_second_phase_runtime_update_v0_6",
+  "status": "EPOCH_5_SECOND_PHASE_RUNTIME_REFRESHED_AFTER_CAUSAL_NECESSITY_STRESS",
+  "runtime_turn": "same_source_turn -> theoretical_cabbage -> dynamic descendants -> broad replay -> backward parent recovery -> causal necessity stress -> root self-check",
+  "next_pressure": [
+    "decide whether no-private-cheating is already implied by zero generic-completion descendants or still needs an explicit anti-ad-hoc proof",
+    "decide whether self-audit recovery is independent law or just bookkeeping closure"
+  ],
+  "operational_instability_signal": {
+    "singular_route_lost": true,
+    "reason": "after causal necessity, two remaining exact routes survive side by side: anti-ad-hoc proof and self-audit recovery"
+  }
+}

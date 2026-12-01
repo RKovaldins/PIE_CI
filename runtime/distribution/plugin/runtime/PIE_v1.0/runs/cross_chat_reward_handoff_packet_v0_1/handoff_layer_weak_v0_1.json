@@ -1,0 +1,46 @@
+{
+  "schema": "cross_chat_reward_handoff_layer_weak_v0_1",
+  "object": "reward_guided_same_source_handoff",
+  "status": "USE_THIS_FIRST",
+  "question": "What interesting reward-like structure is already present in the cross-theory analysis, and what should a fresh Codex task avoid collapsing too early?",
+  "dominant_read": {
+    "all_packets_same_source": true,
+    "theory_vs_nontheory_split_is_explicit": {
+      "control_reference": 1,
+      "theory": 12,
+      "readout_product": 1,
+      "equivalence_control": 6,
+      "partial_reconciler": 6,
+      "metric_bridge": 3,
+      "ancestry_guardian": 3,
+      "dictionary_operator": 1,
+      "null_operator": 1,
+      "comparator_apparatus": 1
+    },
+    "hinge_projection_layer_seated": {
+      "NoLocalEventAsGlobalBoundaryOK": true,
+      "ProjectionMismatchAuditOK": true,
+      "ConstraintAttractorAuditOK": true
+    }
+  },
+  "reward_clues": {
+    "top_compound_candidate": "P_reconciler_stress_family",
+    "top_compound_band_gr": "strong",
+    "top_compound_band_lcdm": "strong",
+    "network_edge_count": 16,
+    "strong_components_count": 8
+  },
+  "instruction": {
+    "do": [
+      "treat this packet as reward guidance, not as a direct conclusion",
+      "look for attractors, residue frequencies, and stable components before naming the object",
+      "preserve theory vs non-theory typing",
+      "preserve carry as a live outcome when collapse and separation both feel premature"
+    ],
+    "dont": [
+      "do not immediately optimize for a single primitive label",
+      "do not collapse strong same-same edges into identical ontology claims without a non-quotient witness",
+      "do not treat a high score as global closure"
+    ]
+  }
+}

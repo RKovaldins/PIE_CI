@@ -1,0 +1,65 @@
+{
+  "schema": "pie-response-geometry-case-v0.1",
+  "scope": {
+    "domain": "index_bridge_obstruction",
+    "basis": "declared_two_dimensional_chart",
+    "units": "dimensionless"
+  },
+  "sources": [
+    {
+      "path": "./FORMALISM.json",
+      "sha256": "2723c79c8f8088514d24b9ccce67fe088c498c2d5b6f7cd820d90a2fdbdd1cde"
+    }
+  ],
+  "frame_axes": [
+    "a_x",
+    "a_y"
+  ],
+  "coordinate_axes": [
+    "x",
+    "y"
+  ],
+  "internal_axes": [
+    "i"
+  ],
+  "index_bridge": [
+    [
+      1
+    ],
+    [
+      0
+    ]
+  ],
+  "frame_metric": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "producers": [
+    {
+      "id": "underdetermined",
+      "matrix": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  ],
+  "readouts": [
+    {
+      "id": "g_xx",
+      "component": [
+        0,
+        0
+      ]
+    }
+  ]
+}

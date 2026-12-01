@@ -1,0 +1,163 @@
+{
+  "schema": "pie-natural-language-operator-index-seed-v0.1",
+  "entry_key": [
+    "language",
+    "surface",
+    "sense_id",
+    "context"
+  ],
+  "entries": [
+    {
+      "sense_id": "en.bound.source_identity",
+      "language": "en",
+      "surfaces": [
+        "bound",
+        "binding"
+      ],
+      "role": "source_relation",
+      "carrier": "File bytes and a declared SHA256",
+      "formalization": "Bound(p,h) iff SHA256(read(p)) = h; missing/unreadable outcomes remain distinct.",
+      "input_types": [
+        "path",
+        "sha256"
+      ],
+      "result_type": "source-binding readout",
+      "source_ids": [
+        "intake",
+        "correction_witness"
+      ],
+      "status": "SOURCE_SUPPORTED_FORMAL_UNPACKING"
+    },
+    {
+      "sense_id": "en.bound.magnitude",
+      "language": "en",
+      "surfaces": [
+        "bound",
+        "bounded"
+      ],
+      "role": "constraint",
+      "carrier": "Six-mode pressure vector",
+      "formalization": "The admitted pulse has max(abs(v)) <= 2 and max(abs(p+v)) <= 4.",
+      "input_types": [
+        "pressure_vector",
+        "pulse_vector"
+      ],
+      "result_type": "admitted update or located capacity/input condition",
+      "source_ids": [
+        "field"
+      ],
+      "status": "SOURCE_SUPPORTED_FORMAL_UNPACKING"
+    },
+    {
+      "sense_id": "en.abstract.target_indexed",
+      "language": "en",
+      "surfaces": [
+        "abstract",
+        "abstraction"
+      ],
+      "role": "operator_reference",
+      "carrier": "History H relative to target Y",
+      "formalization": "Abstract_Y(H) = Recover_Y(Sort_2(D_Y(H))).",
+      "input_types": [
+        "history",
+        "target"
+      ],
+      "result_type": "recovered owner class or carried nonclosure",
+      "source_ids": [
+        "operator_definitions"
+      ],
+      "status": "EXISTING_DEFINITION"
+    },
+    {
+      "sense_id": "en.reference.operator",
+      "language": "en",
+      "surfaces": [
+        "reference",
+        "refer"
+      ],
+      "role": "referent_relation",
+      "carrier": "An expression, an operator declaration and a receiving inquiry",
+      "formalization": "Ref(e,o,C) locates o in context C. Locating or defining o does not itself invoke o.",
+      "input_types": [
+        "expression",
+        "operator",
+        "context"
+      ],
+      "result_type": "source-bound referent",
+      "source_ids": [
+        "correction_witness",
+        "intake"
+      ],
+      "status": "PROPOSED_FORMALIZATION_OF_RECOVERED_DISTINCTION"
+    },
+    {
+      "sense_id": "en.execute.admitted_operation",
+      "language": "en",
+      "surfaces": [
+        "execute",
+        "run"
+      ],
+      "role": "operation_request",
+      "carrier": "A current request and an admitted callable operation",
+      "formalization": "Execute(o,b,C) requires the actual bindings and current action authority, then yields the observed return. Whether an occurrence invokes an operation follows its enclosing composition and context; quotation alone grants no invocation and negation retains its declared scope.",
+      "input_types": [
+        "operation",
+        "bindings",
+        "context"
+      ],
+      "result_type": "observed execution return or located construction obligation",
+      "source_ids": [
+        "correction_witness",
+        "intake"
+      ],
+      "status": "PROPOSED_FORMALIZATION_OF_RECOVERED_DISTINCTION"
+    },
+    {
+      "sense_id": "en.not.propositional_scope",
+      "language": "en",
+      "surfaces": [
+        "not"
+      ],
+      "role": "scoped_composition",
+      "carrier": "Explicit proposition P within an expression",
+      "formalization": "Not(P) = logical negation of P. Recover which P is in scope before composing the result with a request or assertion.",
+      "input_types": [
+        "scoped_proposition"
+      ],
+      "result_type": "negated proposition",
+      "source_ids": [
+        "request"
+      ],
+      "status": "PROPOSED_SEED_SENSE"
+    }
+  ],
+  "sentence_contract": {
+    "input": [
+      "utterance",
+      "context",
+      "source_handles"
+    ],
+    "output": [
+      "candidate_compositions",
+      "required_bindings",
+      "readout",
+      "open_residue"
+    ],
+    "operator_view": "A sentence composition acts on the operative context; any world action remains a separately bound realization.",
+    "status": "PROPOSED_INTERFACE_NOT_IMPLEMENTED_PARSER"
+  },
+  "required_context": [
+    "referents",
+    "role",
+    "scope",
+    "argument_bindings",
+    "provenance"
+  ],
+  "open_joins": [
+    "Automatic sense recovery",
+    "Compositional parse construction",
+    "Multilingual source binding",
+    "Measured transfer to unseen sentences",
+    "Existing operational-demand translation workflow recovered only at registry level in this pass"
+  ]
+}

@@ -1,0 +1,2278 @@
+{
+  "chart": {
+    "basis": [
+      "intake",
+      "admit",
+      "attach",
+      "intersect",
+      "classify_fiber",
+      "recover_minimal_basis",
+      "compile",
+      "execute",
+      "bind",
+      "perturb",
+      "carry"
+    ],
+    "labels": {
+      "intake": "intake",
+      "admit": "admit",
+      "attach": "attach",
+      "intersect": "intersect",
+      "classify_fiber": "classify_fiber",
+      "recover_minimal_basis": "recover_minimal_basis",
+      "compile": "compile",
+      "execute": "execute",
+      "bind": "bind",
+      "perturb": "perturb",
+      "carry": "carry"
+    },
+    "unit": "authored source-binding incidence",
+    "incidence_a": {
+      "intake": [
+        "S_gap",
+        "S_intake"
+      ],
+      "admit": [
+        "S_intake"
+      ],
+      "attach": [
+        "S_intake",
+        "S_locate",
+        "S_reuse",
+        "S_sort"
+      ],
+      "intersect": [
+        "S_gap",
+        "S_recover"
+      ],
+      "classify_fiber": [
+        "S_locate",
+        "S_recover",
+        "S_sort"
+      ],
+      "recover_minimal_basis": [
+        "S_recover"
+      ],
+      "compile": [
+        "S_compose",
+        "S_gap"
+      ],
+      "execute": [
+        "S_gap",
+        "S_return"
+      ],
+      "bind": [
+        "S_compose",
+        "S_return",
+        "S_reuse",
+        "S_sort"
+      ],
+      "perturb": [
+        "S_return"
+      ],
+      "carry": [
+        "S_return",
+        "S_reuse"
+      ]
+    },
+    "incidence_b": {
+      "intake": [
+        "G0"
+      ],
+      "admit": [
+        "G0"
+      ],
+      "attach": [
+        "G0"
+      ],
+      "intersect": [
+        "G1"
+      ],
+      "classify_fiber": [
+        "G1"
+      ],
+      "recover_minimal_basis": [
+        "G2"
+      ],
+      "compile": [
+        "G2"
+      ],
+      "execute": [
+        "G3"
+      ],
+      "bind": [
+        "G3"
+      ],
+      "perturb": [
+        "G4"
+      ],
+      "carry": [
+        "G4"
+      ]
+    },
+    "normalization_scales": [
+      2.0,
+      1.0,
+      4.0,
+      2.0,
+      3.0,
+      1.0,
+      2.0,
+      2.0,
+      4.0,
+      1.0,
+      2.0
+    ]
+  },
+  "input_sigmas": {
+    "A": {
+      "lane": "CROSS_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 8
+      },
+      "contract_incidence": {
+        "intake": 2.0,
+        "admit": 1.0,
+        "attach": 4.0,
+        "intersect": 2.0,
+        "classify_fiber": 3.0,
+        "recover_minimal_basis": 1.0,
+        "compile": 2.0,
+        "execute": 2.0,
+        "bind": 4.0,
+        "perturb": 1.0,
+        "carry": 2.0,
+        "presentation_kind": 1.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "CROSS_PAIR"
+      }
+    },
+    "B": {
+      "lane": "CROSS_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 5
+      },
+      "contract_incidence": {
+        "intake": 1.0,
+        "admit": 1.0,
+        "attach": 1.0,
+        "intersect": 1.0,
+        "classify_fiber": 1.0,
+        "recover_minimal_basis": 1.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 1.0,
+        "perturb": 1.0,
+        "carry": 1.0,
+        "presentation_kind": 0.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "CROSS_PAIR"
+      }
+    }
+  },
+  "freeze_transport": {
+    "transport_compare": {
+      "schema": "pie_cross_lane_transport_compare_v0_1",
+      "common_chart": {
+        "basis": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "transported_delta": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0,
+        "presentation_kind": 1.0
+      },
+      "group_norms": {
+        "typed_admission": 3.1622776601683795,
+        "survivor_recovery": 2.23606797749979,
+        "realization": 3.3166247903554,
+        "return": 1.0
+      },
+      "largest_mismatches": [
+        {
+          "feature": "attach",
+          "delta": 3.0,
+          "abs_delta": 3.0
+        },
+        {
+          "feature": "bind",
+          "delta": 3.0,
+          "abs_delta": 3.0
+        },
+        {
+          "feature": "classify_fiber",
+          "delta": 2.0,
+          "abs_delta": 2.0
+        },
+        {
+          "feature": "intake",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "intersect",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "compile",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "execute",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "carry",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "presentation_kind",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "admit",
+          "delta": 0.0,
+          "abs_delta": 0.0
+        }
+      ]
+    },
+    "core_relation": {
+      "same_parent": true,
+      "same_child": false
+    },
+    "dominant_sector": "realization",
+    "probe_spaces": {
+      "user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "CROSS_PAIR_A",
+        "basis": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "values": {
+          "intake": 2.0,
+          "admit": 1.0,
+          "attach": 4.0,
+          "intersect": 2.0,
+          "classify_fiber": 3.0,
+          "recover_minimal_basis": 1.0,
+          "compile": 2.0,
+          "execute": 2.0,
+          "bind": 4.0,
+          "perturb": 1.0,
+          "carry": 2.0,
+          "presentation_kind": 1.0
+        },
+        "hash": "951575a9e2ae147e6b31bfc523fc028d446938f7e6fd4bdeb085f0a693eb1dc2"
+      },
+      "no_user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "CROSS_PAIR_B",
+        "basis": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "values": {
+          "intake": 1.0,
+          "admit": 1.0,
+          "attach": 1.0,
+          "intersect": 1.0,
+          "classify_fiber": 1.0,
+          "recover_minimal_basis": 1.0,
+          "compile": 1.0,
+          "execute": 1.0,
+          "bind": 1.0,
+          "perturb": 1.0,
+          "carry": 1.0,
+          "presentation_kind": 0.0
+        },
+        "hash": "538da02cab17bf85a558398d6f6d3372a0c30cc16b386ab4ff676277520ffc09"
+      }
+    },
+    "lane_states": {
+      "user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      }
+    },
+    "lane_hashes": {
+      "user_sigma": "c73010d40a49e7f10db96174c686032254bd6b455100b7fd5691d969702b37ae",
+      "nouser_sigma": "30cfb2281a7e298c2c22eed1f380bec35feca4b39829f614a5198b833ec75f15",
+      "user_probe": "951575a9e2ae147e6b31bfc523fc028d446938f7e6fd4bdeb085f0a693eb1dc2",
+      "nouser_probe": "538da02cab17bf85a558398d6f6d3372a0c30cc16b386ab4ff676277520ffc09"
+    }
+  },
+  "transfer": {
+    "weak": {
+      "schema": "cross_lane_transfer_layer_weak_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "transported probe-space delta",
+      "dominant_sector": "realization",
+      "core_relation": {
+        "same_parent": true,
+        "same_child": false
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "group_norms_substantive": {
+        "typed_admission": 3.1622776601683795,
+        "survivor_recovery": 2.23606797749979,
+        "realization": 3.3166247903554,
+        "return": 1.0
+      },
+      "top_mismatch_names_substantive": [
+        "attach",
+        "bind",
+        "classify_fiber",
+        "intake",
+        "intersect"
+      ],
+      "user_only_feature_count": 0,
+      "no_user_only_feature_count": 0,
+      "instruction": {
+        "do": [
+          "Recover the retained typed bindings and interface differences."
+        ],
+        "dont": [
+          "Do not identify this local-action curvature with runtime quality."
+        ]
+      }
+    },
+    "medium": {
+      "schema": "cross_lane_transfer_layer_medium_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "sector-projected transported probe delta",
+      "dominant_sector": "realization",
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "sector_blocks_substantive": {
+        "typed_admission": {
+          "intake": 1.0,
+          "admit": 0.0,
+          "attach": 3.0
+        },
+        "survivor_recovery": {
+          "intersect": 1.0,
+          "classify_fiber": 2.0,
+          "recover_minimal_basis": 0.0
+        },
+        "realization": {
+          "compile": 1.0,
+          "execute": 1.0,
+          "bind": 3.0
+        },
+        "return": {
+          "perturb": 0.0,
+          "carry": 1.0
+        }
+      },
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "descent_question": {
+        "prompt": "Which predecessor/admission-class discrepancy could generate this sector geometry without handing over the direct lower-order answer?",
+        "preferred_sector": "realization"
+      }
+    },
+    "strong": {
+      "schema": "cross_lane_transfer_layer_strong_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "full transported probe delta",
+      "common_chart": {
+        "basis": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "intake",
+          "admit",
+          "attach",
+          "intersect",
+          "classify_fiber",
+          "recover_minimal_basis",
+          "compile",
+          "execute",
+          "bind",
+          "perturb",
+          "carry",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "transported_delta_full": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0,
+        "presentation_kind": 1.0
+      },
+      "transported_delta_substantive": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0
+      },
+      "group_norms_substantive": {
+        "typed_admission": 3.1622776601683795,
+        "survivor_recovery": 2.23606797749979,
+        "realization": 3.3166247903554,
+        "return": 1.0
+      },
+      "user_probe_only_values": {},
+      "no_user_probe_only_values": {},
+      "user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "source_hashes": {
+        "user_sigma": "c73010d40a49e7f10db96174c686032254bd6b455100b7fd5691d969702b37ae",
+        "nouser_sigma": "30cfb2281a7e298c2c22eed1f380bec35feca4b39829f614a5198b833ec75f15",
+        "user_probe": "951575a9e2ae147e6b31bfc523fc028d446938f7e6fd4bdeb085f0a693eb1dc2",
+        "nouser_probe": "538da02cab17bf85a558398d6f6d3372a0c30cc16b386ab4ff676277520ffc09"
+      },
+      "user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "no_user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "alignment_quotient": {
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "current_carrier": "retained source-bound specification incidence and interface packet",
+    "package_paths": {
+      "weak_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/weak",
+      "medium_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/medium",
+      "strong_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/strong"
+    },
+    "historical_guidance_not_applied": {
+      "do": [
+        "treat this as Hessian-level guidance, not a first-order answer",
+        "search predecessor/admission ancestry before searching literal files",
+        "if descent is non-unique, carry typed order residue"
+      ],
+      "dont": [
+        "do not collapse this into a missing flag hunt",
+        "do not treat sky-survey witness as the parent question",
+        "do not interpret local phase mismatch as the substantive admission delta"
+      ]
+    }
+  },
+  "comparator_C": {
+    "schema": "cross_lane_comparator_object_v0_2",
+    "symbol": "C_ab",
+    "Sigma_a": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/input_sigmas/A",
+      "sha256": "c73010d40a49e7f10db96174c686032254bd6b455100b7fd5691d969702b37ae",
+      "probe_sha256": "951575a9e2ae147e6b31bfc523fc028d446938f7e6fd4bdeb085f0a693eb1dc2",
+      "lane": "CROSS_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 8
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "CROSS_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "Sigma_b": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/input_sigmas/B",
+      "sha256": "30cfb2281a7e298c2c22eed1f380bec35feca4b39829f614a5198b833ec75f15",
+      "probe_sha256": "538da02cab17bf85a558398d6f6d3372a0c30cc16b386ab4ff676277520ffc09",
+      "lane": "CROSS_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 5
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "CROSS_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "iota_a": {
+      "name": "iota_a",
+      "map": "Sigma_a -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "c73010d40a49e7f10db96174c686032254bd6b455100b7fd5691d969702b37ae",
+      "source_probe_sha256": "951575a9e2ae147e6b31bfc523fc028d446938f7e6fd4bdeb085f0a693eb1dc2",
+      "admitted": true
+    },
+    "iota_b": {
+      "name": "iota_b",
+      "map": "Sigma_b -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "30cfb2281a7e298c2c22eed1f380bec35feca4b39829f614a5198b833ec75f15",
+      "source_probe_sha256": "538da02cab17bf85a558398d6f6d3372a0c30cc16b386ab4ff676277520ffc09",
+      "admitted": true
+    },
+    "X_common": {
+      "chart_name": "shared_probe_chart_v0_1",
+      "basis": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry",
+        "presentation_kind"
+      ],
+      "common_features": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry",
+        "presentation_kind"
+      ],
+      "substantive_features": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ],
+      "user_only_features": [],
+      "nouser_only_features": []
+    },
+    "T_b_to_a": {
+      "name": "T_b_to_a",
+      "law": "Exact source-bound chart IDs and retained authored incidence",
+      "direction": "b_to_a",
+      "same_parent": true,
+      "same_child": false,
+      "recoverable": true
+    },
+    "alpha": {
+      "name": "alpha_cmp",
+      "disclosure_order": [
+        "weak",
+        "medium",
+        "strong"
+      ],
+      "weak_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/weak",
+      "medium_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/medium",
+      "strong_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\CROSS_PAIR_v0_1.json#/transfer/strong",
+      "substantive_mask": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ],
+      "do_not_rule": [
+        "Do not identify this local-action curvature with runtime quality."
+      ]
+    },
+    "Q_align": {
+      "name": "Q_align",
+      "features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "Delta": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0
+      },
+      "sector_blocks": {
+        "typed_admission": {
+          "intake": 1.0,
+          "admit": 0.0,
+          "attach": 3.0
+        },
+        "survivor_recovery": {
+          "intersect": 1.0,
+          "classify_fiber": 2.0,
+          "recover_minimal_basis": 0.0
+        },
+        "realization": {
+          "compile": 1.0,
+          "execute": 1.0,
+          "bind": 3.0
+        },
+        "return": {
+          "perturb": 0.0,
+          "carry": 1.0
+        }
+      },
+      "group_norms": {
+        "typed_admission": 3.1622776601683795,
+        "survivor_recovery": 2.23606797749979,
+        "realization": 3.3166247903554,
+        "return": 1.0
+      },
+      "top_substantive_features": [
+        "attach",
+        "bind",
+        "classify_fiber",
+        "intake",
+        "intersect"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "Adm_C": {
+      "name": "Adm_C",
+      "admitted": true,
+      "reason": "lawful embeddings into one common chart exist and parent ancestry is preserved"
+    },
+    "R_C": {
+      "name": "R_C",
+      "recoverable_fields": [
+        "Sigma_a",
+        "Sigma_b",
+        "iota_a",
+        "iota_b",
+        "T_b_to_a",
+        "alpha_cmp",
+        "Q_align"
+      ],
+      "recoverable": true
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "1ab5cfffddee09d85dc60dd70b634128dd4bde5e31adefb7da26758b03c12874",
+      "transfer_receipt_sha256": "06b9f5f90cc33c91c868517b91781da3348a0c1e6644d2116177e7e7810caccb",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "ChartInvariant_C": {
+      "name": "ChartInvariant_C",
+      "law": "D_ab^C ~_gen D_ab^Cprime after lawful transport and quotient",
+      "status": "declared_not_yet_stressed_on_new_pair",
+      "residue_if_fail": "rho_chart"
+    },
+    "Audit_C": {
+      "name": "Audit_C",
+      "target": "Audit(S_a,S_b,C_ab,D_ab)",
+      "mode": "reflexive_comparator_audit"
+    },
+    "source_bound_chart": {
+      "basis": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ],
+      "labels": {
+        "intake": "intake",
+        "admit": "admit",
+        "attach": "attach",
+        "intersect": "intersect",
+        "classify_fiber": "classify_fiber",
+        "recover_minimal_basis": "recover_minimal_basis",
+        "compile": "compile",
+        "execute": "execute",
+        "bind": "bind",
+        "perturb": "perturb",
+        "carry": "carry"
+      },
+      "incidence_a": {
+        "intake": [
+          "S_gap",
+          "S_intake"
+        ],
+        "admit": [
+          "S_intake"
+        ],
+        "attach": [
+          "S_intake",
+          "S_locate",
+          "S_reuse",
+          "S_sort"
+        ],
+        "intersect": [
+          "S_gap",
+          "S_recover"
+        ],
+        "classify_fiber": [
+          "S_locate",
+          "S_recover",
+          "S_sort"
+        ],
+        "recover_minimal_basis": [
+          "S_recover"
+        ],
+        "compile": [
+          "S_compose",
+          "S_gap"
+        ],
+        "execute": [
+          "S_gap",
+          "S_return"
+        ],
+        "bind": [
+          "S_compose",
+          "S_return",
+          "S_reuse",
+          "S_sort"
+        ],
+        "perturb": [
+          "S_return"
+        ],
+        "carry": [
+          "S_return",
+          "S_reuse"
+        ]
+      },
+      "incidence_b": {
+        "intake": [
+          "G0"
+        ],
+        "admit": [
+          "G0"
+        ],
+        "attach": [
+          "G0"
+        ],
+        "intersect": [
+          "G1"
+        ],
+        "classify_fiber": [
+          "G1"
+        ],
+        "recover_minimal_basis": [
+          "G2"
+        ],
+        "compile": [
+          "G2"
+        ],
+        "execute": [
+          "G3"
+        ],
+        "bind": [
+          "G3"
+        ],
+        "perturb": [
+          "G4"
+        ],
+        "carry": [
+          "G4"
+        ]
+      }
+    },
+    "sha256": "a827b439fd10ac2195a2edcb198d5d0badbba3f3aee9e3e22da74c787758205b"
+  },
+  "comparison_D0": {
+    "schema": "compare_recoverably_debt_v0_2",
+    "symbol": "D_ab",
+    "definition": "CompareRecoverably(S_a,S_b;C_ab)",
+    "order": 0,
+    "Delta_ab": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "intake": 1.0,
+        "admit": 0.0,
+        "attach": 3.0,
+        "intersect": 1.0,
+        "classify_fiber": 2.0,
+        "recover_minimal_basis": 0.0,
+        "compile": 1.0,
+        "execute": 1.0,
+        "bind": 3.0,
+        "perturb": 0.0,
+        "carry": 1.0
+      },
+      "sector_blocks": {
+        "typed_admission": {
+          "intake": 1.0,
+          "admit": 0.0,
+          "attach": 3.0
+        },
+        "survivor_recovery": {
+          "intersect": 1.0,
+          "classify_fiber": 2.0,
+          "recover_minimal_basis": 0.0
+        },
+        "realization": {
+          "compile": 1.0,
+          "execute": 1.0,
+          "bind": 3.0
+        },
+        "return": {
+          "perturb": 0.0,
+          "carry": 1.0
+        }
+      },
+      "group_norms": {
+        "typed_admission": 3.1622776601683795,
+        "survivor_recovery": 2.23606797749979,
+        "realization": 3.3166247903554,
+        "return": 1.0
+      },
+      "top_substantive_features": [
+        "attach",
+        "bind",
+        "classify_fiber",
+        "intake",
+        "intersect"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "1ab5cfffddee09d85dc60dd70b634128dd4bde5e31adefb7da26758b03c12874",
+      "transfer_receipt_sha256": "06b9f5f90cc33c91c868517b91781da3348a0c1e6644d2116177e7e7810caccb",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "descendant_faces": {
+      "D_ab^(1)": "not built",
+      "D_ab^(2)": "cross_lane_hessian_upgrade_v0_1.json"
+    },
+    "interpretation": "recoverable comparison debt at lawful order 0; higher-order faces descend from the same comparator object",
+    "sha256": "cd50bda62611751defef65275388cf717dad4c9bf60aba421244fd404a9a83c7"
+  },
+  "hessians": {
+    "H_A": [
+      [
+        4.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        4.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        4.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        4.0,
+        2.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        4.0
+      ]
+    ],
+    "H_B": [
+      [
+        3.083333333333333,
+        1.5833333333333333,
+        1.5833333333333335,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.5833333333333333,
+        3.5833333333333335,
+        1.5833333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.5833333333333335,
+        1.5833333333333333,
+        2.833333333333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        3.111111111111111,
+        1.6111111111111112,
+        1.6111111111111112,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.6111111111111112,
+        2.944444444444444,
+        1.6111111111111112,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.6111111111111112,
+        1.6111111111111112,
+        3.6111111111111116,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.916666666666667,
+        1.4166666666666667,
+        1.4166666666666667,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4166666666666667,
+        2.916666666666667,
+        1.4166666666666667,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4166666666666667,
+        1.4166666666666667,
+        2.6666666666666665,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.75,
+        1.7499999999999998
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.7499999999999998,
+        3.2499999999999996
+      ]
+    ],
+    "Delta_H": [
+      [
+        0.916666666666667,
+        0.41666666666666674,
+        0.4166666666666665,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.41666666666666674,
+        0.4166666666666665,
+        0.41666666666666674,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.4166666666666665,
+        0.41666666666666674,
+        1.166666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.8888888888888888,
+        0.38888888888888884,
+        0.38888888888888884,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.38888888888888884,
+        1.0555555555555558,
+        0.38888888888888884,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.38888888888888884,
+        0.38888888888888884,
+        0.3888888888888884,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.083333333333333,
+        0.5833333333333333,
+        0.5833333333333333,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5833333333333333,
+        1.083333333333333,
+        0.5833333333333333,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5833333333333333,
+        0.5833333333333333,
+        1.3333333333333335,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.2500000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2500000000000002,
+        0.7500000000000004
+      ]
+    ],
+    "frobenius_delta_h": 3.646408684760431,
+    "top_rows": [
+      {
+        "feature": "bind",
+        "row_norm": 1.567907310185565
+      },
+      {
+        "feature": "compile",
+        "row_norm": 1.3616778865306824
+      },
+      {
+        "feature": "execute",
+        "row_norm": 1.3616778865306824
+      },
+      {
+        "feature": "attach",
+        "row_norm": 1.3070322617798438
+      },
+      {
+        "feature": "classify_fiber",
+        "row_norm": 1.1902380714238086
+      },
+      {
+        "feature": "intake",
+        "row_norm": 1.0897247358851685
+      },
+      {
+        "feature": "intersect",
+        "row_norm": 1.04527154012371
+      },
+      {
+        "feature": "carry",
+        "row_norm": 0.7905694150420953
+      },
+      {
+        "feature": "admit",
+        "row_norm": 0.7216878364870322
+      },
+      {
+        "feature": "recover_minimal_basis",
+        "row_norm": 0.6735753140545631
+      },
+      {
+        "feature": "perturb",
+        "row_norm": 0.3535533905932739
+      }
+    ],
+    "analytic_replay_max_abs_error": 4.440892098500626e-16,
+    "action_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+    }
+  },
+  "scope": "Declared local-action incidence curvature, not semantic equivalence, executable completion or evidence rank.",
+  "binding": {
+    "schema": "source_bound_sort_gen_conjugate_collision_v0_1",
+    "parent_S": "PILE_SPEC_v0_1.json",
+    "parent_G": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+    "H": "Declared constraints/survivor fiber, object distinctions, ordered ports and recoverable construction ancestry under the current demand/aperture.",
+    "construction_invariant_source": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md: minimal basis preserves K; construction returns operator/pile/memory/lineage/residue",
+    "S_direction": "current obligation -> recover retained forcing ancestry -> known applicable construction",
+    "G_direction": "located construction gap -> constraint intersection -> sufficient basis -> compiled/executed/bound construction -> retained forcing ancestry",
+    "exchange": [
+      {
+        "id": "J_demand_trace",
+        "S": "obligation -> recover known trace",
+        "G": "construction -> produce retained trace",
+        "invariant": "same typed obligation and trace meaning"
+      },
+      {
+        "id": "J_parts_glue",
+        "S": "recover compatibility of existing parts",
+        "G": "construct missing part or compatibility witness",
+        "invariant": "same intermediate port contract"
+      },
+      {
+        "id": "J_reuse_construct",
+        "S": "recover current applicability from the cache",
+        "G": "bind a new witnessed construction into the cache",
+        "invariant": "same identity/mechanism/description, scope and parent ancestry"
+      },
+      {
+        "id": "J_field_return",
+        "S": "current field constrains recovery",
+        "G": "bound construction updates the field for later recovery",
+        "invariant": "retained input field plus explicitly returned delta, not erased history"
+      }
+    ],
+    "target_relation": "With retained witnesses: J_H exchanges construction/recovery presentations, J_H^2=1 and H o J_H=H on the declared common face.",
+    "tests_to_execute": [
+      "role-presentation exchange is involutive",
+      "H is retained under that exchange",
+      "each exchanged row has both source-bound ports",
+      "lost ancestry or missing intermediate witness invalidates recovery"
+    ],
+    "strong_boundary": "An involutive exchange of these witnessed presentations is not proof that the raw Gen_2 and Sort_2 functions are mutual inverses. The operational round-trip must retain the generated mechanism, trace, interfaces and consequence witness.",
+    "shared_chart": {
+      "basis": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ],
+      "source": "architecture/ratio_construendi_workspace_contract_v0_1.json#/execution_order",
+      "unit": "number of explicit authored trace/phase bindings to the same Ratio stage",
+      "transport": "Exact declared Ratio-stage IDs; preserve the source pointers and both native resident charts beside this common projection.",
+      "action": "Existing cross-lane local_action/sector_weights after matched normalize_vectors; zero imported historical lane bias.",
+      "meaning": "Structural binding-incidence curvature only. The complete operational packet and its unbound interfaces remain the primary comparison result."
+    },
+    "shared_chart_sectors": {
+      "typed_admission": [
+        "intake",
+        "admit",
+        "attach"
+      ],
+      "survivor_recovery": [
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis"
+      ],
+      "realization": [
+        "compile",
+        "execute",
+        "bind"
+      ],
+      "return": [
+        "perturb",
+        "carry"
+      ]
+    },
+    "joint_update_edges": [
+      {
+        "id": "E_gap_constructor",
+        "from": "S_gap",
+        "to": "G0",
+        "required": "typed gap kind, retained parents and constructor constraints"
+      },
+      {
+        "id": "E_generated_trace",
+        "from": "G3/G4",
+        "to": "S_recover/S_reuse",
+        "required": "executed mechanism, applicability/consequence contract and forcing ancestry"
+      },
+      {
+        "id": "E_parts_glue",
+        "from": "G2",
+        "to": "S_compose",
+        "required": "intermediate obligation/port transport witness"
+      },
+      {
+        "id": "E_constructor_field",
+        "from": "G4",
+        "to": "S_sort",
+        "required": "typed new artifact/interface delta and incremental ancestry update"
+      },
+      {
+        "id": "E_meta_return",
+        "from": "actual process return",
+        "to": "CoreUpdatePath",
+        "required": "a governing-process candidate distinct from ordinary construction results"
+      }
+    ],
+    "selection_rule": "Use the current demand, recovered applicability and located gap to activate one of these paths. Discovery/construction is not a mandatory prelude to every cache reuse.",
+    "later_edges": "Preserve exposed parent/component/contract pointers so a later pass can compare these new constructions to an existing better realization. Do not perform that literature/derivation expansion now."
+  },
+  "witnesses": {
+    "presentation_involution": true,
+    "presentation_invariant_preserved": true,
+    "raw_operator_inverse_proved": false,
+    "operational_round_trip_executed": false
+  },
+  "interface_product": {
+    "exposed_edges": [
+      {
+        "id": "E_gap_constructor",
+        "from": "S_gap",
+        "to": "G0",
+        "required": "typed gap kind, retained parents and constructor constraints"
+      },
+      {
+        "id": "E_generated_trace",
+        "from": "G3/G4",
+        "to": "S_recover/S_reuse",
+        "required": "executed mechanism, applicability/consequence contract and forcing ancestry"
+      },
+      {
+        "id": "E_parts_glue",
+        "from": "G2",
+        "to": "S_compose",
+        "required": "intermediate obligation/port transport witness"
+      },
+      {
+        "id": "E_constructor_field",
+        "from": "G4",
+        "to": "S_sort",
+        "required": "typed new artifact/interface delta and incremental ancestry update"
+      },
+      {
+        "id": "E_meta_return",
+        "from": "actual process return",
+        "to": "CoreUpdatePath",
+        "required": "a governing-process candidate distinct from ordinary construction results"
+      }
+    ],
+    "unresolved": [
+      "typed located-gap -> constructor request",
+      "component consequence -> next component precondition",
+      "constructor consequence -> forcing cache entry",
+      "generated output -> declared producer effects",
+      "actual result -> process/meta candidate routing"
+    ],
+    "native_charts_preserved": [
+      {
+        "basis": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "labels": {
+          "K_history": "history",
+          "K_zoo": "zoo",
+          "K_lineage": "lineage",
+          "K_cache": "cache",
+          "K_hessian": "hessian",
+          "K_comparison": "comparison",
+          "K_forcing": "forcing"
+        },
+        "unit": "authored source-binding incidence",
+        "incidence_a": {
+          "K_history": [
+            "F_A9",
+            "F_P2",
+            "F_P4",
+            "F_P6",
+            "F_P7",
+            "F_generation",
+            "F_lifecycle",
+            "F_provenance",
+            "F_stop",
+            "F_target",
+            "I_coordinate_trace",
+            "I_gap_generation",
+            "I_install_witness",
+            "I_part_glue",
+            "I_request_field",
+            "I_return_schedule"
+          ],
+          "K_zoo": [
+            "F_P5",
+            "F_provenance",
+            "I_chart_curvature",
+            "I_request_field"
+          ],
+          "K_lineage": [
+            "F_A2",
+            "F_A4",
+            "F_A6",
+            "F_A8",
+            "F_P0",
+            "F_P1",
+            "F_P2",
+            "F_P3",
+            "F_P4",
+            "F_P6",
+            "F_P7",
+            "F_deployment",
+            "F_provenance",
+            "F_surfaces",
+            "F_target",
+            "F_working_set",
+            "I_admission_effect",
+            "I_change_restart",
+            "I_chart_curvature",
+            "I_coordinate_trace",
+            "I_gap_generation",
+            "I_install_witness",
+            "I_part_glue"
+          ],
+          "K_cache": [
+            "F_A0",
+            "F_A1",
+            "F_A2",
+            "F_A5",
+            "F_A6",
+            "F_A8",
+            "F_A9",
+            "F_P0",
+            "F_P1",
+            "F_P3",
+            "F_P4",
+            "F_P6",
+            "F_P7",
+            "F_cache_scope",
+            "F_deployment",
+            "F_generation",
+            "F_lifecycle",
+            "F_static",
+            "F_stop",
+            "F_target",
+            "I_admission_effect",
+            "I_change_restart",
+            "I_gap_generation",
+            "I_install_witness",
+            "I_return_schedule"
+          ],
+          "K_hessian": [
+            "F_A7",
+            "F_P5",
+            "I_chart_curvature"
+          ],
+          "K_comparison": [
+            "F_A3",
+            "F_A7",
+            "F_P2",
+            "F_P3",
+            "F_P5",
+            "F_P7",
+            "F_models",
+            "I_change_restart",
+            "I_chart_curvature",
+            "I_coordinate_trace",
+            "I_system_domain"
+          ],
+          "K_forcing": [
+            "F_A0",
+            "F_A1",
+            "F_A2",
+            "F_A3",
+            "F_A4",
+            "F_A5",
+            "F_A6",
+            "F_A8",
+            "F_A9",
+            "F_P0",
+            "F_P1",
+            "F_P2",
+            "F_P3",
+            "F_P4",
+            "F_P5",
+            "F_P6",
+            "F_P7",
+            "F_cache_scope",
+            "F_generation",
+            "F_lifecycle",
+            "F_models",
+            "F_static",
+            "F_stop",
+            "F_surfaces",
+            "F_target",
+            "F_working_set",
+            "I_admission_effect",
+            "I_coordinate_trace",
+            "I_gap_generation",
+            "I_install_witness",
+            "I_part_glue",
+            "I_request_field",
+            "I_return_schedule",
+            "I_system_domain"
+          ]
+        },
+        "incidence_b": {
+          "K_history": [
+            "C_field_atlas",
+            "C_inventory",
+            "C_physics_atlas",
+            "C_rank_atlas",
+            "C_request",
+            "C_sector_atlas",
+            "C_staged_atlas",
+            "C_staged_receipt"
+          ],
+          "K_zoo": [
+            "C_zoo_index",
+            "C_zoo_ledger",
+            "C_zoo_packet",
+            "C_zoo_pile"
+          ],
+          "K_lineage": [
+            "C_atlas_cli",
+            "C_ratio",
+            "C_runtime_atlas",
+            "C_sort2",
+            "C_sort_exact"
+          ],
+          "K_cache": [
+            "C_assistant",
+            "C_cache",
+            "C_cache_readme",
+            "C_cache_tests",
+            "C_runtime_status"
+          ],
+          "K_hessian": [
+            "C_cross_receipt",
+            "C_cross_tool",
+            "C_lane_arity",
+            "C_response_tool"
+          ],
+          "K_comparison": [
+            "C_cross_comparator",
+            "C_gauge",
+            "C_zoo_comparator"
+          ],
+          "K_forcing": [
+            "C_forcing_request",
+            "C_forcing_spec"
+          ]
+        },
+        "normalization_scales": [
+          16.0,
+          4.0,
+          23.0,
+          25.0,
+          4.0,
+          11.0,
+          34.0
+        ]
+      },
+      {
+        "basis": [
+          "K_conservation",
+          "K_computational_accounting",
+          "K_adaptive_construction",
+          "K_constants",
+          "K_source",
+          "K_cosmology",
+          "K_particles",
+          "K_LRD",
+          "K_compatible_exactness",
+          "K_axiomatic_realization",
+          "K_formal_open_boundary",
+          "K_observer_inclusion",
+          "K_background_independence",
+          "K_definite_readout",
+          "K_consequence_transport",
+          "K_generator_recovery"
+        ],
+        "labels": {
+          "K_conservation": "Noether pressure",
+          "K_computational_accounting": "Wolfram pressure",
+          "K_adaptive_construction": "Ashby pressure",
+          "K_constants": "Eddington unification potato diagnostic",
+          "K_source": "Einstein reservoir pressure",
+          "K_cosmology": "LambdaCDM challenge",
+          "K_particles": "Standard Model particle-zoo challenge",
+          "K_LRD": "LRD manuscript constraint",
+          "K_compatible_exactness": "Heisenberg compatible-exactness pressure",
+          "K_axiomatic_realization": "Hilbert axiomatic-realization pressure",
+          "K_formal_open_boundary": "Goedel sufficient-recoverability pressure",
+          "K_observer_inclusion": "Observer-included Hilbert-space pressure",
+          "K_background_independence": "Loop-gravity geometric-stage pressure",
+          "K_definite_readout": "Schroedinger definite-readout pressure",
+          "K_consequence_transport": "Cat-robin consequence-transport pressure",
+          "K_generator_recovery": "No-spoon generator-recovery pressure"
+        },
+        "unit": "authored source-binding incidence",
+        "incidence_a": {
+          "K_conservation": [
+            "GF1"
+          ],
+          "K_computational_accounting": [
+            "GF2",
+            "GF3",
+            "GF4"
+          ],
+          "K_adaptive_construction": [
+            "GF2",
+            "GF4"
+          ],
+          "K_constants": [],
+          "K_source": [],
+          "K_cosmology": [],
+          "K_particles": [],
+          "K_LRD": [],
+          "K_compatible_exactness": [
+            "GF1"
+          ],
+          "K_axiomatic_realization": [
+            "GF0",
+            "GF1"
+          ],
+          "K_formal_open_boundary": [
+            "GF1",
+            "GF2",
+            "GF3",
+            "GF4"
+          ],
+          "K_observer_inclusion": [
+            "GF0",
+            "GF4"
+          ],
+          "K_background_independence": [
+            "GF0"
+          ],
+          "K_definite_readout": [
+            "GF1",
+            "GF3"
+          ],
+          "K_consequence_transport": [
+            "GF3"
+          ],
+          "K_generator_recovery": [
+            "GF0",
+            "GF2"
+          ]
+        },
+        "incidence_b": {
+          "K_conservation": [
+            "action_seat_inverse_variational",
+            "noether_invariant_variation",
+            "pie_rule30_recovery"
+          ],
+          "K_computational_accounting": [
+            "pie_rule30_recovery",
+            "wolfram_computational_irreducibility"
+          ],
+          "K_adaptive_construction": [
+            "ashby_ultrastability",
+            "invariant_ceiling_ouroboros",
+            "pie_ratio_construendi",
+            "user_factory_bear_bar"
+          ],
+          "K_constants": [
+            "eddington_unification_potato"
+          ],
+          "K_source": [
+            "einstein_reservoir",
+            "lrd_correction_angle_manuscript"
+          ],
+          "K_cosmology": [
+            "axion_hunter_terrestrial_magnetic_fields_2025",
+            "axion_terrestrial_field_analysis_2026",
+            "axion_terrestrial_field_theory_2026",
+            "lcdm_role_challenge"
+          ],
+          "K_particles": [
+            "standard_model_zoo_challenge"
+          ],
+          "K_LRD": [
+            "kokorev_lrd_cocoon",
+            "lrd_correction_angle_manuscript"
+          ],
+          "K_compatible_exactness": [
+            "action_seat_inverse_variational",
+            "heisenberg_uncertainty"
+          ],
+          "K_axiomatic_realization": [
+            "action_seat_inverse_variational",
+            "hilbert_axiomatization"
+          ],
+          "K_formal_open_boundary": [
+            "godel_incompleteness",
+            "invariant_ceiling_ouroboros",
+            "pie_ratio_construendi"
+          ],
+          "K_observer_inclusion": [
+            "harlow_closed_universe_observer",
+            "hilbert_axiomatization",
+            "invariant_ceiling_ouroboros",
+            "lrd_correction_angle_manuscript"
+          ],
+          "K_background_independence": [
+            "action_seat_inverse_variational",
+            "loop_quantum_gravity"
+          ],
+          "K_definite_readout": [
+            "axion_hunter_terrestrial_magnetic_fields_2025",
+            "axion_terrestrial_field_analysis_2026",
+            "axion_terrestrial_field_theory_2026",
+            "invariant_ceiling_ouroboros",
+            "schrodinger_cat",
+            "user_factory_bear_bar"
+          ],
+          "K_consequence_transport": [
+            "blake_caged_robin",
+            "user_factory_bear_bar"
+          ],
+          "K_generator_recovery": [
+            "action_seat_inverse_variational",
+            "invariant_ceiling_ouroboros",
+            "matrix_no_spoon",
+            "pie_ratio_construendi",
+            "user_factory_bear_bar"
+          ]
+        },
+        "normalization_scales": [
+          3.0,
+          3.0,
+          4.0,
+          1.0,
+          2.0,
+          4.0,
+          1.0,
+          2.0,
+          2.0,
+          2.0,
+          4.0,
+          4.0,
+          2.0,
+          6.0,
+          2.0,
+          5.0
+        ]
+      }
+    ]
+  }
+}

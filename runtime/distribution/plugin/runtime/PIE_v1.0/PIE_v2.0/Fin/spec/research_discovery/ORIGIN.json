@@ -1,0 +1,6 @@
+{
+  "parent_packet_sha256": "6c562605c8d54da6ba2365c6bf6f22a5c6405cd93e345814ff4ca91512cf2d6a",
+  "producer_sha256": "32938062939de6bbc2583884ae299ab499fb31e3efe0e84f7dc7b20684dbd898",
+  "executed_result_sha256": "5b11ad343c32185996f74eb91448d9c122b315e8fad66521c1c436eea275ba6f",
+  "role": "Portable exact producer copy and frozen inputs from the executed parent; reexecution occurs during ResearchDiscovery."
+}

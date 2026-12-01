@@ -1,0 +1,14 @@
+{
+  "schema": "pie-local-authorized-producer-effects-v0.1",
+  "role": "HOST_EDIT_PRODUCER_NOT_PLUGIN_CAPABILITY_OR_PORTABLE_PACKAGE",
+  "producer": {
+    "path": "C:/Users/Administrator/.codex/tmp/arg0-windows/codex-arg06QzHXy/apply_patch.bat",
+    "sha256": "a041051ab10e2478065c114b63b6cd5ea91e3372b9c047fab63273312010b787"
+  },
+  "authority": "Current user requested Codex work on the assisted planning tool; no deployment or core promotion.",
+  "outputs": [
+    "PIE_v2.0/Fin/pie_runtime/assisted_planning.py",
+    "PIE_v2.0/Fin/tools/run_pie_assisted_plan_v0_1.py",
+    "PIE_v2.0/Fin/tests/test_assisted_planning_v0_1.py"
+  ]
+}

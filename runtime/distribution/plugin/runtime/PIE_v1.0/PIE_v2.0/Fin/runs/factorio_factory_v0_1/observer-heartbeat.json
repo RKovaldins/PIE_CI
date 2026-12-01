@@ -1,0 +1,8 @@
+{
+  "schema": "fin-observer-process-heartbeat-v0.1",
+  "pid": 8740,
+  "observed_at_unix": 1789400063.4109251,
+  "stage": "CONNECT_WORLD",
+  "stage_started_at_unix": 1789400063.2833946,
+  "detail": {}
+}

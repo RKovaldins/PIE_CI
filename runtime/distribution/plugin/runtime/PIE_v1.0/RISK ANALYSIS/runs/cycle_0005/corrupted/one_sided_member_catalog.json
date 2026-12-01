@@ -1,0 +1,631 @@
+{
+  "catalog_id": "risk_catalog__controlled_access_service_conflict_v0_1",
+  "domain_binding": {
+    "binding_note": "Cycle 0005 replay with two disagreeing observers and one independent adjudicator.",
+    "domain_id": "controlled_access_service_example",
+    "domain_label": "generic controlled-access service with conflicting observers"
+  },
+  "evidence_assessment": {
+    "assessment_time": "2026-08-11T12:05:00+03:00",
+    "default_max_age_seconds": 900,
+    "invariant_states": [
+      {
+        "current_evidence_ids": [
+          "authorization_adjudicator_c_hold",
+          "authorization_observer_a_hold",
+          "authorization_observer_b_breach"
+        ],
+        "invariant_id": "authorized_access_enabled",
+        "state": "CONFLICTING_CURRENT_EVIDENCE",
+        "withheld_or_rejected_evidence_ids": []
+      },
+      {
+        "current_evidence_ids": [
+          "fresh_mode_breach"
+        ],
+        "invariant_id": "service_mode_supported",
+        "state": "BREACH_OBSERVED",
+        "withheld_or_rejected_evidence_ids": []
+      }
+    ],
+    "records": [
+      {
+        "age_seconds": 30.0,
+        "evidence_id": "authorization_adjudicator_c_hold",
+        "invariant_id": "authorized_access_enabled",
+        "observable_id": "authorization_state_signal",
+        "observed_at": "2026-08-11T12:04:30+03:00",
+        "provenance_edge": "source::independent_access_adjudicator_c::access-c-120430->evidence::authorization_adjudicator_c_hold",
+        "read": "fresh typed observation admitted against the oriented invariant boundary",
+        "record_digest": "0387563f1d7ccc5f661c61005c4bcf8af8adad7c95bfefba5274364e61d1fa4f",
+        "residue_code": null,
+        "state": "ADMITTED_HOLD"
+      },
+      {
+        "age_seconds": 60.0,
+        "evidence_id": "authorization_observer_a_hold",
+        "invariant_id": "authorized_access_enabled",
+        "observable_id": "authorization_state_signal",
+        "observed_at": "2026-08-11T12:04:00+03:00",
+        "provenance_edge": "source::access_monitor_a::access-a-120400->evidence::authorization_observer_a_hold",
+        "read": "fresh typed observation admitted against the oriented invariant boundary",
+        "record_digest": "a59e5accda72854b34e2ae2079f34b1e99d33327ae47731ad995f02e71f2fae0",
+        "residue_code": null,
+        "state": "ADMITTED_HOLD"
+      },
+      {
+        "age_seconds": 90.0,
+        "evidence_id": "authorization_observer_b_breach",
+        "invariant_id": "authorized_access_enabled",
+        "observable_id": "authorization_state_signal",
+        "observed_at": "2026-08-11T12:03:30+03:00",
+        "provenance_edge": "source::access_monitor_b::access-b-120330->evidence::authorization_observer_b_breach",
+        "read": "fresh typed observation admitted against the oriented invariant boundary",
+        "record_digest": "de63bddfceca6ee18c04ab7726ca8253859caaefe244c34c7a5581f89c9a04f5",
+        "residue_code": null,
+        "state": "ADMITTED_BREACH"
+      },
+      {
+        "age_seconds": 120.0,
+        "evidence_id": "fresh_mode_breach",
+        "invariant_id": "service_mode_supported",
+        "observable_id": "operating_mode_signal",
+        "observed_at": "2026-08-11T12:03:00+03:00",
+        "provenance_edge": "source::mode_monitor_b::mode-b-120300->evidence::fresh_mode_breach",
+        "read": "fresh typed observation admitted against the oriented invariant boundary",
+        "record_digest": "7aa299d26e0d5dddf7dd29f2affb1e2b1653943f3679fec2d308d28d58463f41",
+        "residue_code": null,
+        "state": "ADMITTED_BREACH"
+      }
+    ]
+  },
+  "evidence_reconciliation_layer": {
+    "completeness_claim": "DECLARED_CONFLICTS_ONLY",
+    "invariant_states": [
+      {
+        "final_state": "UNRESOLVED_CONFLICT",
+        "invariant_id": "authorized_access_enabled",
+        "raw_state": "CONFLICTING_CURRENT_EVIDENCE",
+        "route_id": null
+      },
+      {
+        "final_state": "NO_RECONCILIATION_REQUIRED",
+        "invariant_id": "service_mode_supported",
+        "raw_state": "BREACH_OBSERVED",
+        "route_id": null
+      }
+    ],
+    "raw_conflict_invariant_ids": [
+      "authorized_access_enabled"
+    ],
+    "registry_digest": "a7c66898f8691d8296537c8f50ca3c19de2f19485241b7c727271b553cffe39d",
+    "registry_id": "controlled_access_conflict_registry_v0_1",
+    "route_assessments": [
+      {
+        "conflict_id": "authorization_current_state_conflict",
+        "invariant_id": "authorized_access_enabled",
+        "read": "named members must contain both hold and breach orientations",
+        "residue_code": "conflict_members_do_not_demonstrate_disagreement",
+        "resolution_kind": "independent_adjudication",
+        "route_digest": "f30f8b2c2863365723898d4f41516a4f2304a001a780b695d52f899d6c8043a9",
+        "route_id": "authorization_independent_adjudication",
+        "state": "REJECTED"
+      }
+    ]
+  },
+  "likelihood_layer": {
+    "adapter_assessments": [
+      {
+        "adapter_digest": "a1b4ffd8e94771305f5e20131ba34d5261695dc761a8bc0724f3f29c770d8bf3",
+        "adapter_id": "authorization_declared_probability",
+        "ancestry_edges": [
+          "adapter::authorization_declared_probability->risk::risk__authorized_access_enabled__authorization_route_revocation"
+        ],
+        "comparison_key": "da8aadbb06ed23c5806d2f122a1dea062be08f8240ec5bd814a7c80e04d33a4c",
+        "horizon": {
+          "unit": "service_month",
+          "value": 1
+        },
+        "measure_output": {
+          "conditioning_statement": "authorization route revocation within one service month",
+          "measure_class": "declared_probability",
+          "model_validation_state": "domain_owner_declared_not_globally_validated",
+          "semantics": "model_output_under_declared_conditions",
+          "unit": "probability",
+          "value": 0.015
+        },
+        "model_kind": "declared_probability_model",
+        "provenance": {
+          "assumptions": [
+            "future operating conditions remain inside the declared model scope"
+          ],
+          "method_id": "declared_domain_probability_model_v0_1",
+          "source_ids": [
+            "authorization_probability_model_receipt"
+          ]
+        },
+        "provenance_edges": [
+          "source::authorization_probability_model_receipt->adapter::authorization_declared_probability"
+        ],
+        "scope": {
+          "conditions": "next service month under the stated model conditions",
+          "population": "declared controlled-access service"
+        },
+        "state": "ADMITTED",
+        "target_pressure_id": "authorization_route_revocation",
+        "target_risk_ids": [
+          "risk__authorized_access_enabled__authorization_route_revocation"
+        ]
+      },
+      {
+        "adapter_digest": "313681e40195332866ac3adca016d79b5c72df95d7f06239603d4942fd9922bf",
+        "adapter_id": "authorization_empirical_rate",
+        "ancestry_edges": [
+          "adapter::authorization_empirical_rate->risk::risk__authorized_access_enabled__authorization_route_revocation"
+        ],
+        "comparison_key": "a683d19a8959793f89bc631df5cf972ccb8371783bcac01711da8365c9a574ce",
+        "horizon": {
+          "unit": "service_hour",
+          "value": 1000
+        },
+        "measure_output": {
+          "event_count": 2,
+          "exposure": {
+            "unit": "service_hour",
+            "value": 1000
+          },
+          "measure_class": "empirical_rate",
+          "semantics": "observed_event_rate_not_horizon_probability",
+          "unit": "event_per_service_hour",
+          "value": 0.002
+        },
+        "model_kind": "empirical_rate",
+        "provenance": {
+          "assumptions": [
+            "event definition is stable over the declared exposure",
+            "exposure ledger covers the same service scope"
+          ],
+          "method_id": "events_divided_by_observed_exposure",
+          "source_ids": [
+            "authorization_event_ledger",
+            "service_exposure_ledger"
+          ]
+        },
+        "provenance_edges": [
+          "source::authorization_event_ledger->adapter::authorization_empirical_rate",
+          "source::service_exposure_ledger->adapter::authorization_empirical_rate"
+        ],
+        "scope": {
+          "conditions": "service hours with the admitted authorization monitor active",
+          "population": "declared controlled-access service"
+        },
+        "state": "ADMITTED",
+        "target_pressure_id": "authorization_route_revocation",
+        "target_risk_ids": [
+          "risk__authorized_access_enabled__authorization_route_revocation"
+        ]
+      },
+      {
+        "adapter_digest": "6fc84a5ba6759fb321e9248c7424349990bb50e7e87c0d83b71f8ddc9866445b",
+        "adapter_id": "mode_transition_ordinal_class",
+        "ancestry_edges": [
+          "adapter::mode_transition_ordinal_class->risk::risk__service_mode_supported__unsupported_mode_transition"
+        ],
+        "comparison_key": "1e4a99145225fd20fe1fa0c38f40242a098da27b8d0dcc04fd4546032b91a7c9",
+        "horizon": {
+          "unit": "service_month",
+          "value": 1
+        },
+        "measure_output": {
+          "label": "unlikely",
+          "measure_class": "ordinal_class",
+          "ordered_labels": [
+            "rare",
+            "unlikely",
+            "possible",
+            "likely",
+            "almost_certain"
+          ],
+          "scale_id": "five_level_likelihood_scale_v0_1",
+          "semantics": "ordered_label_without_numeric_spacing"
+        },
+        "model_kind": "ordinal_class",
+        "provenance": {
+          "assumptions": [
+            "ordinal labels have no implicit numeric spacing"
+          ],
+          "method_id": "structured_domain_owner_elicitation",
+          "source_ids": [
+            "mode_transition_assessment_receipt"
+          ]
+        },
+        "provenance_edges": [
+          "source::mode_transition_assessment_receipt->adapter::mode_transition_ordinal_class"
+        ],
+        "scope": {
+          "conditions": "domain-owner qualitative assessment",
+          "population": "declared controlled-access service"
+        },
+        "state": "ADMITTED",
+        "target_pressure_id": "unsupported_mode_transition",
+        "target_risk_ids": [
+          "risk__service_mode_supported__unsupported_mode_transition"
+        ]
+      },
+      {
+        "adapter_digest": "4c9d2c18b5ae243b2fd362f0f25ce3d8c2f9f5b5969e4e1d01d5083985803a62",
+        "adapter_id": "mode_transition_scenario_weight",
+        "ancestry_edges": [
+          "adapter::mode_transition_scenario_weight->risk::risk__service_mode_supported__unsupported_mode_transition"
+        ],
+        "comparison_key": "27b50ac76267efcac3a67b00482f0dc090e086c537353c23a5017b984ef282ba",
+        "horizon": {
+          "unit": "exercise",
+          "value": 1
+        },
+        "measure_output": {
+          "measure_class": "scenario_weight",
+          "scenario_id": "unsupported_mode_transition_scenario",
+          "scenario_set_id": "mode_transition_planning_set_v0_1",
+          "semantics": "planning_weight_not_frequency",
+          "unit": "planning_weight",
+          "value": 0.3
+        },
+        "model_kind": "scenario_weight",
+        "provenance": {
+          "assumptions": [
+            "weight is used only inside the identified planning set"
+          ],
+          "method_id": "domain_owner_scenario_weighting",
+          "source_ids": [
+            "mode_transition_scenario_register"
+          ]
+        },
+        "provenance_edges": [
+          "source::mode_transition_scenario_register->adapter::mode_transition_scenario_weight"
+        ],
+        "scope": {
+          "conditions": "planning comparison only",
+          "population": "declared operating-mode scenario exercise"
+        },
+        "state": "ADMITTED",
+        "target_pressure_id": "unsupported_mode_transition",
+        "target_risk_ids": [
+          "risk__service_mode_supported__unsupported_mode_transition"
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "left_adapter_id": "authorization_declared_probability",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "authorization_empirical_rate",
+        "status": "WITHHELD_NONCOMPARABLE"
+      },
+      {
+        "left_adapter_id": "authorization_declared_probability",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "mode_transition_ordinal_class",
+        "status": "WITHHELD_NONCOMPARABLE"
+      },
+      {
+        "left_adapter_id": "authorization_declared_probability",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "mode_transition_scenario_weight",
+        "status": "WITHHELD_NONCOMPARABLE"
+      },
+      {
+        "left_adapter_id": "authorization_empirical_rate",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "mode_transition_ordinal_class",
+        "status": "WITHHELD_NONCOMPARABLE"
+      },
+      {
+        "left_adapter_id": "authorization_empirical_rate",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "mode_transition_scenario_weight",
+        "status": "WITHHELD_NONCOMPARABLE"
+      },
+      {
+        "left_adapter_id": "mode_transition_ordinal_class",
+        "reason": "measure class, scope, horizon, or unit differs",
+        "right_adapter_id": "mode_transition_scenario_weight",
+        "status": "WITHHELD_NONCOMPARABLE"
+      }
+    ],
+    "completeness_claim": "ADMITTED_ADAPTERS_ONLY",
+    "global_ranking": "WITHHELD",
+    "registry_digest": "65fd4647303c70d471359723fb4c6742cc6b768849782490829b25a9eb62cab5",
+    "registry_id": "controlled_access_likelihood_registry_v0_1"
+  },
+  "relative_completeness_domain": {
+    "claim": "complete_only_if_admitted_pressure_family_covers_all_admitted_reachable_violation_routes",
+    "invariant_ids": [
+      "authorized_access_enabled",
+      "service_mode_supported"
+    ],
+    "pressure_ids": [
+      "authorization_route_revocation",
+      "unsupported_mode_transition"
+    ]
+  },
+  "residue": [
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation"
+    },
+    {
+      "code": "category_auto_derived",
+      "read": "category is a recoverable quotient proposal, not yet a domain-owner taxonomy",
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "the catalog is complete only relative to the admitted pressure family"
+    },
+    {
+      "code": "cross_measure_comparison_withheld",
+      "read": "unlike likelihood measures remain visible without forced ranking"
+    },
+    {
+      "code": "calibration_validity_domain_bound",
+      "read": "adapter admission does not prove validity outside declared scope and horizon"
+    },
+    {
+      "code": "raw_evidence_conflict_preserved",
+      "invariant_id": "authorized_access_enabled",
+      "read": "fresh admitted evidence contains both hold and breach orientations"
+    },
+    {
+      "code": "evidence_conflict_unresolved",
+      "invariant_id": "authorized_access_enabled",
+      "read": "no admitted reconciliation route selects a scoped readout"
+    },
+    {
+      "code": "conflict_members_do_not_demonstrate_disagreement",
+      "read": "named members must contain both hold and breach orientations",
+      "route_id": "authorization_independent_adjudication"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "authorized_access_enabled->risk__authorized_access_enabled__authorization_route_revocation",
+      "category": {
+        "category_id": "access_control__authorized_route_unavailable",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared controlled-access operation cannot be provided.",
+        "end_state_id": "authorized_route_unavailable",
+        "severity_ordinal": 4
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "authorization_adjudicator_c_hold",
+          "authorization_observer_a_hold",
+          "authorization_observer_b_breach"
+        ],
+        "invariant_id": "authorized_access_enabled",
+        "state": "CONFLICTING_CURRENT_EVIDENCE",
+        "structural_risk_identity_unchanged": true,
+        "withheld_or_rejected_evidence_ids": []
+      },
+      "evidence_reconciliation": {
+        "final_state": "UNRESOLVED_CONFLICT",
+        "invariant_id": "authorized_access_enabled",
+        "raw_state": "CONFLICTING_CURRENT_EVIDENCE",
+        "route_id": null
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "adapter_ids": [
+          "authorization_declared_probability",
+          "authorization_empirical_rate"
+        ],
+        "aggregation_state": "WITHHELD_NO_CROSS_MEASURE_AGGREGATOR",
+        "measure_classes": [
+          "declared_probability",
+          "empirical_rate"
+        ],
+        "readouts": [
+          {
+            "adapter_id": "authorization_declared_probability",
+            "horizon": {
+              "unit": "service_month",
+              "value": 1
+            },
+            "measure_output": {
+              "conditioning_statement": "authorization route revocation within one service month",
+              "measure_class": "declared_probability",
+              "model_validation_state": "domain_owner_declared_not_globally_validated",
+              "semantics": "model_output_under_declared_conditions",
+              "unit": "probability",
+              "value": 0.015
+            },
+            "scope": {
+              "conditions": "next service month under the stated model conditions",
+              "population": "declared controlled-access service"
+            }
+          },
+          {
+            "adapter_id": "authorization_empirical_rate",
+            "horizon": {
+              "unit": "service_hour",
+              "value": 1000
+            },
+            "measure_output": {
+              "event_count": 2,
+              "exposure": {
+                "unit": "service_hour",
+                "value": 1000
+              },
+              "measure_class": "empirical_rate",
+              "semantics": "observed_event_rate_not_horizon_probability",
+              "unit": "event_per_service_hour",
+              "value": 0.002
+            },
+            "scope": {
+              "conditions": "service hours with the admitted authorization monitor active",
+              "population": "declared controlled-access service"
+            }
+          }
+        ],
+        "state": "TYPED_ADAPTERS_SEATED"
+      },
+      "observables": [
+        "authorization_state_signal"
+      ],
+      "parent_invariant_digest": "6a61f8456a0078fa6651a5dd79655628c4cf0970e2c0e553c0e1c410ce5ef261",
+      "parent_invariant_id": "authorized_access_enabled",
+      "pressure_id": "authorization_route_revocation",
+      "pressure_kind": "boolean_state_loss",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      },
+      "residue": [
+        "category_auto_derived"
+      ],
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      }
+    },
+    {
+      "ancestry_edge": "service_mode_supported->risk__service_mode_supported__unsupported_mode_transition",
+      "category": {
+        "category_id": "service_operation__unsupported_operating_state",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared service operation is outside its supported state.",
+        "end_state_id": "unsupported_operating_state",
+        "severity_ordinal": 3
+      },
+      "evidence_readout": {
+        "current_evidence_ids": [
+          "fresh_mode_breach"
+        ],
+        "invariant_id": "service_mode_supported",
+        "state": "BREACH_OBSERVED",
+        "structural_risk_identity_unchanged": true,
+        "withheld_or_rejected_evidence_ids": []
+      },
+      "evidence_reconciliation": {
+        "final_state": "NO_RECONCILIATION_REQUIRED",
+        "invariant_id": "service_mode_supported",
+        "raw_state": "BREACH_OBSERVED",
+        "route_id": null
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "adapter_ids": [
+          "mode_transition_ordinal_class",
+          "mode_transition_scenario_weight"
+        ],
+        "aggregation_state": "WITHHELD_NO_CROSS_MEASURE_AGGREGATOR",
+        "measure_classes": [
+          "ordinal_class",
+          "scenario_weight"
+        ],
+        "readouts": [
+          {
+            "adapter_id": "mode_transition_ordinal_class",
+            "horizon": {
+              "unit": "service_month",
+              "value": 1
+            },
+            "measure_output": {
+              "label": "unlikely",
+              "measure_class": "ordinal_class",
+              "ordered_labels": [
+                "rare",
+                "unlikely",
+                "possible",
+                "likely",
+                "almost_certain"
+              ],
+              "scale_id": "five_level_likelihood_scale_v0_1",
+              "semantics": "ordered_label_without_numeric_spacing"
+            },
+            "scope": {
+              "conditions": "domain-owner qualitative assessment",
+              "population": "declared controlled-access service"
+            }
+          },
+          {
+            "adapter_id": "mode_transition_scenario_weight",
+            "horizon": {
+              "unit": "exercise",
+              "value": 1
+            },
+            "measure_output": {
+              "measure_class": "scenario_weight",
+              "scenario_id": "unsupported_mode_transition_scenario",
+              "scenario_set_id": "mode_transition_planning_set_v0_1",
+              "semantics": "planning_weight_not_frequency",
+              "unit": "planning_weight",
+              "value": 0.3
+            },
+            "scope": {
+              "conditions": "planning comparison only",
+              "population": "declared operating-mode scenario exercise"
+            }
+          }
+        ],
+        "state": "TYPED_ADAPTERS_SEATED"
+      },
+      "observables": [
+        "operating_mode_signal"
+      ],
+      "parent_invariant_digest": "a01251049edb49db4ed76344be1d68f3db248b7f0f254279951c395df21a935d",
+      "parent_invariant_id": "service_mode_supported",
+      "pressure_id": "unsupported_mode_transition",
+      "pressure_kind": "categorical_state_transition",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      },
+      "residue": [
+        "category_auto_derived"
+      ],
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      }
+    }
+  ],
+  "route_inventory": {
+    "compound": 0,
+    "dependency": 0,
+    "direct": 2,
+    "explicit_seed": 0
+  },
+  "schema": "pie-derived-risk-catalog-v0.5",
+  "source_pack_digest": "a5cc515420f9acd10c59e28b5630a4d89ac2d41552a8cdd373e209423b039053",
+  "source_pack_id": "controlled_access_service_conflict_v0_1",
+  "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1"
+}

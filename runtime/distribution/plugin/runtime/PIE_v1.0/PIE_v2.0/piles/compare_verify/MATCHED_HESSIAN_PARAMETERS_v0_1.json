@@ -1,0 +1,48 @@
+{
+  "schema": "pie_matched_hessian_parameters_v0_1",
+  "step": 0.05,
+  "step_source": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+    "line": 24,
+    "constant": "STEP"
+  },
+  "sectors": {
+    "result_residents": [
+      "R_relation_typing",
+      "R_typed_open_seat",
+      "R_engine_carrier",
+      "R_xi_continuity",
+      "R_store_projections",
+      "R_cross_store_transport",
+      "R_havs_witness",
+      "R_pseudopile_residue",
+      "R_outer_interpreter"
+    ],
+    "construction_mechanism": [
+      "C01_signed_admission",
+      "C02_whole_partition",
+      "C03_candidate_field",
+      "C04_canonical_selection",
+      "C05_materialized_face",
+      "C06_branch_preservation",
+      "C07_generator_recovery",
+      "C08_bounded_close",
+      "C09_readable_comparison",
+      "C10_nonerasing_result_transport",
+      "C11_return_reseed"
+    ],
+    "adjacent_plugin_pressures": [
+      "P01_ordered_recoverable_transaction",
+      "P02_one_xi_cross_projection_recovery",
+      "P03_authority_asymmetry_and_promotion",
+      "P04_executable_binding_not_declaration",
+      "P05_intake_compiles_obligation",
+      "P06_forcing_recovers_applicability",
+      "P07_composition_carries_typed_glue",
+      "P08_hooks_are_boundary_gates",
+      "P09_certificates_and_results_remain_typed"
+    ]
+  },
+  "biases": {},
+  "meaning": "Sector partition follows the three source-bound comparison families; step reuses the existing Hessian executor constant."
+}

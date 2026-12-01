@@ -1,0 +1,4791 @@
+{
+  "schema": "pie-plugin-dependency-inventory-v0.1",
+  "author_licence": "MIT",
+  "third_party_licences_retained": true,
+  "bundled_components": [
+    {
+      "name": "MCP-solver",
+      "licence": "MIT",
+      "upstream": "https://github.com/szeider/mcp-solver",
+      "role": "Bundled modified solver source; upstream attribution retained",
+      "notice": {
+        "path": "plugin/runtime/tools/mcp-solver-v3/LICENSE",
+        "sha256": "83a18b3afbfb4c8bfcd089a7963f4dd428d9d87356fb3b3d761cd3555dc19612"
+      },
+      "notice_copy": {
+        "path": "third_party_notices/bundled/MCP-solver/LICENSE",
+        "sha256": "83a18b3afbfb4c8bfcd089a7963f4dd428d9d87356fb3b3d761cd3555dc19612"
+      }
+    },
+    {
+      "name": "OpenResearch authoring adapter",
+      "licence": "MIT",
+      "upstream": null,
+      "role": "Bundled adapted authoring mechanics; upstream copyright in retained notice",
+      "notice": {
+        "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/manuscript/LICENSE.openresearch",
+        "sha256": "c84f7f49136436f347d86e71adb0a6bc132f0b5a3817d84bf572edee71bf33e7"
+      },
+      "notice_copy": {
+        "path": "third_party_notices/bundled/OpenResearch-authoring-adapter/LICENSE",
+        "sha256": "c84f7f49136436f347d86e71adb0a6bc132f0b5a3817d84bf572edee71bf33e7"
+      }
+    },
+    {
+      "name": "Qwen3-0.6B",
+      "licence": "Apache-2.0",
+      "upstream": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "role": "Bundled base weights and locally derived Q_sys/Q_dom adapters",
+      "notice": {
+        "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/base/Qwen3-0.6B/LICENSE",
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      },
+      "notice_copy": {
+        "path": "third_party_notices/bundled/Qwen3-0.6B/LICENSE",
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      }
+    }
+  ],
+  "python_runtime": {
+    "direct_requirements": [
+      "transformers==5.16.1",
+      "peft==0.20.0",
+      "accelerate==1.14.0",
+      "safetensors==0.8.0",
+      "tokenizers==0.23.2",
+      "numpy==2.5.3",
+      "mcp==1.28.1",
+      "z3-solver==5.1.0.0",
+      "tomli==2.4.1",
+      "six==1.17.0",
+      "nest_asyncio==1.6.0"
+    ],
+    "torch_target": "2.6.0 CPU from https://download.pytorch.org/whl/cpu",
+    "packages": [
+      {
+        "name": "accelerate",
+        "observed_version": "1.14.0",
+        "licence": "Apache",
+        "requires_dist": [
+          "numpy>=1.17",
+          "packaging>=20.0",
+          "psutil",
+          "pyyaml",
+          "torch>=2.0.0",
+          "huggingface_hub>=0.21.0",
+          "safetensors>=0.4.3",
+          "ruff==0.13.1; extra == \"quality\"",
+          "pytest>=7.2.0; extra == \"test-prod\"",
+          "pytest-xdist; extra == \"test-prod\"",
+          "pytest-subtests; extra == \"test-prod\"",
+          "parameterized; extra == \"test-prod\"",
+          "pytest-order; extra == \"test-prod\"",
+          "datasets; extra == \"test-dev\"",
+          "diffusers; extra == \"test-dev\"",
+          "evaluate; extra == \"test-dev\"",
+          "torchdata>=0.8.0; extra == \"test-dev\"",
+          "torchpippy>=0.2.0; extra == \"test-dev\"",
+          "transformers; extra == \"test-dev\"",
+          "scipy; extra == \"test-dev\"",
+          "scikit-learn; extra == \"test-dev\"",
+          "tqdm; extra == \"test-dev\"",
+          "bitsandbytes; extra == \"test-dev\"",
+          "timm; extra == \"test-dev\"",
+          "pytest>=7.2.0; extra == \"testing\"",
+          "pytest-xdist; extra == \"testing\"",
+          "pytest-subtests; extra == \"testing\"",
+          "parameterized; extra == \"testing\"",
+          "pytest-order; extra == \"testing\"",
+          "datasets; extra == \"testing\"",
+          "diffusers; extra == \"testing\"",
+          "evaluate; extra == \"testing\"",
+          "torchdata>=0.8.0; extra == \"testing\"",
+          "torchpippy>=0.2.0; extra == \"testing\"",
+          "transformers; extra == \"testing\"",
+          "scipy; extra == \"testing\"",
+          "scikit-learn; extra == \"testing\"",
+          "tqdm; extra == \"testing\"",
+          "bitsandbytes; extra == \"testing\"",
+          "timm; extra == \"testing\"",
+          "deepspeed; extra == \"deepspeed\"",
+          "rich; extra == \"rich\"",
+          "torchao; extra == \"test-fp8\"",
+          "wandb; extra == \"test-trackers\"",
+          "tensorboard; extra == \"test-trackers\"",
+          "dvclive; extra == \"test-trackers\"",
+          "matplotlib; extra == \"test-trackers\"",
+          "swanlab[dashboard]; extra == \"test-trackers\"",
+          "trackio; extra == \"test-trackers\"",
+          "ruff==0.13.1; extra == \"dev\"",
+          "pytest>=7.2.0; extra == \"dev\"",
+          "pytest-xdist; extra == \"dev\"",
+          "pytest-subtests; extra == \"dev\"",
+          "parameterized; extra == \"dev\"",
+          "pytest-order; extra == \"dev\"",
+          "datasets; extra == \"dev\"",
+          "diffusers; extra == \"dev\"",
+          "evaluate; extra == \"dev\"",
+          "torchdata>=0.8.0; extra == \"dev\"",
+          "torchpippy>=0.2.0; extra == \"dev\"",
+          "transformers; extra == \"dev\"",
+          "scipy; extra == \"dev\"",
+          "scikit-learn; extra == \"dev\"",
+          "tqdm; extra == \"dev\"",
+          "bitsandbytes; extra == \"dev\"",
+          "timm; extra == \"dev\"",
+          "rich; extra == \"dev\"",
+          "sagemaker; extra == \"sagemaker\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/accelerate/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "annotated-doc",
+        "observed_version": "0.0.5",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/annotated-doc/LICENSE",
+            "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "annotated-types",
+        "observed_version": "0.8.0",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/annotated-types/LICENSE",
+            "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "anyio",
+        "observed_version": "4.15.1",
+        "licence": "MIT",
+        "requires_dist": [
+          "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+          "idna>=2.8",
+          "typing_extensions>=4.16.0; python_version < \"3.15\"",
+          "trio>=0.32.0; extra == \"trio\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/anyio/LICENSE",
+            "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "attrs",
+        "observed_version": "26.1.0",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/attrs/LICENSE",
+            "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "certifi",
+        "observed_version": "2026.7.22",
+        "licence": "MPL-2.0",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/certifi/LICENSE",
+            "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "click",
+        "observed_version": "8.5.0",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/click/LICENSE.txt",
+            "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "colorama",
+        "observed_version": "0.4.6",
+        "licence": "See upstream notices",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/colorama/LICENSE.txt",
+            "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "filelock",
+        "observed_version": "3.32.3",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/filelock/LICENSE",
+            "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "fsspec",
+        "observed_version": "2026.6.0",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "adlfs; extra == 'abfs'",
+          "adlfs; extra == 'adl'",
+          "pyarrow>=1; extra == 'arrow'",
+          "dask; extra == 'dask'",
+          "distributed; extra == 'dask'",
+          "pre-commit; extra == 'dev'",
+          "ruff>=0.5; extra == 'dev'",
+          "numpydoc; extra == 'doc'",
+          "sphinx; extra == 'doc'",
+          "sphinx-design; extra == 'doc'",
+          "sphinx-rtd-theme; extra == 'doc'",
+          "yarl; extra == 'doc'",
+          "dropbox; extra == 'dropbox'",
+          "dropboxdrivefs; extra == 'dropbox'",
+          "requests; extra == 'dropbox'",
+          "adlfs; extra == 'full'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'full'",
+          "dask; extra == 'full'",
+          "distributed; extra == 'full'",
+          "dropbox; extra == 'full'",
+          "dropboxdrivefs; extra == 'full'",
+          "fusepy; extra == 'full'",
+          "gcsfs>2024.2.0; extra == 'full'",
+          "libarchive-c; extra == 'full'",
+          "ocifs; extra == 'full'",
+          "panel; extra == 'full'",
+          "paramiko; extra == 'full'",
+          "pyarrow>=1; extra == 'full'",
+          "pygit2; extra == 'full'",
+          "requests; extra == 'full'",
+          "s3fs>2024.2.0; extra == 'full'",
+          "smbprotocol; extra == 'full'",
+          "tqdm; extra == 'full'",
+          "fusepy; extra == 'fuse'",
+          "gcsfs>2024.2.0; extra == 'gcs'",
+          "pygit2; extra == 'git'",
+          "requests; extra == 'github'",
+          "gcsfs; extra == 'gs'",
+          "panel; extra == 'gui'",
+          "pyarrow>=1; extra == 'hdfs'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'http'",
+          "libarchive-c; extra == 'libarchive'",
+          "ocifs; extra == 'oci'",
+          "s3fs>2024.2.0; extra == 's3'",
+          "paramiko; extra == 'sftp'",
+          "smbprotocol; extra == 'smb'",
+          "paramiko; extra == 'ssh'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test'",
+          "numpy; extra == 'test'",
+          "pytest; extra == 'test'",
+          "pytest-asyncio!=0.22.0; extra == 'test'",
+          "pytest-benchmark; extra == 'test'",
+          "pytest-cov; extra == 'test'",
+          "pytest-mock; extra == 'test'",
+          "pytest-recording; extra == 'test'",
+          "pytest-rerunfailures; extra == 'test'",
+          "requests; extra == 'test'",
+          "aiobotocore<3.0.0,>=2.5.4; extra == 'test-downstream'",
+          "dask[dataframe,test]; extra == 'test-downstream'",
+          "moto[server]<5,>4; extra == 'test-downstream'",
+          "pytest-timeout; extra == 'test-downstream'",
+          "xarray; extra == 'test-downstream'",
+          "adlfs; extra == 'test-full'",
+          "aiohttp!=4.0.0a0,!=4.0.0a1; extra == 'test-full'",
+          "backports-zstd; (python_version < '3.14') and extra == 'test-full'",
+          "cloudpickle; extra == 'test-full'",
+          "dask; extra == 'test-full'",
+          "distributed; extra == 'test-full'",
+          "dropbox; extra == 'test-full'",
+          "dropboxdrivefs; extra == 'test-full'",
+          "fastparquet; extra == 'test-full'",
+          "fusepy; extra == 'test-full'",
+          "gcsfs; extra == 'test-full'",
+          "jinja2; extra == 'test-full'",
+          "kerchunk; extra == 'test-full'",
+          "libarchive-c; extra == 'test-full'",
+          "lz4; extra == 'test-full'",
+          "notebook; extra == 'test-full'",
+          "numpy; extra == 'test-full'",
+          "ocifs; extra == 'test-full'",
+          "pandas<3.0.0; extra == 'test-full'",
+          "panel; extra == 'test-full'",
+          "paramiko; extra == 'test-full'",
+          "pyarrow; extra == 'test-full'",
+          "pyarrow>=1; extra == 'test-full'",
+          "pyftpdlib; extra == 'test-full'",
+          "pygit2; extra == 'test-full'",
+          "pytest; extra == 'test-full'",
+          "pytest-asyncio!=0.22.0; extra == 'test-full'",
+          "pytest-benchmark; extra == 'test-full'",
+          "pytest-cov; extra == 'test-full'",
+          "pytest-mock; extra == 'test-full'",
+          "pytest-recording; extra == 'test-full'",
+          "pytest-rerunfailures; extra == 'test-full'",
+          "python-snappy; extra == 'test-full'",
+          "requests; extra == 'test-full'",
+          "smbprotocol; extra == 'test-full'",
+          "tqdm; extra == 'test-full'",
+          "urllib3; extra == 'test-full'",
+          "zarr<3.2.0; extra == 'test-full'",
+          "zstandard; (python_version < '3.14') and extra == 'test-full'",
+          "tqdm; extra == 'tqdm'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/fsspec/LICENSE",
+            "sha256": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "h11",
+        "observed_version": "0.16.0",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/h11/LICENSE.txt",
+            "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "hf-xet",
+        "observed_version": "1.6.0",
+        "licence": "Apache-2.0",
+        "requires_dist": [
+          "pytest ; extra == 'tests'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/hf-xet/LICENSE",
+            "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "httpcore",
+        "observed_version": "1.0.9",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "certifi",
+          "h11>=0.16",
+          "anyio<5.0,>=4.0; extra == 'asyncio'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "trio<1.0,>=0.22.0; extra == 'trio'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/httpcore/LICENSE.md",
+            "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "httpcore2",
+        "observed_version": "2.13.1",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "h11>=0.16",
+          "truststore>=0.10",
+          "anyio<5.0,>=4.5.0; extra == 'asyncio'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "trio<1.0,>=0.34.0; extra == 'trio'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/httpcore2/LICENSE.md",
+            "sha256": "c4df125c807b0613501e943a5c92496dd11d2c16604ce396097a8dde396304d9"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "httpx",
+        "observed_version": "0.28.1",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "anyio",
+          "certifi",
+          "httpcore==1.*",
+          "idna",
+          "brotli; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "click==8.*; extra == 'cli'",
+          "pygments==2.*; extra == 'cli'",
+          "rich<14,>=10; extra == 'cli'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "zstandard>=0.18.0; extra == 'zstd'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/httpx/LICENSE.md",
+            "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "httpx2",
+        "observed_version": "2.13.1",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "anyio>=4.10; sys_platform != 'emscripten'",
+          "httpcore2==2.13.1; sys_platform != 'emscripten'",
+          "httpx2-jsfetch; sys_platform == 'emscripten' and python_version >= '3.12'",
+          "idna>=3.18",
+          "truststore>=0.10; sys_platform != 'emscripten'",
+          "typing-extensions>=4.5.0; python_version < '3.13'",
+          "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+          "brotlicffi>=1.2.0.2; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+          "click>=8.4.2; extra == 'cli'",
+          "pygments==2.*; extra == 'cli'",
+          "rich<16,>=10; extra == 'cli'",
+          "h2<5,>=3; extra == 'http2'",
+          "socksio==1.*; extra == 'socks'",
+          "wsproto>=1.2; extra == 'ws'",
+          "backports-zstd>=1.0.0; (python_version <= '3.13') and extra == 'zstd'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/httpx2/LICENSE.md",
+            "sha256": "7e7d6dbaf7fe160d39fd6e84fd02c33cab96bcbea34d36998d545bceb4a19c30"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "huggingface_hub",
+        "observed_version": "1.30.0",
+        "licence": "Apache-2.0",
+        "requires_dist": [
+          "click<9.0.0,>=8.4.2",
+          "filelock>=3.10.0",
+          "fsspec>=2023.5.0",
+          "hf-xet<2.0.0,>=1.5.2; platform_machine == \"x86_64\" or platform_machine == \"amd64\" or platform_machine == \"AMD64\" or platform_machine == \"arm64\" or platform_machine == \"aarch64\"",
+          "httpx<1,>=0.23.0",
+          "packaging>=20.9",
+          "pyyaml>=5.1",
+          "tqdm>=4.42.1",
+          "typing-extensions>=4.1.0",
+          "authlib>=1.3.2; extra == \"oauth\"",
+          "fastapi; extra == \"oauth\"",
+          "httpx; extra == \"oauth\"",
+          "itsdangerous; extra == \"oauth\"",
+          "torch; extra == \"torch\"",
+          "safetensors[torch]; extra == \"torch\"",
+          "toml; extra == \"fastai\"",
+          "fastai>=2.4; extra == \"fastai\"",
+          "fastcore>=1.3.27; extra == \"fastai\"",
+          "hf-xet<2.0.0,>=1.5.2; extra == \"hf-xet\"",
+          "mcp<2.0.0,>=1.8.0; extra == \"mcp\"",
+          "authlib>=1.3.2; extra == \"testing\"",
+          "fastapi; extra == \"testing\"",
+          "httpx; extra == \"testing\"",
+          "itsdangerous; extra == \"testing\"",
+          "jedi; extra == \"testing\"",
+          "Jinja2; extra == \"testing\"",
+          "pytest>=8.4.2; extra == \"testing\"",
+          "pytest-cov; extra == \"testing\"",
+          "pytest-env; extra == \"testing\"",
+          "pytest-xdist; extra == \"testing\"",
+          "pytest-vcr; extra == \"testing\"",
+          "pytest-asyncio; extra == \"testing\"",
+          "pytest-rerunfailures>=16.2; extra == \"testing\"",
+          "pytest-mock; extra == \"testing\"",
+          "urllib3<2.0; extra == \"testing\"",
+          "soundfile; extra == \"testing\"",
+          "Pillow; extra == \"testing\"",
+          "numpy; extra == \"testing\"",
+          "duckdb; extra == \"testing\"",
+          "fastapi; extra == \"testing\"",
+          "gradio>=5.0.0; extra == \"gradio\"",
+          "requests; extra == \"gradio\"",
+          "typing-extensions>=4.8.0; extra == \"typing\"",
+          "types-PyYAML; extra == \"typing\"",
+          "types-simplejson; extra == \"typing\"",
+          "types-toml; extra == \"typing\"",
+          "types-tqdm; extra == \"typing\"",
+          "types-urllib3; extra == \"typing\"",
+          "ruff>=0.9.0; extra == \"quality\"",
+          "mypy==1.15.0; extra == \"quality\"",
+          "libcst>=1.4.0; extra == \"quality\"",
+          "ty; extra == \"quality\"",
+          "authlib>=1.3.2; extra == \"all\"",
+          "fastapi; extra == \"all\"",
+          "httpx; extra == \"all\"",
+          "itsdangerous; extra == \"all\"",
+          "jedi; extra == \"all\"",
+          "Jinja2; extra == \"all\"",
+          "pytest>=8.4.2; extra == \"all\"",
+          "pytest-cov; extra == \"all\"",
+          "pytest-env; extra == \"all\"",
+          "pytest-xdist; extra == \"all\"",
+          "pytest-vcr; extra == \"all\"",
+          "pytest-asyncio; extra == \"all\"",
+          "pytest-rerunfailures>=16.2; extra == \"all\"",
+          "pytest-mock; extra == \"all\"",
+          "urllib3<2.0; extra == \"all\"",
+          "soundfile; extra == \"all\"",
+          "Pillow; extra == \"all\"",
+          "numpy; extra == \"all\"",
+          "duckdb; extra == \"all\"",
+          "fastapi; extra == \"all\"",
+          "ruff>=0.9.0; extra == \"all\"",
+          "mypy==1.15.0; extra == \"all\"",
+          "libcst>=1.4.0; extra == \"all\"",
+          "ty; extra == \"all\"",
+          "typing-extensions>=4.8.0; extra == \"all\"",
+          "types-PyYAML; extra == \"all\"",
+          "types-simplejson; extra == \"all\"",
+          "types-toml; extra == \"all\"",
+          "types-tqdm; extra == \"all\"",
+          "types-urllib3; extra == \"all\"",
+          "authlib>=1.3.2; extra == \"dev\"",
+          "fastapi; extra == \"dev\"",
+          "httpx; extra == \"dev\"",
+          "itsdangerous; extra == \"dev\"",
+          "jedi; extra == \"dev\"",
+          "Jinja2; extra == \"dev\"",
+          "pytest>=8.4.2; extra == \"dev\"",
+          "pytest-cov; extra == \"dev\"",
+          "pytest-env; extra == \"dev\"",
+          "pytest-xdist; extra == \"dev\"",
+          "pytest-vcr; extra == \"dev\"",
+          "pytest-asyncio; extra == \"dev\"",
+          "pytest-rerunfailures>=16.2; extra == \"dev\"",
+          "pytest-mock; extra == \"dev\"",
+          "urllib3<2.0; extra == \"dev\"",
+          "soundfile; extra == \"dev\"",
+          "Pillow; extra == \"dev\"",
+          "numpy; extra == \"dev\"",
+          "duckdb; extra == \"dev\"",
+          "fastapi; extra == \"dev\"",
+          "ruff>=0.9.0; extra == \"dev\"",
+          "mypy==1.15.0; extra == \"dev\"",
+          "libcst>=1.4.0; extra == \"dev\"",
+          "ty; extra == \"dev\"",
+          "typing-extensions>=4.8.0; extra == \"dev\"",
+          "types-PyYAML; extra == \"dev\"",
+          "types-simplejson; extra == \"dev\"",
+          "types-toml; extra == \"dev\"",
+          "types-tqdm; extra == \"dev\"",
+          "types-urllib3; extra == \"dev\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/huggingface-hub/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "idna",
+        "observed_version": "3.19",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "ruff >= 0.16.0 ; extra == \"all\"",
+          "mypy >= 1.11.2 ; extra == \"all\"",
+          "ty >= 0.0.37 ; extra == \"all\"",
+          "pytest >= 8.3.2 ; extra == \"all\"",
+          "hypothesis >= 6.141.1 ; extra == \"all\"",
+          "coverage >= 7.10.0 ; extra == \"all\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/idna/LICENSE.md",
+            "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "Jinja2",
+        "observed_version": "3.1.6",
+        "licence": "See upstream notices",
+        "requires_dist": [
+          "MarkupSafe>=2.0",
+          "Babel>=2.7 ; extra == \"i18n\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/jinja2/LICENSE.txt",
+            "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "jsonschema",
+        "observed_version": "4.26.0",
+        "licence": "MIT",
+        "requires_dist": [
+          "attrs>=22.2.0",
+          "jsonschema-specifications>=2023.03.6",
+          "referencing>=0.28.4",
+          "rpds-py>=0.25.0",
+          "fqdn; extra == 'format'",
+          "idna; extra == 'format'",
+          "isoduration; extra == 'format'",
+          "jsonpointer>1.13; extra == 'format'",
+          "rfc3339-validator; extra == 'format'",
+          "rfc3987; extra == 'format'",
+          "uri-template; extra == 'format'",
+          "webcolors>=1.11; extra == 'format'",
+          "fqdn; extra == 'format-nongpl'",
+          "idna; extra == 'format-nongpl'",
+          "isoduration; extra == 'format-nongpl'",
+          "jsonpointer>1.13; extra == 'format-nongpl'",
+          "rfc3339-validator; extra == 'format-nongpl'",
+          "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+          "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+          "uri-template; extra == 'format-nongpl'",
+          "webcolors>=24.6.0; extra == 'format-nongpl'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/jsonschema/COPYING",
+            "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "jsonschema-specifications",
+        "observed_version": "2025.9.1",
+        "licence": "MIT",
+        "requires_dist": [
+          "referencing>=0.31.0"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/jsonschema-specifications/COPYING",
+            "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "markdown-it-py",
+        "observed_version": "4.2.0",
+        "licence": "See upstream notices",
+        "requires_dist": [
+          "mdurl~=0.1",
+          "psutil ; extra == \"benchmarking\"",
+          "pytest ; extra == \"benchmarking\"",
+          "pytest-benchmark ; extra == \"benchmarking\"",
+          "commonmark~=0.9 ; extra == \"compare\"",
+          "markdown~=3.4 ; extra == \"compare\"",
+          "mistletoe~=1.0 ; extra == \"compare\"",
+          "mistune~=3.0 ; extra == \"compare\"",
+          "panflute~=2.3 ; extra == \"compare\"",
+          "markdown-it-pyrs ; extra == \"compare\"",
+          "linkify-it-py>=1,<3 ; extra == \"linkify\"",
+          "mdit-py-plugins>=0.5.0 ; extra == \"plugins\"",
+          "gprof2dot ; extra == \"profiling\"",
+          "mdit-py-plugins>=0.5.0 ; extra == \"rtd\"",
+          "myst-parser ; extra == \"rtd\"",
+          "pyyaml ; extra == \"rtd\"",
+          "sphinx ; extra == \"rtd\"",
+          "sphinx-copybutton ; extra == \"rtd\"",
+          "sphinx-design ; extra == \"rtd\"",
+          "sphinx-book-theme~=1.0 ; extra == \"rtd\"",
+          "jupyter_sphinx ; extra == \"rtd\"",
+          "ipykernel ; extra == \"rtd\"",
+          "coverage ; extra == \"testing\"",
+          "pytest ; extra == \"testing\"",
+          "pytest-cov ; extra == \"testing\"",
+          "pytest-regressions ; extra == \"testing\"",
+          "pytest-timeout ; extra == \"testing\"",
+          "requests ; extra == \"testing\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/markdown-it-py/LICENSE",
+            "sha256": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484"
+          },
+          {
+            "path": "third_party_notices/python-runtime/markdown-it-py/LICENSE.markdown-it",
+            "sha256": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "MarkupSafe",
+        "observed_version": "3.0.3",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/markupsafe/LICENSE.txt",
+            "sha256": "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "mcp",
+        "observed_version": "2.3.0",
+        "licence": "MIT",
+        "requires_dist": [
+          "anyio>=4.10; python_version >= '3.14'",
+          "anyio>=4.9; python_version < '3.14'",
+          "httpx2>=2.10.0",
+          "jsonschema>=4.20.0",
+          "mcp-types==2.3.0",
+          "opentelemetry-api>=1.28.0",
+          "pydantic>=2.12.0",
+          "pyjwt[crypto]>=2.10.1",
+          "python-multipart>=0.0.9",
+          "pywin32>=311; sys_platform == 'win32'",
+          "sse-starlette>=3.0.0",
+          "starlette>=0.27; python_version < '3.14'",
+          "starlette>=0.48.0; python_version >= '3.14'",
+          "typing-extensions>=4.13.0",
+          "typing-inspection>=0.4.1",
+          "uvicorn>=0.31.1; sys_platform != 'emscripten'",
+          "python-dotenv>=1.0.0; extra == 'cli'",
+          "typer>=0.16.0; extra == 'cli'",
+          "rich>=13.9.4; extra == 'rich'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/mcp/LICENSE",
+            "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": false
+      },
+      {
+        "name": "mcp-types",
+        "observed_version": "2.3.0",
+        "licence": "MIT",
+        "requires_dist": [
+          "pydantic>=2.12.0",
+          "typing-extensions>=4.13.0"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/mcp-types/LICENSE",
+            "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "mdurl",
+        "observed_version": "0.1.2",
+        "licence": "See upstream notices",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/mdurl/LICENSE",
+            "sha256": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "mpmath",
+        "observed_version": "1.3.0",
+        "licence": "BSD",
+        "requires_dist": [
+          "pytest (>=4.6) ; extra == 'develop'",
+          "pycodestyle ; extra == 'develop'",
+          "pytest-cov ; extra == 'develop'",
+          "codecov ; extra == 'develop'",
+          "wheel ; extra == 'develop'",
+          "sphinx ; extra == 'docs'",
+          "gmpy2 (>=2.1.0a4) ; (platform_python_implementation != \"PyPy\") and extra == 'gmpy'",
+          "pytest (>=4.6) ; extra == 'tests'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/mpmath/LICENSE",
+            "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "nest-asyncio",
+        "observed_version": "1.6.0",
+        "licence": "BSD",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/nest-asyncio/LICENSE",
+            "sha256": "bece9f68655ff23b77413246c0650386b87da7c3682303dd0ee8e3ea7630e85b"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "networkx",
+        "observed_version": "3.6.1",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "asv; extra == \"benchmarking\"",
+          "virtualenv; extra == \"benchmarking\"",
+          "numpy>=1.25; extra == \"default\"",
+          "scipy>=1.11.2; extra == \"default\"",
+          "matplotlib>=3.8; extra == \"default\"",
+          "pandas>=2.0; extra == \"default\"",
+          "pre-commit>=4.1; extra == \"developer\"",
+          "mypy>=1.15; extra == \"developer\"",
+          "sphinx>=8.0; extra == \"doc\"",
+          "pydata-sphinx-theme>=0.16; extra == \"doc\"",
+          "sphinx-gallery>=0.18; extra == \"doc\"",
+          "numpydoc>=1.8.0; extra == \"doc\"",
+          "pillow>=10; extra == \"doc\"",
+          "texext>=0.6.7; extra == \"doc\"",
+          "myst-nb>=1.1; extra == \"doc\"",
+          "intersphinx-registry; extra == \"doc\"",
+          "osmnx>=2.0.0; extra == \"example\"",
+          "momepy>=0.7.2; extra == \"example\"",
+          "contextily>=1.6; extra == \"example\"",
+          "seaborn>=0.13; extra == \"example\"",
+          "cairocffi>=1.7; extra == \"example\"",
+          "igraph>=0.11; extra == \"example\"",
+          "scikit-learn>=1.5; extra == \"example\"",
+          "iplotx>=0.9.0; extra == \"example\"",
+          "lxml>=4.6; extra == \"extra\"",
+          "pygraphviz>=1.14; extra == \"extra\"",
+          "pydot>=3.0.1; extra == \"extra\"",
+          "sympy>=1.10; extra == \"extra\"",
+          "build>=0.10; extra == \"release\"",
+          "twine>=4.0; extra == \"release\"",
+          "wheel>=0.40; extra == \"release\"",
+          "changelist==0.5; extra == \"release\"",
+          "pytest>=7.2; extra == \"test\"",
+          "pytest-cov>=4.0; extra == \"test\"",
+          "pytest-xdist>=3.0; extra == \"test\"",
+          "pytest-mpl; extra == \"test-extras\"",
+          "pytest-randomly; extra == \"test-extras\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/networkx/LICENSE.txt",
+            "sha256": "3cf7c3a179d817b23b8b8568211769fefdf93797d207d984b8b2fa24d0220b33"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "numpy",
+        "observed_version": "2.5.3",
+        "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/numpy/LICENSE.txt",
+            "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/d544761558-LICENSE.txt",
+            "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/COPYING",
+            "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/LICENSE",
+            "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/dragon4_LICENSE.txt",
+            "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/LICENSE.md",
+            "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/585483905b-LICENSE",
+            "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/8db000e158-LICENSE.md",
+            "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/19060ef465-LICENSE.txt",
+            "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/d78dbb208b-LICENSE",
+            "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/b4bc2f4fa1-LICENSE.md",
+            "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/cf5619f25b-LICENSE.md",
+            "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/92c1069988-LICENSE.md",
+            "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/41190663b7-LICENSE.md",
+            "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/322ac46d87-LICENSE.md",
+            "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/28cad82ce1-LICENSE.md",
+            "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59"
+          },
+          {
+            "path": "third_party_notices/python-runtime/numpy/454ec7350e-LICENSE.md",
+            "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "opentelemetry-api",
+        "observed_version": "1.45.1",
+        "licence": "Apache-2.0",
+        "requires_dist": [
+          "typing-extensions>=4.5.0"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/opentelemetry-api/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "packaging",
+        "observed_version": "26.3",
+        "licence": "Apache-2.0 OR BSD-2-Clause",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/packaging/LICENSE",
+            "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+          },
+          {
+            "path": "third_party_notices/python-runtime/packaging/LICENSE.APACHE",
+            "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+          },
+          {
+            "path": "third_party_notices/python-runtime/packaging/LICENSE.BSD",
+            "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "peft",
+        "observed_version": "0.20.0",
+        "licence": "Apache",
+        "requires_dist": [
+          "numpy >=1.17",
+          "packaging >=20.0",
+          "psutil",
+          "pyyaml",
+          "torch >=1.13.0",
+          "transformers",
+          "tqdm",
+          "accelerate >=0.21.0",
+          "safetensors",
+          "huggingface-hub >=0.25.0",
+          "black ; extra == 'dev'",
+          "hf-doc-builder ; extra == 'dev'",
+          "ruff ~=0.15.12 ; extra == 'dev'",
+          "requests ; extra == 'dev'",
+          "black ; extra == 'docs_specific'",
+          "requests ; extra == 'docs_specific'",
+          "hf-doc-builder ; extra == 'docs_specific'",
+          "black ; extra == 'quality'",
+          "hf-doc-builder ; extra == 'quality'",
+          "ruff ~=0.15.12 ; extra == 'quality'",
+          "black ; extra == 'test'",
+          "hf-doc-builder ; extra == 'test'",
+          "ruff ~=0.15.12 ; extra == 'test'",
+          "requests ; extra == 'test'",
+          "pytest ; extra == 'test'",
+          "pytest-cov ; extra == 'test'",
+          "pytest-xdist ; extra == 'test'",
+          "parameterized ; extra == 'test'",
+          "datasets ; extra == 'test'",
+          "diffusers ; extra == 'test'",
+          "scipy ; extra == 'test'",
+          "scikit-learn ; extra == 'test'",
+          "protobuf ; extra == 'test'",
+          "sentencepiece ; extra == 'test'",
+          "torchvision ; extra == 'test'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/peft/LICENSE",
+            "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "psutil",
+        "observed_version": "7.2.2",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "psleak ; extra == 'dev'",
+          "pytest ; extra == 'dev'",
+          "pytest-instafail ; extra == 'dev'",
+          "pytest-xdist ; extra == 'dev'",
+          "setuptools ; extra == 'dev'",
+          "abi3audit ; extra == 'dev'",
+          "black ; extra == 'dev'",
+          "check-manifest ; extra == 'dev'",
+          "coverage ; extra == 'dev'",
+          "packaging ; extra == 'dev'",
+          "pylint ; extra == 'dev'",
+          "pyperf ; extra == 'dev'",
+          "pypinfo ; extra == 'dev'",
+          "pytest-cov ; extra == 'dev'",
+          "requests ; extra == 'dev'",
+          "rstcheck ; extra == 'dev'",
+          "ruff ; extra == 'dev'",
+          "sphinx ; extra == 'dev'",
+          "sphinx-rtd-theme ; extra == 'dev'",
+          "toml-sort ; extra == 'dev'",
+          "twine ; extra == 'dev'",
+          "validate-pyproject[all] ; extra == 'dev'",
+          "virtualenv ; extra == 'dev'",
+          "vulture ; extra == 'dev'",
+          "wheel ; extra == 'dev'",
+          "colorama ; (os_name == \"nt\") and extra == 'dev'",
+          "pyreadline3 ; (os_name == \"nt\") and extra == 'dev'",
+          "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'dev'",
+          "psleak ; extra == 'test'",
+          "pytest ; extra == 'test'",
+          "pytest-instafail ; extra == 'test'",
+          "pytest-xdist ; extra == 'test'",
+          "setuptools ; extra == 'test'",
+          "pywin32 ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+          "wheel ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'",
+          "wmi ; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == 'test'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/psutil/LICENSE",
+            "sha256": "c7adc4d5d1337a548b967421f1fbe258b93033a0417708fd6f4e38f8ecbceb80"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "pydantic",
+        "observed_version": "2.14.1",
+        "licence": "MIT",
+        "requires_dist": [
+          "annotated-types>=0.6.0",
+          "pydantic-core==2.50.1",
+          "typing-extensions>=4.16.0",
+          "typing-inspection>=0.4.4",
+          "email-validator>=2.0.0; extra == 'email'",
+          "tzdata; (platform_system == 'Windows') and extra == 'timezone'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pydantic/LICENSE",
+            "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "pydantic_core",
+        "observed_version": "2.50.1",
+        "licence": "MIT",
+        "requires_dist": [
+          "typing-extensions>=4.16.0"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pydantic-core/LICENSE",
+            "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "Pygments",
+        "observed_version": "2.21.0",
+        "licence": "BSD-2-Clause",
+        "requires_dist": [
+          "colorama>=0.4.6; extra == 'windows-terminal'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pygments/LICENSE",
+            "sha256": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "PyJWT",
+        "observed_version": "2.15.1",
+        "licence": "MIT",
+        "requires_dist": [
+          "typing_extensions>=4.0; python_version < \"3.11\"",
+          "cryptography>=3.4.0; extra == \"crypto\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pyjwt/LICENSE",
+            "sha256": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "python-multipart",
+        "observed_version": "0.0.32",
+        "licence": "Apache-2.0",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/python-multipart/LICENSE.txt",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "pywin32",
+        "observed_version": "312",
+        "licence": "PSF",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pywin32/license.txt",
+            "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/fad39c18fc-License.txt",
+            "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/LICENSE",
+            "sha256": "1c4cf44d2fb8bf2d10214d6da80cc9e05502824cc4460f35be4c7bcb4cde53da"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/a74d826efb-License.txt",
+            "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/57ec79bbea-License.txt",
+            "sha256": "57ec79bbeab4fd1cf7460a7ad450d2ab01471810459aeae9e75e4c66b472095f"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/a0fa1e7b8a-LICENSE.txt",
+            "sha256": "a0fa1e7b8a4230055685e796548ac084a6c0eea395294574093bba72efd9191b"
+          },
+          {
+            "path": "third_party_notices/python-runtime/pywin32/a74d826efb-License.txt",
+            "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "PyYAML",
+        "observed_version": "6.0.3",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/pyyaml/LICENSE",
+            "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "referencing",
+        "observed_version": "0.37.0",
+        "licence": "MIT",
+        "requires_dist": [
+          "attrs>=22.2.0",
+          "rpds-py>=0.7.0",
+          "typing-extensions>=4.4.0; python_version < '3.13'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/referencing/COPYING",
+            "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "regex",
+        "observed_version": "2026.9.3",
+        "licence": "Apache-2.0 AND CNRI-Python",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/regex/LICENSE.txt",
+            "sha256": "3d220c06594b826bbabf110312f60f385f99e57e529fa4b9e536f79091f8b4c7"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "rich",
+        "observed_version": "15.0.0",
+        "licence": "MIT",
+        "requires_dist": [
+          "ipywidgets (>=7.5.1,<9) ; extra == \"jupyter\"",
+          "markdown-it-py (>=2.2.0)",
+          "pygments (>=2.13.0,<3.0.0)"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/rich/LICENSE",
+            "sha256": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "rpds-py",
+        "observed_version": "2026.9.1",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/rpds-py/LICENSE",
+            "sha256": "8bcb72c82ea8ae74802293c41d93ad7d51434001b0ae45a603a5af0f507aee0a"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "safetensors",
+        "observed_version": "0.8.0",
+        "licence": "See upstream notices",
+        "requires_dist": [
+          "safetensors[torch] ; extra == 'all'",
+          "safetensors[numpy] ; extra == 'all'",
+          "safetensors[jax] ; extra == 'all'",
+          "safetensors[paddlepaddle] ; extra == 'all'",
+          "safetensors[convert] ; extra == 'all'",
+          "safetensors[quality] ; extra == 'all'",
+          "safetensors[testing] ; extra == 'all'",
+          "safetensors[torch] ; extra == 'convert'",
+          "huggingface-hub>=1.4 ; extra == 'convert'",
+          "safetensors[all] ; extra == 'dev'",
+          "safetensors[pinned-tf] ; extra == 'dev'",
+          "safetensors[numpy] ; extra == 'jax'",
+          "flax>=0.6.3 ; extra == 'jax'",
+          "jax>=0.3.25 ; extra == 'jax'",
+          "jaxlib>=0.3.25 ; extra == 'jax'",
+          "mlx>=0.0.9 ; extra == 'mlx'",
+          "numpy>=1.24.6 ; extra == 'numpy'",
+          "safetensors[numpy] ; extra == 'paddlepaddle'",
+          "paddlepaddle>=2.4.1 ; extra == 'paddlepaddle'",
+          "safetensors[numpy] ; extra == 'pinned-tf'",
+          "tensorflow==2.18.0 ; extra == 'pinned-tf'",
+          "ruff ; extra == 'quality'",
+          "safetensors[numpy] ; extra == 'tensorflow'",
+          "tensorflow>=2.11.0 ; extra == 'tensorflow'",
+          "safetensors[numpy] ; extra == 'testing'",
+          "h5py>=3.7.0 ; extra == 'testing'",
+          "setuptools-rust>=1.12.0 ; extra == 'testing'",
+          "pytest>=9.0 ; extra == 'testing'",
+          "pytest-benchmark>=5.2 ; extra == 'testing'",
+          "hypothesis>=6.70.2 ; extra == 'testing'",
+          "fsspec>=2024.6.0 ; extra == 'testing'",
+          "s3fs>=2024.6.0 ; extra == 'testing'",
+          "safetensors[numpy] ; extra == 'tf-nightly'",
+          "tf-nightly ; extra == 'tf-nightly'",
+          "safetensors[numpy] ; extra == 'torch'",
+          "torch>=2.4 ; extra == 'torch'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/safetensors/LICENSE",
+            "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "setuptools",
+        "observed_version": "78.1.0",
+        "licence": "See upstream notices",
+        "requires_dist": [
+          "pytest!=8.1.*,>=6; extra == \"test\"",
+          "virtualenv>=13.0.0; extra == \"test\"",
+          "wheel>=0.44.0; extra == \"test\"",
+          "pip>=19.1; extra == \"test\"",
+          "packaging>=24.2; extra == \"test\"",
+          "jaraco.envs>=2.2; extra == \"test\"",
+          "pytest-xdist>=3; extra == \"test\"",
+          "jaraco.path>=3.7.2; extra == \"test\"",
+          "build[virtualenv]>=1.0.3; extra == \"test\"",
+          "filelock>=3.4.0; extra == \"test\"",
+          "ini2toml[lite]>=0.14; extra == \"test\"",
+          "tomli-w>=1.0.0; extra == \"test\"",
+          "pytest-timeout; extra == \"test\"",
+          "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+          "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+          "pytest-home>=0.5; extra == \"test\"",
+          "pytest-subprocess; extra == \"test\"",
+          "pyproject-hooks!=1.1; extra == \"test\"",
+          "jaraco.test>=5.5; extra == \"test\"",
+          "sphinx>=3.5; extra == \"doc\"",
+          "jaraco.packaging>=9.3; extra == \"doc\"",
+          "rst.linker>=1.9; extra == \"doc\"",
+          "furo; extra == \"doc\"",
+          "sphinx-lint; extra == \"doc\"",
+          "jaraco.tidelift>=1.4; extra == \"doc\"",
+          "pygments-github-lexers==0.0.5; extra == \"doc\"",
+          "sphinx-favicon; extra == \"doc\"",
+          "sphinx-inline-tabs; extra == \"doc\"",
+          "sphinx-reredirects; extra == \"doc\"",
+          "sphinxcontrib-towncrier; extra == \"doc\"",
+          "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+          "pyproject-hooks!=1.1; extra == \"doc\"",
+          "towncrier<24.7; extra == \"doc\"",
+          "packaging>=24.2; extra == \"core\"",
+          "more_itertools>=8.8; extra == \"core\"",
+          "jaraco.text>=3.7; extra == \"core\"",
+          "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+          "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+          "wheel>=0.43.0; extra == \"core\"",
+          "platformdirs>=4.2.2; extra == \"core\"",
+          "jaraco.functools>=4; extra == \"core\"",
+          "more_itertools; extra == \"core\"",
+          "pytest-checkdocs>=2.4; extra == \"check\"",
+          "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+          "ruff>=0.8.0; sys_platform != \"cygwin\" and extra == \"check\"",
+          "pytest-cov; extra == \"cover\"",
+          "pytest-enabler>=2.2; extra == \"enabler\"",
+          "pytest-mypy; extra == \"type\"",
+          "mypy==1.14.*; extra == \"type\"",
+          "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+          "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/ade78d0498-LICENSE",
+            "sha256": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/cfc7749b96-LICENSE",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/09f1c8c9e9-LICENSE",
+            "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/cad1ef5bd3-LICENSE",
+            "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE.APACHE",
+            "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE.BSD",
+            "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/29e0fd62e9-LICENSE",
+            "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/b80816b0d5-LICENSE",
+            "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/6163f7987d-LICENSE",
+            "sha256": "6163f7987dfb38d6bc320ce2b70b2f02b862bc41126516d552ef1cd43247e758"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/3b2f81fe21-LICENSE",
+            "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE.txt",
+            "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654"
+          },
+          {
+            "path": "third_party_notices/python-runtime/setuptools/LICENSE",
+            "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "shellingham",
+        "observed_version": "1.5.4",
+        "licence": "ISC License",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/shellingham/LICENSE",
+            "sha256": "f388fd38cad13112c1dc0f669bbe80e7f84541edbafb72f3030d2ca7642c3c9d"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "six",
+        "observed_version": "1.17.0",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/six/LICENSE",
+            "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "sse-starlette",
+        "observed_version": "3.5.0",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "starlette>=0.49.1",
+          "anyio>=4.7.0",
+          "uvicorn>=0.34.0; extra == \"examples\"",
+          "fastapi>=0.115.12; extra == \"examples\"",
+          "pydantic>=2; extra == \"examples\"",
+          "sqlalchemy[asyncio]>=2.0.41; extra == \"examples-db\"",
+          "aiosqlite>=0.21.0; extra == \"examples-db\"",
+          "uvicorn>=0.34.0; extra == \"uvicorn\"",
+          "granian>=2.3.1; extra == \"granian\"",
+          "daphne>=4.2.0; extra == \"daphne\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/sse-starlette/LICENSE",
+            "sha256": "80af6bfccbebd2c14d4aab96695cab9950e177190cc80f5ef819e99996883e8e"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "starlette",
+        "observed_version": "1.8.0",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "anyio<5,>=4.0.0",
+          "typing-extensions>=4.10.0; python_version < '3.13'",
+          "httpx2>=2.0.0; extra == 'full'",
+          "httpx<0.29.0,>=0.27.0; extra == 'full'",
+          "itsdangerous; extra == 'full'",
+          "jinja2; extra == 'full'",
+          "opentelemetry-api; extra == 'full'",
+          "python-multipart>=0.0.18; extra == 'full'",
+          "pyyaml; extra == 'full'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/starlette/LICENSE.md",
+            "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "sympy",
+        "observed_version": "1.13.1",
+        "licence": "BSD",
+        "requires_dist": [
+          "mpmath <1.4,>=1.1.0",
+          "pytest >=7.1.0 ; extra == 'dev'",
+          "hypothesis >=6.70.0 ; extra == 'dev'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/sympy/LICENSE",
+            "sha256": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "tokenizers",
+        "observed_version": "0.23.2",
+        "licence": "See upstream notices",
+        "requires_dist": [
+          "huggingface-hub>=0.16.4,<2.0",
+          "tokenizers[testing] ; extra == 'dev'",
+          "sphinx ; extra == 'docs'",
+          "sphinx-rtd-theme ; extra == 'docs'",
+          "setuptools-rust ; extra == 'docs'",
+          "pytest ; extra == 'testing'",
+          "pytest-asyncio ; extra == 'testing'",
+          "requests ; extra == 'testing'",
+          "numpy ; extra == 'testing'",
+          "datasets ; extra == 'testing'",
+          "ruff ; extra == 'testing'",
+          "ty ; extra == 'testing'"
+        ],
+        "notices": [],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "tomli",
+        "observed_version": "2.4.1",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/tomli/LICENSE",
+            "sha256": "34b59b39e7ba577a1d86924218c71229b163d3bf3903aec784299f725c89d324"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "torch",
+        "observed_version": "2.6.0+cu124",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "filelock",
+          "typing-extensions>=4.10.0",
+          "networkx",
+          "jinja2",
+          "fsspec",
+          "nvidia-cuda-nvrtc-cu12==12.4.127; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cuda-runtime-cu12==12.4.127; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cuda-cupti-cu12==12.4.127; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cudnn-cu12==9.1.0.70; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cublas-cu12==12.4.5.8; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cufft-cu12==11.2.1.3; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-curand-cu12==10.3.5.147; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusolver-cu12==11.6.1.9; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusparse-cu12==12.3.1.170; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-cusparselt-cu12==0.6.2; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nccl-cu12==2.21.5; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nvtx-cu12==12.4.127; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "nvidia-nvjitlink-cu12==12.4.127; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "triton==3.2.0; platform_system == \"Linux\" and platform_machine == \"x86_64\"",
+          "setuptools; python_version >= \"3.12\"",
+          "sympy==1.13.1; python_version >= \"3.9\"",
+          "opt-einsum>=3.3; extra == \"opt-einsum\"",
+          "optree>=0.13.0; extra == \"optree\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/torch/LICENSE",
+            "sha256": "413915e56980e2f0a1afca6c222982ac871bfa90178e4eab412c2f655c523728"
+          },
+          {
+            "path": "third_party_notices/python-runtime/torch/NOTICE",
+            "sha256": "1c3dec6c0342c7ed9e12af59b296c7bb1d394af5cf881db74191cc8299efce5c"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "tqdm",
+        "observed_version": "4.70.0",
+        "licence": "MPL-2.0 AND MIT",
+        "requires_dist": [
+          "colorama; platform_system == \"Windows\"",
+          "requests; extra == \"discord\"",
+          "envwrap; extra == \"discord\"",
+          "slack-sdk; extra == \"slack\"",
+          "envwrap; extra == \"slack\"",
+          "requests; extra == \"telegram\"",
+          "envwrap; extra == \"telegram\"",
+          "ipywidgets>=6; extra == \"notebook\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/tqdm/LICENCE",
+            "sha256": "fcff87c3a47ce8028a8512aa182d4fcf0ad1c90544ee75cf9b343684cac194de"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "transformers",
+        "observed_version": "5.16.1",
+        "licence": "Apache 2.0 License",
+        "requires_dist": [
+          "huggingface-hub<2.0,>=1.5.0",
+          "numpy>=1.17",
+          "packaging>=20.0",
+          "pyyaml>=5.1",
+          "regex>=2025.10.22",
+          "tokenizers<0.24.0,>=0.23.1",
+          "typer",
+          "safetensors>=0.8.0",
+          "tqdm>=4.60",
+          "torch>=2.5; extra == \"torch\"",
+          "accelerate>=1.1.0; extra == \"torch\"",
+          "torchvision; extra == \"vision\"",
+          "Pillow<=15.0,>=10.0.1; extra == \"vision\"",
+          "torchaudio; extra == \"audio\"",
+          "librosa; extra == \"audio\"",
+          "pyctcdecode>=0.4.0; extra == \"audio\"",
+          "phonemizer; extra == \"audio\"",
+          "av; extra == \"video\"",
+          "timm>=1.0.23; extra == \"timm\"",
+          "datasets>=2.15.0; extra == \"quality\"",
+          "ruff==0.14.10; extra == \"quality\"",
+          "GitPython<3.1.19; extra == \"quality\"",
+          "urllib3<2.0.0; extra == \"quality\"",
+          "libcst; extra == \"quality\"",
+          "rich; extra == \"quality\"",
+          "ty==0.0.20; extra == \"quality\"",
+          "tomli; extra == \"quality\"",
+          "transformers-mlinter==0.1.4; extra == \"quality\"",
+          "hf-doc-builder; extra == \"docs\"",
+          "kernels<0.17,>=0.16.0; extra == \"kernels\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"sentencepiece\"",
+          "protobuf; extra == \"sentencepiece\"",
+          "tiktoken; extra == \"tiktoken\"",
+          "blobfile; extra == \"tiktoken\"",
+          "mistral-common[image]>=1.11.7; extra == \"mistral-common\"",
+          "jinja2>=3.1.0; extra == \"chat-template\"",
+          "scikit-learn; extra == \"sklearn\"",
+          "accelerate>=1.1.0; extra == \"accelerate\"",
+          "faiss-cpu; extra == \"retrieval\"",
+          "datasets>=2.15.0; extra == \"retrieval\"",
+          "sagemaker>=2.31.0; extra == \"sagemaker\"",
+          "deepspeed>=0.9.3; extra == \"deepspeed\"",
+          "accelerate>=1.1.0; extra == \"deepspeed\"",
+          "optuna; extra == \"optuna\"",
+          "kernels<0.17,>=0.16.0; extra == \"integrations\"",
+          "optuna; extra == \"integrations\"",
+          "codecarbon>=2.8.1; extra == \"integrations\"",
+          "ray[tune]>=2.7.0; extra == \"integrations\"",
+          "ray[tune]>=2.7.0; extra == \"ray\"",
+          "codecarbon>=2.8.1; extra == \"codecarbon\"",
+          "openai>=1.98.0; extra == \"serving\"",
+          "pydantic>=2; extra == \"serving\"",
+          "uvicorn; extra == \"serving\"",
+          "fastapi; extra == \"serving\"",
+          "starlette; extra == \"serving\"",
+          "rich; extra == \"serving\"",
+          "torch>=2.5; extra == \"serving\"",
+          "accelerate>=1.1.0; extra == \"serving\"",
+          "num2words; extra == \"num2words\"",
+          "optimum-benchmark>=0.3.0; extra == \"benchmark\"",
+          "fugashi>=1.0; extra == \"ja\"",
+          "ipadic<2.0,>=1.0.0; extra == \"ja\"",
+          "unidic_lite>=1.0.7; extra == \"ja\"",
+          "unidic>=1.0.2; extra == \"ja\"",
+          "rhoknp<1.3.1,>=1.1.0; extra == \"ja\"",
+          "sudachipy>=0.6.6; extra == \"ja\"",
+          "sudachidict_core>=20220729; extra == \"ja\"",
+          "pytest<9.0.0,>=7.2.0; extra == \"testing\"",
+          "pytest-asyncio>=1.2.0; extra == \"testing\"",
+          "pytest-random-order; extra == \"testing\"",
+          "pytest-rich; extra == \"testing\"",
+          "pytest-xdist; extra == \"testing\"",
+          "pytest-order; extra == \"testing\"",
+          "pytest-rerunfailures<16.0; extra == \"testing\"",
+          "pytest-timeout; extra == \"testing\"",
+          "pytest-env; extra == \"testing\"",
+          "timeout-decorator; extra == \"testing\"",
+          "parameterized>=0.9; extra == \"testing\"",
+          "psutil; extra == \"testing\"",
+          "dill<0.3.5; extra == \"testing\"",
+          "evaluate>=0.4.6; extra == \"testing\"",
+          "rouge-score!=0.0.7,!=0.0.8,!=0.1,!=0.1.1; extra == \"testing\"",
+          "nltk<=3.8.1; extra == \"testing\"",
+          "sacremoses; extra == \"testing\"",
+          "rjieba; extra == \"testing\"",
+          "beautifulsoup4; extra == \"testing\"",
+          "tensorboard; extra == \"testing\"",
+          "sacrebleu<2.0.0,>=1.4.12; extra == \"testing\"",
+          "filelock; extra == \"testing\"",
+          "hf-doc-builder; extra == \"testing\"",
+          "datasets>=2.15.0; extra == \"testing\"",
+          "ruff==0.14.10; extra == \"testing\"",
+          "GitPython<3.1.19; extra == \"testing\"",
+          "urllib3<2.0.0; extra == \"testing\"",
+          "libcst; extra == \"testing\"",
+          "rich; extra == \"testing\"",
+          "ty==0.0.20; extra == \"testing\"",
+          "tomli; extra == \"testing\"",
+          "transformers-mlinter==0.1.4; extra == \"testing\"",
+          "faiss-cpu; extra == \"testing\"",
+          "datasets>=2.15.0; extra == \"testing\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"testing\"",
+          "protobuf; extra == \"testing\"",
+          "openai>=1.98.0; extra == \"testing\"",
+          "pydantic>=2; extra == \"testing\"",
+          "uvicorn; extra == \"testing\"",
+          "fastapi; extra == \"testing\"",
+          "starlette; extra == \"testing\"",
+          "rich; extra == \"testing\"",
+          "torch>=2.5; extra == \"testing\"",
+          "accelerate>=1.1.0; extra == \"testing\"",
+          "mistral-common[image]>=1.11.7; extra == \"testing\"",
+          "deepspeed>=0.9.3; extra == \"deepspeed-testing\"",
+          "accelerate>=1.1.0; extra == \"deepspeed-testing\"",
+          "pytest<9.0.0,>=7.2.0; extra == \"deepspeed-testing\"",
+          "pytest-asyncio>=1.2.0; extra == \"deepspeed-testing\"",
+          "pytest-random-order; extra == \"deepspeed-testing\"",
+          "pytest-rich; extra == \"deepspeed-testing\"",
+          "pytest-xdist; extra == \"deepspeed-testing\"",
+          "pytest-order; extra == \"deepspeed-testing\"",
+          "pytest-rerunfailures<16.0; extra == \"deepspeed-testing\"",
+          "pytest-timeout; extra == \"deepspeed-testing\"",
+          "pytest-env; extra == \"deepspeed-testing\"",
+          "timeout-decorator; extra == \"deepspeed-testing\"",
+          "parameterized>=0.9; extra == \"deepspeed-testing\"",
+          "psutil; extra == \"deepspeed-testing\"",
+          "dill<0.3.5; extra == \"deepspeed-testing\"",
+          "evaluate>=0.4.6; extra == \"deepspeed-testing\"",
+          "rouge-score!=0.0.7,!=0.0.8,!=0.1,!=0.1.1; extra == \"deepspeed-testing\"",
+          "nltk<=3.8.1; extra == \"deepspeed-testing\"",
+          "sacremoses; extra == \"deepspeed-testing\"",
+          "rjieba; extra == \"deepspeed-testing\"",
+          "beautifulsoup4; extra == \"deepspeed-testing\"",
+          "tensorboard; extra == \"deepspeed-testing\"",
+          "sacrebleu<2.0.0,>=1.4.12; extra == \"deepspeed-testing\"",
+          "filelock; extra == \"deepspeed-testing\"",
+          "hf-doc-builder; extra == \"deepspeed-testing\"",
+          "datasets>=2.15.0; extra == \"deepspeed-testing\"",
+          "ruff==0.14.10; extra == \"deepspeed-testing\"",
+          "GitPython<3.1.19; extra == \"deepspeed-testing\"",
+          "urllib3<2.0.0; extra == \"deepspeed-testing\"",
+          "libcst; extra == \"deepspeed-testing\"",
+          "rich; extra == \"deepspeed-testing\"",
+          "ty==0.0.20; extra == \"deepspeed-testing\"",
+          "tomli; extra == \"deepspeed-testing\"",
+          "transformers-mlinter==0.1.4; extra == \"deepspeed-testing\"",
+          "faiss-cpu; extra == \"deepspeed-testing\"",
+          "datasets>=2.15.0; extra == \"deepspeed-testing\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"deepspeed-testing\"",
+          "protobuf; extra == \"deepspeed-testing\"",
+          "openai>=1.98.0; extra == \"deepspeed-testing\"",
+          "pydantic>=2; extra == \"deepspeed-testing\"",
+          "uvicorn; extra == \"deepspeed-testing\"",
+          "fastapi; extra == \"deepspeed-testing\"",
+          "starlette; extra == \"deepspeed-testing\"",
+          "rich; extra == \"deepspeed-testing\"",
+          "torch>=2.5; extra == \"deepspeed-testing\"",
+          "accelerate>=1.1.0; extra == \"deepspeed-testing\"",
+          "mistral-common[image]>=1.11.7; extra == \"deepspeed-testing\"",
+          "optuna; extra == \"deepspeed-testing\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"deepspeed-testing\"",
+          "protobuf; extra == \"deepspeed-testing\"",
+          "torch>=2.5; extra == \"all\"",
+          "accelerate>=1.1.0; extra == \"all\"",
+          "torchvision; extra == \"all\"",
+          "Pillow<=15.0,>=10.0.1; extra == \"all\"",
+          "torchaudio; extra == \"all\"",
+          "librosa; extra == \"all\"",
+          "pyctcdecode>=0.4.0; extra == \"all\"",
+          "phonemizer; extra == \"all\"",
+          "av; extra == \"all\"",
+          "kernels<0.17,>=0.16.0; extra == \"all\"",
+          "timm>=1.0.23; extra == \"all\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"all\"",
+          "protobuf; extra == \"all\"",
+          "tiktoken; extra == \"all\"",
+          "blobfile; extra == \"all\"",
+          "jinja2>=3.1.0; extra == \"all\"",
+          "num2words; extra == \"all\"",
+          "mistral-common[image]>=1.11.7; extra == \"all\"",
+          "torch>=2.5; extra == \"dev\"",
+          "accelerate>=1.1.0; extra == \"dev\"",
+          "torchvision; extra == \"dev\"",
+          "Pillow<=15.0,>=10.0.1; extra == \"dev\"",
+          "torchaudio; extra == \"dev\"",
+          "librosa; extra == \"dev\"",
+          "pyctcdecode>=0.4.0; extra == \"dev\"",
+          "phonemizer; extra == \"dev\"",
+          "av; extra == \"dev\"",
+          "kernels<0.17,>=0.16.0; extra == \"dev\"",
+          "timm>=1.0.23; extra == \"dev\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"dev\"",
+          "protobuf; extra == \"dev\"",
+          "tiktoken; extra == \"dev\"",
+          "blobfile; extra == \"dev\"",
+          "jinja2>=3.1.0; extra == \"dev\"",
+          "num2words; extra == \"dev\"",
+          "mistral-common[image]>=1.11.7; extra == \"dev\"",
+          "pytest<9.0.0,>=7.2.0; extra == \"dev\"",
+          "pytest-asyncio>=1.2.0; extra == \"dev\"",
+          "pytest-random-order; extra == \"dev\"",
+          "pytest-rich; extra == \"dev\"",
+          "pytest-xdist; extra == \"dev\"",
+          "pytest-order; extra == \"dev\"",
+          "pytest-rerunfailures<16.0; extra == \"dev\"",
+          "pytest-timeout; extra == \"dev\"",
+          "pytest-env; extra == \"dev\"",
+          "timeout-decorator; extra == \"dev\"",
+          "parameterized>=0.9; extra == \"dev\"",
+          "psutil; extra == \"dev\"",
+          "dill<0.3.5; extra == \"dev\"",
+          "evaluate>=0.4.6; extra == \"dev\"",
+          "rouge-score!=0.0.7,!=0.0.8,!=0.1,!=0.1.1; extra == \"dev\"",
+          "nltk<=3.8.1; extra == \"dev\"",
+          "sacremoses; extra == \"dev\"",
+          "rjieba; extra == \"dev\"",
+          "beautifulsoup4; extra == \"dev\"",
+          "tensorboard; extra == \"dev\"",
+          "sacrebleu<2.0.0,>=1.4.12; extra == \"dev\"",
+          "filelock; extra == \"dev\"",
+          "hf-doc-builder; extra == \"dev\"",
+          "datasets>=2.15.0; extra == \"dev\"",
+          "ruff==0.14.10; extra == \"dev\"",
+          "GitPython<3.1.19; extra == \"dev\"",
+          "urllib3<2.0.0; extra == \"dev\"",
+          "libcst; extra == \"dev\"",
+          "rich; extra == \"dev\"",
+          "ty==0.0.20; extra == \"dev\"",
+          "tomli; extra == \"dev\"",
+          "transformers-mlinter==0.1.4; extra == \"dev\"",
+          "faiss-cpu; extra == \"dev\"",
+          "datasets>=2.15.0; extra == \"dev\"",
+          "sentencepiece!=0.1.92,>=0.1.91; extra == \"dev\"",
+          "protobuf; extra == \"dev\"",
+          "openai>=1.98.0; extra == \"dev\"",
+          "pydantic>=2; extra == \"dev\"",
+          "uvicorn; extra == \"dev\"",
+          "fastapi; extra == \"dev\"",
+          "starlette; extra == \"dev\"",
+          "rich; extra == \"dev\"",
+          "torch>=2.5; extra == \"dev\"",
+          "accelerate>=1.1.0; extra == \"dev\"",
+          "mistral-common[image]>=1.11.7; extra == \"dev\"",
+          "fugashi>=1.0; extra == \"dev\"",
+          "ipadic<2.0,>=1.0.0; extra == \"dev\"",
+          "unidic_lite>=1.0.7; extra == \"dev\"",
+          "unidic>=1.0.2; extra == \"dev\"",
+          "rhoknp<1.3.1,>=1.1.0; extra == \"dev\"",
+          "sudachipy>=0.6.6; extra == \"dev\"",
+          "sudachidict_core>=20220729; extra == \"dev\"",
+          "scikit-learn; extra == \"dev\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/transformers/LICENSE",
+            "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "truststore",
+        "observed_version": "0.10.5",
+        "licence": "MIT",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/truststore/LICENSE",
+            "sha256": "33be7b7e8fa4fd19b1760e1a8ed8a668bdab852c91b692dd41424bcb725a9fca"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "typer",
+        "observed_version": "0.27.2",
+        "licence": "MIT",
+        "requires_dist": [
+          "shellingham>=1.3.0",
+          "rich>=13.8.0",
+          "annotated-doc>=0.0.2",
+          "colorama; platform_system == \"Windows\""
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/typer/LICENSE",
+            "sha256": "58992cebcf8dfb6e40c4e2112ed12126c243666dca3912a3d78b7ecac4859d49"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "typing_extensions",
+        "observed_version": "4.16.0",
+        "licence": "PSF-2.0",
+        "requires_dist": [],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/typing-extensions/LICENSE",
+            "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "typing-inspection",
+        "observed_version": "0.4.4",
+        "licence": "MIT",
+        "requires_dist": [
+          "typing-extensions>=4.15.0"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/typing-inspection/LICENSE",
+            "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "uvicorn",
+        "observed_version": "0.54.0",
+        "licence": "BSD-3-Clause",
+        "requires_dist": [
+          "click>=7.0",
+          "h11>=0.8",
+          "typing-extensions>=4.0; python_version < '3.11'",
+          "httptools>=0.8.0; extra == 'standard'",
+          "python-dotenv>=0.13; extra == 'standard'",
+          "pyyaml>=5.1; extra == 'standard'",
+          "uvloop>=0.15.1; (sys_platform != 'win32' and (sys_platform != 'cygwin' and platform_python_implementation != 'PyPy')) and extra == 'standard'",
+          "watchfiles>=0.20; extra == 'standard'",
+          "websockets>=13.0; extra == 'standard'"
+        ],
+        "notices": [
+          {
+            "path": "third_party_notices/python-runtime/uvicorn/LICENSE.md",
+            "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+          }
+        ],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      },
+      {
+        "name": "z3-solver",
+        "observed_version": "5.1.0.0",
+        "licence": "MIT License",
+        "requires_dist": [
+          "importlib-resources; python_version < \"3.9\""
+        ],
+        "notices": [],
+        "metadata_source": "python-runtime",
+        "declaration_satisfied": true
+      }
+    ],
+    "unresolved": [],
+    "scope": "Observed environment closure; active platform markers and no optional extras. Receiver pip resolves its own environment."
+  },
+  "document_pack_requirements": {
+    "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/requirements-document-packs.txt",
+    "requirements": [
+      "pypdf==6.4.1"
+    ]
+  },
+  "additional_observed_environments": [
+    {
+      "environment": "serena-runtime",
+      "packages": [
+        {
+          "name": "annotated-types",
+          "observed_version": "0.8.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/annotated-types/LICENSE",
+              "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "anthropic",
+          "observed_version": "0.117.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "anyio<5,>=3.5.0",
+            "distro<2,>=1.7.0",
+            "docstring-parser<1,>=0.15",
+            "httpx<1,>=0.25.0",
+            "jiter<1,>=0.4.0",
+            "pydantic<3,>=1.9.0",
+            "sniffio",
+            "typing-extensions<5,>=4.14",
+            "aiohttp; extra == 'aiohttp'",
+            "httpx-aiohttp>=0.1.9; extra == 'aiohttp'",
+            "boto3>=1.28.57; extra == 'aws'",
+            "botocore>=1.31.57; extra == 'aws'",
+            "boto3>=1.28.57; extra == 'bedrock'",
+            "botocore>=1.31.57; extra == 'bedrock'",
+            "google-auth[requests]<3,>=2; extra == 'google-cloud'",
+            "mcp>=1.0; (python_version >= '3.10') and extra == 'mcp'",
+            "google-auth[requests]<3,>=2; extra == 'vertex'",
+            "standardwebhooks<2,>=1.0.1; extra == 'webhooks'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/anthropic/LICENSE",
+              "sha256": "8bf96984ff8bcfae7e48cae76a529e8a25317ba9e02abf7fd3cc64fdf95657a6"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "anyio",
+          "observed_version": "4.15.1",
+          "licence": "MIT",
+          "requires_dist": [
+            "exceptiongroup>=1.0.2; python_version < \"3.11\"",
+            "idna>=2.8",
+            "typing_extensions>=4.16.0; python_version < \"3.15\"",
+            "trio>=0.32.0; extra == \"trio\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/anyio/LICENSE",
+              "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "attrs",
+          "observed_version": "26.1.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/attrs/LICENSE",
+              "sha256": "882115c95dfc2af1eeb6714f8ec6d5cbcabf667caff8729f42420da63f714e9f"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "beautifulsoup4",
+          "observed_version": "4.14.2",
+          "licence": "MIT License",
+          "requires_dist": [
+            "soupsieve>1.2",
+            "typing-extensions>=4.0.0",
+            "cchardet; extra == 'cchardet'",
+            "chardet; extra == 'chardet'",
+            "charset-normalizer; extra == 'charset-normalizer'",
+            "html5lib; extra == 'html5lib'",
+            "lxml; extra == 'lxml'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/beautifulsoup4/LICENSE",
+              "sha256": "55b4d8d4b1e5bc86d10efac91b74c87bcb77526b0f5b9edaf8b9cd2adc7397b2"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "blinker",
+          "observed_version": "1.9.0",
+          "licence": "See upstream notices",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/blinker/LICENSE.txt",
+              "sha256": "9eb73a1f38597a4aa17025d2ae1be3839624c795e985d4f0e9769ce29faca467"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "bottle",
+          "observed_version": "0.13.4",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/bottle/LICENSE",
+              "sha256": "af150257b1f7cce92b6207854f2e8f90ea9ae52d7cac758d13a47bd12e2a2443"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "cattrs",
+          "observed_version": "26.2.1",
+          "licence": "MIT",
+          "requires_dist": [
+            "attrs>=25.4.0",
+            "exceptiongroup>=1.1.1; python_version < '3.11'",
+            "typing-extensions>=4.14.0",
+            "pymongo>=4.4.0; extra == 'bson'",
+            "cbor2>=5.4.6; extra == 'cbor2'",
+            "msgpack>=1.0.5; extra == 'msgpack'",
+            "msgspec>=0.21.1; (implementation_name == 'cpython') and extra == 'msgspec'",
+            "orjson>=3.11.3; (implementation_name == 'cpython') and extra == 'orjson'",
+            "pyyaml>=6.0; extra == 'pyyaml'",
+            "tomlkit>=0.11.8; extra == 'tomlkit'",
+            "tomli-w>=1.1.0; extra == 'tomllib'",
+            "tomli>=1.1.0; (python_version < '3.11') and extra == 'tomllib'",
+            "ujson>=5.10.0; extra == 'ujson'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/cattrs/LICENSE",
+              "sha256": "f5fb9d1ede37a88ca47f420c499dca0f4a05bc993e12c77d23520aad291c01bf"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "certifi",
+          "observed_version": "2026.7.22",
+          "licence": "MPL-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/certifi/LICENSE",
+              "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "cffi",
+          "observed_version": "2.1.1",
+          "licence": "MIT-0",
+          "requires_dist": [
+            "pycparser; implementation_name != \"PyPy\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/cffi/LICENSE",
+              "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "charset-normalizer",
+          "observed_version": "3.5.1",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/charset-normalizer/LICENSE",
+              "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "click",
+          "observed_version": "8.5.0",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/click/LICENSE.txt",
+              "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "clr_loader",
+          "observed_version": "0.3.1",
+          "licence": "See upstream notices",
+          "requires_dist": [
+            "cffi>=1.17"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/clr-loader/LICENSE",
+              "sha256": "dd6bdca10cdc3b24c6b0b6cef5fd611b7feb6917f127833283ddcdb310d3b453"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "colorama",
+          "observed_version": "0.4.6",
+          "licence": "See upstream notices",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/colorama/LICENSE.txt",
+              "sha256": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "cryptography",
+          "observed_version": "50.0.0",
+          "licence": "Apache-2.0 OR BSD-3-Clause",
+          "requires_dist": [
+            "cffi>=2.0.0 ; platform_python_implementation != 'PyPy'",
+            "typing-extensions>=4.13.2 ; python_full_version < '3.11'",
+            "bcrypt>=3.1.5 ; extra == 'ssh'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/cryptography/LICENSE",
+              "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/cryptography/LICENSE.APACHE",
+              "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/cryptography/LICENSE.BSD",
+              "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "distro",
+          "observed_version": "1.9.0",
+          "licence": "Apache License, Version 2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/distro/LICENSE",
+              "sha256": "cb5e8e7e5f4a3988e1063c142c60dc2df75605f4c46515e776e3aca6df976e14"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "docstring_parser",
+          "observed_version": "0.17.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "pre-commit>=2.16.0; (python_version >= '3.9') and extra == 'dev'",
+            "pydoctor>=25.4.0; extra == 'dev'",
+            "pytest; extra == 'dev'",
+            "pydoctor>=25.4.0; extra == 'docs'",
+            "pytest; extra == 'test'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/docstring-parser/LICENSE.md",
+              "sha256": "dfe514a337ae8417abd31a8af707bbd6172b03e5430bb083e145899ea97a3eea"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "dotenv",
+          "observed_version": "0.9.9",
+          "licence": "UNKNOWN",
+          "requires_dist": [
+            "python-dotenv"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/dotenv/LICENSE",
+              "sha256": "50337d8262c1d2dc3f70ad564393ce06023922ed7706de247fd55232bae327b7"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "filelock",
+          "observed_version": "3.25.2",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/filelock/LICENSE",
+              "sha256": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "Flask",
+          "observed_version": "3.1.3",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "blinker>=1.9.0",
+            "click>=8.1.3",
+            "importlib-metadata>=3.6.0; python_version < '3.10'",
+            "itsdangerous>=2.2.0",
+            "jinja2>=3.1.2",
+            "markupsafe>=2.1.1",
+            "werkzeug>=3.1.0",
+            "asgiref>=3.2 ; extra == \"async\"",
+            "python-dotenv ; extra == \"dotenv\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/flask/LICENSE.txt",
+              "sha256": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "h11",
+          "observed_version": "0.16.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/h11/LICENSE.txt",
+              "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "httpcore",
+          "observed_version": "1.0.9",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "certifi",
+            "h11>=0.16",
+            "anyio<5.0,>=4.0; extra == 'asyncio'",
+            "h2<5,>=3; extra == 'http2'",
+            "socksio==1.*; extra == 'socks'",
+            "trio<1.0,>=0.22.0; extra == 'trio'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/httpcore/LICENSE.md",
+              "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "httpx",
+          "observed_version": "0.28.1",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "anyio",
+            "certifi",
+            "httpcore==1.*",
+            "idna",
+            "brotli; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+            "brotlicffi; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+            "click==8.*; extra == 'cli'",
+            "pygments==2.*; extra == 'cli'",
+            "rich<14,>=10; extra == 'cli'",
+            "h2<5,>=3; extra == 'http2'",
+            "socksio==1.*; extra == 'socks'",
+            "zstandard>=0.18.0; extra == 'zstd'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/httpx/LICENSE.md",
+              "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "httpx-sse",
+          "observed_version": "0.4.3",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/httpx-sse/LICENSE",
+              "sha256": "beec67e4ee83a7af26f242bed9987aa863d6d2dfb776106aa2360c4187f31901"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "idna",
+          "observed_version": "3.20",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "ruff >= 0.16.0 ; extra == \"all\"",
+            "mypy >= 1.11.2 ; extra == \"all\"",
+            "ty >= 0.0.37 ; extra == \"all\"",
+            "pytest >= 8.3.2 ; extra == \"all\"",
+            "hypothesis >= 6.141.1 ; extra == \"all\"",
+            "coverage >= 7.10.0 ; extra == \"all\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/idna/LICENSE.md",
+              "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "itsdangerous",
+          "observed_version": "2.2.0",
+          "licence": "See upstream notices",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/itsdangerous/LICENSE.txt",
+              "sha256": "63af09891b6be8ad1a4252ed43af0f4efba7fc948e228367bed7f3c5ae0b09d7"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "Jinja2",
+          "observed_version": "3.1.6",
+          "licence": "See upstream notices",
+          "requires_dist": [
+            "MarkupSafe>=2.0",
+            "Babel>=2.7 ; extra == \"i18n\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/jinja2/LICENSE.txt",
+              "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "jiter",
+          "observed_version": "0.17.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/jiter/LICENSE",
+              "sha256": "e65c152aa65deaaa52019855bf1bbce4a0d592a048cb523b6ca691965741241e"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "joblib",
+          "observed_version": "1.5.1",
+          "licence": "BSD 3-Clause",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/joblib/LICENSE.txt",
+              "sha256": "42612911c1872c5e4b43f6ae0e8ee59467cd350332241cf72ce90640264fae6a"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "jsonschema",
+          "observed_version": "4.26.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "attrs>=22.2.0",
+            "jsonschema-specifications>=2023.03.6",
+            "referencing>=0.28.4",
+            "rpds-py>=0.25.0",
+            "fqdn; extra == 'format'",
+            "idna; extra == 'format'",
+            "isoduration; extra == 'format'",
+            "jsonpointer>1.13; extra == 'format'",
+            "rfc3339-validator; extra == 'format'",
+            "rfc3987; extra == 'format'",
+            "uri-template; extra == 'format'",
+            "webcolors>=1.11; extra == 'format'",
+            "fqdn; extra == 'format-nongpl'",
+            "idna; extra == 'format-nongpl'",
+            "isoduration; extra == 'format-nongpl'",
+            "jsonpointer>1.13; extra == 'format-nongpl'",
+            "rfc3339-validator; extra == 'format-nongpl'",
+            "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+            "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+            "uri-template; extra == 'format-nongpl'",
+            "webcolors>=24.6.0; extra == 'format-nongpl'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/jsonschema/COPYING",
+              "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "jsonschema-specifications",
+          "observed_version": "2025.9.1",
+          "licence": "MIT",
+          "requires_dist": [
+            "referencing>=0.31.0"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/jsonschema-specifications/COPYING",
+              "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "lsprotocol",
+          "observed_version": "2025.0.0",
+          "licence": "See upstream notices",
+          "requires_dist": [
+            "attrs>=21.3.0",
+            "cattrs!=23.2.1"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/lsprotocol/LICENSE",
+              "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "MarkupSafe",
+          "observed_version": "3.0.3",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/markupsafe/LICENSE.txt",
+              "sha256": "4631ec0db5fd90a547e336817264c6798214338146f8ac94b4a57f96ee8c9ec4"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "mcp",
+          "observed_version": "1.28.1",
+          "licence": "MIT",
+          "requires_dist": [
+            "anyio>=4.5",
+            "httpx-sse>=0.4",
+            "httpx<1.0.0,>=0.27.1",
+            "jsonschema>=4.20.0",
+            "pydantic-settings>=2.5.2",
+            "pydantic<3.0.0,>=2.11.0; python_version < '3.14'",
+            "pydantic<3.0.0,>=2.12.0; python_version >= '3.14'",
+            "pyjwt[crypto]>=2.10.1",
+            "python-multipart>=0.0.9",
+            "pywin32>=310; sys_platform == 'win32' and python_version < '3.14'",
+            "pywin32>=311; sys_platform == 'win32' and python_version >= '3.14'",
+            "sse-starlette>=1.6.1",
+            "starlette>=0.27; python_version < '3.14'",
+            "starlette>=0.48.0; python_version >= '3.14'",
+            "typing-extensions>=4.9.0",
+            "typing-inspection>=0.4.1",
+            "uvicorn>=0.31.1; sys_platform != 'emscripten'",
+            "python-dotenv>=1.0.0; extra == 'cli'",
+            "typer>=0.16.0; extra == 'cli'",
+            "rich>=13.9.4; extra == 'rich'",
+            "websockets>=15.0.1; extra == 'ws'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/mcp/LICENSE",
+              "sha256": "5e13dbbc1d120fc2a03cecde7c91424ae2d7de11b63d58ded2f4431e261ee50d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "mslex",
+          "observed_version": "1.3.0",
+          "licence": "Apache Software License 2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/mslex/LICENSE",
+              "sha256": "9fbd1e8a67d2f2934794bbd621ca5714ce4a66bbc0a3a914f068ad6ad84d8d7a"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "oslex",
+          "observed_version": "2.0.0",
+          "licence": "See upstream notices",
+          "requires_dist": [
+            "mslex<2,>=1.3.0"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/oslex/LICENSE",
+              "sha256": "65707cb461d018de80218fb1c4c51c37ad0333e580e57bac98ce89940ad3a66d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "overrides",
+          "observed_version": "7.7.0",
+          "licence": "Apache License, Version 2.0",
+          "requires_dist": [
+            "typing ; python_version < \"3.5\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/overrides/LICENSE",
+              "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pathspec",
+          "observed_version": "0.12.1",
+          "licence": "See upstream notices",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pathspec/LICENSE",
+              "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pillow",
+          "observed_version": "12.3.0",
+          "licence": "MIT-CMU",
+          "requires_dist": [
+            "furo; extra == \"docs\"",
+            "olefile; extra == \"docs\"",
+            "sphinx>=8.2; extra == \"docs\"",
+            "sphinx-autobuild; extra == \"docs\"",
+            "sphinx-copybutton; extra == \"docs\"",
+            "sphinx-inline-tabs; extra == \"docs\"",
+            "sphinxext-opengraph; extra == \"docs\"",
+            "olefile; extra == \"fpx\"",
+            "olefile; extra == \"mic\"",
+            "arro3-compute; extra == \"test-arrow\"",
+            "arro3-core; extra == \"test-arrow\"",
+            "nanoarrow; extra == \"test-arrow\"",
+            "pyarrow; extra == \"test-arrow\"",
+            "coverage>=7.4.2; extra == \"tests\"",
+            "defusedxml; extra == \"tests\"",
+            "markdown2; extra == \"tests\"",
+            "olefile; extra == \"tests\"",
+            "packaging; extra == \"tests\"",
+            "pytest; extra == \"tests\"",
+            "pytest-cov; extra == \"tests\"",
+            "pytest-timeout; extra == \"tests\"",
+            "pytest-xdist; extra == \"tests\"",
+            "setuptools; extra == \"tests\"",
+            "trove-classifiers>=2024.10.12; extra == \"tests\"",
+            "defusedxml; extra == \"xmp\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pillow/LICENSE",
+              "sha256": "4f7866a74802c6326f81faff59a56546b6aec2b10b91973e0e9308de95e79857"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "proxy_tools",
+          "observed_version": "0.1.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "psutil",
+          "observed_version": "7.0.0",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "pytest ; extra == 'dev'",
+            "pytest-xdist ; extra == 'dev'",
+            "setuptools ; extra == 'dev'",
+            "pywin32 ; extra == 'dev'",
+            "wheel ; extra == 'dev'",
+            "wmi ; extra == 'dev'",
+            "abi3audit ; extra == 'dev'",
+            "black ==24.10.0 ; extra == 'dev'",
+            "check-manifest ; extra == 'dev'",
+            "coverage ; extra == 'dev'",
+            "packaging ; extra == 'dev'",
+            "pylint ; extra == 'dev'",
+            "pyperf ; extra == 'dev'",
+            "pypinfo ; extra == 'dev'",
+            "pytest-cov ; extra == 'dev'",
+            "requests ; extra == 'dev'",
+            "rstcheck ; extra == 'dev'",
+            "ruff ; extra == 'dev'",
+            "sphinx ; extra == 'dev'",
+            "sphinx-rtd-theme ; extra == 'dev'",
+            "toml-sort ; extra == 'dev'",
+            "twine ; extra == 'dev'",
+            "virtualenv ; extra == 'dev'",
+            "vulture ; extra == 'dev'",
+            "pyreadline ; extra == 'dev'",
+            "pdbpp ; extra == 'dev'",
+            "pytest ; extra == 'test'",
+            "pytest-xdist ; extra == 'test'",
+            "setuptools ; extra == 'test'",
+            "pywin32 ; extra == 'test'",
+            "wheel ; extra == 'test'",
+            "wmi ; extra == 'test'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/psutil/LICENSE",
+              "sha256": "c7adc4d5d1337a548b967421f1fbe258b93033a0417708fd6f4e38f8ecbceb80"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pycparser",
+          "observed_version": "3.0",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pycparser/LICENSE",
+              "sha256": "0c846399369ea76ddd7b5c44fe6d16497415fcf015f5cbb508c24bf98b81c5b1"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pydantic",
+          "observed_version": "2.12.5",
+          "licence": "MIT",
+          "requires_dist": [
+            "annotated-types>=0.6.0",
+            "pydantic-core==2.41.5",
+            "typing-extensions>=4.14.1",
+            "typing-inspection>=0.4.2",
+            "email-validator>=2.0.0; extra == 'email'",
+            "tzdata; (python_version >= '3.9' and platform_system == 'Windows') and extra == 'timezone'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pydantic/LICENSE",
+              "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pydantic_core",
+          "observed_version": "2.41.5",
+          "licence": "MIT",
+          "requires_dist": [
+            "typing-extensions>=4.14.1"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pydantic-core/LICENSE",
+              "sha256": "fbe7f615f18d135c07000e5a86325db27f42c7729699ef166ac1f7a3f4586bf4"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pydantic-settings",
+          "observed_version": "2.15.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "pydantic>=2.7.0",
+            "python-dotenv>=0.21.0",
+            "typing-inspection>=0.4.0",
+            "boto3>=1.35.0; extra == 'aws-secrets-manager'",
+            "azure-identity>=1.16.0; extra == 'azure-key-vault'",
+            "azure-keyvault-secrets>=4.8.0; extra == 'azure-key-vault'",
+            "google-cloud-secret-manager>=2.23.1; extra == 'gcp-secret-manager'",
+            "tomli>=2.0.1; extra == 'toml'",
+            "pyyaml>=6.0.1; extra == 'yaml'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pydantic-settings/LICENSE",
+              "sha256": "eb355a753e020346d33d83bf9769135b89fc610568ac531a01c295bcee7fd998"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pygls",
+          "observed_version": "2.1.1",
+          "licence": "Apache-2.0",
+          "requires_dist": [
+            "attrs (>=24.3.0)",
+            "cattrs (>=23.1.2)",
+            "lsprotocol (==2025.0.0)",
+            "websockets (>=13.0) ; extra == \"ws\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pygls/LICENSE.txt",
+              "sha256": "6f4915c6bf1a75bc611c318cf2de93de358b31b409ed02eb9e0c245a79d60a5f"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "PyJWT",
+          "observed_version": "2.15.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "typing_extensions>=4.0; python_version < \"3.11\"",
+            "cryptography>=3.4.0; extra == \"crypto\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pyjwt/LICENSE",
+              "sha256": "797a7a20231d4c433e9f1911db1731d06b5828b98f499819a034f7c0f56f5ce5"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pystray",
+          "observed_version": "0.19.5",
+          "licence": "LGPLv3",
+          "requires_dist": [
+            "Pillow",
+            "six",
+            "pyobjc-framework-Quartz (>=7.0) ; sys_platform == \"darwin\"",
+            "python-xlib (>=0.17) ; sys_platform == \"linux\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pystray/COPYING",
+              "sha256": "1e4d0c2eb111b851de12d7b2737195b950fae3620d2a23a474ce8d46e1d2e4b6"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pystray/COPYING.LGPL",
+              "sha256": "e583ee8a64cd2ae744422bf76a1295838acae3698347f3a2af07462ddfaf0d2d"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "python-dotenv",
+          "observed_version": "1.2.2",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "click>=5.0; extra == \"cli\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/python-dotenv/LICENSE",
+              "sha256": "80619b7049f08c81683ad0e01f08f257a840652dd71ee83146d36658c7d2c2b9"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "python-multipart",
+          "observed_version": "0.0.31",
+          "licence": "Apache-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/python-multipart/LICENSE.txt",
+              "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pythonnet",
+          "observed_version": "3.1.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "clr_loader<0.4.0,>=0.3.1"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pythonnet/LICENSE",
+              "sha256": "e1dc3a6ff017a6800dc27a7220500f512b95fbcd996d38ebbbff85c693245369"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pywebview",
+          "observed_version": "6.2",
+          "licence": "See retained licence texts",
+          "requires_dist": [
+            "pythonnet; sys_platform == \"win32\"",
+            "pyobjc-core>=9.0; sys_platform == \"darwin\"",
+            "pyobjc-framework-Cocoa>=9.0; sys_platform == \"darwin\"",
+            "pyobjc-framework-Quartz>=9.0; sys_platform == \"darwin\"",
+            "pyobjc-framework-WebKit>=9.0; sys_platform == \"darwin\"",
+            "pyobjc-framework-security>=9.0; sys_platform == \"darwin\"",
+            "pyobjc-framework-UniformTypeIdentifiers>=9.0; sys_platform == \"darwin\"",
+            "QtPy; sys_platform == \"openbsd6\"",
+            "importlib_resources; python_version < \"3.9\"",
+            "proxy_tools",
+            "bottle",
+            "typing_extensions",
+            "cefpython3; extra == \"cef\"",
+            "PyGObject==3.50.0; extra == \"gtk\"",
+            "PyGObject-stubs; extra == \"gtk\"",
+            "QtPy; extra == \"pyside2\"",
+            "PySide2; extra == \"pyside2\"",
+            "QtPy; extra == \"pyside6\"",
+            "PySide6; extra == \"pyside6\"",
+            "QtPy; extra == \"qt\"",
+            "PyQt6; extra == \"qt\"",
+            "PyQt6-WebEngine; extra == \"qt\"",
+            "QtPy; extra == \"qt5\"",
+            "PyQt5; extra == \"qt5\"",
+            "pyqtwebengine; extra == \"qt5\"",
+            "QtPy; extra == \"qt6\"",
+            "PyQt6; extra == \"qt6\"",
+            "PyQt6-WebEngine; extra == \"qt6\"",
+            "jnius; extra == \"android\"",
+            "cryptography; extra == \"ssl\"",
+            "ruff; extra == \"dev\"",
+            "pre-commit; extra == \"dev\"",
+            "pytest; extra == \"dev\"",
+            "build; extra == \"dev\"",
+            "twine; extra == \"dev\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pywebview/LICENSE",
+              "sha256": "4a988dd3598832cd3653de20dc33cb677d0fb53ab5551c879ca31280ae653675"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pywin32",
+          "observed_version": "312",
+          "licence": "PSF",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/license.txt",
+              "sha256": "5ea2f23c7f00c3006bacf267183e816d8d4b6dc95ea57a4ddb0ff81de6d8719e"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/fad39c18fc-License.txt",
+              "sha256": "fad39c18fc3825fa278db1c86fd52cf88d7c525b3c2fbf7817fa383cbae4d423"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/LICENSE",
+              "sha256": "1c4cf44d2fb8bf2d10214d6da80cc9e05502824cc4460f35be4c7bcb4cde53da"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/a74d826efb-License.txt",
+              "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/57ec79bbea-License.txt",
+              "sha256": "57ec79bbeab4fd1cf7460a7ad450d2ab01471810459aeae9e75e4c66b472095f"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/a0fa1e7b8a-LICENSE.txt",
+              "sha256": "a0fa1e7b8a4230055685e796548ac084a6c0eea395294574093bba72efd9191b"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/pywin32/a74d826efb-License.txt",
+              "sha256": "a74d826efb242db087b850348e20abbfd591b51e2081f2048735290913872924"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "PyYAML",
+          "observed_version": "6.0.2",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/pyyaml/LICENSE",
+              "sha256": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "referencing",
+          "observed_version": "0.37.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "attrs>=22.2.0",
+            "rpds-py>=0.7.0",
+            "typing-extensions>=4.4.0; python_version < '3.13'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/referencing/COPYING",
+              "sha256": "42dcd63495f87b4eb7c7757afa379bb55a53f94afd7a5f657d9adf57236e515c"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "regex",
+          "observed_version": "2026.2.28",
+          "licence": "Apache-2.0 AND CNRI-Python",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/regex/LICENSE.txt",
+              "sha256": "3d220c06594b826bbabf110312f60f385f99e57e529fa4b9e536f79091f8b4c7"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "requests",
+          "observed_version": "2.33.0",
+          "licence": "Apache-2.0",
+          "requires_dist": [
+            "charset_normalizer<4,>=2",
+            "idna<4,>=2.5",
+            "urllib3<3,>=1.26",
+            "certifi>=2023.5.7",
+            "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+            "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\"",
+            "pytest-httpbin==2.1.0; extra == \"test\"",
+            "pytest-cov; extra == \"test\"",
+            "pytest-mock; extra == \"test\"",
+            "pytest-xdist; extra == \"test\"",
+            "PySocks!=1.5.7,>=1.5.6; extra == \"test\"",
+            "pytest>=3; extra == \"test\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/requests/LICENSE",
+              "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/requests/NOTICE",
+              "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "rpds-py",
+          "observed_version": "2026.6.3",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/rpds-py/LICENSE",
+              "sha256": "8bcb72c82ea8ae74802293c41d93ad7d51434001b0ae45a603a5af0f507aee0a"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "ruamel.yaml",
+          "observed_version": "0.18.14",
+          "licence": "MIT license",
+          "requires_dist": [
+            "ruamel.yaml.clib>=0.2.7; platform_python_implementation == \"CPython\" and python_version < \"3.14\"",
+            "ruamel.yaml.jinja2>=0.2; extra == \"jinja2\"",
+            "ryd; extra == \"docs\"",
+            "mercurial>5.7; extra == \"docs\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/ruamel-yaml/LICENSE",
+              "sha256": "0ce9ad6a9d4f0829296a72c77d07795dd67f42751e2922be56c051d39ae1c011"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "ruamel.yaml.clib",
+          "observed_version": "0.2.15",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/ruamel-yaml-clib/LICENSE",
+              "sha256": "2d2ea7d4acbd8ffc966ae347aa8a3db58c6740019ec58fcd36ef8454cef8bc50"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "sensai-utils",
+          "observed_version": "1.5.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "typing-extensions>=4.6"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/sensai-utils/LICENSE",
+              "sha256": "092ac1a358bfb415febb1040cedbc3d32f36e0ecf04488277289a354937f93aa"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "serena-agent",
+          "observed_version": "1.7.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "anthropic==0.117.0",
+            "beautifulsoup4==4.14.2",
+            "cryptography==50.0.0",
+            "docstring-parser==0.17.0",
+            "dotenv==0.9.9",
+            "filelock==3.25.2",
+            "flask==3.1.3",
+            "jinja2==3.1.6",
+            "joblib==1.5.1",
+            "lsprotocol==2025.0.0",
+            "mcp==1.28.1",
+            "oslex==2.0.0",
+            "overrides==7.7.0",
+            "pathspec==0.12.1",
+            "psutil==7.0.0",
+            "pydantic==2.12.5",
+            "pygls==2.1.1",
+            "pystray==0.19.5",
+            "python-dotenv==1.2.2",
+            "python-multipart==0.0.31",
+            "pythonnet==3.1.0; sys_platform == 'win32'",
+            "pywebview==6.2",
+            "pyyaml==6.0.2",
+            "regex==2026.2.28",
+            "requests==2.33.0",
+            "ruamel-yaml==0.18.14",
+            "sensai-utils==1.5.0",
+            "starlette==1.3.1",
+            "tiktoken==0.12.0",
+            "tqdm==4.67.1",
+            "types-pyyaml==6.0.12.20250516",
+            "urllib3==2.7.0",
+            "werkzeug==3.1.7",
+            "agno==2.6.6; extra == 'agno'",
+            "sqlalchemy==2.0.41; extra == 'agno'",
+            "jinja2==3.1.6; extra == 'dev'",
+            "jupyter-book==1.0.4.post1; extra == 'dev'",
+            "poethepoet==0.36.0; extra == 'dev'",
+            "pyasn1==0.6.4; extra == 'dev'",
+            "pyinstrument==5.1.1; extra == 'dev'",
+            "pyjwt==2.12.0; extra == 'dev'",
+            "pytest-timeout==2.4.0; extra == 'dev'",
+            "pytest-xdist==3.8.0; extra == 'dev'",
+            "pytest==8.4.1; extra == 'dev'",
+            "ruff==0.12.5; extra == 'dev'",
+            "sphinx-book-theme==1.1.4; extra == 'dev'",
+            "sphinx-rtd-theme==2.0.0; extra == 'dev'",
+            "sphinx-toolbox==3.7.0; extra == 'dev'",
+            "sphinx==7.4.7; extra == 'dev'",
+            "syrupy==4.9.1; extra == 'dev'",
+            "toml-sort==0.24.2; extra == 'dev'",
+            "tornado==6.5.7; extra == 'dev'",
+            "ty==0.0.24; extra == 'dev'",
+            "types-pyyaml==6.0.12.20250516; extra == 'dev'",
+            "types-requests==2.32.4.20250809; extra == 'dev'",
+            "wheel==0.46.3; extra == 'dev'",
+            "google-genai==1.27.0; extra == 'google'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/serena-agent/LICENSE",
+              "sha256": "16017e50562bb112006f6f32d17ca989e0e573b011bd6790b642018b1c195b0c"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "six",
+          "observed_version": "1.17.0",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/six/LICENSE",
+              "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "sniffio",
+          "observed_version": "1.3.1",
+          "licence": "MIT OR Apache-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/sniffio/LICENSE",
+              "sha256": "652c878488d1456361e08c3f8607fd7ba59892a14103d15cce4ff93c85b5cc8b"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/sniffio/LICENSE.APACHE2",
+              "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+            },
+            {
+              "path": "third_party_notices/serena-runtime/sniffio/LICENSE.MIT",
+              "sha256": "3e6dae555eb92787fc82d1d48355677f454c7f65aeb38d3f9e72bf9a3daf034b"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "soupsieve",
+          "observed_version": "2.10",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/soupsieve/LICENSE.md",
+              "sha256": "76a0acdb98c3a63681e20b6f096699ef8cad5fb35d56eef8387e0fa71d797a9a"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "sse-starlette",
+          "observed_version": "3.4.11",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "starlette>=0.49.1",
+            "anyio>=4.7.0",
+            "uvicorn>=0.34.0; extra == \"examples\"",
+            "fastapi>=0.115.12; extra == \"examples\"",
+            "pydantic>=2; extra == \"examples\"",
+            "sqlalchemy[asyncio]>=2.0.41; extra == \"examples-db\"",
+            "aiosqlite>=0.21.0; extra == \"examples-db\"",
+            "uvicorn>=0.34.0; extra == \"uvicorn\"",
+            "granian>=2.3.1; extra == \"granian\"",
+            "daphne>=4.2.0; extra == \"daphne\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/sse-starlette/LICENSE",
+              "sha256": "80af6bfccbebd2c14d4aab96695cab9950e177190cc80f5ef819e99996883e8e"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "starlette",
+          "observed_version": "1.3.1",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "anyio<5,>=3.6.2",
+            "typing-extensions>=4.10.0; python_version < '3.13'",
+            "httpx2>=2.0.0; extra == 'full'",
+            "httpx<0.29.0,>=0.27.0; extra == 'full'",
+            "itsdangerous; extra == 'full'",
+            "jinja2; extra == 'full'",
+            "python-multipart>=0.0.18; extra == 'full'",
+            "pyyaml; extra == 'full'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/starlette/LICENSE.md",
+              "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "tiktoken",
+          "observed_version": "0.12.0",
+          "licence": "See retained licence texts",
+          "requires_dist": [
+            "regex>=2022.1.18",
+            "requests>=2.26.0",
+            "blobfile>=2; extra == \"blobfile\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/tiktoken/LICENSE",
+              "sha256": "258463fc3788f1f9b6a3f1820d8a87481ac24018d53167597e25d3e9031851ca"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "tqdm",
+          "observed_version": "4.67.1",
+          "licence": "MPL-2.0 AND MIT",
+          "requires_dist": [
+            "colorama; platform_system == \"Windows\"",
+            "pytest>=6; extra == \"dev\"",
+            "pytest-cov; extra == \"dev\"",
+            "pytest-timeout; extra == \"dev\"",
+            "pytest-asyncio>=0.24; extra == \"dev\"",
+            "nbval; extra == \"dev\"",
+            "requests; extra == \"discord\"",
+            "slack-sdk; extra == \"slack\"",
+            "requests; extra == \"telegram\"",
+            "ipywidgets>=6; extra == \"notebook\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/tqdm/LICENCE",
+              "sha256": "dc33252e829015e3b150086fb9b3a40f6ad6fb32c2f4610ce812fa677d35986a"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "types-PyYAML",
+          "observed_version": "6.0.12.20250516",
+          "licence": "Apache-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/types-pyyaml/LICENSE",
+              "sha256": "295f8538c94ae5c3043301cf7cff1c852dab6a786a8ddee471e061b40d5ecabe"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "typing_extensions",
+          "observed_version": "4.16.0",
+          "licence": "PSF-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/typing-extensions/LICENSE",
+              "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "typing-inspection",
+          "observed_version": "0.4.4",
+          "licence": "MIT",
+          "requires_dist": [
+            "typing-extensions>=4.15.0"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/typing-inspection/LICENSE",
+              "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "urllib3",
+          "observed_version": "2.7.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "brotli>=1.2.0; (platform_python_implementation == 'CPython') and extra == 'brotli'",
+            "brotlicffi>=1.2.0.0; (platform_python_implementation != 'CPython') and extra == 'brotli'",
+            "h2<5,>=4; extra == 'h2'",
+            "pysocks!=1.5.7,<2.0,>=1.5.6; extra == 'socks'",
+            "backports-zstd>=1.0.0; (python_version < '3.14') and extra == 'zstd'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/urllib3/LICENSE.txt",
+              "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "uvicorn",
+          "observed_version": "0.54.0",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "click>=7.0",
+            "h11>=0.8",
+            "typing-extensions>=4.0; python_version < '3.11'",
+            "httptools>=0.8.0; extra == 'standard'",
+            "python-dotenv>=0.13; extra == 'standard'",
+            "pyyaml>=5.1; extra == 'standard'",
+            "uvloop>=0.15.1; (sys_platform != 'win32' and (sys_platform != 'cygwin' and platform_python_implementation != 'PyPy')) and extra == 'standard'",
+            "watchfiles>=0.20; extra == 'standard'",
+            "websockets>=13.0; extra == 'standard'"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/uvicorn/LICENSE.md",
+              "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "Werkzeug",
+          "observed_version": "3.1.7",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "markupsafe>=2.1.1",
+            "watchdog>=2.3 ; extra == \"watchdog\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/serena-runtime/werkzeug/LICENSE.txt",
+              "sha256": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+            }
+          ],
+          "metadata_source": "serena-runtime",
+          "declaration_satisfied": true
+        }
+      ],
+      "unresolved": [],
+      "scope": "Observed environment closure; active platform markers and no optional extras. Receiver pip resolves its own environment."
+    },
+    {
+      "environment": "reporting-runtime",
+      "packages": [
+        {
+          "name": "charset-normalizer",
+          "observed_version": "3.5.2",
+          "licence": "MIT",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/charset-normalizer/LICENSE",
+              "sha256": "18577485d3704f1a479ded8e573c0976cfed315fd2fd17983fa988da4c2f70d1"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "lxml",
+          "observed_version": "6.1.1",
+          "licence": "BSD-3-Clause",
+          "requires_dist": [
+            "cssselect>=0.7; extra == \"cssselect\"",
+            "html5lib; extra == \"html5\"",
+            "BeautifulSoup4; extra == \"htmlsoup\"",
+            "lxml_html_clean; extra == \"html-clean\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/lxml/LICENSE.txt",
+              "sha256": "e7c3ce8d76331b0101cc46790ab43958ea90a364bcf962ed8763d5a818340e69"
+            },
+            {
+              "path": "third_party_notices/reporting-runtime/lxml/LICENSES.txt",
+              "sha256": "ce53f508d0cb88bdb4621e236ca34881a3fa1805f97dfccf38960128a4e2ead9"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "pillow",
+          "observed_version": "13.0.0",
+          "licence": "MIT-CMU",
+          "requires_dist": [
+            "furo; extra == \"docs\"",
+            "olefile; extra == \"docs\"",
+            "sphinx>=8.2; extra == \"docs\"",
+            "sphinx-autobuild; extra == \"docs\"",
+            "sphinx-copybutton; extra == \"docs\"",
+            "sphinx-inline-tabs; extra == \"docs\"",
+            "sphinxext-opengraph; extra == \"docs\"",
+            "olefile; extra == \"fpx\"",
+            "olefile; extra == \"mic\"",
+            "arro3-compute; extra == \"test-arrow\"",
+            "arro3-core; extra == \"test-arrow\"",
+            "nanoarrow; extra == \"test-arrow\"",
+            "pyarrow; extra == \"test-arrow\"",
+            "coverage>=7.4.2; extra == \"tests\"",
+            "defusedxml; extra == \"tests\"",
+            "markdown2; extra == \"tests\"",
+            "olefile; extra == \"tests\"",
+            "packaging; extra == \"tests\"",
+            "psutil; (sys_platform == \"linux\" or sys_platform == \"darwin\") and extra == \"tests\"",
+            "pytest; extra == \"tests\"",
+            "pytest-cov; extra == \"tests\"",
+            "pytest-timeout; extra == \"tests\"",
+            "pytest-xdist; extra == \"tests\"",
+            "setuptools; extra == \"tests\"",
+            "trove-classifiers>=2024.10.12; extra == \"tests\"",
+            "defusedxml; extra == \"xmp\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/pillow/LICENSE",
+              "sha256": "09d035982932aa7d5055ac176b5f5db021a15e95fd4144c9374fc1cbea50c992"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "python-docx",
+          "observed_version": "1.2.0",
+          "licence": "MIT",
+          "requires_dist": [
+            "lxml>=3.1.0",
+            "typing_extensions>=4.9.0"
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/python-docx/LICENSE",
+              "sha256": "7652f271e46d0d533e9dc463f3b5fcbdcacf4d6a9c8d6b554d15efd0f37f6132"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "reportlab",
+          "observed_version": "4.4.9",
+          "licence": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+          "requires_dist": [
+            "pillow>=9.0.0",
+            "charset-normalizer",
+            "rl_accel<1.1,>=0.9.0; extra == \"accel\"",
+            "rl_renderPM<4.1,>=4.0.3; extra == \"renderpm\"",
+            "rlPyCairo<1,>=0.2.0; extra == \"pycairo\"",
+            "freetype-py<2.4,>=2.3.0; extra == \"pycairo\"",
+            "rlbidi; extra == \"bidi\"",
+            "uharfbuzz; extra == \"shaping\""
+          ],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/reportlab/LICENSE",
+              "sha256": "ef831761646313921375fc2cb888e8eeaf7da213d0b92852c10c42f3a0b4d138"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        },
+        {
+          "name": "typing_extensions",
+          "observed_version": "4.16.0",
+          "licence": "PSF-2.0",
+          "requires_dist": [],
+          "notices": [
+            {
+              "path": "third_party_notices/reporting-runtime/typing-extensions/LICENSE",
+              "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+            }
+          ],
+          "metadata_source": "reporting-runtime",
+          "declaration_satisfied": true
+        }
+      ],
+      "unresolved": [],
+      "scope": "Observed environment closure; active platform markers and no optional extras. Receiver pip resolves its own environment."
+    }
+  ],
+  "external_tools": [
+    {
+      "name": "CPython",
+      "requirement": "3.12 x64",
+      "role": "Receiver setup and runtime",
+      "delivery": "Receiver installation"
+    },
+    {
+      "name": "uv / uvx",
+      "requirement": "Available on PATH",
+      "role": "Isolated Serena and language-server installation",
+      "delivery": "Receiver installation"
+    },
+    {
+      "name": "Codex",
+      "requirement": "Desktop/CLI supporting local plugin marketplaces and hooks",
+      "role": "Codex host path",
+      "delivery": "Receiver installation"
+    },
+    {
+      "name": "OpenCode",
+      "requirement": "@opencode/cli 2.x native plugin API; source reference 2.4.1",
+      "role": "OpenCode host path",
+      "delivery": "Receiver installation",
+      "upstream": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "name": "Serena",
+      "requirement": "serena-agent==1.7.0",
+      "role": "One guarded HTTP source-navigation service",
+      "delivery": "Installed by setup",
+      "upstream": "https://github.com/oraios/serena"
+    },
+    {
+      "name": "Pyright",
+      "requirement": "pyright==1.1.403",
+      "role": "Python language server",
+      "delivery": "uvx on demand"
+    },
+    {
+      "name": "orx and LaTeX",
+      "requirement": "orx-paper-compatible authoring and a working TeX distribution",
+      "role": "Manuscript authoring/compilation",
+      "delivery": "Optional receiver installation"
+    },
+    {
+      "name": "OpenModelica",
+      "requirement": "omc executable and domain-required Modelica libraries",
+      "role": "Modelica experiments",
+      "delivery": "Optional receiver installation"
+    },
+    {
+      "name": "MiniZinc and backend solver",
+      "requirement": "See bundled MCP-solver mzn extra",
+      "role": "MiniZinc solver path",
+      "delivery": "Optional receiver installation"
+    },
+    {
+      "name": "Secure MCP Tunnel client",
+      "requirement": "Compatible tunnel-client with receiver-owned tunnel identity and credential",
+      "role": "Browser access",
+      "delivery": "Optional separate installation; no credentials bundled"
+    }
+  ],
+  "mcp_solver": {
+    "version": "3.4.0",
+    "dependencies": [
+      "mcp>=1.5.0",
+      "tomli>=2.2.1",
+      "six>=1.17.0",
+      "nest_asyncio>=1.6.0"
+    ],
+    "optional_dependencies": {
+      "mzn": [
+        "minizinc<=0.10.0"
+      ],
+      "z3": [
+        "z3-solver>=4.14.1.0"
+      ],
+      "pysat": [
+        "python-sat>=1.8.dev16"
+      ],
+      "client": [
+        "langchain>=0.3.21",
+        "langchain-core>=0.3.49",
+        "langgraph>=0.3.21",
+        "langchain-openai>=0.3.11",
+        "langchain-anthropic>=0.3.10",
+        "langchain-google-genai>=2.0.0",
+        "openai>=1.69.0",
+        "python-dotenv>=1.1.0",
+        "rich>=13.9.4",
+        "uuid>=1.30"
+      ],
+      "asp": [
+        "clingo>=5.8.0",
+        "dumbo-asp>=0.3.16"
+      ],
+      "all": [
+        "mcp-solver[mzn,z3,pysat,asp,client,dev]"
+      ],
+      "dev": [
+        "coverage>=7.7.1",
+        "pytest>=8.3.5",
+        "ruff>=0.4.10"
+      ]
+    }
+  },
+  "model": {
+    "manifest": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/pie-development-dual-qwen-active.json",
+    "sha256": "8639a9824694849596eda49821e46c8fd3261a04ded5a7fa216b721e0d3f53fa",
+    "bindings": {
+      "schema": "fin-resident-dual-qwen-active-v0.1",
+      "generation_id": "dual_qwen_derivation_atlas_v0_5",
+      "qualification": "STRUCTURALLY_SEPARATE_4X_HELD_FACE_QUALIFIED_DEVELOPMENT_ADVISORY_ONLY",
+      "authority": "This file selects the resident Qwen representation only. Factorio remains the independent world witness and the deterministic PIE warden remains fixed.",
+      "base_model": "models/base/Qwen3-0.6B",
+      "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+      "model_root": "models/dual_qwen_derivation_atlas_v0_5",
+      "training_root": "training/dual_qwen_derivation_atlas_v0_4",
+      "typed_face_qualification": "models/dual_qwen_derivation_atlas_v0_5/typed-face-qualification.json",
+      "typed_face_qualification_sha256": "35dd10de4f12bdf4074eb15b7f60511e58858cce48f619354c08320faea8d2f5",
+      "roles": {
+        "Q_sys": {
+          "adapter": "models/dual_qwen_derivation_atlas_v0_5/Q_sys/adapter_model.safetensors",
+          "adapter_sha256": "4ad9d8df7991e5ab232465ab177ce92946fdb8f71e3053b7819d44acad3a016e",
+          "training_manifest": "training/dual_qwen_derivation_atlas_v0_4/Q_sys/face_manifest.json",
+          "training_manifest_sha256": "934b79b4b09303f7a36e31a71016a3cf34514194a4f99562e633191a14763545",
+          "training_receipt": "models/dual_qwen_derivation_atlas_v0_5/Q_sys/training-receipt.json",
+          "training_receipt_sha256": "0fa2752a5c6cb7eab3d09e59793370c8acbfdb28231eff8b96fdf5aeec8db787"
+        },
+        "Q_dom": {
+          "adapter": "models/dual_qwen_derivation_atlas_v0_5/Q_dom/adapter_model.safetensors",
+          "adapter_sha256": "1a84ba369328032649e38013a1dab3de2f484c3c7c664065cafaacc2324d98c4",
+          "training_manifest": "training/dual_qwen_derivation_atlas_v0_4/Q_dom/face_manifest.json",
+          "training_manifest_sha256": "ae8c06420bc6f4eb75703dfde0a00faf5716a5fd8f048819b7ef03fd04aa72f8",
+          "training_receipt": "models/dual_qwen_derivation_atlas_v0_5/Q_dom/training-receipt.json",
+          "training_receipt_sha256": "46c35c460900813a5db4f067cf3148c8bf04f991bf1781dd8cc087e4b931f9a7"
+        }
+      },
+      "world_certified_trajectory_ids": {
+        "Q_sys": [],
+        "Q_dom": []
+      },
+      "parent_active_manifest_sha256": "594baad6691213001b4dde703ee7e44d8ffa03a608578848fec8aa4ee4074952",
+      "gradient_owners": [
+        "Q_sys.theta",
+        "Q_dom.theta"
+      ],
+      "fixed_non_gradient_structure": [
+        "Pi",
+        "tau",
+        "Cut",
+        "B",
+        "P0",
+        "warden",
+        "world_ledger"
+      ]
+    }
+  },
+  "static_import_audit": {
+    "imports": [
+      {
+        "import": "PIL",
+        "distributions": [
+          "pillow"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/render_pie_entire_system_dag_v0_1.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/run_analytical_virtual_system_compiler_v0_1.py",
+            "line": 694
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_carried_residue_epoch_lane_v1_1_v0_1.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_recurrent_epoch_family_v1_1_v0_1.py",
+            "line": 10
+          }
+        ]
+      },
+      {
+        "import": "clingo",
+        "distributions": [
+          "clingo"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/asp/model_manager.py",
+            "line": 6
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/asp/test_setup.py",
+            "line": 73
+          }
+        ]
+      },
+      {
+        "import": "construction_mold_v0_1",
+        "distributions": [],
+        "role": "LOCAL_SOURCE_BINDING",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+            "line": 73
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+            "line": 52
+          }
+        ]
+      },
+      {
+        "import": "docx",
+        "distributions": [
+          "python-docx"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/test_risk_intake_processor.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 25
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 26
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 27
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 28
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 29
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 30
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 31
+          }
+        ]
+      },
+      {
+        "import": "dotenv",
+        "distributions": [
+          "python-dotenv"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/llm_factory.py",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "import": "h5py",
+        "distributions": [
+          "h5py"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/analytical_virtual_system_runtime_v0_1.py",
+            "line": 323
+          }
+        ]
+      },
+      {
+        "import": "langchain",
+        "distributions": [
+          "langchain"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/llm_factory.py",
+            "line": 18
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/token_callback.py",
+            "line": 3
+          }
+        ]
+      },
+      {
+        "import": "langchain_anthropic",
+        "distributions": [
+          "langchain-anthropic"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/llm_factory.py",
+            "line": 4
+          }
+        ]
+      },
+      {
+        "import": "langchain_core",
+        "distributions": [
+          "langchain-core"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/mcp_tool_adapter.py",
+            "line": 11
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/token_callback.py",
+            "line": 4
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/token_counter.py",
+            "line": 10
+          }
+        ]
+      },
+      {
+        "import": "langchain_google_genai",
+        "distributions": [
+          "langchain-google-genai"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/llm_factory.py",
+            "line": 10
+          }
+        ]
+      },
+      {
+        "import": "langchain_openai",
+        "distributions": [
+          "langchain-openai"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/llm_factory.py",
+            "line": 5
+          }
+        ]
+      },
+      {
+        "import": "langgraph",
+        "distributions": [
+          "langgraph"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 16
+          }
+        ]
+      },
+      {
+        "import": "mcp",
+        "distributions": [
+          "mcp"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/mcp_proxy/pie_serena_retrieval_v0_1.py",
+            "line": 183
+          },
+          {
+            "path": "plugin/mcp_proxy/pie_serena_retrieval_v0_1.py",
+            "line": 184
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/probe_language_document_mcp_v0_1.py",
+            "line": 10
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/probe_language_document_mcp_v0_1.py",
+            "line": 11
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/tools/probe_language_document_mcp_v0_1.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/probe_dual_host_backends_v0_1.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/probe_dual_host_backends_v0_1.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_serena_retrieval_v0_1.py",
+            "line": 183
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_serena_retrieval_v0_1.py",
+            "line": 184
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/check_clients.py",
+            "line": 3
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/check_clients.py",
+            "line": 4
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/smoke_test_mcp_z3.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/smoke_test_mcp_z3.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/pie_bridge/smoke_test_pie_bootstrap.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/pie_bridge/smoke_test_pie_bootstrap.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/pie_bridge/smoke_test_pie_bootstrap_v0_2.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/pie_bridge/smoke_test_pie_bootstrap_v0_2.py",
+            "line": 10
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 17
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 18
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/mcp_tool_adapter.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/mcp_tool_adapter.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/server.py",
+            "line": 10
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/server.py",
+            "line": 11
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/server.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/server.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/server.py",
+            "line": 14
+          }
+        ]
+      },
+      {
+        "import": "minizinc",
+        "distributions": [
+          "minizinc"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/test_setup.py",
+            "line": 16
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/core/test_setup.py",
+            "line": 123
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/mzn/model_manager.py",
+            "line": 6
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/mzn/model_manager.py",
+            "line": 7
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/mzn/test_setup.py",
+            "line": 16
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/mzn/test_setup.py",
+            "line": 114
+          }
+        ]
+      },
+      {
+        "import": "numpy",
+        "distributions": [
+          "numpy"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/run_thought_gremlin.py",
+            "line": 277
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/field.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery.py",
+            "line": 12
+          }
+        ]
+      },
+      {
+        "import": "packaging",
+        "distributions": [
+          "packaging"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/tools/release_dependencies_v0_1.py",
+            "line": 16
+          },
+          {
+            "path": "plugin/tools/release_dependencies_v0_1.py",
+            "line": 17
+          },
+          {
+            "path": "plugin/tools/release_dependencies_v0_1.py",
+            "line": 18
+          }
+        ]
+      },
+      {
+        "import": "peft",
+        "distributions": [
+          "peft"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 866
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 487
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_face_sft_v0_1.py",
+            "line": 312
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_lora_v0_1.py",
+            "line": 150
+          }
+        ]
+      },
+      {
+        "import": "psutil",
+        "distributions": [
+          "psutil"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/pysat/test.py",
+            "line": 419
+          }
+        ]
+      },
+      {
+        "import": "pypdf",
+        "distributions": [
+          "pypdf"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/document_packs.py",
+            "line": 98
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/document_packs.py",
+            "line": 272
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_document_packs.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_document_packs.py",
+            "line": 14
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/test_risk_intake_processor.py",
+            "line": 9
+          }
+        ]
+      },
+      {
+        "import": "render_recoverability_tool_v0_1",
+        "distributions": [],
+        "role": "LOCAL_SOURCE_BINDING",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_carried_residue_epoch_lane_v1_1_v0_1.py",
+            "line": 15
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_recurrent_epoch_family_v1_1_v0_1.py",
+            "line": 16
+          }
+        ]
+      },
+      {
+        "import": "render_style_v0_1",
+        "distributions": [],
+        "role": "LOCAL_SOURCE_BINDING",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_carried_residue_epoch_lane_v1_1_v0_1.py",
+            "line": 16
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/sim/ca/run_recurrent_epoch_family_v1_1_v0_1.py",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "import": "reportlab",
+        "distributions": [
+          "reportlab"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 7
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 10
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 11
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_campus_risk_analysis_pdf.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_cbrn_risk_analysis_pdf.py",
+            "line": 7
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_cbrn_risk_analysis_pdf.py",
+            "line": 8
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/tools/build_cbrn_risk_analysis_pdf.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 32
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 33
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 34
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 35
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/RISK ANALYSIS/output/tool/RISK_INTAKE_PROCESSOR_v0_1.py",
+            "line": 36
+          }
+        ]
+      },
+      {
+        "import": "rich",
+        "distributions": [
+          "rich"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 19
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 898
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 899
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/token_counter.py",
+            "line": 11
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/token_counter.py",
+            "line": 12
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/tool_stats.py",
+            "line": 9
+          },
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/tool_stats.py",
+            "line": 10
+          }
+        ]
+      },
+      {
+        "import": "serena",
+        "distributions": [
+          "serena-agent"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
+            "line": 122
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
+            "line": 123
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
+            "line": 124
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/serena_runtime_guard.py",
+            "line": 300
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_serena_runtime_guard.py",
+            "line": 183
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/serena_singleton/test_serena_runtime_guard.py",
+            "line": 188
+          }
+        ]
+      },
+      {
+        "import": "sympy",
+        "distributions": [
+          "sympy"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/readout_transport.py",
+            "line": 16
+          }
+        ]
+      },
+      {
+        "import": "tomli",
+        "distributions": [
+          "tomli"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/tools/mcp-solver-v3/src/mcp_solver/client/client.py",
+            "line": 657
+          }
+        ]
+      },
+      {
+        "import": "torch",
+        "distributions": [
+          "torch"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+            "line": 25
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+            "line": 26
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+            "line": 27
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factory.py",
+            "line": 16
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factory.py",
+            "line": 17
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 563
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+            "line": 20
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+            "line": 21
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/semantic_packet.py",
+            "line": 238
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_factorio_cortex.py",
+            "line": 18
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py",
+            "line": 17
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py",
+            "line": 18
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py",
+            "line": 19
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_construction_reference_v0_1.py",
+            "line": 80
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/qualify_dual_qwen_composition_v0_1.py",
+            "line": 119
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/qualify_dual_qwen_faces_v0_1.py",
+            "line": 104
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/smoke_factorio_cortex.py",
+            "line": 10
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_face_sft_v0_1.py",
+            "line": 14
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_lora_v0_1.py",
+            "line": 13
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/verify_factorio_qec.py",
+            "line": 24
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_bridge/fin_factorio/policy.py",
+            "line": 6
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_bridge/fin_factorio/policy.py",
+            "line": 7
+          }
+        ]
+      },
+      {
+        "import": "train_scratch_proposer_v0_1",
+        "distributions": [],
+        "role": "LOCAL_SOURCE_BINDING",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+            "line": 74
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+            "line": 53
+          }
+        ]
+      },
+      {
+        "import": "transformers",
+        "distributions": [
+          "transformers"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 867
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 488
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/qwen_guard.py",
+            "line": 564
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/semantic_packet.py",
+            "line": 239
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_face_sft_v0_1.py",
+            "line": 270
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_face_sft_v0_1.py",
+            "line": 313
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_lora_v0_1.py",
+            "line": 124
+          },
+          {
+            "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tools/train_qwen_guard_lora_v0_1.py",
+            "line": 151
+          }
+        ]
+      },
+      {
+        "import": "yaml",
+        "distributions": [
+          "PyYAML"
+        ],
+        "role": "FEATURE_DEPENDENCY",
+        "references": [
+          {
+            "path": "plugin/runtime/PIE_v1.0/orchestrator/proposed_orchestrator/orchestrator.py",
+            "line": 23
+          }
+        ]
+      }
+    ],
+    "parse_errors": [],
+    "scope": "Static absolute imports in bundled Python source. Optional scripts/tests are retained; dynamic imports and external commands need their declared feature bindings."
+  },
+  "installer_scope": "Setup installs its declared runtime requirements, CPU Torch and Serena. Optional feature dependencies remain explicit; recording them does not invoke or install them."
+}

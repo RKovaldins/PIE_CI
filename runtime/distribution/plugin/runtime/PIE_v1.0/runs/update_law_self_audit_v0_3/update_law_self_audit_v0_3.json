@@ -1,0 +1,37 @@
+{
+  "schema": "pie_v1_0_update_law_self_audit_v0_3",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "candidate_name": "causal_residue_update_action_candidate",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\update_law_candidate_v0_1\\update_law_candidate_v0_1.json",
+  "tests": {
+    "constitutive_bookkeeping_support": true,
+    "carried_residue_support": true,
+    "causal_face_recovery_support": true,
+    "causal_multitraversal_support": true,
+    "causal_multitraversal_count": 113400,
+    "project_update_shape_support": true,
+    "h0_cross_domain_support": true,
+    "s8_cross_domain_support": true,
+    "baryon_cross_domain_support": true,
+    "constants_crosslane_support": false,
+    "independent_action_correspondence_forced": false,
+    "remaining_cross_domain_pressures": 1,
+    "operator_relative_witness_demo": {
+      "equivalent": true,
+      "separated": true,
+      "lawful_identity": true,
+      "residue": "identity promotion compatible with separating witness"
+    },
+    "cross_domain_defect_support": true,
+    "cross_domain_multi_defect": 0.0017431552446897309
+  },
+  "verdict": "accept-internal",
+  "reason": "the candidate now survives project-side update behavior, H0/S8/baryon support, and a real cross-domain defect lane; the only open promotion pressure is constants-crosslane projection",
+  "next_pressure": [
+    "test constants_crosslane_projection under the same update-law candidate"
+  ],
+  "pun_monitor": {
+    "detected": false,
+    "witnesses": []
+  }
+}

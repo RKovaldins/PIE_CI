@@ -1,0 +1,3882 @@
+{
+  "analysis_stages": [
+    {
+      "depends_on": [],
+      "order": 1,
+      "stage_id": "EXACT_RISK_DERIVATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION"
+      ],
+      "order": 2,
+      "stage_id": "CURRENT_STATE_OBSERVATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "CURRENT_STATE_OBSERVATION"
+      ],
+      "order": 3,
+      "stage_id": "LIKELIHOOD_CALIBRATION"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "CURRENT_STATE_OBSERVATION"
+      ],
+      "order": 4,
+      "stage_id": "CONTROL_EFFECTIVENESS"
+    },
+    {
+      "depends_on": [
+        "EXACT_RISK_DERIVATION",
+        "LIKELIHOOD_CALIBRATION"
+      ],
+      "order": 5,
+      "stage_id": "CONSEQUENCE_AND_PRIORITY"
+    },
+    {
+      "depends_on": [
+        "CONSEQUENCE_AND_PRIORITY",
+        "CONTROL_EFFECTIVENESS"
+      ],
+      "order": 6,
+      "stage_id": "DECISION_AUTHORIZATION"
+    },
+    {
+      "depends_on": [
+        "CURRENT_STATE_OBSERVATION",
+        "DECISION_AUTHORIZATION"
+      ],
+      "order": 7,
+      "stage_id": "MONITORING_AND_UPDATE"
+    }
+  ],
+  "carried_residue": [
+    {
+      "code": "form_ready_answers_not_supplied"
+    },
+    {
+      "code": "later_analysis_depths_blocked_by_earlier_missing_seats"
+    },
+    {
+      "code": "competent_domain_authority_required"
+    }
+  ],
+  "common_cause_cards": [
+    {
+      "cause_id": "loss_of_hazard_picture",
+      "descendant_pressure_ids": [
+        "delayed_or_unrecognized_exposure_effect",
+        "ppe_breach_or_configuration_error",
+        "unknown_or_changing_idlh_atmosphere",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::loss_of_hazard_picture"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_and_descendant_reach",
+          "provenance": null,
+          "question": "For loss_of_hazard_picture, what activates the cause and how does it reach every declared descendant pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "causal_ancestry_record",
+          "seat_id": "seat__common_cause__loss_of_hazard_picture__activation_and_descendant_reach",
+          "source_input_ids": [],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "descendant_pressure_ids": [
+              "delayed_or_unrecognized_exposure_effect",
+              "ppe_breach_or_configuration_error",
+              "unknown_or_changing_idlh_atmosphere",
+              "zone_or_transfer_boundary_failure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::loss_of_hazard_picture"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "joint_likelihood_model",
+          "provenance": null,
+          "question": "For loss_of_hazard_picture, what joint or conditional model, if any, authorizes aggregation across descendants?",
+          "required_by_stage": "LIKELIHOOD_CALIBRATION",
+          "response": null,
+          "response_type": "joint_likelihood_adapter",
+          "seat_id": "seat__common_cause__loss_of_hazard_picture__joint_likelihood_model",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_factorization_state": "WITHHELD_SHARED_ANCESTOR"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::loss_of_hazard_picture"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "shared_dependency_and_blindness",
+          "provenance": null,
+          "question": "For loss_of_hazard_picture, which controls, evidence sources, or resources are jointly exposed?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "shared_dependency_record",
+          "seat_id": "seat__common_cause__loss_of_hazard_picture__shared_dependency_and_blindness",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        }
+      ]
+    },
+    {
+      "cause_id": "mission_command_and_communications_failure",
+      "descendant_pressure_ids": [
+        "command_communications_or_buddy_loss",
+        "unknown_or_changing_idlh_atmosphere",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::mission_command_and_communications_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_and_descendant_reach",
+          "provenance": null,
+          "question": "For mission_command_and_communications_failure, what activates the cause and how does it reach every declared descendant pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "causal_ancestry_record",
+          "seat_id": "seat__common_cause__mission_command_and_communications_failure__activation_and_descendant_reach",
+          "source_input_ids": [],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "descendant_pressure_ids": [
+              "command_communications_or_buddy_loss",
+              "unknown_or_changing_idlh_atmosphere",
+              "zone_or_transfer_boundary_failure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::mission_command_and_communications_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "joint_likelihood_model",
+          "provenance": null,
+          "question": "For mission_command_and_communications_failure, what joint or conditional model, if any, authorizes aggregation across descendants?",
+          "required_by_stage": "LIKELIHOOD_CALIBRATION",
+          "response": null,
+          "response_type": "joint_likelihood_adapter",
+          "seat_id": "seat__common_cause__mission_command_and_communications_failure__joint_likelihood_model",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_factorization_state": "WITHHELD_SHARED_ANCESTOR"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "common_causes::mission_command_and_communications_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "shared_dependency_and_blindness",
+          "provenance": null,
+          "question": "For mission_command_and_communications_failure, which controls, evidence sources, or resources are jointly exposed?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "shared_dependency_record",
+          "seat_id": "seat__common_cause__mission_command_and_communications_failure__shared_dependency_and_blindness",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        }
+      ]
+    }
+  ],
+  "completion_rule": {
+    "rule": "structural prefill is context only; it does not answer or authorize the exact instance",
+    "seated_requires": [
+      "response",
+      "accountable_authority",
+      "provenance",
+      "effective_date_or_version"
+    ],
+    "unanswered_states": [
+      "REQUIRED_UNSEATED",
+      "PARTIAL_REQUIRES_CONFIRMATION"
+    ]
+  },
+  "completion_summary": {
+    "common_cause_card_count": 2,
+    "control_card_count": 5,
+    "declared_input_count": 9,
+    "first_incomplete_stage": "EXACT_RISK_DERIVATION",
+    "invariant_card_count": 8,
+    "partial_field_count": 77,
+    "pressure_card_count": 13,
+    "seated_field_count": 0,
+    "unreferenced_declared_input_ids": [],
+    "unseated_field_count": 51
+  },
+  "control_cards": [
+    {
+      "control_id": "approved_ppe_program",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::approved_ppe_program"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For approved_ppe_program, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__approved_ppe_program__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "loss_of_hazard_picture"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::approved_ppe_program"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For approved_ppe_program, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__approved_ppe_program__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::approved_ppe_program"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For approved_ppe_program, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__approved_ppe_program__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "chemical_dermal_or_ocular_contact",
+              "ppe_breach_or_configuration_error"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "chemical_dermal_or_ocular_contact",
+        "ppe_breach_or_configuration_error"
+      ]
+    },
+    {
+      "control_id": "decontamination_and_receiving_facility_interface",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::decontamination_and_receiving_facility_interface"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For decontamination_and_receiving_facility_interface, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__decontamination_and_receiving_facility_interface__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "loss_of_hazard_picture",
+              "mission_command_and_communications_failure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::decontamination_and_receiving_facility_interface"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For decontamination_and_receiving_facility_interface, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__decontamination_and_receiving_facility_interface__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::decontamination_and_receiving_facility_interface"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For decontamination_and_receiving_facility_interface, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__decontamination_and_receiving_facility_interface__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "decontamination_delay_failure_or_incompatibility",
+              "zone_or_transfer_boundary_failure"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "decontamination_delay_failure_or_incompatibility",
+        "zone_or_transfer_boundary_failure"
+      ]
+    },
+    {
+      "control_id": "hazard_monitoring_and_zone_control",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::hazard_monitoring_and_zone_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For hazard_monitoring_and_zone_control, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__hazard_monitoring_and_zone_control__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "loss_of_hazard_picture",
+              "mission_command_and_communications_failure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::hazard_monitoring_and_zone_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For hazard_monitoring_and_zone_control, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__hazard_monitoring_and_zone_control__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::hazard_monitoring_and_zone_control"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For hazard_monitoring_and_zone_control, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__hazard_monitoring_and_zone_control__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "airborne_chemical_inhalation",
+              "external_ionizing_radiation_field",
+              "zone_or_transfer_boundary_failure"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "airborne_chemical_inhalation",
+        "external_ionizing_radiation_field",
+        "zone_or_transfer_boundary_failure"
+      ]
+    },
+    {
+      "control_id": "incident_command_entry_gate",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::incident_command_entry_gate"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For incident_command_entry_gate, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__incident_command_entry_gate__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "loss_of_hazard_picture",
+              "mission_command_and_communications_failure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::incident_command_entry_gate"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For incident_command_entry_gate, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__incident_command_entry_gate__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::incident_command_entry_gate"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For incident_command_entry_gate, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__incident_command_entry_gate__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "physical_scene_hazard",
+              "unknown_or_changing_idlh_atmosphere"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "physical_scene_hazard",
+        "unknown_or_changing_idlh_atmosphere"
+      ]
+    },
+    {
+      "control_id": "responder_rehab_and_medical_surveillance",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::responder_rehab_and_medical_surveillance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "dependency_and_common_cause",
+          "provenance": null,
+          "question": "For responder_rehab_and_medical_surveillance, which dependencies or common causes can disable or degrade it?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "dependency_record",
+          "seat_id": "seat__control__responder_rehab_and_medical_surveillance__dependency_and_common_cause",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "common_cause_ids_reaching_targets": [
+              "loss_of_hazard_picture"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::responder_rehab_and_medical_surveillance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "effectiveness_measure",
+          "provenance": null,
+          "question": "For responder_rehab_and_medical_surveillance, what measure and evidence establish effectiveness against each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "effectiveness_adapter",
+          "seat_id": "seat__control__responder_rehab_and_medical_surveillance__effectiveness_measure",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": null
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "controls::responder_rehab_and_medical_surveillance"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "implementation_and_availability",
+          "provenance": null,
+          "question": "For responder_rehab_and_medical_surveillance, is the control implemented, available, correctly configured, and timely for each target pressure?",
+          "required_by_stage": "CONTROL_EFFECTIVENESS",
+          "response": null,
+          "response_type": "control_state_record",
+          "seat_id": "seat__control__responder_rehab_and_medical_surveillance__implementation_and_availability",
+          "source_input_ids": [],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "declared_effectiveness_state": "UNSEATED",
+            "target_pressure_ids": [
+              "delayed_or_unrecognized_exposure_effect",
+              "ppe_amplified_heat_and_exertion"
+            ]
+          }
+        }
+      ],
+      "target_pressure_ids": [
+        "delayed_or_unrecognized_exposure_effect",
+        "ppe_amplified_heat_and_exertion"
+      ]
+    }
+  ],
+  "declared_input_cards": [
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "agent_specific_exposure_limits",
+      "provenance": null,
+      "question": "Supply and authorize: applicable IDLH, OEL, AEGL, dose constraint, contamination, or mission-authority limits with averaging time",
+      "referencing_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "radiological_monitoring_and_dose_record_current",
+        "respiratory_and_skin_protection_compatible"
+      ],
+      "required_for": [
+        "entry authorization",
+        "exposure monitoring",
+        "withdrawal criteria"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__agent_specific_exposure_limits",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "atmosphere_and_plume_measurements",
+      "provenance": null,
+      "question": "Supply and authorize: oxygen, airborne concentration, radiation field, contamination, meteorology, and plume or dispersion measurements",
+      "referencing_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "pre_entry_hazard_characterization_complete",
+        "radiological_monitoring_and_dose_record_current"
+      ],
+      "required_for": [
+        "zone boundaries",
+        "respiratory protection",
+        "entry duration"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__atmosphere_and_plume_measurements",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "decontamination_protocol_and_compatibility",
+      "provenance": null,
+      "question": "Supply and authorize: agent-specific gross and technical decontamination method, materials compatibility, runoff control, and emergency exceptions",
+      "referencing_invariant_ids": [
+        "casualty_care_and_transfer_contamination_safe",
+        "contamination_control_zones_preserved"
+      ],
+      "required_for": [
+        "secondary contamination control",
+        "casualty transfer"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__decontamination_protocol_and_compatibility",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "incident_agent_and_hazard_identity",
+      "provenance": null,
+      "question": "Supply and authorize: identified or bounded chemical, biological, radiological, nuclear, oxygen-deficiency, fire, explosion, and physical hazards",
+      "referencing_invariant_ids": [
+        "contamination_control_zones_preserved",
+        "pre_entry_hazard_characterization_complete",
+        "radiological_monitoring_and_dose_record_current",
+        "respiratory_and_skin_protection_compatible"
+      ],
+      "required_for": [
+        "hazard characterization",
+        "PPE selection",
+        "medical countermeasures"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__incident_agent_and_hazard_identity",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "local_command_and_legal_authority",
+      "provenance": null,
+      "question": "Supply and authorize: incident command, occupational law, radiation authority, responder competence, and medical direction applicable to the mission",
+      "referencing_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "team_accountability_buddy_and_escape_available"
+      ],
+      "required_for": [
+        "authorization",
+        "risk acceptance",
+        "recordkeeping"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__local_command_and_legal_authority",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "medical_treatment_and_countermeasure_plan",
+      "provenance": null,
+      "question": "Supply and authorize: agent-specific triage, antidote or countermeasure authority, receiving facility, transport, consultation, and surveillance plan",
+      "referencing_invariant_ids": [
+        "casualty_care_and_transfer_contamination_safe"
+      ],
+      "required_for": [
+        "casualty care",
+        "post-exposure management"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__medical_treatment_and_countermeasure_plan",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "mission_entry_profile",
+      "provenance": null,
+      "question": "Supply and authorize: task, location, duration, work rate, team composition, escape route, and communications plan",
+      "referencing_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "pre_entry_hazard_characterization_complete",
+        "responder_fitness_and_rehabilitation_maintained",
+        "team_accountability_buddy_and_escape_available"
+      ],
+      "required_for": [
+        "dose projection",
+        "heat burden",
+        "accountability"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__mission_entry_profile",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "ppe_ensemble_compatibility",
+      "provenance": null,
+      "question": "Supply and authorize: approved complete respirator and protective-clothing ensemble, fit, breakthrough or permeation limits, maintenance, and user limitations",
+      "referencing_invariant_ids": [
+        "respiratory_and_skin_protection_compatible"
+      ],
+      "required_for": [
+        "entry protection",
+        "PPE breach response"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__ppe_ensemble_compatibility",
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "accountable_authority": null,
+      "effective_date_or_version": null,
+      "input_id": "responder_medical_clearance_and_rehab_limits",
+      "provenance": null,
+      "question": "Supply and authorize: role-specific medical clearance, heat and exertion limits, hydration, work-rest, symptom, and rehabilitation criteria",
+      "referencing_invariant_ids": [
+        "responder_fitness_and_rehabilitation_maintained"
+      ],
+      "required_for": [
+        "fitness for duty",
+        "heat illness prevention",
+        "withdrawal"
+      ],
+      "response": null,
+      "seat_id": "seat__declared_input__responder_medical_clearance_and_rehab_limits",
+      "state": "REQUIRED_UNSEATED"
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "cbrn_hazmat_medical_mission",
+    "domain_label": "CBRN defence or hazardous-material mission medical risk analysis",
+    "mission_type": "time-critical responder entry, casualty care, decontamination, and transfer"
+  },
+  "domain_fields": [
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "competent_authority",
+      "provenance": null,
+      "question": "Which accountable organization and competent authorities approve the domain binding and invariant family?",
+      "required_by_stage": "EXACT_RISK_DERIVATION",
+      "response": null,
+      "response_type": "authority_record",
+      "seat_id": "seat__domain__competent_authority",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "consequence_comparison_scale",
+      "provenance": null,
+      "question": "Which impact dimensions, scales, comparisons, and aggregation rules are authorized?",
+      "required_by_stage": "CONSEQUENCE_AND_PRIORITY",
+      "response": null,
+      "response_type": "comparison_contract",
+      "seat_id": "seat__domain__consequence_comparison_scale",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "decision_and_acceptance_rule",
+      "provenance": null,
+      "question": "Who may accept, reject, escalate, or defer risk, under what appetite and review rule?",
+      "required_by_stage": "DECISION_AUTHORIZATION",
+      "response": null,
+      "response_type": "decision_contract",
+      "seat_id": "seat__domain__decision_and_acceptance_rule",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "exact_domain_boundary",
+      "provenance": null,
+      "question": "What exact operation, assets, people, places, phases, and exclusions define this instance?",
+      "required_by_stage": "EXACT_RISK_DERIVATION",
+      "response": null,
+      "response_type": "structured_text",
+      "seat_id": "seat__domain__exact_domain_boundary",
+      "source_input_ids": [],
+      "state": "PARTIAL_REQUIRES_CONFIRMATION",
+      "structural_prefill": {
+        "declared_boundary": {
+          "completeness": "DECLARED_MISSION_HAZARDS_ONLY",
+          "jurisdiction_boundary": "sources provide a defensible reference structure; the governing national law and mission authority must be supplied",
+          "medical_boundary": "not a substitute for incident command, occupational-health, radiation-protection, toxicology, infectious-disease, or emergency-medical direction",
+          "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before operational deployment"
+        },
+        "domain_binding": {
+          "domain_id": "cbrn_hazmat_medical_mission",
+          "domain_label": "CBRN defence or hazardous-material mission medical risk analysis",
+          "mission_type": "time-critical responder entry, casualty care, decontamination, and transfer"
+        }
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "likelihood_measure_model",
+      "provenance": null,
+      "question": "Which likelihood kind, conditioning, horizon, data, assumptions, uncertainty, and validity domain are authorized?",
+      "required_by_stage": "LIKELIHOOD_CALIBRATION",
+      "response": null,
+      "response_type": "likelihood_adapter",
+      "seat_id": "seat__domain__likelihood_measure_model",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": {
+        "global_ranking": "WITHHELD",
+        "rule": "agent-specific probability, exposure dose, and control effectiveness require declared data and models",
+        "state": "UNSEATED_UNTIL_INCIDENT_AND_ORGANIZATION_DATA"
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "live_evidence_contract",
+      "provenance": null,
+      "question": "Which live records are admitted, with source, method, unit, scope, timestamp, freshness, and transformation chain?",
+      "required_by_stage": "CURRENT_STATE_OBSERVATION",
+      "response": null,
+      "response_type": "evidence_contract",
+      "seat_id": "seat__domain__live_evidence_contract",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": {
+        "required_channels": [
+          "atmosphere monitoring",
+          "radiation survey and dosimetry",
+          "PPE inspection and air supply",
+          "accountability and communications",
+          "physiological and symptom monitoring",
+          "contamination survey",
+          "medical and exposure record"
+        ],
+        "rule": "mission-specific live evidence may annotate but cannot create the risk structure",
+        "state": "DESIGN_TIME_NO_LIVE_INCIDENT_EVIDENCE"
+      }
+    },
+    {
+      "accountable_authority": null,
+      "derived_from": [
+        "domain_binding",
+        "domain_boundary"
+      ],
+      "effective_date_or_version": null,
+      "field_id": "monitoring_and_reanalysis_rule",
+      "provenance": null,
+      "question": "What cadence, trigger, evidence-expiry, change-control, and reanalysis rules keep the instance current?",
+      "required_by_stage": "MONITORING_AND_UPDATE",
+      "response": null,
+      "response_type": "monitor_contract",
+      "seat_id": "seat__domain__monitoring_and_reanalysis_rule",
+      "source_input_ids": [],
+      "state": "REQUIRED_UNSEATED",
+      "structural_prefill": null
+    }
+  ],
+  "fatal_residue": [
+    {
+      "code": "generic_form_required_rule_missing",
+      "object_id": "invariant_field_rules",
+      "read": "invariant_field_rules missing rules: ['observation_contract']"
+    }
+  ],
+  "form_id": "risk_instance_input_form__cbrn_hazmat_medical_mission_v0_1",
+  "invariant_cards": [
+    {
+      "declared_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__consequence_definition",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+            "end_state_id": "acute_or_cumulative_overexposure"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__governing_authority",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "iaea_occupational_radiation",
+              "niosh_idlh",
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__measurement_semantics",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "<=",
+            "value_type": "number_or_vector"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__predicate_target",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "<=",
+            "target": "agent_specific_limit",
+            "target_input_id": "agent_specific_exposure_limits"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__scope_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "exposure_control"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::agent_specific_exposure_within_authorized_limit"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For agent_specific_exposure_within_authorized_limit, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__agent_specific_exposure_within_authorized_limit__temporal_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "agent_specific_averaging_time"
+          }
+        }
+      ],
+      "invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "niosh_idlh",
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "Measured or conservatively projected external and internal exposure remains within the agent-specific authorized limit and averaging time for the assigned responder role."
+    },
+    {
+      "declared_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__consequence_definition",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "medical benefit is lost or contamination is transferred into the care chain",
+            "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__governing_authority",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_decontamination",
+              "who_responder_osh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__measurement_semantics",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__predicate_target",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": [
+              "decontamination_decision",
+              "life_saving_care",
+              "medical_direction",
+              "receiving_warning",
+              "safe_packaging"
+            ],
+            "target_input_id": null
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__scope_boundary",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "medical_operations"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::casualty_care_and_transfer_contamination_safe"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For casualty_care_and_transfer_contamination_safe, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__casualty_care_and_transfer_contamination_safe__temporal_boundary",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "from": "contact",
+            "kind": "casualty_pathway",
+            "to": "definitive handover"
+          }
+        }
+      ],
+      "invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "source_ids": [
+        "osha_decontamination",
+        "who_responder_osh"
+      ],
+      "statement": "Life-saving care, gross decontamination, packaging, transport, receiving-facility warning, and agent-specific medical direction remain coordinated without preventable treatment delay or secondary exposure."
+    },
+    {
+      "declared_input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__consequence_definition",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+            "end_state_id": "secondary_contamination_spread"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__governing_authority",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_decontamination",
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__measurement_semantics",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "==",
+            "value_type": "boolean"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__predicate_target",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "==",
+            "target": true,
+            "target_input_id": "decontamination_protocol_and_compatibility"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__scope_boundary",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "site_and_decontamination_control"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::contamination_control_zones_preserved"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For contamination_control_zones_preserved, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__contamination_control_zones_preserved__temporal_boundary",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "continuous",
+            "through": "incident termination and transfer"
+          }
+        }
+      ],
+      "invariant_id": "contamination_control_zones_preserved",
+      "source_ids": [
+        "osha_decontamination",
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "Personnel, casualties, samples, equipment, waste, and runoff cross zone boundaries only through the declared contamination-control and decontamination route."
+    },
+    {
+      "declared_input_ids": [
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity",
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__consequence_definition",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "responders enter without a defensible protection or withdrawal basis",
+            "end_state_id": "entry_under_unbounded_hazard"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__governing_authority",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_emergency_ppe",
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__measurement_semantics",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "==",
+            "value_type": "boolean"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__predicate_target",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "==",
+            "target": true,
+            "target_input_id": "local_command_and_legal_authority"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__scope_boundary",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "pre_entry_authorization"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::pre_entry_hazard_characterization_complete"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For pre_entry_hazard_characterization_complete, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__pre_entry_hazard_characterization_complete__temporal_boundary",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "before": "each entry and material mission change",
+            "kind": "gate"
+          }
+        }
+      ],
+      "invariant_id": "pre_entry_hazard_characterization_complete",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "No hot-zone task begins until the hazard family, atmosphere, physical hazards, zones, escape conditions, and uncertainty are characterized to the incident command's declared entry standard."
+    },
+    {
+      "declared_input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "incident_agent_and_hazard_identity"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__consequence_definition",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "external dose or internal contamination cannot be bounded, assigned, or medically followed",
+            "end_state_id": "unbounded_or_unattributed_radiation_exposure"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__governing_authority",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "iaea_occupational_radiation"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__measurement_semantics",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__predicate_target",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": [
+              "contamination_check",
+              "dose_record",
+              "field_monitoring",
+              "personal_monitoring"
+            ],
+            "target_input_id": null
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__scope_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "radiological_protection"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::radiological_monitoring_and_dose_record_current"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For radiological_monitoring_and_dose_record_current, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__radiological_monitoring_and_dose_record_current__temporal_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "continuous_and_lifetime_record"
+          }
+        }
+      ],
+      "invariant_id": "radiological_monitoring_and_dose_record_current",
+      "source_ids": [
+        "iaea_occupational_radiation"
+      ],
+      "statement": "When a radiological hazard is possible, field monitoring, personal monitoring, contamination checks, dose projection, and dose records remain current and attributable to each worker and task."
+    },
+    {
+      "declared_input_ids": [
+        "agent_specific_exposure_limits",
+        "incident_agent_and_hazard_identity",
+        "ppe_ensemble_compatibility"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__consequence_definition",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+            "end_state_id": "uncontrolled_personnel_exposure"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__governing_authority",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_cbrn_respirators",
+              "niosh_emergency_ppe",
+              "niosh_idlh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__measurement_semantics",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "==",
+            "value_type": "boolean"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__predicate_target",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "==",
+            "target": true,
+            "target_input_id": "ppe_ensemble_compatibility"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__scope_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "personal_protection"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::respiratory_and_skin_protection_compatible"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For respiratory_and_skin_protection_compatible, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__respiratory_and_skin_protection_compatible__temporal_boundary",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "during": "contaminated-zone presence",
+            "kind": "continuous"
+          }
+        }
+      ],
+      "invariant_id": "respiratory_and_skin_protection_compatible",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe",
+        "niosh_idlh"
+      ],
+      "statement": "The complete respiratory, dermal, ocular, and mucosal protection ensemble must remain approved and compatible with the identified hazard, atmosphere, task, and duration."
+    },
+    {
+      "declared_input_ids": [
+        "mission_entry_profile",
+        "responder_medical_clearance_and_rehab_limits"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__consequence_definition",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "heat, exertion, medical condition, or exposure symptoms impair safe mission execution",
+            "end_state_id": "responder_incapacitation_or_illness"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__governing_authority",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_heat_ppe",
+              "osha_hazwoper_preparedness",
+              "who_responder_osh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__measurement_semantics",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "within",
+            "value_type": "state_gate"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__predicate_target",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "operator": "within",
+            "target": "authorized_responder_rehab_envelope",
+            "target_input_id": "responder_medical_clearance_and_rehab_limits"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__scope_boundary",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "responder_health"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::responder_fitness_and_rehabilitation_maintained"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For responder_fitness_and_rehabilitation_maintained, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__responder_fitness_and_rehabilitation_maintained__temporal_boundary",
+          "source_input_ids": [
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "kind": "continuous_and_post_entry"
+          }
+        }
+      ],
+      "invariant_id": "responder_fitness_and_rehabilitation_maintained",
+      "source_ids": [
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "statement": "Each responder remains medically cleared for the assigned task and within the authorized physiological workload, symptom, hydration, and rehabilitation boundaries."
+    },
+    {
+      "declared_input_ids": [
+        "local_command_and_legal_authority",
+        "mission_entry_profile"
+      ],
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "consequence_definition",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, what exact operational end state and affected parties follow from boundary crossing?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "consequence_contract",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__consequence_definition",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+            "end_state_id": "isolated_or_unrecoverable_responder"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "governing_authority",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "authority_record",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__governing_authority",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "measurement_semantics",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "measurement_contract",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__measurement_semantics",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "value_type": "set[string]"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "predicate_target",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, what exact threshold, target value, allowed set, or required state must hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "typed_target",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__predicate_target",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "operator": "contains_all",
+            "target": [
+              "accountability",
+              "buddy",
+              "communications",
+              "escape_or_rescue"
+            ],
+            "target_input_id": null
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "scope_boundary",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, what exact assets, people, process, location, state, and phase are protected or excluded?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "scope_record",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__scope_boundary",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": "mission_command_and_control"
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "operational_invariants::team_accountability_buddy_and_escape_available"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "temporal_boundary",
+          "provenance": null,
+          "question": "For team_accountability_buddy_and_escape_available, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "temporal_contract",
+          "seat_id": "seat__invariant__team_accountability_buddy_and_escape_available__temporal_boundary",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "during": "hazard-zone operations",
+            "kind": "continuous"
+          }
+        }
+      ],
+      "invariant_id": "team_accountability_buddy_and_escape_available",
+      "source_ids": [
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "Every entry team remains accounted for, in an effective buddy configuration, in communication, and connected to a viable withdrawal or rescue route."
+    }
+  ],
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "pressure_cards": [
+    {
+      "description": "vapour, gas, aerosol, fume, or particulate reaches the breathing zone through an absent, unsuitable, exhausted, leaking, or incorrectly used respiratory barrier",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::airborne_chemical_inhalation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For airborne_chemical_inhalation, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__airborne_chemical_inhalation__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "vapour, gas, aerosol, fume, or particulate reaches the breathing zone through an absent, unsuitable, exhausted, leaking, or incorrectly used respiratory barrier",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::airborne_chemical_inhalation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For airborne_chemical_inhalation, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__airborne_chemical_inhalation__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_cbrn_respirators",
+              "niosh_idlh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::airborne_chemical_inhalation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For airborne_chemical_inhalation, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__airborne_chemical_inhalation__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "agent-dependent airway or eye irritation",
+              "death",
+              "impaired escape",
+              "incapacitation",
+              "systemic toxicity"
+            ],
+            "routes": [
+              "filter or canister breakthrough",
+              "inhalation",
+              "oxygen deficiency",
+              "respirator leakage"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::airborne_chemical_inhalation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For airborne_chemical_inhalation, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__airborne_chemical_inhalation__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "agent_specific_exposure_within_authorized_limit",
+              "respiratory_and_skin_protection_compatible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "airborne_chemical_inhalation",
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "respiratory_and_skin_protection_compatible"
+      ]
+    },
+    {
+      "description": "infectious material reaches a susceptible responder or care worker through airborne, droplet, contact, mucosal, ingestion, or percutaneous routes",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::biological_aerosol_droplet_contact_or_inoculation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For biological_aerosol_droplet_contact_or_inoculation, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__biological_aerosol_droplet_contact_or_inoculation__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "infectious material reaches a susceptible responder or care worker through airborne, droplet, contact, mucosal, ingestion, or percutaneous routes",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::biological_aerosol_droplet_contact_or_inoculation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For biological_aerosol_droplet_contact_or_inoculation, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__biological_aerosol_droplet_contact_or_inoculation__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_emergency_ppe",
+              "who_responder_osh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::biological_aerosol_droplet_contact_or_inoculation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For biological_aerosol_droplet_contact_or_inoculation, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__biological_aerosol_droplet_contact_or_inoculation__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "agent-dependent infection",
+              "delayed or presymptomatic transmission",
+              "secondary cases",
+              "workforce degradation"
+            ],
+            "routes": [
+              "droplet",
+              "ingestion",
+              "inhalation",
+              "needlestick or wound inoculation",
+              "skin or mucosal contact"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::biological_aerosol_droplet_contact_or_inoculation"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For biological_aerosol_droplet_contact_or_inoculation, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__biological_aerosol_droplet_contact_or_inoculation__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "agent_specific_exposure_within_authorized_limit",
+              "casualty_care_and_transfer_contamination_safe",
+              "respiratory_and_skin_protection_compatible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "biological_aerosol_droplet_contact_or_inoculation",
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "casualty_care_and_transfer_contamination_safe",
+        "respiratory_and_skin_protection_compatible"
+      ]
+    },
+    {
+      "description": "liquid, aerosol, vapour, or contaminated surface reaches skin, eyes, or mucous membranes",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::chemical_dermal_or_ocular_contact"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For chemical_dermal_or_ocular_contact, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__chemical_dermal_or_ocular_contact__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "liquid, aerosol, vapour, or contaminated surface reaches skin, eyes, or mucous membranes",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::chemical_dermal_or_ocular_contact"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For chemical_dermal_or_ocular_contact, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__chemical_dermal_or_ocular_contact__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_emergency_ppe",
+              "osha_decontamination"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::chemical_dermal_or_ocular_contact"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For chemical_dermal_or_ocular_contact, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__chemical_dermal_or_ocular_contact__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "agent-dependent irritation or burns",
+              "secondary contamination",
+              "systemic absorption",
+              "visual impairment"
+            ],
+            "routes": [
+              "eye contact",
+              "mucosal contact",
+              "skin absorption",
+              "skin contact"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::chemical_dermal_or_ocular_contact"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For chemical_dermal_or_ocular_contact, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__chemical_dermal_or_ocular_contact__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "agent_specific_exposure_within_authorized_limit",
+              "contamination_control_zones_preserved",
+              "respiratory_and_skin_protection_compatible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "chemical_dermal_or_ocular_contact",
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "contamination_control_zones_preserved",
+        "respiratory_and_skin_protection_compatible"
+      ]
+    },
+    {
+      "description": "accountability, communications, warning, buddy assistance, rescue readiness, or command authorization becomes unavailable",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::command_communications_or_buddy_loss"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For command_communications_or_buddy_loss, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__command_communications_or_buddy_loss__activation_conditions",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "accountability, communications, warning, buddy assistance, rescue readiness, or command authorization becomes unavailable",
+            "kind": "dependency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::command_communications_or_buddy_loss"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For command_communications_or_buddy_loss, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__command_communications_or_buddy_loss__detection_evidence",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::command_communications_or_buddy_loss"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For command_communications_or_buddy_loss, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__command_communications_or_buddy_loss__route_parameters",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "failure to escape",
+              "prolonged exposure",
+              "rescuer cascade",
+              "unbounded personnel location"
+            ],
+            "routes": [
+              "delayed rescue",
+              "isolated responder",
+              "missed withdrawal signal",
+              "unreported exposure"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::command_communications_or_buddy_loss"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For command_communications_or_buddy_loss, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__command_communications_or_buddy_loss__target_compatibility",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "pre_entry_hazard_characterization_complete",
+              "team_accountability_buddy_and_escape_available"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "command_communications_or_buddy_loss",
+      "target_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "decontamination is delayed, incomplete, chemically incompatible, physically injurious, or unavailable",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::decontamination_delay_failure_or_incompatibility"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For decontamination_delay_failure_or_incompatibility, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__decontamination_delay_failure_or_incompatibility__activation_conditions",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "decontamination is delayed, incomplete, chemically incompatible, physically injurious, or unavailable",
+            "kind": "compound"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::decontamination_delay_failure_or_incompatibility"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For decontamination_delay_failure_or_incompatibility, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__decontamination_delay_failure_or_incompatibility__detection_evidence",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_decontamination"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::decontamination_delay_failure_or_incompatibility"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For decontamination_delay_failure_or_incompatibility, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__decontamination_delay_failure_or_incompatibility__route_parameters",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "chemical or thermal injury from an unsuitable method",
+              "continued absorption or irradiation",
+              "receiving-facility contamination",
+              "treatment delay"
+            ],
+            "routes": [
+              "contaminated runoff",
+              "continued skin contact",
+              "responder cross-contamination",
+              "transfer on clothing or equipment"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::decontamination_delay_failure_or_incompatibility"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For decontamination_delay_failure_or_incompatibility, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__decontamination_delay_failure_or_incompatibility__target_compatibility",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "casualty_care_and_transfer_contamination_safe",
+              "contamination_control_zones_preserved"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "decontamination_delay_failure_or_incompatibility",
+      "target_invariant_ids": [
+        "casualty_care_and_transfer_contamination_safe",
+        "contamination_control_zones_preserved"
+      ]
+    },
+    {
+      "description": "latency, nonspecific symptoms, missing dosimetry, absent exposure record, or incomplete agent identification delays recognition and follow-up",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::delayed_or_unrecognized_exposure_effect"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For delayed_or_unrecognized_exposure_effect, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__delayed_or_unrecognized_exposure_effect__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "latency, nonspecific symptoms, missing dosimetry, absent exposure record, or incomplete agent identification delays recognition and follow-up",
+            "kind": "dependency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::delayed_or_unrecognized_exposure_effect"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For delayed_or_unrecognized_exposure_effect, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__delayed_or_unrecognized_exposure_effect__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "iaea_occupational_radiation",
+              "osha_hazwoper_preparedness",
+              "who_responder_osh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::delayed_or_unrecognized_exposure_effect"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For delayed_or_unrecognized_exposure_effect, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__delayed_or_unrecognized_exposure_effect__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "continued work while impaired or infectious",
+              "delayed diagnosis",
+              "missed surveillance",
+              "unattributed long-term harm"
+            ],
+            "routes": [
+              "delayed chemical effects",
+              "latent biological illness",
+              "secondary transmission",
+              "unrecorded radiation dose"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::delayed_or_unrecognized_exposure_effect"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For delayed_or_unrecognized_exposure_effect, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__delayed_or_unrecognized_exposure_effect__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "casualty_care_and_transfer_contamination_safe",
+              "radiological_monitoring_and_dose_record_current",
+              "responder_fitness_and_rehabilitation_maintained"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "delayed_or_unrecognized_exposure_effect",
+      "target_invariant_ids": [
+        "casualty_care_and_transfer_contamination_safe",
+        "radiological_monitoring_and_dose_record_current",
+        "responder_fitness_and_rehabilitation_maintained"
+      ]
+    },
+    {
+      "description": "responders accumulate external radiation dose from a source or contaminated environment",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::external_ionizing_radiation_field"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For external_ionizing_radiation_field, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__external_ionizing_radiation_field__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "responders accumulate external radiation dose from a source or contaminated environment",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::external_ionizing_radiation_field"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For external_ionizing_radiation_field, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__external_ionizing_radiation_field__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "iaea_occupational_radiation"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::external_ionizing_radiation_field"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For external_ionizing_radiation_field, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__external_ionizing_radiation_field__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "dose-dependent tissue reactions",
+              "increased long-term stochastic risk",
+              "mission withdrawal when authorized constraints are reached"
+            ],
+            "routes": [
+              "localized external irradiation",
+              "whole-body external irradiation"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::external_ionizing_radiation_field"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For external_ionizing_radiation_field, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__external_ionizing_radiation_field__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "agent_specific_exposure_within_authorized_limit",
+              "radiological_monitoring_and_dose_record_current"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "external_ionizing_radiation_field",
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "radiological_monitoring_and_dose_record_current"
+      ]
+    },
+    {
+      "description": "fire, explosion, structural instability, confined space, sharp debris, noise, poor visibility, vehicle movement, or violence coexists with contamination",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::physical_scene_hazard"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For physical_scene_hazard, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__physical_scene_hazard__activation_conditions",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "fire, explosion, structural instability, confined space, sharp debris, noise, poor visibility, vehicle movement, or violence coexists with contamination",
+            "kind": "compound"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::physical_scene_hazard"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For physical_scene_hazard, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__physical_scene_hazard__detection_evidence",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_hazwoper_preparedness",
+              "who_responder_osh"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::physical_scene_hazard"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For physical_scene_hazard, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__physical_scene_hazard__route_parameters",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "PPE breach",
+              "burns",
+              "entrapment",
+              "fatality",
+              "hearing injury",
+              "trauma"
+            ],
+            "routes": [
+              "blast",
+              "collapse",
+              "collision",
+              "entrapment",
+              "noise",
+              "penetrating injury",
+              "thermal"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::physical_scene_hazard"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For physical_scene_hazard, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__physical_scene_hazard__target_compatibility",
+          "source_input_ids": [
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "pre_entry_hazard_characterization_complete",
+              "responder_fitness_and_rehabilitation_maintained",
+              "team_accountability_buddy_and_escape_available"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "physical_scene_hazard",
+      "target_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "responder_fitness_and_rehabilitation_maintained",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "protective clothing, respirator burden, environmental heat, work rate, dehydration, and limited cooling combine",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_amplified_heat_and_exertion"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For ppe_amplified_heat_and_exertion, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__ppe_amplified_heat_and_exertion__activation_conditions",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "protective clothing, respirator burden, environmental heat, work rate, dehydration, and limited cooling combine",
+            "kind": "compound"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_amplified_heat_and_exertion"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For ppe_amplified_heat_and_exertion, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__ppe_amplified_heat_and_exertion__detection_evidence",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_heat_ppe"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_amplified_heat_and_exertion"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For ppe_amplified_heat_and_exertion, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__ppe_amplified_heat_and_exertion__route_parameters",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "PPE removal and secondary exposure",
+              "dizziness",
+              "fatigue",
+              "heat exhaustion",
+              "heat stroke",
+              "rhabdomyolysis"
+            ],
+            "routes": [
+              "dehydration",
+              "environmental heat",
+              "exertion",
+              "metabolic heat",
+              "restricted evaporative cooling"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_amplified_heat_and_exertion"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For ppe_amplified_heat_and_exertion, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__ppe_amplified_heat_and_exertion__target_compatibility",
+          "source_input_ids": [
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "responder_medical_clearance_and_rehab_limits"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "responder_fitness_and_rehabilitation_maintained",
+              "team_accountability_buddy_and_escape_available"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "ppe_amplified_heat_and_exertion",
+      "target_invariant_ids": [
+        "responder_fitness_and_rehabilitation_maintained",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "a tear, seal failure, incompatible component, depleted air supply, wrong cartridge, poor fit, or donning error defeats the protection ensemble",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_breach_or_configuration_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For ppe_breach_or_configuration_error, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__ppe_breach_or_configuration_error__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "a tear, seal failure, incompatible component, depleted air supply, wrong cartridge, poor fit, or donning error defeats the protection ensemble",
+            "kind": "dependency"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_breach_or_configuration_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For ppe_breach_or_configuration_error, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__ppe_breach_or_configuration_error__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_cbrn_respirators",
+              "niosh_emergency_ppe"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_breach_or_configuration_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For ppe_breach_or_configuration_error, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__ppe_breach_or_configuration_error__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "emergency withdrawal",
+              "rapid overexposure",
+              "rescuer exposure",
+              "unrecognized exposure"
+            ],
+            "routes": [
+              "eye or mucosal contact",
+              "inhalation",
+              "skin contact"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::ppe_breach_or_configuration_error"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For ppe_breach_or_configuration_error, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__ppe_breach_or_configuration_error__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "agent_specific_exposure_within_authorized_limit",
+              "respiratory_and_skin_protection_compatible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "ppe_breach_or_configuration_error",
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "respiratory_and_skin_protection_compatible"
+      ]
+    },
+    {
+      "description": "radioactive particulate or liquid enters the body or remains on skin and equipment",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::radioactive_material_internal_contamination"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For radioactive_material_internal_contamination, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__radioactive_material_internal_contamination__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "radioactive particulate or liquid enters the body or remains on skin and equipment",
+            "kind": "direct"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::radioactive_material_internal_contamination"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For radioactive_material_internal_contamination, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__radioactive_material_internal_contamination__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "iaea_occupational_radiation",
+              "osha_decontamination"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::radioactive_material_internal_contamination"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For radioactive_material_internal_contamination, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__radioactive_material_internal_contamination__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "internal committed dose",
+              "localized contamination injury",
+              "secondary contamination of transport or care facilities"
+            ],
+            "routes": [
+              "ingestion",
+              "inhalation",
+              "skin contamination",
+              "wound uptake"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::radioactive_material_internal_contamination"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For radioactive_material_internal_contamination, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__radioactive_material_internal_contamination__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "contamination_control_zones_preserved",
+              "radiological_monitoring_and_dose_record_current",
+              "respiratory_and_skin_protection_compatible"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "radioactive_material_internal_contamination",
+      "target_invariant_ids": [
+        "contamination_control_zones_preserved",
+        "radiological_monitoring_and_dose_record_current",
+        "respiratory_and_skin_protection_compatible"
+      ]
+    },
+    {
+      "description": "oxygen, concentration, fire, or toxic atmosphere becomes unknown, oxygen deficient, or immediately dangerous during entry",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::unknown_or_changing_idlh_atmosphere"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For unknown_or_changing_idlh_atmosphere, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__unknown_or_changing_idlh_atmosphere__activation_conditions",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "oxygen, concentration, fire, or toxic atmosphere becomes unknown, oxygen deficient, or immediately dangerous during entry",
+            "kind": "common_cause_descendant"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::unknown_or_changing_idlh_atmosphere"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For unknown_or_changing_idlh_atmosphere, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__unknown_or_changing_idlh_atmosphere__detection_evidence",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "niosh_cbrn_respirators",
+              "niosh_idlh",
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::unknown_or_changing_idlh_atmosphere"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For unknown_or_changing_idlh_atmosphere, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__unknown_or_changing_idlh_atmosphere__route_parameters",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "acute toxicity",
+              "asphyxiation",
+              "loss of consciousness",
+              "loss of escape capability"
+            ],
+            "routes": [
+              "confined-space atmosphere",
+              "instrument blind spot",
+              "plume shift",
+              "rapid release escalation",
+              "reaction product"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::unknown_or_changing_idlh_atmosphere"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For unknown_or_changing_idlh_atmosphere, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__unknown_or_changing_idlh_atmosphere__target_compatibility",
+          "source_input_ids": [
+            "agent_specific_exposure_limits",
+            "atmosphere_and_plume_measurements",
+            "incident_agent_and_hazard_identity",
+            "local_command_and_legal_authority",
+            "mission_entry_profile",
+            "ppe_ensemble_compatibility"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "pre_entry_hazard_characterization_complete",
+              "respiratory_and_skin_protection_compatible",
+              "team_accountability_buddy_and_escape_available"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "unknown_or_changing_idlh_atmosphere",
+      "target_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "respiratory_and_skin_protection_compatible",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "people, vehicles, equipment, samples, or information bypass the declared hot-warm-cold and medical-transfer sequence",
+      "fields": [
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::zone_or_transfer_boundary_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "activation_conditions",
+          "provenance": null,
+          "question": "For zone_or_transfer_boundary_failure, what event, state, threshold, or combination activates the pressure?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "activation_rule",
+          "seat_id": "seat__pressure__zone_or_transfer_boundary_failure__activation_conditions",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "description": "people, vehicles, equipment, samples, or information bypass the declared hot-warm-cold and medical-transfer sequence",
+            "kind": "common_cause_descendant"
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::zone_or_transfer_boundary_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "detection_evidence",
+          "provenance": null,
+          "question": "For zone_or_transfer_boundary_failure, what evidence detects activation, progression, or termination?",
+          "required_by_stage": "CURRENT_STATE_OBSERVATION",
+          "response": null,
+          "response_type": "evidence_contract",
+          "seat_id": "seat__pressure__zone_or_transfer_boundary_failure__detection_evidence",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "REQUIRED_UNSEATED",
+          "structural_prefill": {
+            "source_ids": [
+              "osha_decontamination",
+              "osha_hazwoper_preparedness"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::zone_or_transfer_boundary_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "route_parameters",
+          "provenance": null,
+          "question": "For zone_or_transfer_boundary_failure, through what route does it travel and which parameters determine its reach and magnitude?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "route_record",
+          "seat_id": "seat__pressure__zone_or_transfer_boundary_failure__route_parameters",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "effects": [
+              "facility shutdown",
+              "loss of medical capacity",
+              "public exposure",
+              "secondary responder exposure"
+            ],
+            "routes": [
+              "contaminated personnel movement",
+              "equipment transfer",
+              "unwarned receiving facility",
+              "vehicle contamination"
+            ]
+          }
+        },
+        {
+          "accountable_authority": null,
+          "derived_from": [
+            "pressure_routes::zone_or_transfer_boundary_failure"
+          ],
+          "effective_date_or_version": null,
+          "field_id": "target_compatibility",
+          "provenance": null,
+          "question": "For zone_or_transfer_boundary_failure, why can this route cross each named invariant boundary?",
+          "required_by_stage": "EXACT_RISK_DERIVATION",
+          "response": null,
+          "response_type": "compatibility_witness",
+          "seat_id": "seat__pressure__zone_or_transfer_boundary_failure__target_compatibility",
+          "source_input_ids": [
+            "decontamination_protocol_and_compatibility",
+            "incident_agent_and_hazard_identity",
+            "medical_treatment_and_countermeasure_plan"
+          ],
+          "state": "PARTIAL_REQUIRES_CONFIRMATION",
+          "structural_prefill": {
+            "target_invariant_ids": [
+              "casualty_care_and_transfer_contamination_safe",
+              "contamination_control_zones_preserved"
+            ]
+          }
+        }
+      ],
+      "pressure_id": "zone_or_transfer_boundary_failure",
+      "target_invariant_ids": [
+        "casualty_care_and_transfer_contamination_safe",
+        "contamination_control_zones_preserved"
+      ]
+    }
+  ],
+  "rule_pack_digest": "7ee0b5bd44fffd5cefc12f3c27fbb86db40347c6d90befbb2733cdf62aa3e167",
+  "rule_pack_id": "generic_risk_instance_form_rules_v0_1",
+  "schema": "pie-risk-instance-input-form-v0.1",
+  "source_pack_digest": "206603e6f9beede3e291fced36c0df1eaa760a699378ebb83cc4ffeb23d30ea9",
+  "source_pack_id": "cbrn_hazmat_medical_mission_v0_1"
+}

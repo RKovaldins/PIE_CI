@@ -1,0 +1,277 @@
+{
+  "schema": "pie_ratio_construendi_perturbation_v0_1",
+  "checks": {
+    "core_audit_passed": true,
+    "all_perturbations_match_expectation": true,
+    "every_constraint_is_load_bearing": true,
+    "residue_recursion_is_load_bearing": true
+  },
+  "scenarios": [
+    {
+      "name": "full_constraint_pile",
+      "expected": "exactly one bound refinement witness survives",
+      "closure": "CONSTRUCTION_WITNESS_BOUND",
+      "survivors": [
+        "Gamma::operator_refinement"
+      ],
+      "witness": {
+        "witness_id": "witness::rho_ratio_construendi_perturb::Gamma::operator_refinement",
+        "route_id": "Gamma::operator_refinement",
+        "action_class": "operator_refinement",
+        "realization_state": "BOUND_OPERATIONAL_WITNESS",
+        "trajectory": [
+          "generate",
+          "admit",
+          "intersect",
+          "compile",
+          "bind",
+          "perturb"
+        ],
+        "bound_to": "rho_ratio_construendi_perturb",
+        "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+        "preserves_parent": true,
+        "receipt_id": "actuation::CoreMechanismPullUp::rho_ratio_construendi_perturb",
+        "provenance": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_actuation_bridge_v0_1.py",
+          "run_main_core_mechanism_pull_up_tool_v0_1",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_core_mechanism_pull_up_v0_1.py"
+        ]
+      },
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_diagnostic_fit",
+      "expected": "Gamma::operator_derivation re-enters and destroys unique witnessed closure",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::bridge_recovery",
+        "Gamma::carry_external_pressure",
+        "Gamma::close",
+        "Gamma::inline_fix",
+        "Gamma::invariant_family_audit",
+        "Gamma::ledger_recovery",
+        "Gamma::metric_repair",
+        "Gamma::observation_contract_repair",
+        "Gamma::operator_compile_audit",
+        "Gamma::operator_derivation",
+        "Gamma::operator_rebinding",
+        "Gamma::operator_refinement",
+        "Gamma::seat_recovery",
+        "Gamma::separator_generation",
+        "Gamma::separator_search",
+        "Gamma::symbol_scrub_rerun",
+        "Gamma::witness_search",
+        "Gamma::zero_event_residue_test"
+      ],
+      "witness": null,
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_invariant_preservation",
+      "expected": "Gamma::invariant_break re-enters and destroys unique witnessed closure",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::operator_refinement",
+        "Gamma::invariant_break"
+      ],
+      "witness": null,
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_trajectory_accounting",
+      "expected": "Gamma::shortcut re-enters and destroys unique witnessed closure",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::operator_refinement",
+        "Gamma::shortcut"
+      ],
+      "witness": null,
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_witness_realization",
+      "expected": "Gamma::description_only re-enters and destroys unique witnessed closure",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::operator_refinement",
+        "Gamma::description_only"
+      ],
+      "witness": null,
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_provenance_binding",
+      "expected": "Gamma::unreceipted re-enters and destroys unique witnessed closure",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::operator_refinement",
+        "Gamma::unreceipted"
+      ],
+      "witness": null,
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "delete_residue_reentry",
+      "expected": "the witness may exist but the construction class loses its next-pressure port and cannot close recursively",
+      "closure": "CONSTRUCTION_OPEN_CARRIED",
+      "survivors": [
+        "Gamma::operator_refinement"
+      ],
+      "witness": {
+        "witness_id": "witness::rho_ratio_construendi_perturb::Gamma::operator_refinement",
+        "route_id": "Gamma::operator_refinement",
+        "action_class": "operator_refinement",
+        "realization_state": "BOUND_OPERATIONAL_WITNESS",
+        "trajectory": [
+          "generate",
+          "admit",
+          "intersect",
+          "compile",
+          "bind",
+          "perturb"
+        ],
+        "bound_to": "rho_ratio_construendi_perturb",
+        "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+        "preserves_parent": true,
+        "receipt_id": "actuation::CoreMechanismPullUp::rho_ratio_construendi_perturb",
+        "provenance": [
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_actuation_bridge_v0_1.py",
+          "run_main_core_mechanism_pull_up_tool_v0_1",
+          "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_core_mechanism_pull_up_v0_1.py"
+        ]
+      },
+      "valentia": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ],
+      "satisfied": true
+    },
+    {
+      "name": "conflicting_action_declaration",
+      "expected": "a preselected action cannot override the construction pressure",
+      "observed": true,
+      "satisfied": true
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "verdict": "RATIO_CONSTRUENDI_PERTURBATION_SATISFIED",
+  "valentia": {
+    "member_valences": {
+      "Noether-pressure": [
+        "invariant_transport",
+        "conserved_carry",
+        "parent_recovery"
+      ],
+      "Wolfram-pressure": [
+        "trajectory_execution",
+        "resource_account",
+        "readout_after_work"
+      ],
+      "constraint_intersection": [
+        "survivor_fiber",
+        "minimal_basis",
+        "conflict_location"
+      ],
+      "witness_realization": [
+        "compiled_witness",
+        "state_binding",
+        "future_affordance"
+      ],
+      "residue_recursion": [
+        "next_pressure"
+      ]
+    },
+    "internally_consumed_ports": [
+      "compiled_witness",
+      "invariant_transport",
+      "survivor_fiber",
+      "trajectory_execution"
+    ],
+    "outward_ports": [
+      "conflict_location",
+      "conserved_carry",
+      "future_affordance",
+      "minimal_basis",
+      "next_pressure",
+      "parent_recovery",
+      "readout_after_work",
+      "resource_account",
+      "state_binding"
+    ]
+  },
+  "direct_read": "delete any member and a specific counterfeit route returns; delete residue reentry and the factory cannot continue building",
+  "carried_residue": []
+}

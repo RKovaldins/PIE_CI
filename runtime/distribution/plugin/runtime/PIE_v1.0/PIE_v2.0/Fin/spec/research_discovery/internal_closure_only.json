@@ -1,0 +1,98 @@
+{
+  "schema": "pie-runtime-contract-v0.1",
+  "identity": "internal_closure_only",
+  "description": "Admission rule on explicitly computed domain groups: internal_closure_only",
+  "scope": "K_phys_coupled_construction",
+  "gauge": "computed_test_faces",
+  "invariant": "Same source-bound construction and retained mismatch.",
+  "variables": {
+    "admitted": "Bool",
+    "support": "Bool",
+    "residue": "Bool",
+    "physical": "Bool",
+    "provenance": "Bool"
+  },
+  "parents": [
+    {
+      "path": "./domain.json",
+      "sha256": "3dfc2796a7d549c400d442b15c50c972704ae1ad49824fc71db8755fe2e8027c"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "./domain.json",
+      "sha256": "3dfc2796a7d549c400d442b15c50c972704ae1ad49824fc71db8755fe2e8027c"
+    },
+    {
+      "path": "./policy.py",
+      "sha256": "85a2527d71b644d66da7c1f854cd7ee2a4bb07f0a2b872a069382a3d02614836"
+    }
+  ],
+  "precondition": true,
+  "transition": {
+    "op": "eq",
+    "args": [
+      {
+        "var": "admitted"
+      },
+      {
+        "op": "and",
+        "args": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "support"
+              },
+              true
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "consequence": true,
+  "trace": {
+    "construction": "Explicit candidate policy on recovered executable checks. Symbolic sufficiency is separate from physical certification.",
+    "premises": []
+  },
+  "mechanism": {
+    "steps": [
+      {
+        "identity": "admit",
+        "implementation": {
+          "path": "./policy.py",
+          "sha256": "85a2527d71b644d66da7c1f854cd7ee2a4bb07f0a2b872a069382a3d02614836"
+        },
+        "symbol": "admit",
+        "input_port": "ComputedGroups",
+        "output_port": "Admission",
+        "precondition": true,
+        "transition": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "admitted"
+            },
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "args": [
+                    {
+                      "var": "support"
+                    },
+                    true
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "consequence": true
+      }
+    ],
+    "interfaces": []
+  }
+}

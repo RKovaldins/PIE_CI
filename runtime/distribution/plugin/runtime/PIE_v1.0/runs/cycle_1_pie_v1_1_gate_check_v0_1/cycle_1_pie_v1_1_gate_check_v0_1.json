@@ -1,0 +1,15 @@
+{
+  "schema": "pie_v1_1_cycle_gate_check_v0_1",
+  "carried_epoch_close": true,
+  "blocking_frontiers": [],
+  "version_promoted": true,
+  "self_audit_ready": true,
+  "pie_v1_1_cycle_1_can_open": true,
+  "verdict": "PIE_V1_1_CYCLE_1_OPEN",
+  "global_state": "Epoch_2 seed imported; PIE_v1.1 Cycle 1 open",
+  "reason": "The Cycle 1 label is local to the promoted framework. It imports the already-closed prior epoch rather than rolling global state backward.",
+  "next_move": [
+    "run the PIE_v1.1 domain probe",
+    "start the first live iteration under the promoted operator"
+  ]
+}

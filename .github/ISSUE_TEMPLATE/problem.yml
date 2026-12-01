@@ -1,0 +1,31 @@
+name: Problem or research question
+description: Report an observed problem or define a testable investigation.
+title: '[Problem] '
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and expected behavior
+      description: What is missing or incorrect? What would count as success?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction / source bindings
+      description: Give commands, versions, immutable source references, and the actual observed result. Say what is unavailable.
+    validations:
+      required: false
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change or alternatives
+      description: Optional. Describe constraints and alternatives, not just a preferred patch.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and unresolved obligations
+      description: Link execution receipts, negative controls, logs, or counterexamples. Do not include secrets.
+  - type: markdown
+    attributes:
+      value: Maintainers can explicitly request PIE work with the `pie:run` label or a comment beginning `/pie run`. Templates are guidance, not an automatic rejection criterion.

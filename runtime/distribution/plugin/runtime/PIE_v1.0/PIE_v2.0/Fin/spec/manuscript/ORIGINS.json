@@ -1,0 +1,47 @@
+{
+  "governing_theorem_sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e",
+  "vendor": {
+    "repository": "alphaXiv/OpenResearch",
+    "commit": "f6b1ff31b25e3252143f31911c34ce4135000a8e",
+    "files": [
+      {
+        "path": "orx-paper.SKILL.md",
+        "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3",
+        "url": "https://raw.githubusercontent.com/alphaXiv/OpenResearch/f6b1ff31b25e3252143f31911c34ce4135000a8e/agent-skills/orx-paper/SKILL.md"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "c84f7f49136436f347d86e71adb0a6bc132f0b5a3817d84bf572edee71bf33e7",
+        "url": "https://raw.githubusercontent.com/alphaXiv/OpenResearch/f6b1ff31b25e3252143f31911c34ce4135000a8e/LICENSE"
+      }
+    ]
+  },
+  "null_parent_manifest_sha256": "95bf14208bd1efa76dd414aefdd37b61edd56dcfb66b5e1a8aefe7c80ae6454d",
+  "files": [
+    {
+      "snapshot": "PROOF_CLOSURE_THEOREM.md",
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\theory\\ON_THE_LAWFUL_CONSTRUCTION_OF_THEOREMS_BY_RECOVERABLE_PROOF_CLOSURE_v0_1.md",
+      "sha256": "14ee6e326f220b2cbab3642b5007efd04d53e7fadf5af0756a0fc7188b26708e"
+    },
+    {
+      "snapshot": "ORX_PAPER.md",
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\manuscript_path_v0_1\\vendor\\orx-paper.SKILL.md",
+      "sha256": "418d1e151bd5bbf5ab8a7b2896f3eb6c3c2f23b88b60874991471ceec32563b3"
+    },
+    {
+      "snapshot": "LICENSE.openresearch",
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\manuscript_path_v0_1\\vendor\\LICENSE",
+      "sha256": "c84f7f49136436f347d86e71adb0a6bc132f0b5a3817d84bf572edee71bf33e7"
+    },
+    {
+      "snapshot": "NULL_ERASED.json",
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\null_discovery_skill_v0_1\\codex_source_erased_WITNESS.json",
+      "sha256": "475337fcc2d5be977818562926650ebe9c9609df205bf22c66f452f8e7eabcea"
+    },
+    {
+      "snapshot": "NULL_RETAINED.json",
+      "source_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\research_process_discovery_update_v0_1\\updates\\null_discovery_skill_v0_1\\codex_source_retained_WITNESS.json",
+      "sha256": "c5f671a3191fcb2b14a41ea8a8ad5680393755ba00bd8502d185b42d9c48889c"
+    }
+  ]
+}

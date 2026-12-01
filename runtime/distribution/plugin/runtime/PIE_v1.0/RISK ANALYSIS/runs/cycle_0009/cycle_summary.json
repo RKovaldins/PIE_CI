@@ -1,0 +1,48 @@
+{
+  "cycle_id": "risk_analysis_cycle_0009",
+  "domain_profile_separation": true,
+  "domain_reads": {
+    "cbrn_hazmat_medical_mission": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "common_cause_count": 2,
+      "invariant_count": 8,
+      "pressure_count": 13,
+      "required_input_count": 9,
+      "risk_count": 32
+    },
+    "earth_observation_small_satellite": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "common_cause_count": 3,
+      "invariant_count": 9,
+      "pressure_count": 12,
+      "required_input_count": 11,
+      "risk_count": 42
+    },
+    "eib_financed_university_campus": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "common_cause_count": 2,
+      "invariant_count": 9,
+      "pressure_count": 12,
+      "required_input_count": 10,
+      "risk_count": 33
+    }
+  },
+  "domain_representation_invariance": true,
+  "false_input_seating_rejected": true,
+  "global_ranking_overclaim_rejected": true,
+  "missing_source_rejected": true,
+  "next_routes": [
+    "seat_cbrn_mission_specific_inputs_with_medical_and_incident_command_authority",
+    "seat_eib_campus_contract_location_design_and_project_baseline",
+    "seat_satellite_mission_budgets_orbit_and_verification_baseline",
+    "compare_domain_obstruction_profiles_without_cross_domain_ranking"
+  ],
+  "owner_signature_conserved": true,
+  "parent_theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "promotion_state": "THREE_DOMAIN_INSTANTIATION_SEATED_OPERATOR_CONSERVED_INPUT_DEBT_EXPLICIT",
+  "schema": "pie-risk-analysis-cycle-summary-v0.9",
+  "status": "PASS",
+  "theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "three_domains_close": true,
+  "unknown_invariant_target_rejected": true
+}

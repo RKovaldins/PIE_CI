@@ -1,0 +1,25 @@
+{
+  "schema": "pie-model-prototype-recovery-index-v0.1",
+  "artifacts": [
+    {
+      "path": "Fin/spec/FIN_DUAL_QWEN_WORLD_ARRAY_BUILD_PLAN_v0_1.md",
+      "sha256": "2580efa56dbdb0c668752c6bebfb88662223590cc1c606d2cc9b45cb1266bec4",
+      "plugin_path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/FIN_DUAL_QWEN_WORLD_ARRAY_BUILD_PLAN_v0_1.md",
+      "workspace_path": null
+    },
+    {
+      "path": "Fin/models/factorio_player_assist_qdom_v0_1/20261011_01/Q_dom/adapter_model.safetensors",
+      "sha256": "84b0ae14658c4a54f3547fd9f4a60a6bec7ad2b03a2a199113480e3fac624797",
+      "plugin_path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/models/factorio_player_assist_qdom_v0_1/20261011_01/Q_dom/adapter_model.safetensors",
+      "workspace_path": null
+    },
+    {
+      "path": "runs/factorio_guard_calibration_v0_1/qdom_retraining_comparison_20261011_03/report.json",
+      "sha256": "f6c5a120aab270568bc0b6702fef1d12d40893eaa1f18c26f3ed7bf328a192c4",
+      "plugin_path": "plugin/runtime/PIE_v1.0/PIE_v2.0/runs/factorio_guard_calibration_v0_1/qdom_retraining_comparison_20261011_03/report.json",
+      "workspace_path": null
+    }
+  ],
+  "authority": "RECOVERY_LINEAGE_ONLY_NOT_ACTIVATION_OR_PROMOTION",
+  "recovery_law": "Recover only when retained bytes match the recorded SHA-256; otherwise carry a lineage mismatch."
+}

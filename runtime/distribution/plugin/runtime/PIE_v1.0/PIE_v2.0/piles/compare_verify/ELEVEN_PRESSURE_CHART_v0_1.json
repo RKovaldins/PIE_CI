@@ -1,0 +1,161 @@
+{
+  "schema": "pie_eleven_pressure_comparison_mechanism_v0_1",
+  "identity": "compare_verify_eleven_pressure_chart_v0_1",
+  "purpose": "Explain how the existing nine comparison-result residents become constructible, readable, comparable, carried, and returned. The chart is not an additional result classification and does not compare the plugin yet.",
+  "typing": {
+    "coordinates_not_result_residents": true,
+    "not_a_flat_mandatory_chronology": true,
+    "existing_result_face": [
+      "R_relation_typing",
+      "R_typed_open_seat",
+      "R_engine_carrier",
+      "R_xi_continuity",
+      "R_store_projections",
+      "R_cross_store_transport",
+      "R_havs_witness",
+      "R_pseudopile_residue",
+      "R_outer_interpreter"
+    ],
+    "separate_control_overlay": "K_11 = Gamma_8 (+) {A_in,A_out,A_up} classifies pressure and resolution direction. It recursively wraps this mechanism but is not a positional renaming of these eleven coordinates."
+  },
+  "bands": [
+    {
+      "id": "B_1_3",
+      "seats": [1, 2, 3],
+      "role": "Establish a typed object, its complete split, and an actual candidate field."
+    },
+    {
+      "id": "B_4_7",
+      "seats": [4, 5, 6, 7],
+      "role": "Construction/recovery kernel: select, materialize, preserve branches, recover generator."
+    },
+    {
+      "id": "B_8",
+      "seats": [8],
+      "role": "Emit one bounded close from the recovered construction."
+    },
+    {
+      "id": "B_9_11",
+      "seats": [9, 10, 11],
+      "role": "Render and compare, carry the complete typed result and residue, then return/reseed it."
+    }
+  ],
+  "coordinates": [
+    {
+      "seat": 1,
+      "id": "C01_signed_admission",
+      "operator": "Triad_sort(x)=tau(x)",
+      "function": "Type the admitted demand or object as held, present, or owed before operating on it.",
+      "comparison_pressure": "Did the plugin preserve typed pressure and authority, or reduce them to an untyped label?",
+      "result_residents": ["R_relation_typing", "R_typed_open_seat"]
+    },
+    {
+      "seat": 2,
+      "id": "C02_whole_partition",
+      "operator": "All_split(X;Pi)=(Pi X Pi,I_X,QXQ)",
+      "function": "Keep selected, interface, and reservoir structure jointly visible.",
+      "comparison_pressure": "Did the plugin preserve admitted structure, interface, and exterior residue as distinct coordinates?",
+      "result_residents": ["R_relation_typing", "R_store_projections", "R_pseudopile_residue"]
+    },
+    {
+      "seat": 3,
+      "id": "C03_candidate_field",
+      "operator": "Face_cat(X)=Cat(X)",
+      "function": "Construct the actual candidate, tool, or realization field before selecting from it.",
+      "comparison_pressure": "Did the plugin expose a source-bound candidate field, or leave the LLM to invent the missing realization?",
+      "result_residents": ["R_relation_typing", "R_pseudopile_residue", "R_outer_interpreter"]
+    },
+    {
+      "seat": 4,
+      "id": "C04_canonical_selection",
+      "operator": "Canon_select(X)=mu(Cat(X))",
+      "function": "Select only through a stated lawful cost or order while recording what selection discards.",
+      "comparison_pressure": "Was the routed face forced inside a declared nonempty fiber, with alternatives and selection cost retained?",
+      "result_residents": ["R_relation_typing", "R_typed_open_seat", "R_havs_witness"]
+    },
+    {
+      "seat": 5,
+      "id": "C05_materialized_face",
+      "operator": "Pack_face(X)=Pi_star X Pi_star",
+      "function": "Turn the selected face into an inspectable or executable object.",
+      "comparison_pressure": "Did a descriptive route become a real callable or bound object with an execution witness?",
+      "result_residents": ["R_relation_typing", "R_havs_witness", "R_cross_store_transport"]
+    },
+    {
+      "seat": 6,
+      "id": "C06_branch_preservation",
+      "operator": "Two_split(Y)=d2(Y)=(Y_minus,Y_plus)",
+      "function": "Preserve distinct lawful survivors instead of collapsing a degenerate or conjugate pair.",
+      "comparison_pressure": "Were alternative lawful readings retained as OR until evidence distinguished them?",
+      "result_residents": ["R_typed_open_seat", "R_pseudopile_residue", "R_store_projections"]
+    },
+    {
+      "seat": 7,
+      "id": "C07_generator_recovery",
+      "operator": "Fer=kappa^(-1)",
+      "function": "Recover the parent or generator that produced the branches; do not mistake either rendering for the generator.",
+      "comparison_pressure": "Can the plugin recover the parent mechanism and continuity identity across its projections?",
+      "result_residents": ["R_engine_carrier", "R_xi_continuity", "R_cross_store_transport"]
+    },
+    {
+      "seat": 8,
+      "id": "C08_bounded_close",
+      "operator": "Close_one(X)=Close(Fer(d2(P_pack(X))))",
+      "function": "Emit one bounded construction while preserving the internal recovery composition and surviving residue.",
+      "comparison_pressure": "Can the plugin close the current cell without erasing open exterior structure or conflating close with carry?",
+      "result_residents": ["R_typed_open_seat", "R_engine_carrier", "R_xi_continuity"]
+    },
+    {
+      "seat": 9,
+      "id": "C09_readable_comparison",
+      "operator": "Render_face(S_exact,F_face)=R_F(S_exact); NullBeforeHessian; CompareRecoverably",
+      "function": "Produce a common readable face, compare source-bound labeled coordinates, then use matched second-order response only where supported.",
+      "comparison_pressure": "What exact typed differences does the plugin implementation expose against the intended pile?",
+      "result_residents": ["R_relation_typing", "R_typed_open_seat", "R_havs_witness", "R_pseudopile_residue", "R_outer_interpreter"]
+    },
+    {
+      "seat": 10,
+      "id": "C10_nonerasing_result_transport",
+      "operator": "Transport_nonerase",
+      "function": "Carry the comparison result, discarded candidates, evidence, provenance, executable ancestry, and residue without merging their relations.",
+      "comparison_pressure": "Does the returned result retain its type, source, authority, residue, and recovery contract across the host boundary?",
+      "result_residents": ["R_relation_typing", "R_xi_continuity", "R_store_projections", "R_cross_store_transport", "R_havs_witness", "R_pseudopile_residue", "R_outer_interpreter"]
+    },
+    {
+      "seat": 11,
+      "id": "C11_return_reseed",
+      "operator": "10 -> 11 -> EpochClose_11 / Instantiate_1 -> 1",
+      "function": "Return the carried result into the next derivation field. This is re-entry, not an ordinary body operation.",
+      "comparison_pressure": "Can the result lawfully reopen, reseed, stop, or create a successor while retaining recoverable ancestry?",
+      "result_residents": ["R_engine_carrier", "R_xi_continuity", "R_cross_store_transport", "R_outer_interpreter"]
+    }
+  ],
+  "coupling_laws": {
+    "construction_recovery_kernel": "C04 -> C05 -> C06 -> C07. Seats 5-7 are functionally distinct but nested inside the seat-8 close composition.",
+    "comparison_result_return": "C09 -> C10 -> C11 produces the present nine-resident result face: readable comparison, non-erasing transport, and re-entry or reseed.",
+    "stopping": "Macro convergence may close with typed soft or exterior residue. An unmet obligation inside the current close reopens it; zero residue is not required.",
+    "invariant_perturbation": "Compare under invariant-preserving variation and retain readout failures: I(Tx)=I(x) does not imply L(Tx)=L(x).",
+    "r11_readout": "Retain alternative rank geometries and pre-observer readouts; a selected cut or observer hinge must not erase terminal distinctions.",
+    "doodle_construction_grammar": "existing structure -> force distinctions -> test lawful composition -> carry failures -> render new face"
+  },
+  "sources": [
+    "CABBAGE UNIVERSE/theory/ON_THE_FORCING_OF_THE_ELEVEN_SEATS_v0_1.md",
+    "core/TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+    "core/TYPED_OPERATOR_RING_v0_28_EPOCH_9_RECURSIVE_CONTROL_SHELL_CANDIDATE.txt",
+    "theorems/THEOREM_3_TAIL_END_SPECTRAL_SIGNATURE_v0_1.md",
+    "EPOCH 6 local perturbation backtrace and temporal pullback receipts",
+    "EPOCH 7 doodle transcript extract and frozen receipt",
+    "C11 rank-geometry and Physics R11 atlas maps",
+    "piles/primes_riemann_hypothesis_v0_1/CONSTITUENT_LEDGER_v0_1.md",
+    "piles/pie_plugin_continuity_v0_1",
+    "piles/pie_plugin_state_model_v0_1",
+    "piles/same_same_coordinate_grid_v0_1",
+    "piles/epoch_5_theory_zoo_generative_structure_v0_1"
+  ],
+  "residue": [
+    "The eleven-seat necessity theorem is carrier-11-specific and does not prove a unique forcing order.",
+    "The 8+3 recursive control shell is a distinct chart; no coordinate identity with the eleven construction seats is asserted.",
+    "The actual plugin implementation has not yet been inserted as a comparison candidate.",
+    "The exact fresh-LLM pseudo-pile artifact and its producer trace remain unrecovered."
+  ]
+}

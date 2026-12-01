@@ -1,0 +1,49 @@
+{
+  "schema": "pie_step_6_core_description_seating_return_v0_1",
+  "candidate": "META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+  "candidate_level": "META",
+  "transaction_identity": "pie-tx::1ee05a19ca0f99b6a5b9e59f",
+  "status": "DESCRIPTION_SEATED_AS_CORE_PATH_CANDIDATE_AND_RETURNED",
+  "candidate_sha256": "ab2a7d1112064d3af476327ef2c2200d0e361f1f10b5ca5ecd470d62f39c5e38",
+  "step_6_effect": "Typed description retained as core-path candidate with frozen parent anchors.",
+  "steps_1_to_5_executed": false,
+  "core_promoted": false,
+  "automatic_continuation": false,
+  "packet_check": {
+    "scope": "JSON_PACKET_ROUTES_AND_SOURCE_HASHES_ONLY",
+    "meta_candidate_route": "CoreUpdatePath",
+    "process_candidate_routes": ["Sort_2", "Gen_2"],
+    "source_hashes_match": true,
+    "core_operator_and_pile_anchors_unchanged": true,
+    "original_implementation_plan_unchanged": true,
+    "semantic_core_certification_claimed": false
+  },
+  "core_surface_execution": {
+    "script": "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_main_core_update_tool_v0_2.py",
+    "return_code": 0,
+    "scope": "SURFACE_MANIFEST_RECOVERY_ONLY"
+  },
+  "write_ahead_projection": {
+    "projection_digest": "396b480e6743b4ed43662bc9e802dc93f4859093d4986ad4cad8dcf979f6b778",
+    "execution_receipt_digest": "f9b02143427e9d91078d63e7669e23f07a4ac0bda9dba6214e15c11f0f541bda",
+    "execution_scope": "EXISTING_HOST_TRANSACTION_PROJECTION; not validation of the candidate's process semantics"
+  },
+  "host_returns": [
+    {
+      "cell": "pie-cell::2952f72e6ebb516a6c10f80f",
+      "role": "bounded core-tool source inventory",
+      "verdict": "CLOSE_CURRENT"
+    },
+    {
+      "cell": "pie-cell::ab46dc32eddc491a1f68e8e6",
+      "role": "write-ahead description-seating transaction",
+      "first_return": "REFUSED: cell was no longer active after the inventory-cell close",
+      "recovery": "Re-route the identical original scope, request and context; recovered the same cell identity without creating a new update transaction.",
+      "final_verdict": "CLOSE_CURRENT",
+      "promotion_requested": false,
+      "explicit_update_decision": "NONE"
+    }
+  ],
+  "host_actuation_boundary": "The generic host CoreMechanismPullUp route returned ACTUATION_REFUSED. This receipt records source-bound candidate-description seating and ordinary host closure, not a successful automatic core-update actuation.",
+  "stop": "STEP_6_FINISHED; no process-level execution, second pass, second-order comparison or core promotion follows this return."
+}

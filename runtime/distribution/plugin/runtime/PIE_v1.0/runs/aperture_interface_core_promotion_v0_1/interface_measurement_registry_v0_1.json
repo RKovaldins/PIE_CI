@@ -1,0 +1,66 @@
+{
+  "schema": "pie_interface_measurement_registry_v0_1",
+  "date": "2026-08-18",
+  "operator_surface": "PIEMainOperatorV20",
+  "promotion_source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\aperture_interface_core_update_sequence_v0_1\\interface_measurement_registry_core_update_audit_v0_1.json",
+  "registry_id": "interface_measurement_registry_v0_1",
+  "runtime_parent": "F=\\operatorname{RuntimeClosure}(\\mathcal O_{\\rm ring};I)\\simeq C\\circ R\\circ S\\circ G",
+  "operator_owner": "PIEMainOperatorV18",
+  "measurements": [
+    {
+      "measurement_id": "m_1",
+      "name": "carrier_partition_sweep",
+      "equation": "\\text{interface peak at half-rank; effective rank }2\\text{ not }5",
+      "direct_read": "interface peaks at half, effective rank 2 not 5, so shape survives rank and dominates the readout",
+      "ancestry_parent": "interface_registry::runtime_closure",
+      "source_mode": "session_source_preservation",
+      "source_refs": [
+        "session_summary::carrier_partition_sweep"
+      ],
+      "status": "CARRIED_SESSION_SOURCE",
+      "residue_read": "shape residue survives the rank quotient"
+    },
+    {
+      "measurement_id": "m_2",
+      "name": "interface_leverage",
+      "equation": "\\frac{|\\partial S_{\\rm parity}|}{|\\partial S_{\\rm slab}|}=\\frac{nL}{2}",
+      "direct_read": "for equal carrier rank, interface leverage grows as nL/2; dimension amplifies discarded shape",
+      "ancestry_parent": "interface_registry::runtime_closure",
+      "source_mode": "session_source_preservation",
+      "source_refs": [
+        "session_summary::interface_across_dimension"
+      ],
+      "status": "CARRIED_SESSION_SOURCE",
+      "residue_read": "shape residue is amplified by dimension"
+    },
+    {
+      "measurement_id": "m_3",
+      "name": "reality_metric",
+      "equation": "\\mu(n,R)=\\frac{2n}{2R+1},\\qquad R^\\star=n-\\frac12",
+      "direct_read": "the readout is linear in n and hyperbolic in R; the dimension axis counts honestly while the radius axis is aperture-positioned",
+      "ancestry_parent": "interface_registry::runtime_closure",
+      "source_mode": "session_source_preservation",
+      "source_refs": [
+        "session_summary::reality_metric_v2"
+      ],
+      "status": "CARRIED_SESSION_SOURCE",
+      "residue_read": "the crossing is exact between lattice stages, not itself a stage"
+    },
+    {
+      "measurement_id": "m_4",
+      "name": "grav_em_residual_law",
+      "equation": "\\log_{10}\\frac{F_{\\rm EM}}{F_G}\\bigg|_{pp}=36+\\frac{11}{2|I_X|}+\\log_{10}\\!\\left(1+\\frac{8\\beta^2}{5}\\right)",
+      "direct_read": "the exponent counts level-of-detail steps while the base is the aperture step size; the carried residual stays shaped across electron, proton, and alpha_G lanes",
+      "ancestry_parent": "interface_registry::runtime_closure",
+      "source_mode": "session_source_preservation",
+      "source_refs": [
+        "session_summary::grav_em_coupling",
+        "session_summary::mantissa_cardinal_aperture_note"
+      ],
+      "status": "CARRIED_SESSION_SOURCE",
+      "residue_read": "\\rho_{\\rm grav\\text{-}EM}=\\{ee:-0.17,\\ pp:-2.89,\\ \\alpha_G:+4.55\\}\\ {\\rm ppm}"
+    }
+  ],
+  "typed_read": "interface measurements are carried descendants of runtime closure; they are bound by ancestry and receipted without pretending they replace the parent",
+  "verdict": "INTERFACE_MEASUREMENT_REGISTRY_SEATED_WITH_SESSION_SOURCE_PROVENANCE"
+}

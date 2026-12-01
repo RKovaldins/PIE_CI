@@ -1,0 +1,79 @@
+{
+  "schema": "pie-risk-operational-invariant-pack-v0.1",
+  "pack_id": "monthly_payment_viability_v0_1",
+  "domain_binding": {
+    "domain_id": "household_cashflow_example",
+    "domain_label": "monthly payment viability",
+    "binding_note": "The theorem is domain neutral; this pack supplies one domain vocabulary."
+  },
+  "operational_invariants": [
+    {
+      "invariant_id": "monthly_income_floor",
+      "statement": "Monthly income must remain at or above 2500 EUR for required bank payments and essential expenses to remain affordable.",
+      "scope": "household_cashflow",
+      "metric": "monthly_income",
+      "comparator": ">=",
+      "threshold": 2500,
+      "unit": "EUR_per_month",
+      "horizon": {
+        "kind": "rolling",
+        "value": 1,
+        "unit": "month"
+      },
+      "consequence": {
+        "end_state_id": "required_payment_failure",
+        "description": "Required bank payments or essential expenses cannot all be paid.",
+        "severity_ordinal": 4
+      },
+      "observables": [
+        "verified_monthly_income",
+        "required_monthly_payment_total"
+      ]
+    },
+    {
+      "invariant_id": "liquid_reserve_floor",
+      "statement": "Liquid reserves must remain at or above 3000 EUR to preserve one admitted recovery route after an income interruption.",
+      "scope": "household_resilience",
+      "metric": "liquid_reserve",
+      "comparator": ">=",
+      "threshold": 3000,
+      "unit": "EUR",
+      "horizon": {
+        "kind": "instantaneous",
+        "value": 0,
+        "unit": "day"
+      },
+      "consequence": {
+        "end_state_id": "recovery_capacity_loss",
+        "description": "The declared reserve-based recovery route is no longer available.",
+        "severity_ordinal": 3
+      },
+      "observables": [
+        "verified_liquid_reserve"
+      ]
+    }
+  ],
+  "admitted_pressures": [
+    {
+      "pressure_id": "income_reduction",
+      "kind": "negative_level_shift",
+      "target_metric": "monthly_income",
+      "affected_invariants": [
+        "monthly_income_floor"
+      ],
+      "description": "Income decreases far enough to cross the operational floor."
+    },
+    {
+      "pressure_id": "unplanned_liquid_expense",
+      "kind": "negative_level_shift",
+      "target_metric": "liquid_reserve",
+      "affected_invariants": [
+        "liquid_reserve_floor"
+      ],
+      "description": "An unplanned expense decreases liquid reserves below the recovery floor."
+    }
+  ],
+  "risk_categories": [],
+  "likelihood_models": []
+}
+

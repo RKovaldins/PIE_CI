@@ -1,0 +1,45 @@
+{
+  "schema": "pie-response-selection-case-v0.1",
+  "scope": {
+    "domain": "archived_clean_response_selection",
+    "basis": "explicit_spatial_chart",
+    "units": "dimensionless model coordinates"
+  },
+  "sources": [
+    {
+      "path": "./ACTION_AND_CONSTRAINTS.json",
+      "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+    }
+  ],
+  "authority_source": {
+    "path": "./ACTION_AND_CONSTRAINTS.json",
+    "sha256": "751a5b09153e2e23daa98f6f7fad035c23e936a48704bbf5c249af126c94795b"
+  },
+  "producer_template_source": {
+    "path": "./PRODUCER_TEMPLATE.json",
+    "sha256": "22aac7e37b8450d57136a24e0b882e4054b8a590ec06e21e1eebd2f2f1a3a268"
+  },
+  "active_constraints": [
+    "clean_anisotropy"
+  ],
+  "parameter_domains": {
+    "Lambda": {
+      "values": [
+        "11/4",
+        "11/5"
+      ]
+    },
+    "zeta": {
+      "values": [
+        1,
+        "3/2"
+      ]
+    },
+    "orientation": {
+      "values": [
+        -1,
+        1
+      ]
+    }
+  }
+}

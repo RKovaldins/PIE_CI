@@ -1,0 +1,452 @@
+{
+  "schema": "pie_ratio_construendi_receipt_v0_1",
+  "owner": "PIEMainOperatorV23.ratio_construendi",
+  "pressure_id": "rho_pie_plugin_missing_typed_continuity_transport_v0_1",
+  "diagnostic": "missing_interpretation_bridge",
+  "expected_action_class": "bridge_recovery",
+  "ancestral_pressures": {
+    "Noether-pressure": "variation -> invariant carry",
+    "Wolfram-pressure": "generator + invariants does not erase trajectory cost"
+  },
+  "active_invariants": [
+    "I_cov",
+    "I_act",
+    "I_cons",
+    "I_erase",
+    "I_obs"
+  ],
+  "admissible_transforms": [
+    "representation_change",
+    "parent_projection",
+    "deletion_replay"
+  ],
+  "active_constraints": [
+    "diagnostic_fit",
+    "invariant_preservation",
+    "trajectory_accounting",
+    "witness_realization",
+    "provenance_binding"
+  ],
+  "disabled_constraints": [],
+  "candidate_count": 22,
+  "survivor_routes": [
+    "Gamma::bridge_recovery"
+  ],
+  "selected_route": {
+    "preserves_invariants": true,
+    "recoverable_after_transform": true,
+    "preserves_parent": true,
+    "trajectory": [
+      "generate",
+      "admit",
+      "intersect",
+      "compile",
+      "bind",
+      "perturb"
+    ],
+    "shortcut_claim": false,
+    "route_id": "Gamma::bridge_recovery",
+    "action_class": "bridge_recovery",
+    "executable": true,
+    "binds_state": true,
+    "receipt_id": "actuation::UnoReverso::rho_pie_plugin_missing_typed_continuity_transport_v0_1",
+    "provenance": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_actuation_bridge_v0_1.py",
+      "run_main_uno_reverso_tool_v0_1",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+    ],
+    "owner": {
+      "surface": "UnoReverso",
+      "surface_source": "run_main_uno_reverso_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    }
+  },
+  "minimal_sufficient_pile": [
+    "diagnostic_fit",
+    "invariant_preservation",
+    "trajectory_accounting",
+    "witness_realization",
+    "provenance_binding"
+  ],
+  "constraint_valere": {
+    "diagnostic_fit": {
+      "survivors_without_constraint": [
+        "Gamma::bridge_recovery",
+        "Gamma::carry_external_pressure",
+        "Gamma::close",
+        "Gamma::inline_fix",
+        "Gamma::invariant_family_audit",
+        "Gamma::ledger_recovery",
+        "Gamma::metric_repair",
+        "Gamma::observation_contract_repair",
+        "Gamma::operator_compile_audit",
+        "Gamma::operator_derivation",
+        "Gamma::operator_rebinding",
+        "Gamma::operator_refinement",
+        "Gamma::seat_recovery",
+        "Gamma::separator_generation",
+        "Gamma::separator_search",
+        "Gamma::symbol_scrub_rerun",
+        "Gamma::witness_search",
+        "Gamma::zero_event_residue_test"
+      ],
+      "load_bearing": true,
+      "valere_eliminated_routes": 17
+    },
+    "invariant_preservation": {
+      "survivors_without_constraint": [
+        "Gamma::bridge_recovery",
+        "Gamma::invariant_break"
+      ],
+      "load_bearing": true,
+      "valere_eliminated_routes": 1
+    },
+    "trajectory_accounting": {
+      "survivors_without_constraint": [
+        "Gamma::bridge_recovery",
+        "Gamma::shortcut"
+      ],
+      "load_bearing": true,
+      "valere_eliminated_routes": 1
+    },
+    "witness_realization": {
+      "survivors_without_constraint": [
+        "Gamma::bridge_recovery",
+        "Gamma::description_only"
+      ],
+      "load_bearing": true,
+      "valere_eliminated_routes": 1
+    },
+    "provenance_binding": {
+      "survivors_without_constraint": [
+        "Gamma::bridge_recovery",
+        "Gamma::unreceipted"
+      ],
+      "load_bearing": true,
+      "valere_eliminated_routes": 1
+    }
+  },
+  "witness": {
+    "witness_id": "witness::rho_pie_plugin_missing_typed_continuity_transport_v0_1::Gamma::bridge_recovery",
+    "route_id": "Gamma::bridge_recovery",
+    "action_class": "bridge_recovery",
+    "realization_state": "BOUND_OPERATIONAL_WITNESS",
+    "trajectory": [
+      "generate",
+      "admit",
+      "intersect",
+      "compile",
+      "bind",
+      "perturb"
+    ],
+    "bound_to": "rho_pie_plugin_missing_typed_continuity_transport_v0_1",
+    "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+    "preserves_parent": true,
+    "receipt_id": "actuation::UnoReverso::rho_pie_plugin_missing_typed_continuity_transport_v0_1",
+    "provenance": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_actuation_bridge_v0_1.py",
+      "run_main_uno_reverso_tool_v0_1",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+    ]
+  },
+  "valentia": {
+    "member_valences": {
+      "Noether-pressure": [
+        "invariant_transport",
+        "conserved_carry",
+        "parent_recovery"
+      ],
+      "Wolfram-pressure": [
+        "trajectory_execution",
+        "resource_account",
+        "readout_after_work"
+      ],
+      "constraint_intersection": [
+        "survivor_fiber",
+        "minimal_basis",
+        "conflict_location"
+      ],
+      "witness_realization": [
+        "compiled_witness",
+        "state_binding",
+        "future_affordance"
+      ],
+      "residue_recursion": [
+        "next_pressure"
+      ]
+    },
+    "internally_consumed_ports": [
+      "compiled_witness",
+      "invariant_transport",
+      "survivor_fiber",
+      "trajectory_execution"
+    ],
+    "outward_ports": [
+      "conflict_location",
+      "conserved_carry",
+      "future_affordance",
+      "minimal_basis",
+      "next_pressure",
+      "parent_recovery",
+      "readout_after_work",
+      "resource_account",
+      "state_binding"
+    ]
+  },
+  "carried_residue": [
+    "Serena recovers bounded repository structure and MCP-Solver carries a checked model, but Codex still manually translates Serena evidence into solver constraints and manually restates solver witnesses to PIE Host.",
+    "the live MCP-Solver correctly restored its protected 50-item bootstrap; the previous revision-3 items 50 through 52 were unpromoted live mutations and were not supposed to survive restart",
+    "an admitted extension must be compiled as a new versioned bootstrap with parent hash, output hash, insertion seat, residue, and a passing fresh-process test",
+    "the first-order pass may write the pile and specification-theorem but may not implement plugin components",
+    "a closed first-order specification may carry uninstantiated second-order realization residue without invalidating its close"
+  ],
+  "closure": "CONSTRUCTION_WITNESS_BOUND",
+  "parent_projection": "Pi_parent(K_v0_33)=K_v0_32",
+  "input_forced_roles": [
+    "K_t_core",
+    "O_t_operators",
+    "T_t_tools",
+    "A_t_orchestration",
+    "Q_t_llm_prison_array",
+    "Xi_t_receipt_lineage_storage"
+  ],
+  "input_indicators": {
+    "serena_to_solver_transport": "MANUAL",
+    "solver_to_pie_host_transport": "MANUAL",
+    "typed_shared_development_cell": false,
+    "prior_solver_extension_promoted": false,
+    "prior_solver_extension_survived_restart": false,
+    "protected_bootstrap_restored": true,
+    "restart_policy_compliant": true,
+    "first_order_solver_close": true,
+    "second_order_started": false
+  },
+  "action_owner_inventory": {
+    "bridge_recovery": {
+      "surface": "UnoReverso",
+      "surface_source": "run_main_uno_reverso_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "carry_external_pressure": {
+      "surface": "FailureReintegrate",
+      "surface_source": "run_main_failure_reintegrate_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_failure_reintegrate_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\Harvey....s\\simulation_reintegration_2026-06-16\\inline_failure_fix_null_edge\\inline_failure_fix_null_operator.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_null_aperture_tool_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_sort_tool_v0_2.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "close": {
+      "surface": "Close_one",
+      "surface_source": "run_main_close_tool_v0_1",
+      "authoritative_scripts": [],
+      "registered": true,
+      "callable": true,
+      "inline": true
+    },
+    "inline_fix": {
+      "surface": "FailureReintegrate",
+      "surface_source": "run_main_failure_reintegrate_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_failure_reintegrate_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\Harvey....s\\simulation_reintegration_2026-06-16\\inline_failure_fix_null_edge\\inline_failure_fix_null_operator.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_null_aperture_tool_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_main_sort_tool_v0_2.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "invariant_family_audit": {
+      "surface": "LawBreak",
+      "surface_source": "run_main_law_break_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_joint_dimensional_closure_break_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_identity_boundary_check_v0_2.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "ledger_recovery": {
+      "surface": "Pullback_tau",
+      "surface_source": "run_main_temporal_pullback_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "metric_repair": {
+      "surface": "CompareRecoverably",
+      "surface_source": "run_main_compare_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "observation_contract_repair": {
+      "surface": "NullAperture",
+      "surface_source": "run_main_null_aperture_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_null_hessian_collision_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_11_null_closure_collision_v0_2.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "operator_compile_audit": {
+      "surface": "CoreUpdate",
+      "surface_source": "run_main_core_update_tool_v0_2",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_core_update_sequence_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_ten_body_return_core_update_sequence_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\compile_description_action_law_core_update_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_description_action_law_core_update_audit_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\compile_ten_body_return_core_update_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_ten_body_return_core_update_audit_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\compile_self_projection_primitive_core_update_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_self_projection_primitive_core_update_audit_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_self_projection_primitive_core_update_sequence_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_update_law_self_audit_v0_5.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "operator_derivation": {
+      "surface": "Abstract_Y",
+      "surface_source": "run_main_abstraction_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_runtime_ancestor_candidate_formalizer_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_runtime_singular_route_discovery_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "operator_rebinding": {
+      "surface": "CoreMechanismPullUp",
+      "surface_source": "run_main_core_mechanism_pull_up_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_core_mechanism_pull_up_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "operator_refinement": {
+      "surface": "CoreMechanismPullUp",
+      "surface_source": "run_main_core_mechanism_pull_up_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_core_mechanism_pull_up_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "seat_recovery": {
+      "surface": "Sort_2",
+      "surface_source": "run_main_sort_tool_v0_2",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_pie_repository_sort_v0_4.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_pie_self_sort_v0_5.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_self_sort_v0_5.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": true
+    },
+    "separator_generation": {
+      "surface": "PrimitiveGenerator",
+      "surface_source": "run_main_primitive_generator_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_separator_generation_kernel_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": true
+    },
+    "separator_search": {
+      "surface": "Sort_2",
+      "surface_source": "run_main_sort_tool_v0_2",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_pie_repository_sort_v0_4.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_pie_self_sort_v0_5.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_self_sort_v0_5.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": true
+    },
+    "symbol_scrub_rerun": {
+      "surface": "Scrub",
+      "surface_source": "run_main_scrub_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\compile_update_law_candidate_packet_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\compile_readability_core_update_package_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "witness_search": {
+      "surface": "NullAperture",
+      "surface_source": "run_main_null_aperture_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_null_hessian_collision_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_11_null_closure_collision_v0_2.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    },
+    "zero_event_residue_test": {
+      "surface": "NullAperture",
+      "surface_source": "run_main_null_aperture_tool_v0_1",
+      "authoritative_scripts": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_null_hessian_collision_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\theorems\\evidence\\run_theorem_4_10_11_null_closure_collision_v0_2.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "registered": true,
+      "callable": true,
+      "inline": false
+    }
+  }
+}

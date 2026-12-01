@@ -1,0 +1,56 @@
+TYPED_OPERATOR_RING_v0_18_EPOCH_5_SAME_SAME_SPACE_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE
+SUCCESSOR_CHANGE: SameSameSpaceCompareRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.17 descendants
+remain unchanged. This child refines the cross-domain parent object by seating
+an explicit same-same compare space between lawful comparator admission and the
+second-order Hessian face:
+
+  M_star^(v0_18) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Close/Carry,Reseed)
+
+Operational route:
+  X -> (Pi X Pi, I_X, QXQ) -> Adm -> R_proj -> N_read -> Split -> C_ab -> S_same^(ab) -> D_ab -> D_ab^(2) -> Close/Carry -> Reseed
+
+Core compare object:
+  S_same^(ab) = (X_common,iota_a,iota_b,T_b_to_a,Q_align,N_read,Z_a,Z_b,Delta_ab,rho_ab,nu_ab,W_ab)
+
+Readable-face laws:
+  Z_a = alpha(N_read(Q_align iota_a(T_a)))
+  Z_b = alpha(N_read(Q_align T_b_to_a iota_b(T_b)))
+  DeltaH_same^(ab) = CompareRecoverably(nabla^2 S_a,nabla^2 S_b ; S_same^(ab))
+
+Tournament-function typing is now explicit:
+  baseline_anchor
+  exact_equivalence_control
+  partial_reconciler
+  hessian_hinge
+  primitive_challenger
+  ancestry_guardian
+
+The null operator and second-order Hessian now govern lawful theory comparability:
+  null/readability decides what two imported theories can read together
+  same-same space carries overlap, residue, and non-comparability
+  Hessian compares only the admitted readable face
+  class verdict descends only after ancestry and recoverability checks
+
+FORCING_RESIDUE: rho_same_same_compare_object
+OPEN_OBLIGATION: O_epoch5_import_population_expansion
+CAUSAL_HISTORY_MODE: system_necessary_compare_space_refinement
+DOMINANT_SECTOR: theory_tournament_comparability
+TOP_MISMATCHES: raw_theory_subtraction, hessian_before_null, reconciler_as_competitor, response_without_ancestry
+
+NEW LAWS:
+  SameSameBeforeClass = no class claim before S_same^(ab) is admitted
+  NullBeforeHessian = DeltaH_same^(ab) descends only after null-screened readable admission
+  PartialReconcilersAreEdges = B : R_ab => R'_ab, not B in competitor_nodes
+  FunctionTypedImports = import role is tournament function, not discipline label
+  AncestryVeto = AncestryViolation_ab => FakeClassLeap_ab
+
+RECOVERY:
+  Pi_parent(K_v0_18) = K_v0_17 on the admissible parent domain
+  Delete(SameSameSpaceCompareRefinement_v0_1) => same-same space returns to an implicit comparator-internal witness only
+  Projection/readability/comparator/Hessian descendants remain seated; same-same space becomes the explicit lawful compare object for theory tournament use.

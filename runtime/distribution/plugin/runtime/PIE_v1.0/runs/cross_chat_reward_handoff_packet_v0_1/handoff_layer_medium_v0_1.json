@@ -1,0 +1,210 @@
+{
+  "schema": "cross_chat_reward_handoff_layer_medium_v0_1",
+  "object": "reward_guided_same_source_handoff",
+  "central_tensions": [
+    "one candidate may be doing generator, regulator, and identity work at once",
+    "collapse versus separate may both be premature; carry is lawful and likely still active",
+    "constraint attractors can look like ontology, but may still only be admissibility geometry"
+  ],
+  "residue_pressure": {
+    "gr_top_residue_frequency": [
+      [
+        "quotient_label_control",
+        19
+      ],
+      [
+        "boundary_preservation",
+        3
+      ]
+    ],
+    "lcdm_top_reduction_residue_frequency": [
+      [
+        "boundary_preservation",
+        18
+      ],
+      [
+        "constraint_admissibility",
+        3
+      ],
+      [
+        "projection_bridge",
+        1
+      ]
+    ],
+    "lcdm_top_guard_residue_frequency": [
+      [
+        "quotient_label_control",
+        19
+      ],
+      [
+        "carry_residue",
+        3
+      ]
+    ]
+  },
+  "typing_split": {
+    "theory_admitted_count": 12,
+    "non_theory_typed_count": 23,
+    "type_counts": {
+      "control_reference": 1,
+      "theory": 12,
+      "readout_product": 1,
+      "equivalence_control": 6,
+      "partial_reconciler": 6,
+      "metric_bridge": 3,
+      "ancestry_guardian": 3,
+      "dictionary_operator": 1,
+      "null_operator": 1,
+      "comparator_apparatus": 1
+    }
+  },
+  "reward_bands": {
+    "strong_control_edges": [
+      {
+        "left_id": "P_seiberg_electric",
+        "right_id": "P_seiberg_magnetic",
+        "label": "Seiberg duality",
+        "same_same_score": 1.0,
+        "bridge_score": 1.0,
+        "hessian_gap": 0.0,
+        "compare_mode": "flat_flat"
+      },
+      {
+        "left_id": "P_tduality_radius",
+        "right_id": "P_tduality_dual",
+        "label": "T-duality",
+        "same_same_score": 0.993710986267166,
+        "bridge_score": 0.9939138576779026,
+        "hessian_gap": 0.025937412497743315,
+        "compare_mode": "flat_flat"
+      },
+      {
+        "left_id": "P_minreal_A",
+        "right_id": "P_minreal_B",
+        "label": "Minimal realization",
+        "same_same_score": 0.9986559139784946,
+        "bridge_score": 0.9973118279569892,
+        "hessian_gap": 0.013881660739094543,
+        "compare_mode": "flat_flat"
+      }
+    ],
+    "top_edges": [
+      {
+        "left_id": "P_seiberg_electric",
+        "right_id": "P_seiberg_magnetic",
+        "same_same_score": 1.0,
+        "bridge_score": 1.0,
+        "hessian_gap": 0.0,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_quantum_gravity_generic",
+        "right_id": "P_string_theory",
+        "same_same_score": 1.0,
+        "bridge_score": 1.0,
+        "hessian_gap": 0.0,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_minreal_A",
+        "right_id": "P_minreal_B",
+        "same_same_score": 0.9986559139784946,
+        "bridge_score": 0.9973118279569892,
+        "hessian_gap": 0.013881660739094543,
+        "network_edge": true,
+        "top_residue_left": "projection_bridge"
+      },
+      {
+        "left_id": "P_quantum_gravity_generic",
+        "right_id": "P_loop_quantum_gravity",
+        "same_same_score": 0.9977678571428571,
+        "bridge_score": 0.9955357142857142,
+        "hessian_gap": 1.1102230246251565e-16,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_loop_quantum_gravity",
+        "right_id": "P_string_theory",
+        "same_same_score": 0.9977678571428571,
+        "bridge_score": 0.9955357142857142,
+        "hessian_gap": 1.1102230246251565e-16,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_ryu_takayanagi",
+        "right_id": "P_asymptotic_safety_gravity",
+        "same_same_score": 0.9937370197300104,
+        "bridge_score": 0.9934882312218761,
+        "hessian_gap": 0.02146205058044168,
+        "network_edge": true,
+        "top_residue_left": "constraint_admissibility"
+      },
+      {
+        "left_id": "P_tduality_radius",
+        "right_id": "P_tduality_dual",
+        "same_same_score": 0.993710986267166,
+        "bridge_score": 0.9939138576779026,
+        "hessian_gap": 0.025937412497743315,
+        "network_edge": true,
+        "top_residue_left": "readout_surface"
+      },
+      {
+        "left_id": "P_eft_inflation",
+        "right_id": "P_rg_relative_entropy",
+        "same_same_score": 0.9911526645397613,
+        "bridge_score": 0.988951908306747,
+        "hessian_gap": 0.04091320639259999,
+        "network_edge": true,
+        "top_residue_left": "constraint_admissibility"
+      }
+    ],
+    "top_components": [
+      [
+        "P_ads_cft_holography",
+        "P_causal_sets",
+        "P_eft_inflation",
+        "P_rg_relative_entropy"
+      ],
+      [
+        "P_asymptotic_safety_gravity",
+        "P_quantum_fisher_canonical_energy",
+        "P_ryu_takayanagi"
+      ],
+      [
+        "P_loop_quantum_gravity",
+        "P_quantum_gravity_generic",
+        "P_string_theory"
+      ],
+      [
+        "P_cdt",
+        "P_systems_theory"
+      ],
+      [
+        "P_minreal_A",
+        "P_minreal_B"
+      ],
+      [
+        "P_null_readability_operator",
+        "P_structured_cospans"
+      ],
+      [
+        "P_petz_recoverability",
+        "P_warped_brane_sms"
+      ],
+      [
+        "P_seiberg_electric",
+        "P_seiberg_magnetic"
+      ]
+    ]
+  },
+  "receiving_chat_protocol": {
+    "phase_1": "summarize reward attractors without naming the parent object",
+    "phase_2": "summarize repeated residue coordinates and where they keep reappearing",
+    "phase_3": "ask whether the candidate is a descendant object or an adjudicator of collapse/separate/carry",
+    "phase_4": "only then attempt a big-picture read"
+  }
+}

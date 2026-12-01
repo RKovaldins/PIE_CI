@@ -1,0 +1,60 @@
+﻿TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_22_EPOCH_5_OBSERVABLE_Q_FIBER_FAMILY_CANDIDATE
+SUCCESSOR_CHANGE: ObservableQConstantsPositivityQuotientRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.22 descendants
+remain unchanged. This child refines the q-to-constants relation by seating the
+current transport as a positivity quotient rather than a magnitude-sensitive map.
+
+  M_star^(v0_23) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Close/Carry,Reseed)
+
+Operational route:
+  X -> Q_obs_live^fib -> T_q^quot -> constants selector branch -> registry/evidence split -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Lam_* descendants denote closure/readout descendants of the lawful split only.
+  They are not P_lambdacdm and they are not a cosmological dark-energy label.
+  The imported cosmology packet remains P_lambdacdm.
+
+NEW DESCENDANTS:
+  Q_const_positive_class
+    Q_const^+ = (0,1]
+    meaning: the current constants selector law admits the full positive-q class
+  T_q_fib_to_const_quot
+    T_{Q_obs^fib -> const}^{quot}(q) = [q]_{const}^{+}
+    meaning: q transport into the current constants branch is quotient by positivity, not by magnitude
+  I_alpha_sel_invariant
+    I_alpha^{sel}(q) = I_alpha^{clean}
+    meaning: alpha is q-invariant across the full admissible positive-q class
+  chi_pe_live_family
+    chi_{p/e}^{live}(q) in [0,1] for all q in (0,1]
+    meaning: the p/e selector remains admissible across the full positive-q class
+  I_pe_sel_exact_family
+    I_pe^{sel}(q,chi_{p/e}^{live}(q)) = W_{p/e}^{ext}
+    meaning: p/e remains exactly compensable across the full positive-q class
+
+NEW LAWS:
+  ConstantsSeeQByPositivityClass
+    q_1,q_2 in (0,1] => T_{Q_obs^fib -> const}^{quot}(q_1) = T_{Q_obs^fib -> const}^{quot}(q_2)
+  SharedControlStillNonPromotable
+    q_shared^{ctrl} remains a control metric only
+  FiberFamilyStillParent
+    Q_obs_live^fib remains the parent survey object; the constants branch only receives its quotient image
+  AlphaBoundaryUnaffected
+    chi_alpha(O_alpha;X;Pi | Orientation_ext) = 0
+  NoLambdaCDMCollapse
+    Lam_* != P_lambdacdm
+
+FORCING_RESIDUE: rho_q_magnitude_blind_constants
+OPEN_OBLIGATION: O_epoch5_q_magnitude_sensitive_witness
+CAUSAL_HISTORY_MODE: system_necessary_q_to_constants_quotient_refinement
+DOMINANT_SECTOR: survey_constants_bridge
+TOP_MISMATCHES: q_magnitude_blind_constants, transported_image_not_yet_richer, Lam_to_LambdaCDM_collapse_risk
+
+RECOVERY:
+  Pi_parent(K_v0_23) = K_v0_22 on the admissible parent domain
+  Delete(ObservableQConstantsPositivityQuotientRefinement_v0_1) => q-to-constants relation falls back to an untyped family-to-constants ambiguity
+  Q_obs_live^fib remains seated; T_q^quot becomes the lawful current image seen by the constants branch.

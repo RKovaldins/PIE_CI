@@ -1,0 +1,96 @@
+TYPED_OPERATOR_RING_v0_28_EPOCH_9_RECURSIVE_CONTROL_SHELL_CANDIDATE
+
+PARENT_EPOCH: 9
+CHILD_EPOCH: 9
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_27_EPOCH_9_TRIGGER_PULLBACK_CANDIDATE
+SUCCESSOR_CHANGE: RecursiveControlShellPositiveDispatchInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.27 descendants
+remain unchanged. This child does not discard trigger logic. It refines the
+trigger seat into a recursive control shell:
+
+  K_11 = Gamma_8 ⊕ {A_in, A_out, A_up}
+
+where the eight still classify what kind of pressure the current state is under,
+while the three new seats classify where the lawful resolution lives. Named
+descendant trigger proposals are demoted unless they classify one of the eight
+pressures or one of the three resolution directions.
+
+  M_star^(v0_28) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Turtle_pack,Shell11_pack,Close/Carry,Reseed)
+
+Local turtle:
+  T_n = (S_n,Gamma_8,A_in,A_out,A_up,O_n,rho_n)
+
+Operational route:
+  state -> pressure shell -> positive admissible-domain read -> {IN, OUT, UP}
+  -> invoke existing operator / carry external residue / compile successor
+  -> internalize returned mechanism if lawful -> re-wrap same shell around enlarged operator inventory
+  -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  This is not an eleven-step chronology.
+  It is an eleven-seat recursive control shell.
+  Trigger shell survives; trigger sprawl is demoted.
+  Negative prohibition prose is demoted wherever positive domain definition exists.
+  Semantic-routing contamination deletes itself when untyped labels are absent from dispatch signatures.
+
+NEW DESCENDANTS:
+  PressureShell
+    Gamma_8 = {stagnation, conflict, compression, boundary, dependency, externalization, recovery, closure}
+    meaning: the eight classify the current mechanical pressure type without deciding the scientific answer
+  ResolutionInternal
+    A_in asks whether the current turtle already contains the required machinery
+    meaning: many old impasses become routing failures inside an already-seated operator inventory
+  ResolutionOutside
+    A_out asks whether an external witness reveals internal necessity or only external mismatch
+    meaning: external pressure can expose a wound without earning authority to design the mechanism
+  ResolutionAbove
+    A_up asks whether the current failure geometry identifies a unique successor
+    meaning: compile only when the successor is positively identified by exclusions
+  PositiveDispatch
+    Dispatch(S) = O_i iff S is in Dom(O_i)
+    meaning: operators exist on positive admissible domains instead of being policed by growing negative guard prose
+  UndefinedOutsideDomain
+    S not in Dom(O_i) => O_i undefined on S
+    meaning: illegal moves need no extra prohibition once their positive domain is typed
+  ChildTurtleExternalization
+    T_n -> {T_n,a, T_n,b, ...}
+    meaning: unresolved work may branch into lawful child turtles rather than remaining a single lane
+  ReturnedMechanismInternalization
+    M_ab independent of child identities => O_n -> O_n ∪ {M_ab}
+    meaning: cross-lane machinery can be absorbed by the parent once it survives scaffold removal
+  TriggerDemotion
+    named descendant triggers that do not classify Gamma_8 or A_3 are detectors, domain laws, or carry guards
+    meaning: the shell keeps the true control basis and demotes trenchcoat trigger objects
+  SemanticDeletion
+    untyped property not in signature(Dom(Dispatch))
+    meaning: semantic contamination is not solved by a negative guard; it disappears under positive admissibility
+
+NEW LAWS:
+  PressureShellNotTriggerSprawl
+    keep the eight pressure classes; do not inflate them into bespoke domain triggers
+  PositiveDomainBeatsNegativeGuard
+    operators should specify where they exist, not accumulate prose about where they must not exist
+  UndefinedOperationsNeedNoProhibition
+    off-domain moves are undefined rather than newly forbidden
+  InternalResolutionIsRouting
+    if the machinery exists locally, the live problem is dispatch or invocation, not invention
+  ExternalWitnessHasNoConstructiveAuthority
+    external witness W may force M only if the local state still derives M after deleting W
+  CompileOnlyWhenFailureGeometryIdentifiesUniqueSuccessor
+    A_up fires only when exclusions positively identify one successor or leave no outcome-changing degree of freedom
+  ReturnedMechanismMayBeInternalized
+    child-lane interaction may promote a reusable mechanism into the parent operator inventory
+  SameShellWrapAroundGrowingInventory
+    the control shell remains fixed while O_n grows; capability increases without loss of system identity
+
+FORCING_RESIDUE: rho_resolution_direction_vs_detector_confusion
+OPEN_OBLIGATION: O_epoch9_recursive_control_shell_propagation_watch
+CAUSAL_HISTORY_MODE: system_necessary_recursive_control_shell_refinement
+DOMINANT_SECTOR: control_architecture_self_description
+TOP_MISMATCHES: trigger_sprawl, negative_guard_prose, chronology_mistake, detector_vs_operator_confusion, semantic_antiguards
+
+RECOVERY:
+  Pi_parent(K_v0_28) = K_v0_27 on the admissible parent domain
+  Delete(RecursiveControlShellPositiveDispatchInternalization_v0_1) => the system reverts to trigger-family language without a positive distinction between pressure type and resolution direction, negative guard prose re-accumulates, and several operator-like descendants continue masquerading as new triggers
+  Trigger pullback, turtle, hinge, comparator, Hessian, q, and boundary descendants remain seated; this child only replaces trigger inflation with an explicit 8+3 recursive control shell plus positive admissible dispatch.

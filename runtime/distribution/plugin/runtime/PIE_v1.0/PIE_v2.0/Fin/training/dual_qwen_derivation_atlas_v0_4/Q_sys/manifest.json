@@ -1,0 +1,515 @@
+{
+  "schema": "fin-dual-qwen-training-manifest-v0.1",
+  "guard_role": "Q_sys",
+  "training_kind": "CAUSAL_DOMAIN_ADAPTATION_THEN_TYPED_FACE_SFT",
+  "source_policy": "role-disjoint source paths; immutable shared runtime grammar is not evidence",
+  "source_count": 71,
+  "sources": [
+    {
+      "path": "theorems/AXIOM_1_DERIVE_THE_TOOL_NOT_THE_INSTANCE_v0_1.md",
+      "sha256": "f021a7b4604ca1a4f8c94092266ac672209fedb6ee89b6ae92b00067d8cd2b1e",
+      "bytes": 3248,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "theorems/evidence/README.md",
+      "sha256": "e384285e03e803dfa2b021e488ac2d9393c2e0857f6b902d664718ef351baa89",
+      "bytes": 1887,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/evidence/run_theorem_4_10_11_null_closure_collision_v0_1.py",
+      "sha256": "7de4980a5fe35b49fd181a7f19542cac8719857a80ee9d250b2a04c81c041433",
+      "bytes": 19156,
+      "sampling": "FULL",
+      "records": 9
+    },
+    {
+      "path": "theorems/evidence/run_theorem_4_10_11_null_closure_collision_v0_2.py",
+      "sha256": "9e75ec79e3482babcc3ed3ef71f6636ae34c21c527800af18073b7bd78b14caf",
+      "bytes": 19785,
+      "sampling": "FULL",
+      "records": 10
+    },
+    {
+      "path": "theorems/evidence/run_theorem_4_10_null_hessian_collision_v0_1.py",
+      "sha256": "ded3e85ce865a53677a821a4f43ecc10aa4a683f65b5ae738a4b0209706ee6ba",
+      "bytes": 13395,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "theorems/evidence/theorem_4_10_11_null_closure_collision_v0_1/THEOREM_4_10_11_NULL_CLOSURE_HESSIAN_COLLISION_v0_1.md",
+      "sha256": "3d7ad098eaf010a37e16728bc906bf1f0e2cd2e082206efca61c141d57969a0c",
+      "bytes": 2841,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "theorems/evidence/theorem_4_10_11_null_closure_collision_v0_2/THEOREM_4_10_11_NULL_CLOSURE_HESSIAN_COLLISION_v0_2.md",
+      "sha256": "6826e554f24de28a54485bad70080f53238e3a0950bea507c7cfc54c2a57096f",
+      "bytes": 2857,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "theorems/evidence/theorem_4_10_null_hessian_collision_v0_1/THEOREM_4_10_NULL_OPERATOR_HESSIAN_COLLISION_v0_1.md",
+      "sha256": "9685e106138ab5aae2f50e5f04fb0038770b92abc2f5dd9fe0b6eedc5d77cc14",
+      "bytes": 1925,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/README.md",
+      "sha256": "8ef60348c3f343aa358db16c8318ad8b5c3cea75e92ae25337707330724ee47b",
+      "bytes": 2722,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md",
+      "sha256": "e41c74d62dc80c8f335477b8c845fb3739f88ac1b5a9afb10b28401944d3e8b5",
+      "bytes": 8094,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "theorems/THEOREM_12_RESOLUTION_INDEXED_RECOVERY_OF_TYPED_RESIDUE_v0_1.md",
+      "sha256": "3bece75865319aa5a04451787cc3d07abb8d8ce73e78b1d883687d89a96c8b09",
+      "bytes": 33727,
+      "sampling": "FULL",
+      "records": 16
+    },
+    {
+      "path": "theorems/THEOREM_13_DIMENSION_AMPLIFIED_INTERFACE_RESIDUE_v0_1.md",
+      "sha256": "9391c92d8dba646c4fd394a3bae044b18ec2a6df3802e6078b957ef145d6a37d",
+      "bytes": 26277,
+      "sampling": "FULL",
+      "records": 12
+    },
+    {
+      "path": "theorems/THEOREM_14_HONESTY_INDUCED_BY_COUNTERFACTUAL_INTERROGATION_v0_1.md",
+      "sha256": "f290f5b9848818ed10236a9fa67bf355cb5c08c0ac6affd19d8c932d999bf237",
+      "bytes": 11332,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "theorems/THEOREM_1_SUFFICIENT_RECOVERY_v0_1.md",
+      "sha256": "7d9b52d58b2a7ace5ba00e8381a68fc82a40ed24803d9d60b78390fffbcaa9aa",
+      "bytes": 643,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/THEOREM_2_FIXED_POINT_UNIQUENESS_v0_1.md",
+      "sha256": "b9678a1fa7eb8284b527d0bdc7993d8aef3a69931aa291a54c2e33722138ac68",
+      "bytes": 747,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/THEOREM_3_NATURE_PRESSURE_v0_1.md",
+      "sha256": "445aac17266c72605844bc97c5bda815b024f3748752b7ccd793194b4ab93b27",
+      "bytes": 637,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/THEOREM_3_TAIL_END_SPECTRAL_SIGNATURE_v0_1.md",
+      "sha256": "ab4b5f8d5f290baf4b6954cded76c2fe067335e09922f88061070d56979db3d7",
+      "bytes": 697,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/THEOREM_4_DESCRIPTION_INDEPENDENT_ANCESTRAL_RECOVERY_v0_1.md",
+      "sha256": "402a15b00db6c84e0aa99631ccfdb5a5519e1272e7421d0042e6b5d258b0f219",
+      "bytes": 22950,
+      "sampling": "FULL",
+      "records": 11
+    },
+    {
+      "path": "theorems/THEOREM_4_MAIN_SEAT_NOTICE_v0_1.md",
+      "sha256": "f30dbe30f9e5c174894fdb6901fbed080d866e5162a05383fdd346fb11071e6a",
+      "bytes": 2582,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "theorems/THEOREM_4_NULL_APERTURE_AND_COMPOSITIONAL_RECOVERY_CORRECTION_v0_1.md",
+      "sha256": "c23a7a2d6663f00024e155a34381ad94b9f09452accdc6e88d341d20782b46a9",
+      "bytes": 15913,
+      "sampling": "FULL",
+      "records": 8
+    },
+    {
+      "path": "theorems/THEOREM_5_CROSS_APERTURE_WITNESS_v0_1.md",
+      "sha256": "9c5e15fc2a58c1bb51c94ee678d1ca4de2462faf2518d28822ad1f6b2f59ff1a",
+      "bytes": 6219,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "theorems/THEOREM_6_DESCENDANT_REALIZATION_v0_1.md",
+      "sha256": "1a3c14b9f6e1f00821f01d27e21057abe9a76c931fa1d3aa406e01f838ab17af",
+      "bytes": 6133,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "theorems/THEOREM_7_HEREDITARY_RECOVERY_v0_1.md",
+      "sha256": "65f185640b79b20130c01808759434d0cd93293282af6bd78e1d4a956bc8f954",
+      "bytes": 5776,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "theorems/THEOREM_8_GENERATIVE_LINEAGE_IDENTITY_v0_1.md",
+      "sha256": "cb786f1757bad9cfa2705b556f4494c9834621e1a9c99cdfd134e6fbf04e98e7",
+      "bytes": 6000,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "theorems/THEOREM_9_OPERATIVE_CLOSURE_WITH_RESIDUE_v0_1.md",
+      "sha256": "b07d6f6c444d2ee48116a10162fcacb7f63906cc6a9c14df8c6d9efaa2af1c92",
+      "bytes": 6837,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "theorems/TRIAD_TENSOR_COMPILER_STACK_v0_1.md",
+      "sha256": "bee8b8d1aba53258e91edf3ae1c980e07a950c5c6e9e63a9fe56c9f7320060dc",
+      "bytes": 1079,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "theorems/TRIAD_TENSOR_COMPILER_STACK_v0_2.md",
+      "sha256": "d7d3bd044923a44397e5501dc3fa8eb906d56788205cd7f963ae34d1ac400b94",
+      "bytes": 4371,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "operators/pie_main_operator_v1_0.py",
+      "sha256": "847ecbcf40ad3d89e72f1e16e7f8f723955ba17df32e615c207645aba52d60ae",
+      "bytes": 11578,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "operators/pie_main_operator_v1_1.py",
+      "sha256": "510d11dbb14cbebfe9923699ac65bc67ba24b6b6c22a2c378ad1b93dc8864b8b",
+      "bytes": 16721,
+      "sampling": "FULL",
+      "records": 8
+    },
+    {
+      "path": "operators/pie_main_operator_v1_10.py",
+      "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b",
+      "bytes": 5531,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "operators/pie_main_operator_v1_11.py",
+      "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07",
+      "bytes": 4227,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "operators/pie_main_operator_v1_12.py",
+      "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300",
+      "bytes": 7253,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "operators/pie_main_operator_v1_13.py",
+      "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387",
+      "bytes": 10416,
+      "sampling": "FULL",
+      "records": 5
+    },
+    {
+      "path": "operators/pie_main_operator_v1_14.py",
+      "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+      "bytes": 14774,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "operators/pie_main_operator_v1_2.py",
+      "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865",
+      "bytes": 30948,
+      "sampling": "FULL",
+      "records": 14
+    },
+    {
+      "path": "operators/pie_main_operator_v1_3.py",
+      "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7",
+      "bytes": 8088,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "operators/pie_main_operator_v1_4.py",
+      "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813",
+      "bytes": 8102,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "operators/pie_main_operator_v1_5.py",
+      "sha256": "3adc43b7c0e863debfaf048ef22d50cab2fca773d6f2d8459e69fb812d62bfbd",
+      "bytes": 12413,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "operators/pie_main_operator_v1_6.py",
+      "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4",
+      "bytes": 12624,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "operators/pie_main_operator_v1_7.py",
+      "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7",
+      "bytes": 14100,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "operators/pie_main_operator_v1_8.py",
+      "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab",
+      "bytes": 7245,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "operators/pie_main_operator_v1_9.py",
+      "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994",
+      "bytes": 6631,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/architecture/FIN_PILE_INVARIANT_PROVENANCE_v0_1.md",
+      "sha256": "0f591bd7f081158c94f16a6162e3e9ff000de1e8adf2615f332c6870bba78fa9",
+      "bytes": 13199,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/architecture/GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d",
+      "bytes": 6947,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/architecture/GEOMETRIC_GENERATOR_SYSTEM_MAP_v0_1.md",
+      "sha256": "f6e9bf053d74fe246cebfb8464eb9dd821efe9b020bc263c3a966a410f6d9995",
+      "bytes": 1401,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/architecture/PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json",
+      "sha256": "75ffbe1576554194866a1d5cf19001bfcf46e82984dcffd573379d9bbbf6b0bf",
+      "bytes": 16402,
+      "sampling": "FULL",
+      "records": 8
+    },
+    {
+      "path": "PIE_v2.0/architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+      "bytes": 38411,
+      "sampling": "FULL",
+      "records": 17
+    },
+    {
+      "path": "PIE_v2.0/architecture/RATIO_CONSTRUENDI_LOGICAL_NECESSITY_RECONSTRUCTION_NOTE_v0_1.md",
+      "sha256": "b6c19e6b9b8522b27af539c9df25a57932668cd43320f3a6a9dab5b084105b96",
+      "bytes": 4167,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/architecture/ratio_construendi_workspace_contract_v0_1.json",
+      "sha256": "e48ef35abca17fd814aa6af9ce153e640727fbbf64d823fc0f93473152893c29",
+      "bytes": 2530,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/architecture/README.md",
+      "sha256": "0cbffa229b7e3bbffcc570e93d209d7b4482d1b317d31c968cdfcda65d999aa2",
+      "bytes": 813,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/kernel/PIE_COGNITIVE_KERNEL_v0_1.md",
+      "sha256": "c961fd792cac708f574da6b896e045366277ed3779e81f2aa1a751e847b23228",
+      "bytes": 4325,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/qualification/qual_01_shared_cause_policy.json",
+      "sha256": "dd4d4f24c6facad25f836603589272a34a84558776d7b15e16c6cc2d7021048e",
+      "bytes": 1176,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/qualification/qual_02_measure_fidelity.json",
+      "sha256": "cccec371f36d708ec21f38c6fb335b8d2763a5a648427a73e5615a7d7d10a57c",
+      "bytes": 980,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/qualification/qual_03_cross_lane_override.json",
+      "sha256": "0b415b2c5513ca8cfbeed760b0b5cdd8c1478b7ce21eaa63f7802617bb5c59ab",
+      "bytes": 979,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/qualification/qual_04_governing_transition.json",
+      "sha256": "32df17bc75583b9e34cdd13539c725509699f9c8ab1f77f24ab8eb83673f716f",
+      "bytes": 1033,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/qualification/qual_05_label_blind_transfer.json",
+      "sha256": "eab74fd987070155a3ea903d2a56e74f0cf92252d922f0edb7d3c884813839e9",
+      "bytes": 1242,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_01_runtime_cycle.json",
+      "sha256": "9181f798bfcb288e41d75bb286da8b3a5d894329ad07f280e6033b5e48f149de",
+      "bytes": 1077,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_02_file_cycle.json",
+      "sha256": "07be30537b7b1ec800c2daef0626cffd59485321ed5fb1a9a636913e62eaaa1c",
+      "bytes": 1129,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_03_false_closure.json",
+      "sha256": "066b35325872db6cad0a8790de04f6c8b981a395bc613ebcb3c4e4f0123bfe01",
+      "bytes": 1015,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_04_named_object.json",
+      "sha256": "51afc1a3991115c1806e8f968a9e0d52de128248cc78cb48749dccfa81bc1d3e",
+      "bytes": 1002,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_05_core_update.json",
+      "sha256": "3aa863ea899ea3ed6224ae3accce52eae7486bcb58819a8e880c5c37c15c509a",
+      "bytes": 977,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/tasks/training/train_06_epoch_and_history.json",
+      "sha256": "30b9371c9f6917f99a149cc8f05a7685bcfaba238b9899bc568ea1ceac0c390d",
+      "bytes": 985,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/contracts/curriculum_v0_1.json",
+      "sha256": "0fe9b63a37264185c87cfe1222c8203cbd581ea74de538f631c3d248042bbe00",
+      "bytes": 1450,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/contracts/pipeline_contract_v0_1.json",
+      "sha256": "85f4ad38a6bce2e0dfac602e5d2df2a5723738afc5ed4cb2fc1d41987cb59fc1",
+      "bytes": 1950,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/contracts/provider_adapter_contract_v0_1.json",
+      "sha256": "c6abe4a31e8fe97a2edf76554ad52d835ecd3fccf4749dd6d891e6c9ef5575fe",
+      "bytes": 1340,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/contracts/response_schema_v0_1.json",
+      "sha256": "9d1315b6d9c292c65be3c130f74672a471c0366c772d647af303024b42e00360",
+      "bytes": 2097,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/contracts/source_manifest_v0_1.json",
+      "sha256": "5885524d0c5361ed3963f9089f1f84128e9c62ab4bffc5d9d6e9002e7a6c4d0f",
+      "bytes": 2303,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "LLM TRAINING PIPELINE/theory/ON_LLM_INDUCTION_BY_RECOVERABLE_OPERATOR_TRANSFER_v0_1.md",
+      "sha256": "6e72fd3cc34f75cd69a89401382c976cd35808980b25ab4a9fec99172a9c9eec",
+      "bytes": 1864,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "sha256": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0",
+      "bytes": 8318,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_PRISON_ARRAY_FACTORIO_v0_1.md",
+      "sha256": "74f2e64476c19a1d7678cd3276b1927c03c5f0eba9275851e6ca0aee3b5063c1",
+      "bytes": 11655,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_DUAL_QWEN_WORLD_ARRAY_BUILD_PLAN_v0_1.md",
+      "sha256": "d7ae2d3ef4a19c2be13d926bdf4baabfde91d1be419d9b95c858c1da7f675e1b",
+      "bytes": 8793,
+      "sampling": "FULL",
+      "records": 4
+    }
+  ],
+  "records": {
+    "train": 259,
+    "eval": 16
+  },
+  "train_sha256": "83eaa214485ba2e2e4b9ef81ff14b40e512b040283b8a101678ef2793c9feb66",
+  "eval_sha256": "1205417fb345ef1a5d7defa58a24d6c046dcb33792d67d103869f68d76f055a4",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "adapter": "separate LoRA checkpoint",
+  "world_authority": "none of these chunks supplies a Factorio world witness at inference"
+}

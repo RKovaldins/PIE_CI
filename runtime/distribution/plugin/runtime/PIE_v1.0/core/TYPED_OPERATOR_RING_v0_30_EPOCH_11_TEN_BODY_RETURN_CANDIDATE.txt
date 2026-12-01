@@ -1,0 +1,94 @@
+TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE
+
+PARENT_EPOCH: 11
+CHILD_EPOCH: 11
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE
+SUCCESSOR_CHANGE: TenBodyReturnWorldBodyCompression_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.29 descendants
+remain unchanged. This child does not overwrite the source-seated ring order.
+It adds one second lawful chart over the same ten-body and formalizes the hidden
+return seat already implied by Close/Carry and reseed.
+
+  direct_read: 10 = world octet + reconstruct + close; 11 = return after carry
+
+  M_star^(v0_30) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Turtle_pack,Shell11_pack,Primitive_pack,TenBodyReturn_pack,Close/Carry,Reseed)
+
+SOURCE RING CHART:
+  Phi_ring(T_10) = (1,2,3,4,5,6,7,8,9,10)
+
+RING ASSIGNMENTS:
+  1 = Triad_sort
+  2 = All_split
+  3 = Face_cat
+  4 = Canon_select
+  5 = Pack_face
+  6 = Two_split
+  7 = Fer
+  8 = Close_one
+  9 = Render_face
+  10 = Transport_nonerase
+
+WORLD-BODY CHART:
+  B_8 = {1,2,3,4,5,6,9,10}
+  R = 7 = Fer
+  C = 8 = Close_one
+
+PHYSICS READ OVER THE WORLD OCTET:
+  Phi_phys(B_8) = 3_spatial + 1_time + 4_force
+
+TEN-BODY COMPRESSION:
+  T_10 = B_8 (+) R (+) C
+  T_10 = (3_spatial + 1_time + 4_force) + 1_reconstruct + 1_close
+
+HIDDEN RETURN SEAT:
+  10 -> Transport_nonerase -> 11 -> EpochClose_11 / Instantiate_1 -> 1
+
+NEW DESCENDANTS:
+  TenBodyReturnWorldOctet
+    B_8 = {1,2,3,4,5,6,9,10}
+    meaning: the world-body chart contains the structural sextet plus render and carry
+  TenBodyReconstructSeat
+    R = 7 = Fer
+    meaning: reconstruct is the recomposition seat and is not to be migrated into render or carry
+  TenBodyCloseSeat
+    C = 8 = Close_one
+    meaning: close is its own seat and is not identical to carry
+  TenBodyHiddenReturn
+    11 notin T_10
+    meaning: the return seat is real but not an ordinary body slot
+  TenBodyDualChart
+    Phi_phys != Phi_ring
+    meaning: the physics compression is a lawful second chart over the same operator body, not a replacement for source order
+  TenBodyRenderCarryBodyLaw
+    {9,10} subset B_8
+    meaning: render and carry belong to the body chart and are not postscript noise after closure
+
+NEW LAWS:
+  NoSourceOrderOverwrite
+    Phi_phys != Phi_ring
+  EightPlusOnePlusOne
+    10 = 8_world + 1_reconstruct + 1_close
+  ReconstructIsSlot7
+    R = 7 = Fer
+  CloseIsSlot8
+    C = 8 = Close_one
+  CarryIsFinalBodyAction
+    10 = Transport_nonerase
+  HiddenReturnNotBodySlot
+    11 notin T_10
+  RenderCarryBelongToBodyOctet
+    {9,10} subset B_8
+  ReturnAfterCarry
+    10 -> 11 -> 1
+
+FORCING_RESIDUE: rho_ten_body_return_slot_pressure
+OPEN_OBLIGATION: O_epoch11_perturb_ten_body_chart_without_overwriting_source_ring
+CAUSAL_HISTORY_MODE: extrapolate_11_split_pattern_from_seated_ring_and_forces_mapping
+DOMINANT_SECTOR: ten_body_return_and_world_octet_mapping
+TOP_MISMATCHES: reconstruct_misplaced_into_render, close_flattened_into_carry, return_promoted_to_body_slot, force_chart_overwrites_ring_order
+
+RECOVERY:
+  Pi_parent(K_v0_30) = K_v0_29 on the admissible parent domain
+  Delete(TenBodyReturnWorldBodyCompression_v0_1) => the ring loses its lawful space-time-force read, reconstruct/close/carry blur together again, and the hidden return seat drops back into untyped intuition.
+  Primitive, shell, turtle, temporal pullback, null-aperture, comparator, Hessian, and positive dispatch descendants remain seated; this child only adds the ten-body dual chart and hidden-return compression.

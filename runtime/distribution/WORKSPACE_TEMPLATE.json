@@ -1,0 +1,92 @@
+{
+  "schema": "pie-receiver-workspace-template-v0.1",
+  "directories": [
+    "PIE_v2.0/piles",
+    "PIE_v2.0/plans",
+    "PIE_v2.0/projects",
+    "PIE_v2.0/evidence",
+    "PIE_v2.0/runs",
+    "PIE_v2.0/coordination/claims",
+    "PIE_v2.0/coordination/inbox",
+    "PIE_v2.0/coordination/bindings",
+    "PIE_v2.0/coordination/dispatches",
+    "PIE_v2.0/coordination/returns",
+    "PIE_v2.0/coordination/inbox/projects",
+    "PIE_v2.0/exchanges/pie_v2_research_v0_1/opencode/plan_workers",
+    "PIE_v2.0/exchanges/pie_v2_research_v0_1/source_requests"
+  ],
+  "members": [
+    {
+      "source": "workspace-seed/PIE_v2.0/architecture/PILE_SPEC_v0_1.json",
+      "destination": "PIE_v2.0/architecture/PILE_SPEC_v0_1.json",
+      "sha256": "e5e8907174a8c4ba7fefdf6fdf726dbe7f32308c8b1ca60e37b97d9e39afe0fb"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/architecture/PILE_READ_v0_1.md",
+      "destination": "PIE_v2.0/architecture/PILE_READ_v0_1.md",
+      "sha256": "f2e9a80d23cdaaa63dcd4c0a9a1c68a643e11bfbf7c7b8776664719ef710e996"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/architecture/PILE_ROLE_v0_1.md",
+      "destination": "PIE_v2.0/architecture/PILE_ROLE_v0_1.md",
+      "sha256": "dc927658f6580c1af7c621e57445f8ca611b69b8c3858eb9dc39e90b210aeb3a"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/exchanges/pie_v2_research_v0_1/exchange_packet.py",
+      "destination": "PIE_v2.0/exchanges/pie_v2_research_v0_1/exchange_packet.py",
+      "sha256": "9ffea4cd3f13e3e98fa6412da3afc72a10be29b35ae5076ad0434f8bf84666a9"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/coordination/PIE_AGENT_PROTOCOL_v0_1.md",
+      "destination": "PIE_v2.0/coordination/PIE_AGENT_PROTOCOL_v0_1.md",
+      "sha256": "a923509b978d047d9770d914f670e38fe10597623a54cfca64f7fcc900b72fb6"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/coordination/PIE_AGENT_ONBOARDING_v0_1.md",
+      "destination": "PIE_v2.0/coordination/PIE_AGENT_ONBOARDING_v0_1.md",
+      "sha256": "99cd23cccc58ada23b0beb7792e43de58e1e4935a2534ae72bfaa9592054ac40"
+    },
+    {
+      "source": "workspace-seed/PIE_v2.0/coordination/PIE_CAPABILITIES_v0_1.json",
+      "destination": "PIE_v2.0/coordination/PIE_CAPABILITIES_v0_1.json",
+      "sha256": "0478c28c8f092b28ab3f3502bdc78d762baf3abb2295a6f0400f54d6184b8ce0"
+    },
+    {
+      "source": "examples/tamagotchi-world/AUTHOR_REQUEST.json",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/AUTHOR_REQUEST.json",
+      "sha256": "d928bf7c649ce2bc1b14f867680f4a41040ae03e23ee90757b360d3175f98010"
+    },
+    {
+      "source": "examples/tamagotchi-world/EXAMPLE_MANIFEST.json",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/EXAMPLE_MANIFEST.json",
+      "sha256": "e9f09071f0b0da8986023ca09cb76d86ec89049d0f4c10493a38266db8f248f6"
+    },
+    {
+      "source": "examples/tamagotchi-world/PILE_SPEC.json",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/PILE_SPEC.json",
+      "sha256": "60888f503de2efb0caa17264cd7b0f5c1fdb69cc0efadf0aa2ee3e26d146b656"
+    },
+    {
+      "source": "examples/tamagotchi-world/PLAN.json",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/PLAN.json",
+      "sha256": "b870df430aacd984ca4e7ce1f9b46e8fe0be7b482709eade0254d23202307ac8"
+    },
+    {
+      "source": "examples/tamagotchi-world/PLAN.md",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/PLAN.md",
+      "sha256": "7e479ae6e5975c8be7dce6bc15fd1bbccb3cbb62302b89264f7b67fa1dc953ab"
+    },
+    {
+      "source": "examples/tamagotchi-world/SOURCES.json",
+      "destination": "PIE_v2.0/plans/examples/tamagotchi-world/SOURCES.json",
+      "sha256": "6f03dfe9f10eb4c999641c893f26450d6a7ae46d42dea201b75383f8574ddc87"
+    }
+  ],
+  "roles": {
+    "codex_orchestrators": 1,
+    "opencode_workers_default": 3
+  },
+  "runtime_source_mapping": "Runtime sources remain in the immutable release payload; a missing field counterpart is a transport obligation, not an invented file.",
+  "authority_scope": "Retained architecture snapshot; embedded historical references do not imply live receiver bindings.",
+  "dependency_closure_status": "FIRST_WORKLOAD_SEED_NOT_ALL_REPOSITORY_DOMAINS"
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "pie_self_sort_execution_contract_v0_5_overlay",
+  "parent_contract": "orchestrator/PIE_SELF_SORT_EXECUTION_CONTRACT_v0_4.json",
+  "output_path": "runs/pie_self_sort_v0_5",
+  "hessian_sort_tool": "tools/run_pie_repository_sort_v0_4.py",
+  "hessian_sort_receipt": "runs/pie_repository_sort_v0_4/pie_repository_sort_receipt_v0_4.json",
+  "hessian_request_output": "pie_self_sort_hessian_requests_v0_1.json",
+  "hessian_request_limit": 24
+}

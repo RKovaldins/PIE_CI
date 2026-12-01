@@ -1,0 +1,27 @@
+{
+  "schema": "pie-ci-integration-changes-v0.1",
+  "changes": [
+    {
+      "path": ".github/workflows/pie-ci.yml",
+      "browser_parent_sha256": "931a18821a41a53f767889baa416d2b2b0f3d33b526c1fc1cc0170d1520ff722",
+      "integrated_sha256": "0f55b27f2506402779d1899e5725090fc57adb8425fcc1e7cab2767d1c8e1a1c"
+    },
+    {
+      "path": ".github/workflows/pie-orchestrate.yml",
+      "browser_parent_sha256": "d7f00ad00a4d563e3eb4e7a7061867fc3f5abe233f2c3c73b126d1f77088fe97",
+      "integrated_sha256": "e857709cc5419384f55b62c1f4533c031cbef86606e963745113cdb04f9a41f1"
+    },
+    {
+      "path": "runtime/runner.py",
+      "browser_parent_sha256": "79f6ea3a0168d84e04a0275259ca95961f3f859cdd48fd131e5340e304cfb9ee",
+      "integrated_sha256": "065204c4230895706983123cb710a6cd9ab30b3a27dd6c23d4aa289f4ef191cf"
+    },
+    {
+      "path": "runtime/test_runtime.py",
+      "browser_parent_sha256": "8aa7d69cf25bea80f7dc6ee2f183fba2d9499ec6e1627018815d834a09855493",
+      "integrated_sha256": "fc8bae00bfedc5611c4e1ca51d2e090ef565b64f9e50169a97c06b7604f6e319"
+    }
+  ],
+  "browser_staging_preserved": true,
+  "original_research_and_frozen_experiments_changed": false
+}

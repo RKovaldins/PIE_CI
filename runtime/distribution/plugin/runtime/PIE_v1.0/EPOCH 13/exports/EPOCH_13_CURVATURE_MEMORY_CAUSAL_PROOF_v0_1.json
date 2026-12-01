@@ -1,0 +1,8 @@
+{
+  "schema": "epoch_13_curvature_memory_causal_proof_export_v0_1",
+  "generated_at": "2026-08-20T16:03:54.852293+00:00",
+  "proof_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\curvature_memory_phase_4_causal_proof_v0_1.json",
+  "verdict": "CURVATURE_MEMORY_PHASE_4_CAUSAL_PROOF_PASS",
+  "direct_read": "baseline route none -> later route operator_derivation; ablation drops to none; restore returns operator_derivation",
+  "intuitive_read": "a provenance-admitted write bends the same cue, ablation removes the bend, and restore brings it back"
+}

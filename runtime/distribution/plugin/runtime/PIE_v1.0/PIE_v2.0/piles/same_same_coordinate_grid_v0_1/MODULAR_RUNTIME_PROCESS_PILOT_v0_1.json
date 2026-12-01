@@ -1,0 +1,514 @@
+{
+  "schema": "pie-modular-process-pilot-v0.1",
+  "plugin_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\codex_plugin_pie_host_v0_1",
+  "checks": {
+    "own_targeted_form": true,
+    "cold_three_step_execution_and_return": true,
+    "warm_reuse": true,
+    "restart_recovery": true,
+    "changed_dependency_rejected": true
+  },
+  "client": "fresh MCP process for every call; unrelated cwd; isolated data; no caller obligation or composition",
+  "boundary": "finite source-encoded abstraction witness; not arbitrary natural-language entailment",
+  "execution_witness": {
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\client-data\\backend\\forcing-returns\\5f7341aac3a4b9d702bb384ac51b729c738e0c7bb6ef8b44aee17d84968aab46.json",
+    "sha256": "a0e24d7dd6f6b81b212b91d1416b3cd796ce44320c7c0b7092c6f16d88ae5139"
+  },
+  "actual_return": {
+    "contract_identity": "Abstract_Y::0bb362a6564dd868b19a",
+    "executed_step_count": 3,
+    "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+    "observed_values": {
+      "owner_checked": true,
+      "sorted": true,
+      "descendants_exported": true
+    },
+    "passed": true,
+    "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+    "execution_witness": {
+      "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\client-data\\backend\\forcing-returns\\5f7341aac3a4b9d702bb384ac51b729c738e0c7bb6ef8b44aee17d84968aab46.json",
+      "sha256": "a0e24d7dd6f6b81b212b91d1416b3cd796ce44320c7c0b7092c6f16d88ae5139"
+    },
+    "output": {
+      "port": "RecoveredOwnerClass",
+      "target": "count",
+      "owner_checked": true,
+      "sorted": true,
+      "descendants_exported": true,
+      "owners": [
+        {
+          "identity": "owner::count",
+          "description": "retained count owner",
+          "parents": [
+            {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+              "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+            }
+          ],
+          "trace": {
+            "construction": [
+              "measured count -> retained owner"
+            ],
+            "premises": []
+          }
+        }
+      ],
+      "owner_classes": [
+        [
+          "owner::count"
+        ]
+      ],
+      "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+      "history_source": {
+        "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\history.json",
+        "sha256": "6b1f4cf259203680347f5c64fcfe7b28cec272af69a8bf291961e596eb74edaf"
+      },
+      "residue": [],
+      "operator_recover_phase": {
+        "recovered_class": "43950fac1eb85fd9849a0c945b1a33d5c7796f51ef2ea77b192916dd6db41240",
+        "recovery_kind": "source-bound finite owner-class",
+        "primitive_fiber_active": false,
+        "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+      },
+      "boundary": "finite source-encoded conditions; no arbitrary prose entailment or unencoded turtle-stability claim"
+    }
+  },
+  "witness_record": {
+    "contract_identity": "Abstract_Y::0bb362a6564dd868b19a",
+    "request_digest": "a55657289b5dc38b9ce582051f31a8fbbb3da1b5b9237df77faf6001a545aef0",
+    "input_paths": [],
+    "actual_results": [
+      {
+        "port": "DescendantField",
+        "target": "count",
+        "history_source": {
+          "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\history.json",
+          "sha256": "6b1f4cf259203680347f5c64fcfe7b28cec272af69a8bf291961e596eb74edaf"
+        },
+        "descendants": [
+          {
+            "identity": "observed count",
+            "targets": [
+              "count"
+            ],
+            "contract_source": {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\owner.json",
+              "sha256": "62fbdfecf64471bd1d3fe3b1caaa2a57c32f76e6e696fe92a6638f10765745ed"
+            }
+          }
+        ],
+        "request": {
+          "scope": "count",
+          "gauge": "count",
+          "invariant": "retained count",
+          "variables": {
+            "n": "Int",
+            "kept": "Bool"
+          },
+          "formal": [
+            {
+              "expression": {
+                "op": "eq",
+                "args": [
+                  {
+                    "var": "n"
+                  },
+                  3
+                ]
+              },
+              "source": {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            }
+          ],
+          "goal": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "kept"
+              },
+              true
+            ]
+          },
+          "coverage": {
+            "complete": true,
+            "boundary": "this recorded count owner only",
+            "source": {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+              "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "schema": "pie-runtime-contract-v0.1",
+            "identity": "owner::count",
+            "scope": "count",
+            "gauge": "count",
+            "invariant": "retained count",
+            "variables": {
+              "n": "Int",
+              "kept": "Bool"
+            },
+            "description": "retained count owner",
+            "parents": [
+              {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            ],
+            "dependencies": [
+              {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            ],
+            "precondition": {
+              "op": "ge",
+              "args": [
+                {
+                  "var": "n"
+                },
+                1
+              ]
+            },
+            "transition": {
+              "op": "eq",
+              "args": [
+                {
+                  "var": "kept"
+                },
+                true
+              ]
+            },
+            "consequence": {
+              "op": "eq",
+              "args": [
+                {
+                  "var": "kept"
+                },
+                true
+              ]
+            },
+            "trace": {
+              "construction": [
+                "measured count -> retained owner"
+              ],
+              "premises": []
+            },
+            "mechanism": {
+              "steps": [
+                {
+                  "identity": "count",
+                  "implementation": {
+                    "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                    "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+                  },
+                  "symbol": "count",
+                  "input_port": "Count",
+                  "output_port": "Count",
+                  "precondition": {
+                    "op": "ge",
+                    "args": [
+                      {
+                        "var": "n"
+                      },
+                      1
+                    ]
+                  },
+                  "transition": {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "var": "kept"
+                      },
+                      true
+                    ]
+                  },
+                  "consequence": {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "var": "kept"
+                      },
+                      true
+                    ]
+                  }
+                }
+              ],
+              "interfaces": []
+            },
+            "residue": []
+          }
+        ],
+        "descendants_exported": true,
+        "inputs": 1
+      },
+      {
+        "port": "SortedDescendantField",
+        "target": "count",
+        "history_source": {
+          "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\history.json",
+          "sha256": "6b1f4cf259203680347f5c64fcfe7b28cec272af69a8bf291961e596eb74edaf"
+        },
+        "descendants": [
+          {
+            "identity": "observed count",
+            "targets": [
+              "count"
+            ],
+            "contract_source": {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\owner.json",
+              "sha256": "62fbdfecf64471bd1d3fe3b1caaa2a57c32f76e6e696fe92a6638f10765745ed"
+            }
+          }
+        ],
+        "request": {
+          "scope": "count",
+          "gauge": "count",
+          "invariant": "retained count",
+          "variables": {
+            "n": "Int",
+            "kept": "Bool"
+          },
+          "formal": [
+            {
+              "expression": {
+                "op": "eq",
+                "args": [
+                  {
+                    "var": "n"
+                  },
+                  3
+                ]
+              },
+              "source": {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            }
+          ],
+          "goal": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "kept"
+              },
+              true
+            ]
+          },
+          "coverage": {
+            "complete": true,
+            "boundary": "this recorded count owner only",
+            "source": {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+              "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+            }
+          }
+        },
+        "candidates": [
+          {
+            "schema": "pie-runtime-contract-v0.1",
+            "identity": "owner::count",
+            "scope": "count",
+            "gauge": "count",
+            "invariant": "retained count",
+            "variables": {
+              "n": "Int",
+              "kept": "Bool"
+            },
+            "description": "retained count owner",
+            "parents": [
+              {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            ],
+            "dependencies": [
+              {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            ],
+            "precondition": {
+              "op": "ge",
+              "args": [
+                {
+                  "var": "n"
+                },
+                1
+              ]
+            },
+            "transition": {
+              "op": "eq",
+              "args": [
+                {
+                  "var": "kept"
+                },
+                true
+              ]
+            },
+            "consequence": {
+              "op": "eq",
+              "args": [
+                {
+                  "var": "kept"
+                },
+                true
+              ]
+            },
+            "trace": {
+              "construction": [
+                "measured count -> retained owner"
+              ],
+              "premises": []
+            },
+            "mechanism": {
+              "steps": [
+                {
+                  "identity": "count",
+                  "implementation": {
+                    "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                    "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+                  },
+                  "symbol": "count",
+                  "input_port": "Count",
+                  "output_port": "Count",
+                  "precondition": {
+                    "op": "ge",
+                    "args": [
+                      {
+                        "var": "n"
+                      },
+                      1
+                    ]
+                  },
+                  "transition": {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "var": "kept"
+                      },
+                      true
+                    ]
+                  },
+                  "consequence": {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "var": "kept"
+                      },
+                      true
+                    ]
+                  }
+                }
+              ],
+              "interfaces": []
+            },
+            "residue": []
+          }
+        ],
+        "descendants_exported": true,
+        "inputs": 1,
+        "sorted": true,
+        "forcing": {
+          "schema": "pie-forcing-recovery-v0.1",
+          "certificate_scope": "CURRENT_APPLICABILITY_NOT_EXECUTION",
+          "survivors": [
+            "owner::count"
+          ],
+          "excluded": [],
+          "residue": [],
+          "coverage": {
+            "complete": true,
+            "boundary": "this recorded count owner only",
+            "source": {
+              "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+              "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+            }
+          },
+          "qwen_faces_generated": false,
+          "proof_receipt_opened": false,
+          "execution_certified": false,
+          "survivor_classes": [
+            [
+              "owner::count"
+            ]
+          ],
+          "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+          "necessity_scope": "this recorded count owner only",
+          "domain_model_smt2": {
+            "premises": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (= 3 n))\n(check-sat)\n",
+            "goal": "kept == True"
+          }
+        },
+        "operator_sort_phase": {
+          "same_operation_classes": [
+            "01779732e1b767146f6c856e5914904f172094a6fa7592d9549143c740cf6de3"
+          ],
+          "real_separators": [],
+          "ancestry_edges": [
+            "299dd6d9c0262b507a3154cebea983903a4a3182128121c3c93912f11c35f8d4"
+          ],
+          "carried_residue": [],
+          "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+        }
+      },
+      {
+        "port": "RecoveredOwnerClass",
+        "target": "count",
+        "owner_checked": true,
+        "sorted": true,
+        "descendants_exported": true,
+        "owners": [
+          {
+            "identity": "owner::count",
+            "description": "retained count owner",
+            "parents": [
+              {
+                "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\parent.json",
+                "sha256": "302412e0bc07cddd3bedafb0a1211536dc180e46b7bff5c71192313cc6eb31b7"
+              }
+            ],
+            "trace": {
+              "construction": [
+                "measured count -> retained owner"
+              ],
+              "premises": []
+            }
+          }
+        ],
+        "owner_classes": [
+          [
+            "owner::count"
+          ]
+        ],
+        "verdict": "FORCED_WITHIN_DECLARED_FIBER",
+        "history_source": {
+          "path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\PIE modular foreign client dtrz1b0v\\history.json",
+          "sha256": "6b1f4cf259203680347f5c64fcfe7b28cec272af69a8bf291961e596eb74edaf"
+        },
+        "residue": [],
+        "operator_recover_phase": {
+          "recovered_class": "43950fac1eb85fd9849a0c945b1a33d5c7796f51ef2ea77b192916dd6db41240",
+          "recovery_kind": "source-bound finite owner-class",
+          "primitive_fiber_active": false,
+          "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+        },
+        "boundary": "finite source-encoded conditions; no arbitrary prose entailment or unencoded turtle-stability claim"
+      }
+    ],
+    "executed_step_count": 3,
+    "unaffected_history_preserved": true,
+    "scope": "OBSERVED_CONTRACT_TOOL_RETURN",
+    "observed_values": {
+      "owner_checked": true,
+      "sorted": true,
+      "descendants_exported": true
+    },
+    "passed": true,
+    "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER"
+  },
+  "fixture_disposition": "isolated fixture storage is removed after testing; observed witness is retained here"
+}

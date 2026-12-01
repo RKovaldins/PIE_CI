@@ -1,0 +1,188 @@
+{
+  "schema": "pie-discovery-authority-projection-v0.1",
+  "origin_pile_sha256": "9fac47166fb4e381ce0d259606104fe868c66b78f99b793924027b595a34feee",
+  "projection_scope": "Selected resident obligations; full parent remains in the research pile.",
+  "residents": [
+    {
+      "id": "K_formal_open_boundary",
+      "relation": "SUFFICIENT_RECOVERABILITY_WITH_OPEN_ANCESTRY",
+      "scope": "Construction and unresolved ancestry",
+      "independence_family": "formal_open_boundary",
+      "aptitudo": [
+        "task",
+        "known_ancestry"
+      ],
+      "valentia": [
+        "bounded_closure",
+        "typed_residue"
+      ],
+      "obligations": [
+        "Do not require exhaustive ancestry or self-proof before construction."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_separated_reference",
+      "relation": "PARTITIONED_EVALUATION_WITHOUT_SELF_PROMOTION",
+      "scope": "Proposal, evaluator and reference roles",
+      "independence_family": "reference_authority",
+      "aptitudo": [
+        "candidate",
+        "reference",
+        "evaluation"
+      ],
+      "valentia": [
+        "scoped_witness",
+        "unsettled_claims"
+      ],
+      "obligations": [
+        "A repair cannot certify its own admission; keep reference and evaluated position distinct."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_em_gravity_scaling",
+      "relation": "COUPLED_FORCE_RATIO_SCALING",
+      "scope": "Proton-proton force ratio and recorded PIE candidate",
+      "independence_family": "force_ratio",
+      "aptitudo": [
+        "alpha",
+        "m_Pl",
+        "m_p",
+        "candidate_readout"
+      ],
+      "valentia": [
+        "ratio",
+        "factorization",
+        "residual"
+      ],
+      "obligations": [
+        "Retain F_EM/F_G=alpha*(m_Pl/m_p)^2; candidate numerical face stays recorded-not-graded."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_rank_cut",
+      "relation": "CONJUGATE_RANK_FACTORIZATION",
+      "scope": "n=11, k=5/6 tensor-square carrier",
+      "independence_family": "rank_factorization",
+      "aptitudo": [
+        "n",
+        "k"
+      ],
+      "valentia": [
+        "S",
+        "I",
+        "R",
+        "D",
+        "F"
+      ],
+      "obligations": [
+        "Preserve S+I+R=121, conjugate swap and 11^2+60^2=61^2 as internal algebra."
+      ],
+      "source_ids": [
+        "parent_revision_2"
+      ]
+    },
+    {
+      "id": "K_doodle_carrier",
+      "relation": "FIXED_SUPPORT_MOVING_SPLIT_INTERFACE_COMPENSATION",
+      "scope": "Doodles, persistent remainder and recovered runtime continuity",
+      "independence_family": "K_doodle_carrier",
+      "aptitudo": [
+        "shared_support",
+        "lawful_cut",
+        "perturbation"
+      ],
+      "valentia": [
+        "reorganization",
+        "retained_residue"
+      ],
+      "obligations": [
+        "Maintain the same support; carry the noncancelling remainder and the constructed origin of the grammar."
+      ],
+      "source_ids": [
+        "doodle_synthesis",
+        "source_catalog"
+      ]
+    },
+    {
+      "id": "K_omega_admissibility",
+      "relation": "FINE_STRUCTURE_CLOSURE_RESTRICTS_GENERATING_ROUTES",
+      "scope": "Intended K_phys=Omega, distinct from later dimensional and shell uses",
+      "independence_family": "K_omega_admissibility",
+      "aptitudo": [
+        "beta",
+        "Omega",
+        "residue",
+        "typed_route"
+      ],
+      "valentia": [
+        "alpha",
+        "admissibility_conditions"
+      ],
+      "obligations": [
+        "Preserve 11/(4 alpha)=Omega*2pi/beta, the whole/residue identity and source-domain conditions; scalar equality alone is insufficient."
+      ],
+      "source_ids": [
+        "joint_synthesis",
+        "doodle_synthesis"
+      ]
+    },
+    {
+      "id": "K_joint_mass_transport",
+      "relation": "COMMON_FINE_STRUCTURE_FORCE_HIERARCHY_FACE",
+      "scope": "Conditional mass-scale compatibility of both generating routes",
+      "independence_family": "K_joint_mass_transport",
+      "aptitudo": [
+        "beta",
+        "Omega",
+        "I_X",
+        "Planck_proton_readout"
+      ],
+      "valentia": [
+        "joint_relation",
+        "mass_transport_demand",
+        "nonzero_residual"
+      ],
+      "obligations": [
+        "Carry 8pi Omega F_candidate=11beta(m_Pl/m_p)^2; inverse required values are constraints, not independent predictions."
+      ],
+      "source_ids": [
+        "joint_math",
+        "joint_synthesis",
+        "source_catalog"
+      ]
+    },
+    {
+      "id": "K_collision_receipt",
+      "relation": "SHARED_CONSEQUENCE_REMAINDER_DRIVES_NEXT_CONSTRUCTION",
+      "scope": "Worked abstraction/inversion/law-breaking composition for plugin update",
+      "independence_family": "K_collision_receipt",
+      "aptitudo": [
+        "source_bound_routes",
+        "common_face",
+        "variations"
+      ],
+      "valentia": [
+        "inverse_constraints",
+        "witnesses",
+        "typed_residue"
+      ],
+      "obligations": [
+        "Join routes and actual consequences in one receipt; preserve authority, provenance and open ancestry while the research changes its own construction."
+      ],
+      "source_ids": [
+        "joint_synthesis",
+        "joint_math",
+        "doodle_synthesis"
+      ]
+    }
+  ]
+}

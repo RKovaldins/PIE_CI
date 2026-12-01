@@ -1,0 +1,86 @@
+{
+  "schema": "manual_plan_refinement_return_v0_1",
+  "plan_faces": 29,
+  "derived_interfaces": 10,
+  "common_axes": [
+    "K_history",
+    "K_zoo",
+    "K_lineage",
+    "K_cache",
+    "K_hessian",
+    "K_comparison",
+    "K_forcing"
+  ],
+  "comparison_order": [
+    "semantic UnoReverso",
+    "source-linked descriptor binding",
+    "freeze/extract_probe_space",
+    "compare_probe_spaces",
+    "weak/medium/strong transport",
+    "build_comparator",
+    "build_debt",
+    "matched local-action Hessians",
+    "matrix_sub",
+    "retained return"
+  ],
+  "frobenius_delta_h": 9.895855558949238,
+  "top_delta_h_rows": [
+    {
+      "feature": "K_lineage",
+      "row_norm": 5.282794890155271
+    },
+    {
+      "feature": "K_forcing",
+      "row_norm": 4.730592174317712
+    },
+    {
+      "feature": "K_comparison",
+      "row_norm": 4.428871566759835
+    }
+  ],
+  "analytic_replay_max_abs_error": 1.7763568394002505e-15,
+  "parent_pile_unchanged": true,
+  "parent_plan_unchanged": true,
+  "plugin_source_changed": false,
+  "historical_main_called": false,
+  "generation_pair": "EXISTING_GENERATION_PILE_AND_CONSTRUCTION_CONTRACT_LOCATED",
+  "remaining_work": [
+    "Bind the G pile's construction capability to this plugin/toolage demand at those ports. The physics G, the pile factory and the plugin's tool-recovery map are not declared identical just because all involve generation.",
+    "Turn the manual semantic port bindings into the requested plugin runtime after the plan is finished.",
+    "This structural Hessian witness does not test execution or prove full semantic equivalence of plan and pile."
+  ],
+  "source_hashes": {
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json": "665bbfef4dba420bac6f4361e918b844b30d91a45b31caa1291a4eca7a1afea5",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\replay_manual_plan_comparison_v0_1.py": "00fa370ad081c3f064944115bfc5c1b0cb0141cc1b2b937d5dae8913fd613fcd",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py": "1001d891ea17e1ecde60f501d3e157a511075a09b07a5872784670b834b4d35c",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py": "79260f7d3f11d20fabfd487a684b652448b4fdecf00be3e08153650effd79206",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py": "a47921599641e802f83fede6103702fdc0b2da760c01c82da01a780fdd6ceb88",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GENERATION_LINEAGE_RECOVERY_v0_1.json": "47b89179efd4e543e3c543a92f1f009e6b23e46071c7dfff1a11dac91fbf1e9e",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\FIN_MULTI_FACETED_HOLONOMY_v0_1.md": "d58116be006c1974566b298d90919c47bc6813db873d4bd213e8c186f3f294f0",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json": "815acd017cd20c598961f2f0d327652a65ad2e3422d44563f8ed7458a7f3f537"
+  },
+  "outputs": [
+    "COMPARATOR_C_v0_1.json",
+    "COMPARISON_D0_v0_1.json",
+    "FREEZE_PROBE_COMPARE_v0_1.json",
+    "HESSIAN_COMPARISON_D2_v0_1.json",
+    "LEGACY_COMPARATOR_CHECK_v0_1.json",
+    "MANUAL_RETURN_v0_1.json",
+    "MANUAL_SORT_RECOVERY_v0_1.json",
+    "REFINED_IMPLEMENTATION_PLAN_v0_1.json",
+    "SIGMA_INITIAL_PILE_v0_1.json",
+    "SIGMA_REFINED_PLAN_v0_1.json",
+    "TRANSFER_MEDIUM_v0_1.json",
+    "TRANSFER_PACKAGE_v0_1.json",
+    "TRANSFER_STRONG_v0_1.json",
+    "TRANSFER_WEAK_v0_1.json",
+    "initial_pile_v0_1.json",
+    "initial_plan_v0_1.json"
+  ]
+}

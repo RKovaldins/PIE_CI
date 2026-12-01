@@ -1,0 +1,67 @@
+{
+  "schema": "pie_v1_structure_registry_v0_1",
+  "project": "PIE_v1.0",
+  "canonical_layers": [
+    {
+      "layer": "core",
+      "path": "core",
+      "role": "split law, invariant intake, anchor and descendant grammar"
+    },
+    {
+      "layer": "operator",
+      "path": "operators",
+      "role": "executable operator shell around the frozen core"
+    },
+    {
+      "layer": "tools",
+      "path": "tools",
+      "role": "diagnostics, self-audits, identity checks, bridge checks"
+    },
+    {
+      "layer": "simulation",
+      "path": "sim",
+      "role": "CA lanes, render packets, survey-compare lanes"
+    },
+    {
+      "layer": "runs",
+      "path": "runs",
+      "role": "receipts, support results, current-cycle outcomes"
+    },
+    {
+      "layer": "candidates",
+      "path": "candidates",
+      "role": "typed law / update candidates submitted to PIE self-audit"
+    }
+  ],
+  "doc_lanes": [
+    {
+      "lane": "architecture",
+      "path": "docs/architecture",
+      "role": "system maps and structure receipts"
+    },
+    {
+      "lane": "geometry",
+      "path": "docs/geometry",
+      "role": "typed-event and reorganization geometry packets"
+    },
+    {
+      "lane": "hypotheses",
+      "path": "docs/hypotheses",
+      "role": "epoch and recurrence notes"
+    },
+    {
+      "lane": "versioning",
+      "path": "docs/versioning",
+      "role": "identity-boundary and version-transition rules"
+    }
+  ],
+  "identity_read": {
+    "primary_object": "X = Pi X Pi + I_X + QXQ",
+    "inner_core_status": "continuous",
+    "outer_shell_status": "expanded and cleaner",
+    "ten_body_return_status": "seated as audited candidate",
+    "ten_body_return_read": "10 = world octet + reconstruct + close; 11 = return after carry",
+    "world_octet_chart": "3 spatial + 1 time + 4 force",
+    "current_core_candidate": "TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE"
+  }
+}

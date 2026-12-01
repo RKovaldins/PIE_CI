@@ -1,0 +1,108 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${PLUGIN_ROOT}/tools/receiver_setup_v0_1.py\" session-start",
+            "statusMessage": "Connecting the receiver-owned PIE backend and shared HTTP Serena",
+            "timeout": 400
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${PLUGIN_ROOT}/hooks/pie_pre_tool_use_v0_1.py\"",
+            "statusMessage": "Checking the active PIE cell boundary"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "pie-host-runtime",
+            "tool": "pie_hook_dispatch",
+            "input": {
+              "event": "UserPromptSubmit",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "prompt": "${prompt}"
+            },
+            "timeout": 30,
+            "statusMessage": "Opening the PIE intake thread"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^(Bash|apply_patch|mcp__pie_host_runtime__.*)$",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "pie-host-runtime",
+            "tool": "pie_hook_dispatch",
+            "input": {
+              "event": "PostToolUse",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "tool_name": "${tool_name}",
+              "tool_input": "${tool_input}",
+              "tool_response": "${tool_response}"
+            },
+            "timeout": 30,
+            "statusMessage": "Returning the tool consequence to PIE"
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "pie-host-runtime",
+            "tool": "pie_hook_dispatch",
+            "input": {
+              "event": "PostCompact",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "trigger": "${trigger}"
+            },
+            "timeout": 30,
+            "statusMessage": "Recovering the PIE thread after compaction"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "pie-host-runtime",
+            "tool": "pie_hook_dispatch",
+            "input": {
+              "event": "Stop",
+              "session_id": "${session_id}",
+              "turn_id": "${turn_id}",
+              "stop_hook_active": "${stop_hook_active}",
+              "last_assistant_message": "${last_assistant_message}"
+            },
+            "timeout": 30,
+            "statusMessage": "Checking the PIE continuation gate"
+          }
+        ]
+      }
+    ]
+  }
+}

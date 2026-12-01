@@ -1,0 +1,31 @@
+{
+  "schema": "epoch_5_same_same_space_core_update_v0_1",
+  "status": "CANDIDATE_COMPILED",
+  "core_parent": "TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE",
+  "core_child_candidate": "TYPED_OPERATOR_RING_v0_18_EPOCH_5_SAME_SAME_SPACE_CANDIDATE",
+  "mechanism": {
+    "same_same_space": true,
+    "null_is_compare_gate": true,
+    "second_order_hessian_is_descendant_face": true,
+    "classification_descends_after_same_same": true
+  },
+  "tournament_function_groups": [
+    "baseline_anchors",
+    "exact_equivalence_controls",
+    "partial_reconciliation_candidates",
+    "hessian_hinge",
+    "primitive_challengers",
+    "ancestry_guardians"
+  ],
+  "deep_pair_pressure_context": {
+    "frobenius_delta_lcdm_sm_v0_3": 0.44077455127885584,
+    "scoped_promotion_ok_lcdm_sm_v0_3": false,
+    "dominant_rows": [
+      "quotient_label_control",
+      "constraint_admissibility",
+      "projection_bridge"
+    ],
+    "reason": "deeper imports exposed that lawful same-same space is missing or under-typed; raw pair comparison was too shallow"
+  },
+  "next_pressure": "Use same-same space plus null-screened Hessian as the admission grammar for exact-equivalence controls and partial reconcilers before broad theory-zoo expansion."
+}

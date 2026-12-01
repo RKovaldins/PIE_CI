@@ -1,0 +1,48 @@
+{
+  "schema": "pie_description_action_law_core_update_audit_v0_1",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\description_action_law_core_update_package_v0_1\\description_action_law_core_update_package_v0_1.json",
+  "description_checks": {
+    "description_seat_present": true,
+    "route_body_present": true,
+    "audit_body_present": true,
+    "localization_composed_over_route": true,
+    "description_mentions_owner_shape": true
+  },
+  "action_checks": {
+    "action_field_present": true,
+    "runtime_loop_present": true,
+    "primitive_outputs_present": true,
+    "primitive_inside_loop": true,
+    "action_mentions_recovery_fiber": true
+  },
+  "law_checks": {
+    "generator_equivalence_present": true,
+    "recovery_necessity_present": true,
+    "trace_necessity_present": true,
+    "law_starts_from_equivalence": true,
+    "law_mentions_traces": true
+  },
+  "coupling_checks": {
+    "no_seat_collapse_rule_present": true,
+    "description_to_action_rule_present": true,
+    "law_to_action_rule_present": true,
+    "stack_read_present": true,
+    "labels_scrubbed_to_bodies": true
+  },
+  "source_checks": {
+    "description_sources_exist": true,
+    "action_sources_exist": true,
+    "law_sources_exist": true,
+    "candidate_status_submit": true
+  },
+  "response_profile": {
+    "description": 1.0,
+    "action": 1.0,
+    "law": 1.0,
+    "coupling": 1.0,
+    "sources": 1.0
+  },
+  "verdict": "CORE_UPDATE_STACK_PASS",
+  "reason": "after label scrubbing, the three seats close coherently as description, action/field, and law without role collapse",
+  "direct_read": "1 = description, 2 = action and field, 3 = laws"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "parent_theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1",
+  "status": "CYCLE_0008_EXECUTABLE_VALIDATION_PASSED",
+  "domain_scope": "domain_neutral_instantiation_interface_with_domain_bound_facts",
+  "operator_identity": "RiskAnalyze(D,K)=RuntimeClosure(O_ring;I_D)|Y_risk_D",
+  "runtime_factorization": "C o R o S o G",
+  "claims": [
+    "conditional_universal_instantiability",
+    "domain_binding_interface_commutation",
+    "recoverable_risk_ownership",
+    "non_erasing_module_extensibility",
+    "typed_obstruction_driven_reorganization",
+    "honest_residue_closure",
+    "self_description_fixed_point"
+  ],
+  "nonclaims": [
+    "complete_risk_enumeration",
+    "universal_probability_model",
+    "universal_risk_ranking",
+    "causal_completeness",
+    "unique_best_method",
+    "guaranteed_finite_termination"
+  ],
+  "required_controls": [
+    "seven_cycle_owner_recovery",
+    "cycle_permutation_invariance",
+    "essential_law_deletion_rejection",
+    "failed_ancestor_rejection",
+    "theorem_ancestry_break_rejection",
+    "universality_overclaim_rejection",
+    "runtime_phase_incompleteness_rejection",
+    "self_description_replay_fixed_point"
+  ],
+  "validation_artifacts": {
+    "runner": "runner/run_risk_analysis_cycle_0008_v0_1.py",
+    "summary": "runs/cycle_0008/cycle_summary.json",
+    "recovered_self_description": "runs/cycle_0008/clean/recovered_self_description.json",
+    "receipt": "runs/cycle_0008/clean/validation_receipt.json",
+    "result": "PASS"
+  }
+}

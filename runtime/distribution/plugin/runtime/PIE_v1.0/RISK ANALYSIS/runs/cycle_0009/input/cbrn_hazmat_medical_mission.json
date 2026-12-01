@@ -1,0 +1,816 @@
+{
+  "common_causes": [
+    {
+      "cause_id": "loss_of_hazard_picture",
+      "descendant_pressure_ids": [
+        "unknown_or_changing_idlh_atmosphere",
+        "ppe_breach_or_configuration_error",
+        "zone_or_transfer_boundary_failure",
+        "delayed_or_unrecognized_exposure_effect"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    },
+    {
+      "cause_id": "mission_command_and_communications_failure",
+      "descendant_pressure_ids": [
+        "command_communications_or_buddy_loss",
+        "unknown_or_changing_idlh_atmosphere",
+        "zone_or_transfer_boundary_failure"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR"
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "incident_command_entry_gate",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "unknown_or_changing_idlh_atmosphere",
+        "physical_scene_hazard"
+      ]
+    },
+    {
+      "control_id": "hazard_monitoring_and_zone_control",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "airborne_chemical_inhalation",
+        "external_ionizing_radiation_field",
+        "zone_or_transfer_boundary_failure"
+      ]
+    },
+    {
+      "control_id": "approved_ppe_program",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "ppe_breach_or_configuration_error",
+        "chemical_dermal_or_ocular_contact"
+      ]
+    },
+    {
+      "control_id": "responder_rehab_and_medical_surveillance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "ppe_amplified_heat_and_exertion",
+        "delayed_or_unrecognized_exposure_effect"
+      ]
+    },
+    {
+      "control_id": "decontamination_and_receiving_facility_interface",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "decontamination_delay_failure_or_incompatibility",
+        "zone_or_transfer_boundary_failure"
+      ]
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "cbrn_hazmat_medical_mission",
+    "domain_label": "CBRN defence or hazardous-material mission medical risk analysis",
+    "mission_type": "time-critical responder entry, casualty care, decontamination, and transfer"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_MISSION_HAZARDS_ONLY",
+    "jurisdiction_boundary": "sources provide a defensible reference structure; the governing national law and mission authority must be supplied",
+    "medical_boundary": "not a substitute for incident command, occupational-health, radiation-protection, toxicology, infectious-disease, or emergency-medical direction",
+    "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before operational deployment"
+  },
+  "evidence_policy": {
+    "required_channels": [
+      "atmosphere monitoring",
+      "radiation survey and dosimetry",
+      "PPE inspection and air supply",
+      "accountability and communications",
+      "physiological and symptom monitoring",
+      "contamination survey",
+      "medical and exposure record"
+    ],
+    "rule": "mission-specific live evidence may annotate but cannot create the risk structure",
+    "state": "DESIGN_TIME_NO_LIVE_INCIDENT_EVIDENCE"
+  },
+  "likelihood_policy": {
+    "global_ranking": "WITHHELD",
+    "rule": "agent-specific probability, exposure dose, and control effectiveness require declared data and models",
+    "state": "UNSEATED_UNTIL_INCIDENT_AND_ORGANIZATION_DATA"
+  },
+  "operational_invariants": [
+    {
+      "consequence": {
+        "description": "responders enter without a defensible protection or withdrawal basis",
+        "end_state_id": "entry_under_unbounded_hazard"
+      },
+      "horizon": {
+        "before": "each entry and material mission change",
+        "kind": "gate"
+      },
+      "input_ids": [
+        "incident_agent_and_hazard_identity",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile",
+        "local_command_and_legal_authority"
+      ],
+      "invariant_id": "pre_entry_hazard_characterization_complete",
+      "predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "local_command_and_legal_authority",
+        "value_type": "boolean"
+      },
+      "scope": "pre_entry_authorization",
+      "source_ids": [
+        "osha_hazwoper_preparedness",
+        "niosh_emergency_ppe"
+      ],
+      "statement": "No hot-zone task begins until the hazard family, atmosphere, physical hazards, zones, escape conditions, and uncertainty are characterized to the incident command's declared entry standard."
+    },
+    {
+      "consequence": {
+        "description": "the protection barrier does not bound inhalation, skin, eye, or mucosal exposure",
+        "end_state_id": "uncontrolled_personnel_exposure"
+      },
+      "horizon": {
+        "during": "contaminated-zone presence",
+        "kind": "continuous"
+      },
+      "input_ids": [
+        "incident_agent_and_hazard_identity",
+        "agent_specific_exposure_limits",
+        "ppe_ensemble_compatibility"
+      ],
+      "invariant_id": "respiratory_and_skin_protection_compatible",
+      "predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "ppe_ensemble_compatibility",
+        "value_type": "boolean"
+      },
+      "scope": "personal_protection",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "niosh_cbrn_respirators",
+        "niosh_idlh"
+      ],
+      "statement": "The complete respiratory, dermal, ocular, and mucosal protection ensemble must remain approved and compatible with the identified hazard, atmosphere, task, and duration."
+    },
+    {
+      "consequence": {
+        "description": "heat, exertion, medical condition, or exposure symptoms impair safe mission execution",
+        "end_state_id": "responder_incapacitation_or_illness"
+      },
+      "horizon": {
+        "kind": "continuous_and_post_entry"
+      },
+      "input_ids": [
+        "mission_entry_profile",
+        "responder_medical_clearance_and_rehab_limits"
+      ],
+      "invariant_id": "responder_fitness_and_rehabilitation_maintained",
+      "predicate": {
+        "operator": "within",
+        "target": "authorized_responder_rehab_envelope",
+        "target_input_id": "responder_medical_clearance_and_rehab_limits",
+        "value_type": "state_gate"
+      },
+      "scope": "responder_health",
+      "source_ids": [
+        "niosh_heat_ppe",
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "statement": "Each responder remains medically cleared for the assigned task and within the authorized physiological workload, symptom, hydration, and rehabilitation boundaries."
+    },
+    {
+      "consequence": {
+        "description": "exposure exceeds the authorized chemical, biological, or radiological protection basis",
+        "end_state_id": "acute_or_cumulative_overexposure"
+      },
+      "horizon": {
+        "kind": "agent_specific_averaging_time"
+      },
+      "input_ids": [
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements",
+        "mission_entry_profile"
+      ],
+      "invariant_id": "agent_specific_exposure_within_authorized_limit",
+      "predicate": {
+        "operator": "<=",
+        "target": "agent_specific_limit",
+        "target_input_id": "agent_specific_exposure_limits",
+        "value_type": "number_or_vector"
+      },
+      "scope": "exposure_control",
+      "source_ids": [
+        "niosh_idlh",
+        "iaea_occupational_radiation",
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "Measured or conservatively projected external and internal exposure remains within the agent-specific authorized limit and averaging time for the assigned responder role."
+    },
+    {
+      "consequence": {
+        "description": "contaminant is carried to responders, transport, receiving facilities, public, or environment",
+        "end_state_id": "secondary_contamination_spread"
+      },
+      "horizon": {
+        "kind": "continuous",
+        "through": "incident termination and transfer"
+      },
+      "input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "incident_agent_and_hazard_identity"
+      ],
+      "invariant_id": "contamination_control_zones_preserved",
+      "predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "decontamination_protocol_and_compatibility",
+        "value_type": "boolean"
+      },
+      "scope": "site_and_decontamination_control",
+      "source_ids": [
+        "osha_hazwoper_preparedness",
+        "osha_decontamination"
+      ],
+      "statement": "Personnel, casualties, samples, equipment, waste, and runoff cross zone boundaries only through the declared contamination-control and decontamination route."
+    },
+    {
+      "consequence": {
+        "description": "a distressed or contaminated responder cannot be located, warned, withdrawn, or assisted in time",
+        "end_state_id": "isolated_or_unrecoverable_responder"
+      },
+      "horizon": {
+        "during": "hazard-zone operations",
+        "kind": "continuous"
+      },
+      "input_ids": [
+        "mission_entry_profile",
+        "local_command_and_legal_authority"
+      ],
+      "invariant_id": "team_accountability_buddy_and_escape_available",
+      "predicate": {
+        "operator": "contains_all",
+        "target": [
+          "accountability",
+          "buddy",
+          "communications",
+          "escape_or_rescue"
+        ],
+        "value_type": "set[string]"
+      },
+      "scope": "mission_command_and_control",
+      "source_ids": [
+        "osha_hazwoper_preparedness"
+      ],
+      "statement": "Every entry team remains accounted for, in an effective buddy configuration, in communication, and connected to a viable withdrawal or rescue route."
+    },
+    {
+      "consequence": {
+        "description": "medical benefit is lost or contamination is transferred into the care chain",
+        "end_state_id": "casualty_deterioration_or_receiving_site_contamination"
+      },
+      "horizon": {
+        "from": "contact",
+        "kind": "casualty_pathway",
+        "to": "definitive handover"
+      },
+      "input_ids": [
+        "decontamination_protocol_and_compatibility",
+        "medical_treatment_and_countermeasure_plan"
+      ],
+      "invariant_id": "casualty_care_and_transfer_contamination_safe",
+      "predicate": {
+        "operator": "contains_all",
+        "target": [
+          "life_saving_care",
+          "decontamination_decision",
+          "safe_packaging",
+          "receiving_warning",
+          "medical_direction"
+        ],
+        "value_type": "set[string]"
+      },
+      "scope": "medical_operations",
+      "source_ids": [
+        "osha_decontamination",
+        "who_responder_osh"
+      ],
+      "statement": "Life-saving care, gross decontamination, packaging, transport, receiving-facility warning, and agent-specific medical direction remain coordinated without preventable treatment delay or secondary exposure."
+    },
+    {
+      "consequence": {
+        "description": "external dose or internal contamination cannot be bounded, assigned, or medically followed",
+        "end_state_id": "unbounded_or_unattributed_radiation_exposure"
+      },
+      "horizon": {
+        "kind": "continuous_and_lifetime_record"
+      },
+      "input_ids": [
+        "incident_agent_and_hazard_identity",
+        "agent_specific_exposure_limits",
+        "atmosphere_and_plume_measurements"
+      ],
+      "invariant_id": "radiological_monitoring_and_dose_record_current",
+      "predicate": {
+        "operator": "contains_all",
+        "target": [
+          "field_monitoring",
+          "personal_monitoring",
+          "contamination_check",
+          "dose_record"
+        ],
+        "value_type": "set[string]"
+      },
+      "scope": "radiological_protection",
+      "source_ids": [
+        "iaea_occupational_radiation"
+      ],
+      "statement": "When a radiological hazard is possible, field monitoring, personal monitoring, contamination checks, dose projection, and dose records remain current and attributable to each worker and task."
+    }
+  ],
+  "pack_id": "cbrn_hazmat_medical_mission_v0_1",
+  "pressure_routes": [
+    {
+      "description": "vapour, gas, aerosol, fume, or particulate reaches the breathing zone through an absent, unsuitable, exhausted, leaking, or incorrectly used respiratory barrier",
+      "exposure_or_failure_routes": [
+        "inhalation",
+        "respirator leakage",
+        "filter or canister breakthrough",
+        "oxygen deficiency"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent airway or eye irritation",
+        "systemic toxicity",
+        "incapacitation",
+        "impaired escape",
+        "death"
+      ],
+      "kind": "direct",
+      "pressure_id": "airborne_chemical_inhalation",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_idlh"
+      ],
+      "target_invariant_ids": [
+        "respiratory_and_skin_protection_compatible",
+        "agent_specific_exposure_within_authorized_limit"
+      ]
+    },
+    {
+      "description": "liquid, aerosol, vapour, or contaminated surface reaches skin, eyes, or mucous membranes",
+      "exposure_or_failure_routes": [
+        "skin absorption",
+        "skin contact",
+        "eye contact",
+        "mucosal contact"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent irritation or burns",
+        "systemic absorption",
+        "visual impairment",
+        "secondary contamination"
+      ],
+      "kind": "direct",
+      "pressure_id": "chemical_dermal_or_ocular_contact",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "osha_decontamination"
+      ],
+      "target_invariant_ids": [
+        "respiratory_and_skin_protection_compatible",
+        "agent_specific_exposure_within_authorized_limit",
+        "contamination_control_zones_preserved"
+      ]
+    },
+    {
+      "description": "infectious material reaches a susceptible responder or care worker through airborne, droplet, contact, mucosal, ingestion, or percutaneous routes",
+      "exposure_or_failure_routes": [
+        "inhalation",
+        "droplet",
+        "skin or mucosal contact",
+        "ingestion",
+        "needlestick or wound inoculation"
+      ],
+      "health_or_mission_effects": [
+        "agent-dependent infection",
+        "delayed or presymptomatic transmission",
+        "workforce degradation",
+        "secondary cases"
+      ],
+      "kind": "direct",
+      "pressure_id": "biological_aerosol_droplet_contact_or_inoculation",
+      "source_ids": [
+        "niosh_emergency_ppe",
+        "who_responder_osh"
+      ],
+      "target_invariant_ids": [
+        "respiratory_and_skin_protection_compatible",
+        "agent_specific_exposure_within_authorized_limit",
+        "casualty_care_and_transfer_contamination_safe"
+      ]
+    },
+    {
+      "description": "responders accumulate external radiation dose from a source or contaminated environment",
+      "exposure_or_failure_routes": [
+        "whole-body external irradiation",
+        "localized external irradiation"
+      ],
+      "health_or_mission_effects": [
+        "dose-dependent tissue reactions",
+        "increased long-term stochastic risk",
+        "mission withdrawal when authorized constraints are reached"
+      ],
+      "kind": "direct",
+      "pressure_id": "external_ionizing_radiation_field",
+      "source_ids": [
+        "iaea_occupational_radiation"
+      ],
+      "target_invariant_ids": [
+        "agent_specific_exposure_within_authorized_limit",
+        "radiological_monitoring_and_dose_record_current"
+      ]
+    },
+    {
+      "description": "radioactive particulate or liquid enters the body or remains on skin and equipment",
+      "exposure_or_failure_routes": [
+        "inhalation",
+        "ingestion",
+        "wound uptake",
+        "skin contamination"
+      ],
+      "health_or_mission_effects": [
+        "internal committed dose",
+        "localized contamination injury",
+        "secondary contamination of transport or care facilities"
+      ],
+      "kind": "direct",
+      "pressure_id": "radioactive_material_internal_contamination",
+      "source_ids": [
+        "iaea_occupational_radiation",
+        "osha_decontamination"
+      ],
+      "target_invariant_ids": [
+        "respiratory_and_skin_protection_compatible",
+        "contamination_control_zones_preserved",
+        "radiological_monitoring_and_dose_record_current"
+      ]
+    },
+    {
+      "description": "oxygen, concentration, fire, or toxic atmosphere becomes unknown, oxygen deficient, or immediately dangerous during entry",
+      "exposure_or_failure_routes": [
+        "instrument blind spot",
+        "plume shift",
+        "reaction product",
+        "confined-space atmosphere",
+        "rapid release escalation"
+      ],
+      "health_or_mission_effects": [
+        "asphyxiation",
+        "acute toxicity",
+        "loss of consciousness",
+        "loss of escape capability"
+      ],
+      "kind": "common_cause_descendant",
+      "pressure_id": "unknown_or_changing_idlh_atmosphere",
+      "source_ids": [
+        "niosh_idlh",
+        "niosh_cbrn_respirators",
+        "osha_hazwoper_preparedness"
+      ],
+      "target_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "respiratory_and_skin_protection_compatible",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "a tear, seal failure, incompatible component, depleted air supply, wrong cartridge, poor fit, or donning error defeats the protection ensemble",
+      "exposure_or_failure_routes": [
+        "inhalation",
+        "skin contact",
+        "eye or mucosal contact"
+      ],
+      "health_or_mission_effects": [
+        "unrecognized exposure",
+        "rapid overexposure",
+        "emergency withdrawal",
+        "rescuer exposure"
+      ],
+      "kind": "dependency",
+      "pressure_id": "ppe_breach_or_configuration_error",
+      "source_ids": [
+        "niosh_cbrn_respirators",
+        "niosh_emergency_ppe"
+      ],
+      "target_invariant_ids": [
+        "respiratory_and_skin_protection_compatible",
+        "agent_specific_exposure_within_authorized_limit"
+      ]
+    },
+    {
+      "description": "protective clothing, respirator burden, environmental heat, work rate, dehydration, and limited cooling combine",
+      "exposure_or_failure_routes": [
+        "metabolic heat",
+        "environmental heat",
+        "restricted evaporative cooling",
+        "dehydration",
+        "exertion"
+      ],
+      "health_or_mission_effects": [
+        "heat exhaustion",
+        "heat stroke",
+        "rhabdomyolysis",
+        "dizziness",
+        "fatigue",
+        "PPE removal and secondary exposure"
+      ],
+      "kind": "compound",
+      "pressure_id": "ppe_amplified_heat_and_exertion",
+      "source_ids": [
+        "niosh_heat_ppe"
+      ],
+      "target_invariant_ids": [
+        "responder_fitness_and_rehabilitation_maintained",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "decontamination is delayed, incomplete, chemically incompatible, physically injurious, or unavailable",
+      "exposure_or_failure_routes": [
+        "continued skin contact",
+        "contaminated runoff",
+        "responder cross-contamination",
+        "transfer on clothing or equipment"
+      ],
+      "health_or_mission_effects": [
+        "continued absorption or irradiation",
+        "chemical or thermal injury from an unsuitable method",
+        "treatment delay",
+        "receiving-facility contamination"
+      ],
+      "kind": "compound",
+      "pressure_id": "decontamination_delay_failure_or_incompatibility",
+      "source_ids": [
+        "osha_decontamination"
+      ],
+      "target_invariant_ids": [
+        "contamination_control_zones_preserved",
+        "casualty_care_and_transfer_contamination_safe"
+      ]
+    },
+    {
+      "description": "people, vehicles, equipment, samples, or information bypass the declared hot-warm-cold and medical-transfer sequence",
+      "exposure_or_failure_routes": [
+        "contaminated personnel movement",
+        "equipment transfer",
+        "vehicle contamination",
+        "unwarned receiving facility"
+      ],
+      "health_or_mission_effects": [
+        "secondary responder exposure",
+        "public exposure",
+        "facility shutdown",
+        "loss of medical capacity"
+      ],
+      "kind": "common_cause_descendant",
+      "pressure_id": "zone_or_transfer_boundary_failure",
+      "source_ids": [
+        "osha_hazwoper_preparedness",
+        "osha_decontamination"
+      ],
+      "target_invariant_ids": [
+        "contamination_control_zones_preserved",
+        "casualty_care_and_transfer_contamination_safe"
+      ]
+    },
+    {
+      "description": "fire, explosion, structural instability, confined space, sharp debris, noise, poor visibility, vehicle movement, or violence coexists with contamination",
+      "exposure_or_failure_routes": [
+        "thermal",
+        "blast",
+        "collapse",
+        "entrapment",
+        "penetrating injury",
+        "noise",
+        "collision"
+      ],
+      "health_or_mission_effects": [
+        "burns",
+        "trauma",
+        "hearing injury",
+        "entrapment",
+        "fatality",
+        "PPE breach"
+      ],
+      "kind": "compound",
+      "pressure_id": "physical_scene_hazard",
+      "source_ids": [
+        "osha_hazwoper_preparedness",
+        "who_responder_osh"
+      ],
+      "target_invariant_ids": [
+        "pre_entry_hazard_characterization_complete",
+        "responder_fitness_and_rehabilitation_maintained",
+        "team_accountability_buddy_and_escape_available"
+      ]
+    },
+    {
+      "description": "accountability, communications, warning, buddy assistance, rescue readiness, or command authorization becomes unavailable",
+      "exposure_or_failure_routes": [
+        "missed withdrawal signal",
+        "unreported exposure",
+        "isolated responder",
+        "delayed rescue"
+      ],
+      "health_or_mission_effects": [
+        "prolonged exposure",
+        "failure to escape",
+        "rescuer cascade",
+        "unbounded personnel location"
+      ],
+      "kind": "dependency",
+      "pressure_id": "command_communications_or_buddy_loss",
+      "source_ids": [
+        "osha_hazwoper_preparedness"
+      ],
+      "target_invariant_ids": [
+        "team_accountability_buddy_and_escape_available",
+        "pre_entry_hazard_characterization_complete"
+      ]
+    },
+    {
+      "description": "latency, nonspecific symptoms, missing dosimetry, absent exposure record, or incomplete agent identification delays recognition and follow-up",
+      "exposure_or_failure_routes": [
+        "latent biological illness",
+        "delayed chemical effects",
+        "unrecorded radiation dose",
+        "secondary transmission"
+      ],
+      "health_or_mission_effects": [
+        "delayed diagnosis",
+        "missed surveillance",
+        "continued work while impaired or infectious",
+        "unattributed long-term harm"
+      ],
+      "kind": "dependency",
+      "pressure_id": "delayed_or_unrecognized_exposure_effect",
+      "source_ids": [
+        "who_responder_osh",
+        "iaea_occupational_radiation",
+        "osha_hazwoper_preparedness"
+      ],
+      "target_invariant_ids": [
+        "responder_fitness_and_rehabilitation_maintained",
+        "radiological_monitoring_and_dose_record_current",
+        "casualty_care_and_transfer_contamination_safe"
+      ]
+    }
+  ],
+  "required_domain_inputs": [
+    {
+      "description": "identified or bounded chemical, biological, radiological, nuclear, oxygen-deficiency, fire, explosion, and physical hazards",
+      "input_id": "incident_agent_and_hazard_identity",
+      "required_for": [
+        "hazard characterization",
+        "PPE selection",
+        "medical countermeasures"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "applicable IDLH, OEL, AEGL, dose constraint, contamination, or mission-authority limits with averaging time",
+      "input_id": "agent_specific_exposure_limits",
+      "required_for": [
+        "entry authorization",
+        "exposure monitoring",
+        "withdrawal criteria"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "oxygen, airborne concentration, radiation field, contamination, meteorology, and plume or dispersion measurements",
+      "input_id": "atmosphere_and_plume_measurements",
+      "required_for": [
+        "zone boundaries",
+        "respiratory protection",
+        "entry duration"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "task, location, duration, work rate, team composition, escape route, and communications plan",
+      "input_id": "mission_entry_profile",
+      "required_for": [
+        "dose projection",
+        "heat burden",
+        "accountability"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "approved complete respirator and protective-clothing ensemble, fit, breakthrough or permeation limits, maintenance, and user limitations",
+      "input_id": "ppe_ensemble_compatibility",
+      "required_for": [
+        "entry protection",
+        "PPE breach response"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "role-specific medical clearance, heat and exertion limits, hydration, work-rest, symptom, and rehabilitation criteria",
+      "input_id": "responder_medical_clearance_and_rehab_limits",
+      "required_for": [
+        "fitness for duty",
+        "heat illness prevention",
+        "withdrawal"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "agent-specific gross and technical decontamination method, materials compatibility, runoff control, and emergency exceptions",
+      "input_id": "decontamination_protocol_and_compatibility",
+      "required_for": [
+        "secondary contamination control",
+        "casualty transfer"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "agent-specific triage, antidote or countermeasure authority, receiving facility, transport, consultation, and surveillance plan",
+      "input_id": "medical_treatment_and_countermeasure_plan",
+      "required_for": [
+        "casualty care",
+        "post-exposure management"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    },
+    {
+      "description": "incident command, occupational law, radiation authority, responder competence, and medical direction applicable to the mission",
+      "input_id": "local_command_and_legal_authority",
+      "required_for": [
+        "authorization",
+        "risk acceptance",
+        "recordkeeping"
+      ],
+      "state": "REQUIRED_UNSEATED"
+    }
+  ],
+  "schema": "pie-risk-domain-instantiation-pack-v0.9",
+  "source_register": [
+    {
+      "authority": "CDC/NIOSH",
+      "scope": "exposure routes and hazard-dependent PPE selection",
+      "source_id": "niosh_emergency_ppe",
+      "title": "Personal Protective Equipment for Emergency Response and Recovery Workers",
+      "url": "https://www.cdc.gov/niosh/emres/safety/ppe.html"
+    },
+    {
+      "authority": "CDC/NIOSH",
+      "scope": "CBRN respirator approvals and IDLH or oxygen-deficient use limitations",
+      "source_id": "niosh_cbrn_respirators",
+      "title": "Respirators that Protect Against CBRN Hazards",
+      "url": "https://www.cdc.gov/niosh/ppe/respirators/cbrn.html"
+    },
+    {
+      "authority": "CDC/NIOSH",
+      "scope": "agent-specific IDLH conditions and respirator-selection boundary",
+      "source_id": "niosh_idlh",
+      "title": "Immediately Dangerous to Life or Health Values",
+      "url": "https://www.cdc.gov/niosh/idlh/default.html"
+    },
+    {
+      "authority": "CDC/NIOSH",
+      "scope": "physiological heat burden created or amplified by protective ensembles",
+      "source_id": "niosh_heat_ppe",
+      "title": "PPE Heat Burden",
+      "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/ppe.html"
+    },
+    {
+      "authority": "US OSHA",
+      "scope": "site-specific hazard analysis, zones, buddy system, exposure monitoring, medical surveillance, and decontamination",
+      "source_id": "osha_hazwoper_preparedness",
+      "title": "HAZWOPER Preparedness",
+      "url": "https://www.osha.gov/emergency-preparedness/hazardous-waste-operations/preparedness"
+    },
+    {
+      "authority": "US OSHA",
+      "scope": "personnel and equipment contamination control and emergency decontamination tensions",
+      "source_id": "osha_decontamination",
+      "title": "Hazardous Waste Decontamination",
+      "url": "https://www.osha.gov/hazardous-waste/decontamination"
+    },
+    {
+      "authority": "World Health Organization",
+      "scope": "responder occupational exposure, injury, illness, stress, and well-being",
+      "source_id": "who_responder_osh",
+      "title": "Occupational safety and health in public health emergencies",
+      "url": "https://www.who.int/publications/i/item/9789241514347"
+    },
+    {
+      "authority": "International Atomic Energy Agency",
+      "scope": "individual monitoring, dose assessment, contamination, and emergency exposure situations",
+      "source_id": "iaea_occupational_radiation",
+      "title": "Occupational Radiation Protection, General Safety Guide GSG-7",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1785_web.pdf"
+    }
+  ]
+}

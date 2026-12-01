@@ -1,0 +1,21 @@
+{
+  "schema": "pie_v1_0_cycle_1_cross_domain_defect_lane_v0_1",
+  "inputs": {
+    "h0": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_h0_raylaw_candidate_v0_1\\cycle_1_h0_raylaw_candidate_v0_1.json",
+    "s8": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_s8_transverse_screen_candidate_v0_1\\cycle_1_s8_transverse_screen_candidate_v0_1.json",
+    "baryon": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_baryon_column_candidate_v0_1\\cycle_1_baryon_column_candidate_v0_1.json"
+  },
+  "defect_components": {
+    "h0_defect": 0.0,
+    "s8_defect": 0.0052294657340691926,
+    "baryon_defect": 0.0
+  },
+  "support_metrics": {
+    "s8_shape_ratio": 0.010458931468138385,
+    "baryon_total_ratio": 0.0
+  },
+  "multi_defect": 0.0017431552446897309,
+  "cross_domain_defect_support": true,
+  "resolved_statement": "The update-law candidate now has a real three-lane defect witness across H0, S8, and baryon. The current defect is small, so the remaining cross-domain residue is no longer the compare lane itself but the constants crosslane.",
+  "next_pressure": "test constants_crosslane_projection under the same update-law candidate"
+}

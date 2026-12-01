@@ -1,0 +1,769 @@
+{
+  "schema": "pie_same_same_grid_plugin_implementation_plan_v0_1",
+  "pile_id": "same_same_coordinate_grid_v0_1",
+  "state": "PLANNED_NOT_STARTED",
+  "request": "Make a plan to implement this pile in the plugin system.",
+  "ancestry": {
+    "pile_specification": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+    "forcing_specification": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+    "source_snapshot": "piles/same_same_coordinate_grid_v0_1/SOURCE_SNAPSHOT_v0_1.json",
+    "pile_generation": 5,
+    "parent_diagnostic": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/REFINEMENT_RETURN_v0_1.json",
+    "domain_solver_parent": {
+      "domain_id": "plugin_development",
+      "solver_parent": "sha256:c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+      "grammar_ref": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+      "memory_head": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/SOLVER_FINAL_MONITOR_v0_1.json"
+    },
+    "anchors": [
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+        "sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+        "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\FORCING_MAP_SPEC_v0_1.md",
+        "sha256": "39957ea359380c7802680955e23b52a7b31d9880521e784fef4d974fee446c2c"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SOURCE_SNAPSHOT_v0_1.json",
+        "sha256": "91a237749850e75c454ffdd5a028da6c6ca58feb8bc0e65795999fb0140e3b1e"
+      }
+    ],
+    "implementation_source_snapshot": [
+      {
+        "path": "Fin/pie_runtime/development_assistant.py",
+        "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea"
+      },
+      {
+        "path": "Fin/pie_runtime/lemma_cache.py",
+        "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de"
+      },
+      {
+        "path": "Fin/pie_runtime/derivation_atlas.py",
+        "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014"
+      },
+      {
+        "path": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "sha256": "627246758775d5309650cf8304346a5bcb50be1247ab298568b0fe86f1cf0ea1"
+      },
+      {
+        "path": "Fin/tests/test_pie_development_assistant.py",
+        "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8"
+      },
+      {
+        "path": "Fin/tests/test_derivation_atlas.py",
+        "sha256": "32294f72a074f16d5f16b1abc23370f670c6403c32eb7f4184ed637100698d9d"
+      },
+      {
+        "path": "Fin/tests/test_pie_plugin_hook.py",
+        "sha256": "7f211aab9a73021b4b794fef3d6186a51c10a08dffbd4aff3b28e8f8cf7eead1"
+      }
+    ],
+    "owner_resolution": "Core v0.34 names PIEMainOperatorV24; its declared compiler resolves that class to operators/pie_main_operator_v1_14.py. Root anchors are pinned; transitive operator imports must be pinned before an executable trace is admitted."
+  },
+  "target": {
+    "equation": "(W_t,R_formal,R_context,rho_unencoded) -> C_X -> chart/ancestry lookup -> recover/check D_i -> K_X -> existing tool/composition -> execution return -> updated lineage/cache",
+    "reuse_equation": "construction: G_min(c) -> tau_c -> cache; normal runtime: current obligation -> recover necessity/applicability of cached tau, not regenerate tau",
+    "missing_object": "Executable forcing-map recovery over source-linked contracts/compositions, connected to the existing atlas, cache, solver, route/return and orchestration.",
+    "retain": [
+      "Existing PIE core/operators and main tool surfaces",
+      "Existing HexDecLemmaCache byte/dependency recovery",
+      "PIEDerivationAtlas and native incremental Sort_2",
+      "Existing universal-translation intake surface",
+      "Existing Qwen proposer pair and scoped warden",
+      "Distinct plugin-owned ZP and domain-owned ZS",
+      "Existing hook threads, monitors and client-owned Xi"
+    ],
+    "no_new_parent_system": true,
+    "no_new_dashboard_or_solver_daemon": true,
+    "scope": "Implement the pile's runtime relationships. Do not replace known operators with hand-written name/category heuristics or infer tool authority from coordinate proximity."
+  },
+  "observed_pressure": [
+    {
+      "id": "return_boundary",
+      "source": "PIEDevelopmentAssistant.return_result",
+      "line": 748,
+      "receipt_cell": "pie-cell::e911902c9f2192f887eed76c",
+      "fact": "Successful refinement reopened because 16 generated ledger/snapshot/receipt paths were outside the six admitted edit files.",
+      "consequence": "Represent declared producer effects separately from editable sources; keep unrelated-escape rejection."
+    },
+    {
+      "id": "cache_scope",
+      "source": "HexDecLemmaCache.lookup",
+      "line": 226,
+      "fact": "Current cache verifies canonical/hex bytes and dependencies of route certificates; it lacks the forcing-trace/contract tuple. Ordinary route-only query bypasses lookup.",
+      "consequence": "Extend this store with typed entries and integrate checked applicability into the ordinary route path without raising old certificate authority."
+    },
+    {
+      "id": "ancestry_edge",
+      "source": "PIEDerivationAtlas._partial_refresh",
+      "line": 915,
+      "fact": "Changed extraction resolves path strings. The retained fresh four-file replay did not recover module-import ancestry, although _python_import_candidates exists.",
+      "consequence": "Wire import resolution into the affected-file update; keep executable dependence distinct from a mathematical derivation edge."
+    },
+    {
+      "id": "solver_semantics",
+      "source": "_compile_plugin_projection",
+      "line": 1565,
+      "fact": "Inspected plugin projection seats metadata as constrained strings and asserts a well-typed flag; this is not a forcing-trace entailment checker.",
+      "consequence": "Compile actual supported predicates/relations and counterexample queries; never substitute asserted booleans for a check."
+    },
+    {
+      "id": "planning_scope",
+      "source": "_compile_conjugate_plan",
+      "line": 1164,
+      "fact": "Current planner checks its fixed authority-role involution. That result does not certify the proposed forcing-map implementation.",
+      "consequence": "Retain the plan's authority split while implementing and testing the new trace semantics separately."
+    }
+  ],
+  "implementation_rules": {
+    "phase_working_set": "Recover and admit the exact files for each phase, at most six editable source files; read-only anchors and producer-declared outputs have separate typed roles. Reroute before changing the cell, rather than append arbitrary files.",
+    "lifecycle": "Start ENGINE only after implementation is authorized. Use the stored plan if its anchors/cell are still valid; otherwise recover/recompile it. Complete each phase and report its useful finished layer.",
+    "model_ownership": "ZP holds versioned protected laws and remains frozen within a transaction. ZS holds mutable current-domain premises, alternatives, translations and tests. Compare through chi, not structural equality.",
+    "static_vs_dynamic": "Compile the protected structure once per relevant source version, not per candidate/token. Check new domain obligations against it; no gradient through the cut.",
+    "provenance": "Every participating contract, coordinate, trace and composition interface has a recoverable source/parent. Imported theory observations remain source facts, not automatic core authority.",
+    "cache_compatibility": "Old PIE_TOOL_ROUTE_ONLY entries remain narrow route entries. Never silently migrate them into necessity, implementation or world certificates.",
+    "tools": "Keep the existing public route/return/status and hook surfaces where possible; extend typed payloads rather than introduce a new tool for every phase.",
+    "generation": "Use existing derivation/generation tools only for the identified missing trace/interface/realization, with continuation authority kept explicit.",
+    "deployment": "Implement in repository source, verify, then update the installed plugin and reload the Codex-owned backend. Any app restart is requested from the user.",
+    "stop": "No automatic execution of carried children, core promotion or next research experiment."
+  },
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Repair the demonstrated cell/effect boundary",
+      "depends_on": [],
+      "edit_files": [
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_development_assistant.py"
+      ],
+      "symbols": [
+        "PIEDevelopmentAssistant._cell_boundary",
+        "PIEDevelopmentAssistant.return_result",
+        "_normalize_route_inventory",
+        "_project_cell"
+      ],
+      "build": [
+        "Give a cell separate editable-source admission and producer-bound generated-output declarations. Use the actual tool contract to declare ledger/snapshot/receipt outputs; no blanket directory exemption.",
+        "Normalize identities consistently and return a compact reason/witness for a reopen while preserving the three closure verdicts.",
+        "Keep the six-source working budget and the existing outsider rejection. Treat read-only ancestry and generated data as different roles."
+      ],
+      "completion": [
+        "A successful producer return with only its declared outputs closes, with exterior residue carried if present.",
+        "An unrelated changed file still returns REOPEN_CURRENT.",
+        "The existing valid-close/child-stop tests remain true."
+      ],
+      "not_needed": [
+        "A new orchestration daemon",
+        "A guard protecting this guard"
+      ]
+    },
+    {
+      "id": "P1",
+      "name": "Seat typed contract/trace entries in the existing cache",
+      "depends_on": [
+        "P0"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "proposed_new_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "build": [
+        "Define versioned identity/mechanism/description, typed preconditions and consequence, input/output ports, invariant/gauge/scope, forcing trace, alternative/elimination witnesses, parents/dependencies, certificate scope and residue.",
+        "Represent a single operation and an ordered composition with explicit intermediate-interface records.",
+        "Extend the existing canonical-dec/hex store and index with an entry-kind discriminator and trace/contract identifiers. Preserve legacy route lookup and admission semantics.",
+        "Allow only source-linked supported trace records into the executable index; unsupported descriptions remain intake residue."
+      ],
+      "completion": [
+        "Exact entry round-trip and hash/dependency invalidation pass.",
+        "Old route certificates cannot be read as forcing or world certificates.",
+        "A composition without its intermediate interface remains incomplete rather than acquire a guessed connection."
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Connect labeled coordinates, Sort_2 and ancestry to those entries",
+      "depends_on": [
+        "P1"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_derivation_atlas.py"
+      ],
+      "symbols": [
+        "PIEDerivationAtlas._extract",
+        "_python_import_candidates",
+        "PIEDerivationAtlas._partial_refresh",
+        "PIEDerivationAtlas._apply_incremental_sort_2",
+        "PIEDerivationAtlas.neighborhood"
+      ],
+      "build": [
+        "Resolve module-import edges on the changed-artifact path, reusing the existing import resolver. Tag executable reference versus mathematical predecessor/forcing relation separately.",
+        "Add source-derived coordinate bindings for contract conditions, operation/composition identity, trace ancestry and affected interfaces; retain labels, value conventions, types, gauge and witnesses.",
+        "Index source-linked roots and explicit outputs already relevant to the active tool basis. Use the existing historical atlas inventory as locators; do not re-ingest 182,354 excerpts into working context.",
+        "Return bounded candidate contracts/traces from coordinates and ancestry. Retrieval produces candidates, never a nearest-name tool decision."
+      ],
+      "completion": [
+        "A fresh bounded import example recovers the actual dependency edge.",
+        "A changed interface reopens only dependent entries; unrelated history remains cached.",
+        "Missing ancestry prevents executable participation, and equal hashes do not fabricate equal-force witnesses."
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Implement executable forcing and composition recovery",
+      "depends_on": [
+        "P1",
+        "P2"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "proposed_new_files": [
+        "Fin/pie_runtime/forcing_map.py"
+      ],
+      "symbols": [
+        "New forcing_map contract checker",
+        "Existing universal translator via _universal_translator_module",
+        "_compile_plugin_projection",
+        "_verify_brain_sync"
+      ],
+      "build": [
+        "Partition formal demand, context-cluster contribution and unencoded residue against the active field. Translate supported obligations using the existing translator and actual newest core/operator contracts.",
+        "Extend the protected ZP projection with the relevant source-derived laws. Add current typed premises/contracts/alternative fibers to recoverable domain ZS without rewriting ZP or falsely aliasing the older bootstrap.",
+        "Check Gamma consistency, transported preconditions and requested consequences using SAT/counterexample queries. Gamma AND NOT transported_premise must be UNSAT for an entailment claim; unknown/untranslated results remain residue.",
+        "Compile the finite declared alternative fiber and its coverage boundary; recover exclusion reasons and the nonempty survivor fiber. Preserve distinct survivors and witnessed equivalence classes rather than select an arbitrary representative.",
+        "Check composition transitions, intermediate obligations/ports and invariant-preserving transport. Recover compact trace witnesses from the cache instead of rerunning the original discovery.",
+        "Expose distinct outcomes: known applicable/forced family, unresolved OR, stale premise/dependency, missing trace, missing composition interface, missing realization, inconsistent/unknown translation."
+      ],
+      "completion": [
+        "Mutation tests remove a premise, alter a gauge/port, introduce an alternative and corrupt a dependency; each changes the correct result.",
+        "An empty/inconsistent fiber cannot be claimed as necessity.",
+        "The finite arity example from the pile generalizes into real contract records and elimination witnesses, not asserted ready flags.",
+        "ZP/ZS comparison checks protected shared coordinates without demanding identical structures."
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Make the first ordinary plugin route/return/cache slice usable",
+      "depends_on": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_pie_development_assistant.py"
+      ],
+      "symbols": [
+        "PIEDevelopmentAssistant.query",
+        "PIEDevelopmentAssistant._route_only_receipt",
+        "PIEDevelopmentAssistant.return_result",
+        "DualQwenCPUSlot.run",
+        "_project_cell",
+        "_call_tool"
+      ],
+      "build": [
+        "Place checked forcing-map recovery on the ordinary pie_route_task path after typed obligation intake and before unnecessary face generation/actuation. The old route signature remains a candidate locator, not an applicability proof.",
+        "Project current obligation, trace/certificate scope, lawful survivor route and exact artifact/interface boundary into the existing compact cell.",
+        "Execute the selected existing tool only within the authorized cell; return its actual consequence and update the entry's scoped witness/lineage. A checked applicability hit never substitutes for a new world result.",
+        "On a miss, call the existing PIE derivation path for the located gap. Qwens may propose typed faces; the checker/warden retains admission authority. Do not add Qwen retraining to this implementation.",
+        "First pilot: request a changed-artifact coordinate refresh with unaffected-history preservation. Recover the existing refresh_changed -> affected cone -> Sort_2 -> saved delta composition, run it, return it, then reuse its forcing trace on a second matching typed demand."
+      ],
+      "completion": [
+        "Cold run creates a scoped entry with actual ancestry and consequence.",
+        "Warm run recovers current applicability without broad search, full receipt reads or unnecessary Qwen generation.",
+        "Changed assumptions cannot reuse a stale hit; a missing trace does not silently manufacture a new primitive.",
+        "A finished in-scope layer closes even when a recorded implementation/research child survives."
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Attach the zoo and comparative-curvature chart faces",
+      "depends_on": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "read_only_sources": [
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_1.py",
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_4.py",
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+        "piles/same_same_coordinate_grid_v0_1/evidence/EXISTING_COORDINATE_CHARTS_v0_1.json",
+        "piles/same_same_coordinate_grid_v0_1/evidence/CROSS_LANE_HESSIAN_REPLAY_v0_1.json"
+      ],
+      "build": [
+        "Bind typed zoo facts/observations/rules and validity boundaries to the existing chart coordinates with exact source ancestry.",
+        "Register the existing common-face/transport/Hessian composition contract and call its pure existing functions only when the current obligation requires a matched second-order comparison.",
+        "Keep sparse incidence, eight-axis zoo response, seven-axis packet Hessian and sixteen-axis lane Hessian as distinct labeled charts. Derive/check only the supported transitions; store noncomparability instead of an invented global metric.",
+        "Recover cross-chart contracts and composition edges through the same forcing map used by the pilot, not a parallel name-based selector."
+      ],
+      "completion": [
+        "A comparative request recovers the correct arity-two composition; within-lane variance cannot replace it.",
+        "Unsupported chart transport produces the precise missing-interface residue.",
+        "Measured source structure and heuristic text-response weights remain distinguishable in the readout."
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Wire monitor and existing hook-thread continuity",
+      "depends_on": [
+        "P4",
+        "P5"
+      ],
+      "edit_files": [
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_pie_plugin_hook.py"
+      ],
+      "symbols": [
+        "DerivationAtlasMonitor._run",
+        "_dispatch_hook_event",
+        "_hook_apply_tool_result",
+        "_hook_apply_explicit_return",
+        "_hook_unique_edge",
+        "_xi_checkpoint",
+        "_xi_recover"
+      ],
+      "build": [
+        "Feed actual changed artifacts and affected interfaces from monitoring/returns into incremental Sort_2, trace invalidation and coordinate updates; never full-refresh merely because a hook fired.",
+        "Carry compact obligation/trace/cache/domain-memory/certificate IDs in existing intake, planning, building, testing and report threads.",
+        "Make hook continuation depend on remaining current obligations and already authorized edges. Preserve CLOSE_AND_CARRY_CHILD and report_stop; cache misses and residue do not authorize their own execution.",
+        "Restore stored cache heads, trace ancestry, solver reference/domain parents and pending residues after process restart in the Codex-owned run root."
+      ],
+      "completion": [
+        "Process restart recovers the same compact referents without replaying all history.",
+        "A completed cell with child residue stops; an authorized same-cell mechanical retry remains bounded.",
+        "A monitor change touches only the affected ancestry/trace cone; no new receipt-dump hook is introduced."
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Install, reload and demonstrate the completed integration",
+      "depends_on": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "edit_files": [],
+      "build": [
+        "Run only the focused affected contract/cache/atlas/route/return/hook tests plus source-matched solver diagnostics.",
+        "Package the verified repository plugin, install/update the Codex copy and reload the Codex-owned backend. Ask the user for any required app restart; do not launch Factorio.",
+        "Run the cold/warm pilot, a changed-interface request and a matched comparative request through the installed tools, not just direct Python helpers.",
+        "Record files read, commands/tool calls, cache/solver/CPU activity, completion layer and drift. Record token/compaction counts only if the product supplies them; do not estimate unavailable counters.",
+        "Save the install/source hashes, scoped runtime results and carried outside-chart/translation residue in Xi; report completion and stop."
+      ],
+      "completion": [
+        "Installed plugin handles known methods through recovered necessity/applicability.",
+        "Cold/warm and stale-interface runs demonstrate actual cache behavior.",
+        "Ordinary requests do not cause full-repo searches or raw-history loading.",
+        "Source -> coordinate -> forcing trace -> realization -> consequence ancestry is recoverable.",
+        "Every phase has a saved completed layer; no undefined child is executed to postpone completion."
+      ]
+    }
+  ],
+  "acceptance_cases": [
+    "Matching typed obligation, different wording: recover the same applicable trace without treating question text as authority.",
+    "Same broad obstruction label, different premises: no false cache hit.",
+    "Changed dependency/interface: invalidate and reopen only affected traces.",
+    "Plural distinct lawful survivors: preserve OR and the missing separator; no first-result selection.",
+    "Known primitive parts, missing composition seam: locate the interface gap; do not regenerate the primitive basis.",
+    "Narrow old route certificate: never becomes a new implementation/world certificate.",
+    "Declared generated receipts: valid close; unrelated source escape: reopen.",
+    "Cross-lane comparison: verify common face/gauge/ports/arity before Hessian subtraction.",
+    "Restart: recover compact ZP/ZS/trace/cache lineage, not an assumed surviving in-memory mutation.",
+    "Surviving exterior residue: close the finished layer and stop without executing the child."
+  ],
+  "definition_of_done": "The installed plugin performs the supported source-grounded path from partitioned demand to a recovered known method/composition, executes and returns it within its declared boundary, incrementally updates ancestry/cache, survives restart, and stops after the completed requested layer. Unsupported domains/charts have explicit located boundaries, not false full coverage.",
+  "first_build_cell": "P0 only; no implementation began during this request.",
+  "planning_receipt": {
+    "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+    "plan_identity": "pie-plan::0c7b719c0eda1fbdd048951b",
+    "solution": {
+      "satisfiable": true,
+      "plan_conjugacy_holds": true,
+      "receipt_digest": "9ed3d0ce3c8adaf92a7c6ce11abcab8d9d3685914634c1a7ff534c50ef909fbb"
+    },
+    "verification_scope": "Existing planner's authority-role conjugacy only; not the future forcing checker, chart transports or runtime.",
+    "route_residue": {
+      "typed": true,
+      "items": [
+        "operator_refinement_awaiting_CoreMechanismPullUp_run",
+        "affected_interfaces_not_yet_derived",
+        "route_verdict:ACTUATION_REFUSED"
+      ],
+      "law": "operational residue may survive exact carrier conjugacy"
+    },
+    "engine_started": false,
+    "sources_changed": false,
+    "stored_tool_receipt": {
+      "transaction": {
+        "schema": "pie_plugin_update_transaction_v0_1",
+        "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+        "state": "PLANNED",
+        "scope": "same_same_grid_forcing_map_plugin_integration",
+        "question_sha256": "01af87cad2faa6b748775adb8efb995b55f420126f082566cc12548b19c3013e",
+        "anchor_hashes": {
+          "core_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5",
+          "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+          "pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+        },
+        "brain_sync_verified": false,
+        "orchestration_owner": "PIEplugin.orchestration",
+        "brain_owner": "PIEplugin.BRAIN",
+        "model_split": {
+          "ZP": {
+            "owner": "PIEplugin.BRAIN",
+            "role": "FROZEN_CERTIFIED_SYSTEM_REFERENCE",
+            "update_law": "FROZEN_WITHIN_TRANSACTION"
+          },
+          "ZS": {
+            "owner": "PIEsolver.BRAIN",
+            "role": "MUTABLE_DOMAIN_RESEARCH_MODEL",
+            "update_law": "RECOVERABLE_DESCENDANT_ONLY",
+            "domain_id": "plugin_development",
+            "solver_parent": "sha256:c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+            "memory_head": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/SOLVER_FINAL_MONITOR_v0_1.json",
+            "grammar_ref": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md"
+          },
+          "chi": {
+            "role": "TYPED_INVARIANT_COMPARISON_INTERFACE",
+            "structural_equality_required": false
+          }
+        },
+        "resident_projections": {
+          "schema": "pie_six_resident_projection_v0_1",
+          "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+          "coherent_transaction_identity": true,
+          "projections": {
+            "K_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIE.core",
+              "role": "CORE_LEGALITY",
+              "parent_projection": "IDENTITY",
+              "anchor_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5"
+            },
+            "O_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIE.operators",
+              "role": "OPERATOR_AUTHORITY",
+              "parent_projection": "IDENTITY",
+              "anchor_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+            },
+            "T_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIE.tools",
+              "role": "EXECUTABLE_SURFACE",
+              "action_class": "operator_refinement",
+              "primitive": "CoreMechanismPullUp::dispatch_request"
+            },
+            "A_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIEplugin.orchestration",
+              "role": "SCHEDULE_AND_TRANSACTION",
+              "plan_identity": "pie-plan::0c7b719c0eda1fbdd048951b",
+              "engine_identity": null,
+              "state": "PLANNED"
+            },
+            "B_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIEplugin.BRAIN",
+              "role": "MODEL_AND_CHECK",
+              "ZP_projection_digest": null,
+              "ZS_owner": "PIEsolver.BRAIN",
+              "ZS_parent": "sha256:c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+              "domain_id": "plugin_development",
+              "Align_B": false
+            },
+            "Xi_t": {
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+              "phase": "PLANNED",
+              "parent_recoverable": true,
+              "owner": "PIEplugin.Xi",
+              "role": "WRITE_AHEAD_RECOVERY",
+              "journal_schema": "pie_plugin_xi_event_v0_1",
+              "heads_schema": "pie_plugin_xi_heads_v0_1"
+            }
+          }
+        },
+        "active_cell_identity": "pie-cell::063652534b0b1375596a8cc4",
+        "plan_identity": "pie-plan::0c7b719c0eda1fbdd048951b",
+        "plan_projection_digest": "c9202b5755dcd585927c77a2d50ecd9cab024c3474b62cf158da263b69fb96b3",
+        "plan_solution_digest": "9ed3d0ce3c8adaf92a7c6ce11abcab8d9d3685914634c1a7ff534c50ef909fbb",
+        "plan_conjugacy_verified": true
+      },
+      "cell": {
+        "current_scope": {
+          "label": "same_same_grid_forcing_map_plugin_integration",
+          "authority": "CALLER_DECLARED_HOST_SCOPE",
+          "active_cell_identity": "pie-cell::063652534b0b1375596a8cc4"
+        },
+        "active_obstruction": {
+          "selected": "under_specified",
+          "selection_authority": "PIE_ROUTE_PRIMARY_NOT_ONLY_LIVE_OBSTRUCTION"
+        },
+        "routed_action": {
+          "action_class": "operator_refinement",
+          "routed_surface": "CoreMechanismPullUp",
+          "primitive": "CoreMechanismPullUp::dispatch_request",
+          "verdict": "ACTUATION_REFUSED",
+          "certificate_scope": "PIE_TOOL_ROUTE_ONLY"
+        },
+        "admitted_files": [
+          "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_development_assistant.py",
+          "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+          "Fin/pie_runtime/lemma_cache.py"
+        ],
+        "affected_interfaces": [],
+        "stopping_condition": {
+          "text": "perform one routed action inside the admitted file boundary; return the consequence; do not execute any surviving residue or child without a new user authorization",
+          "authority": "CODEX_HOST_POLICY_NOT_PIE_INVARIANT",
+          "enforced": false
+        },
+        "carried_residue": {
+          "items": [
+            "operator_refinement_awaiting_CoreMechanismPullUp_run"
+          ],
+          "closure_law": "RESIDUE_MAY_SURVIVE_A_VALID_CLOSED_WITH_RESIDUE_RESULT",
+          "warden_verdict": "ROUTE_ONLY_NOT_WORLD_TESTED",
+          "lemma_cache_verdict": "NOT_CONSULTED_FOR_EDIT_AUTHORITY"
+        }
+      },
+      "planning": {
+        "plan": {
+          "schema": "pie_conjugate_update_plan_v0_1",
+          "plan_identity": "pie-plan::0c7b719c0eda1fbdd048951b",
+          "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78",
+          "request_sha256": "01af87cad2faa6b748775adb8efb995b55f420126f082566cc12548b19c3013e",
+          "lineage": {
+            "mappings": [
+              "PIEDerivationAtlas._partial_refresh: changed shards -> explicitly referenced affected set -> _apply_incremental_sort_2 -> saved coordinate/intake delta.",
+              "HexDecLemmaCache.lookup: signature -> stored canonical/hex bytes -> schema and current dependency check -> narrow route certificate.",
+              "PIEDevelopmentAssistant.return_result: changed files minus admitted sources -> outside; successful consequence closes only if outside is empty; exterior residue records a child.",
+              "Forcing-map specification: active field + partitioned demand -> typed obligation -> ancestry-transported trace -> elimination survivor fiber -> existing realization or located missing trace/interface/realization.",
+              "PIE core v0.34 OPERATOR_OWNER PIEMainOperatorV24 resolves through the declared update compiler to operators/pie_main_operator_v1_14.py, not a guessed version-matching filename."
+            ],
+            "contracts": [
+              "FORCING_MAP_SPEC_v0_1 sections 1-6: retain identity, mechanism/composition, conditions, forcing trace, lineage, dependencies, scoped certificates and residue.",
+              "Necessity requires a nonempty survivor fiber within one witnessed equal-force class at a declared coverage/aperture; membership, names, hashes or distance alone are insufficient.",
+              "Composition requires the ordered component transitions and a witnessed intermediate obligation/port/invariant transport.",
+              "ZP is frozen within a transaction; ZS is a recoverable mutable domain descendant; chi is a typed comparison interface, not equality of model structures.",
+              "The six-source host budget remains a source-edit budget. Generated ledger/snapshot/receipt effects must be declared by their bound producer contract; unrelated changes still reopen.",
+              "Cache hit recovers current applicability only and cannot certify a new execution result. Unknown translation and transport remain typed residue.",
+              "This request authorizes planning only. Existing conjugacy-check success does not validate or execute the planned forcing checker."
+            ],
+            "source_artifacts": [
+              "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+              "Fin/pie_runtime/lemma_cache.py",
+              "Fin/pie_runtime/derivation_atlas.py",
+              "Fin/pie_runtime/development_assistant.py",
+              "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+              "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+              "Fin/tests/test_pie_development_assistant.py",
+              "Fin/tests/test_derivation_atlas.py",
+              "Fin/tests/test_pie_plugin_hook.py",
+              "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+              "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+              "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/compile_counterfactual_authority_core_update_package_v0_1.py"
+            ]
+          },
+          "lineage_digest": "2ea61bf8e176c3911c4113421eb08d1724fcf57f6992c35ccce341ccf73cee24",
+          "H": {
+            "anchor_hashes": {
+              "core_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5",
+              "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+              "pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+            },
+            "engine_path": [
+              "request_aperture",
+              "invariants",
+              "generic_engine",
+              "variation",
+              "field_equation",
+              "dynamics",
+              "expand",
+              "select",
+              "project",
+              "close"
+            ],
+            "comparison_interface": "chi_d",
+            "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+            "domain_id": "plugin_development",
+            "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78"
+          },
+          "Sigma_isotropic": {
+            "fixed_under_J_H": true,
+            "invariant": {
+              "anchor_hashes": {
+                "core_sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5",
+                "operators_sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+                "pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+              },
+              "engine_path": [
+                "request_aperture",
+                "invariants",
+                "generic_engine",
+                "variation",
+                "field_equation",
+                "dynamics",
+                "expand",
+                "select",
+                "project",
+                "close"
+              ],
+              "comparison_interface": "chi_d",
+              "alignment_law": "chi_d(ZS_t0)=H_t=chi_P(ZP_t)",
+              "domain_id": "plugin_development",
+              "transaction_identity": "pie-tx::78c65da1ac8485d868ae4c78"
+            }
+          },
+          "Sigma_anisotropic": {
+            "sign_under_J_H": -1,
+            "role_pairs": [
+              {
+                "coordinate": "model_role",
+                "positive": "ZP_SYSTEM_REFERENCE",
+                "negative": "ZS_DOMAIN_RESEARCH"
+              },
+              {
+                "coordinate": "update_mode",
+                "positive": "FROZEN_WITHIN_TRANSACTION",
+                "negative": "MUTABLE_RECOVERABLE_DESCENDANT"
+              },
+              {
+                "coordinate": "resident_authority",
+                "positive": "BRAIN_MODEL_AND_CHECK",
+                "negative": "ORCHESTRATION_SCHEDULE_AND_COMMIT"
+              },
+              {
+                "coordinate": "successor_disposition",
+                "positive": "PROMOTE_CERTIFIED_SUCCESSOR",
+                "negative": "CARRY_TYPED_RESIDUE"
+              }
+            ]
+          },
+          "Sigma_plus": {
+            "orientation": 1,
+            "required": [
+              "freeze ZP within the transaction",
+              "mutate only a recoverable ZS domain descendant",
+              "compare ZP and ZS through chi_d",
+              "keep BRAIN and orchestration authorities distinct",
+              "return exactly one promotion-or-residue decision"
+            ]
+          },
+          "Sigma_minus": {
+            "orientation": -1,
+            "forbidden": [
+              "structurally equate ZP and ZS",
+              "let a domain model rewrite ZP",
+              "merge BRAIN with orchestration",
+              "promote without world return and recoverable parent",
+              "auto-execute carried residue or child"
+            ]
+          },
+          "J_H": {
+            "involutive": true,
+            "fixed": [
+              "anchor_hashes",
+              "engine_path",
+              "comparison_interface",
+              "domain_id",
+              "transaction_identity"
+            ],
+            "swaps": [
+              {
+                "coordinate": "model_role",
+                "positive": "ZP_SYSTEM_REFERENCE",
+                "negative": "ZS_DOMAIN_RESEARCH"
+              },
+              {
+                "coordinate": "update_mode",
+                "positive": "FROZEN_WITHIN_TRANSACTION",
+                "negative": "MUTABLE_RECOVERABLE_DESCENDANT"
+              },
+              {
+                "coordinate": "resident_authority",
+                "positive": "BRAIN_MODEL_AND_CHECK",
+                "negative": "ORCHESTRATION_SCHEDULE_AND_COMMIT"
+              },
+              {
+                "coordinate": "successor_disposition",
+                "positive": "PROMOTE_CERTIFIED_SUCCESSOR",
+                "negative": "CARRY_TYPED_RESIDUE"
+              }
+            ]
+          },
+          "rho_H": {
+            "typed": true,
+            "items": [
+              "operator_refinement_awaiting_CoreMechanismPullUp_run",
+              "affected_interfaces_not_yet_derived",
+              "route_verdict:ACTUATION_REFUSED"
+            ],
+            "law": "operational residue may survive exact carrier conjugacy"
+          },
+          "model_source_sha256": "9ac2b813c420ab68e8db3eef2eb3d0004fd336eae63e57c6a76a90a46a4c636f",
+          "satisfiable": null,
+          "projection_digest": "c9202b5755dcd585927c77a2d50ecd9cab024c3474b62cf158da263b69fb96b3"
+        },
+        "solution": {
+          "satisfiable": true,
+          "plan_conjugacy_holds": true,
+          "receipt_digest": "9ed3d0ce3c8adaf92a7c6ce11abcab8d9d3685914634c1a7ff534c50ef909fbb"
+        },
+        "next_operation": "call pie_engine_start with plan_identity"
+      }
+    }
+  }
+}

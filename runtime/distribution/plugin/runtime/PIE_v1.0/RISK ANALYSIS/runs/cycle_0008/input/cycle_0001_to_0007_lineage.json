@@ -1,0 +1,175 @@
+[
+  {
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "clean_residue": [
+      "category_auto_derived",
+      "likelihood_unseated",
+      "pressure_coverage_not_claimed_complete"
+    ],
+    "clean_risk_count": 2,
+    "corrupted_closure": "REJECTED",
+    "corrupted_fatal_residue": [
+      "parent_invariant_missing"
+    ],
+    "cycle_id": "risk_analysis_cycle_0001",
+    "domain_relabel_invariance": true,
+    "next_routes": [
+      "calibrate_likelihood",
+      "add_dependency_and_compound_pressure_generation",
+      "test_second_domain_binding",
+      "promote_theorem_only_after_cross_domain_replay"
+    ],
+    "pack_id": "monthly_payment_viability_v0_1",
+    "relative_completeness_boundary": "declared_invariants_x_admitted_pressure_compatibility_only",
+    "schema": "pie-risk-analysis-cycle-summary-v0.1",
+    "status": "PASS",
+    "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+  },
+  {
+    "category_non_erasure": true,
+    "corrupted_closure": "REJECTED",
+    "cycle_id": "risk_analysis_cycle_0002",
+    "dependency_parent_corruption_rejected": true,
+    "domain_replays": {
+      "community_water_service": "ACCEPTED_WITH_RESIDUE",
+      "monthly_payment_viability": "ACCEPTED_WITH_RESIDUE"
+    },
+    "next_routes": [
+      "seat_observation_and_evidence_contract",
+      "seat_likelihood_calibration_adapter",
+      "test_non_numeric_and_multi_label_invariants",
+      "expand_dependency_cycle_and_common_cause_controls"
+    ],
+    "parent_theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+    "pressure_expansion_monotonicity": true,
+    "promotion_state": "CROSS_DOMAIN_PORTABILITY_VALIDATED_FOR_TWO_EXECUTED_PACKS_GLOBAL_PROMOTION_OPEN",
+    "schema": "pie-risk-analysis-cycle-summary-v0.2",
+    "status": "PASS",
+    "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+    "water_route_inventory": {
+      "compound": 1,
+      "dependency": 2,
+      "direct": 4,
+      "explicit_seed": 0
+    }
+  },
+  {
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "corrupted_structural_catalog_preserved": true,
+    "cycle_id": "risk_analysis_cycle_0003",
+    "evidence_permutation_invariance": true,
+    "likelihood_non_invention": true,
+    "next_routes": [
+      "seat_likelihood_calibration_adapter",
+      "test_conflicting_evidence_reconciliation",
+      "expand_set_valued_and_multi_label_invariant_predicates",
+      "expand_common_cause_and_feedback_cycle_controls"
+    ],
+    "nonnumeric_evidence_admission": true,
+    "parent_theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+    "promotion_state": "EVIDENCE_READOUT_SEATED_LIKELIHOOD_ADAPTER_OPEN",
+    "provenance_corruption_rejected": true,
+    "risk_count": 2,
+    "risk_identity_conserved": true,
+    "schema": "pie-risk-analysis-cycle-summary-v0.3",
+    "stale_breach_withheld": true,
+    "status": "PASS",
+    "theorem_id": "evidence_as_non_creative_risk_readout_v0_1"
+  },
+  {
+    "adapter_permutation_invariance": true,
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "cross_measure_ranking_withheld": true,
+    "cycle_id": "risk_analysis_cycle_0004",
+    "empirical_rate_correct": true,
+    "evidence_identity_conserved": true,
+    "four_measure_classes_seated": true,
+    "next_routes": [
+      "seat_conflicting_evidence_reconciliation",
+      "expand_set_valued_and_multi_label_invariant_predicates",
+      "seat_common_cause_feedback_and_control_routes",
+      "expand_likelihood_validation_across_independent_domains"
+    ],
+    "ordinal_non_numeric": true,
+    "parent_theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+    "promotion_state": "LIKELIHOOD_ADAPTER_FAMILY_SEATED_CROSS_MEASURE_AGGREGATION_WITHHELD",
+    "risk_identity_conserved": true,
+    "schema": "pie-risk-analysis-cycle-summary-v0.4",
+    "status": "PASS",
+    "theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+    "unknown_route_rejected": true,
+    "zero_exposure_rejected": true
+  },
+  {
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "conflict_member_permutation_invariance": true,
+    "cycle_id": "risk_analysis_cycle_0005",
+    "evidence_identity_conserved": true,
+    "independent_adjudication_resolved": true,
+    "likelihood_identity_conserved": true,
+    "member_as_adjudicator_rejected": true,
+    "next_routes": [
+      "expand_set_valued_and_multi_label_invariant_predicates",
+      "seat_common_cause_feedback_and_control_routes",
+      "expand_conflict_routes_beyond_independent_adjudication",
+      "replay_likelihood_and_conflict_across_independent_domains"
+    ],
+    "one_sided_members_rejected": true,
+    "parent_theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+    "promotion_state": "CONFLICT_RECONCILIATION_SEATED_RAW_DISAGREEMENT_PRESERVED",
+    "raw_conflict_preserved": true,
+    "risk_identity_conserved": true,
+    "schema": "pie-risk-analysis-cycle-summary-v0.5",
+    "status": "PASS",
+    "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+    "unknown_resolution_route_rejected": true,
+    "unresolved_without_route": true
+  },
+  {
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "complement_corruption_rejected": true,
+    "cycle_id": "risk_analysis_cycle_0006",
+    "explicit_witness_recovery": true,
+    "label_permutation_invariance": true,
+    "next_routes": [
+      "seat_common_cause_feedback_and_control_routes",
+      "expand_weighted_and_cardinality_predicates",
+      "replay_generalized_predicates_across_independent_domains",
+      "expand_conflict_and_likelihood_adapters_to_set_valued_evidence"
+    ],
+    "non_string_observation_rejected": true,
+    "parent_theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+    "promotion_state": "FINITE_SET_PREDICATE_FAMILY_SEATED_SCALAR_CORE_PRESERVED",
+    "scalar_backward_compatibility": true,
+    "schema": "pie-risk-analysis-cycle-summary-v0.6",
+    "status": "PASS",
+    "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+    "three_set_relations_seated": true
+  },
+  {
+    "cause_deletion_non_erasing": true,
+    "clean_closure": "ACCEPTED_WITH_RESIDUE",
+    "common_cause_bundle_seated": true,
+    "common_cause_permutation_invariance": true,
+    "cycle_id": "risk_analysis_cycle_0007",
+    "default_factorization_withheld": true,
+    "dependence_not_overclaimed": true,
+    "duplicate_descendant_rejected": true,
+    "false_control_independence_rejected": true,
+    "independent_evidence_source_preserved": true,
+    "joint_likelihood_unseated": true,
+    "next_routes": [
+      "seat_feedback_cycle_routes",
+      "seat_control_effectiveness_and_recovery_routes",
+      "seat_common_cause_joint_likelihood_adapter",
+      "replay_common_cause_across_domains"
+    ],
+    "parent_theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+    "promotion_state": "COMMON_CAUSE_ANCESTRY_SEATED_FACTORIZATION_WITHHELD",
+    "schema": "pie-risk-analysis-cycle-summary-v0.7",
+    "shared_controls_nonindependent": true,
+    "status": "PASS",
+    "theorem_id": "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1",
+    "unknown_descendant_rejected": true
+  }
+]

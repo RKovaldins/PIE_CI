@@ -1,0 +1,40 @@
+{
+  "schema": "pie_epoch_5_import_contract_v0_1",
+  "epoch": 5,
+  "parent_object": "M_star",
+  "import_invariant": "translation may compress structure, but it may not silently destroy distinction",
+  "import_loss_receipt": {
+    "equation": "I_k = (Z_k, rho_iota_k, R_k, Prov_iota_k)",
+    "common_space_image": "Z_k = Q_align(iota_k(P_k))",
+    "recovery_requirement": "R_k(iota_k(P_k), rho_iota_k) ~= P_k",
+    "unmapped_rule": "Unmapped(x) => rho_iota_k(x), not x = 0"
+  },
+  "gates": {
+    "ImportOK_k": "S_k and T_k and D_units_k and D_scope_k and R_recover_k and P_provenance_k and N_noncollapse_k",
+    "PacketAdmissionOK_k": "ImportOK_k and SourceGrounded_k and RecoveryDemonstrated_k",
+    "ComparatorAdmissionOK_ij": "PacketAdmissionOK_i and PacketAdmissionOK_j and AlignmentTyped_ij",
+    "HessianAdmissionOK_ij": "ComparatorAdmissionOK_ij and CoordinateAuditOK_ij and GaugeAuditOK_ij and NormalizationAuditOK_ij",
+    "ClassPromotionOK": "EquivalenceRelationChecked and AllSplitsReceipted and AllResidueCarried and NoFalseUniqueness",
+    "ReuseOK": "CompatibilityTyped and ProvenancePreserved and RecoveryPreserved and NoSilentHybridization",
+    "ExternalAuditReady": "ReplayBundleComplete and SourceReceiptsComplete and TransformReceiptsComplete and DisagreementSchemaPresent"
+  },
+  "forbidden_promotions": [
+    "False import completion",
+    "False ontology collapse",
+    "False comparison",
+    "Coordinate Hessian artifacts",
+    "Story contamination",
+    "Scope erasure",
+    "Majority truth",
+    "Shared-bias inflation",
+    "Synthetic hybridization"
+  ],
+  "hessian_invariant_basis": [
+    "rank",
+    "signature",
+    "nullity",
+    "spectrumBands",
+    "eigenspaceStructure"
+  ],
+  "pullback_rule": "H_k_common = J_k^T H_k J_k, with extra connection/nonstationary terms carried explicitly when needed"
+}

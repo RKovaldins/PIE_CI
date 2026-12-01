@@ -1,0 +1,123 @@
+{
+  "schema": "pie-windows-transfer-v0.1",
+  "version": "0.1.0+release.20261128.2",
+  "base_bundle": {
+    "content_set_sha256": "a5e7c8ab2a28ca293eab0789d5fd1e5f1b61328c58da452f479308f3e3f931d9",
+    "installed_parent_content_set_sha256": "d30c6ffcfdcfbb640dd5bba0a5603064160f67cc9cd1a63a7a99e724e1fe4750",
+    "members": 1492,
+    "source": "HASH_VERIFIED_INSTALLED_PAYLOAD",
+    "recovered_members": [
+      {
+        "path": "runtime/PIE_v1.0/candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
+        "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4",
+        "observed_installed_sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2",
+        "disposition": "SEALED_MEMBER_RECOVERED_FROM_HASH_MATCHING_SOURCE"
+      }
+    ]
+  },
+  "field_weight_files_excluded": true,
+  "sender_services_changed": false,
+  "solver_roles": {
+    "pie-plugin-solver": "ZP system reference",
+    "pie-solver": "ZS mutable domain; 50-item parent"
+  },
+  "serena": "persistent receiver-owned streamable-http; no stdio startup",
+  "example": {
+    "path": "examples/tamagotchi-world",
+    "manifest_sha256": "e9f09071f0b0da8986023ca09cb76d86ec89049d0f4c10493a38266db8f248f6",
+    "scope": "POPULATED_PLAN_ONLY_NOT_GAME_BUILD_OR_CERTIFICATION"
+  },
+  "workspace": "INSTALLER_GENERATED_FROM_WORKSPACE_TEMPLATE",
+  "shared_skills": {
+    "skills": [
+      {
+        "name": "pie-agents",
+        "sha256": "bdd96d0b2774a0ac588d80d297fab69582551c6c2db472a5cb9198edbdf55af4",
+        "source_sha256": "dae45094e48b2edf048aa812371992cac368289d317484b67c5048b6036eb56e"
+      },
+      {
+        "name": "pie-build",
+        "sha256": "e30f77884895ba30a6416a06883735a71680b7502d697776cd0a5141d002ef27",
+        "source_sha256": "c1f0b8db634713019e25b672bdee39b602520d2d410f43e655819dedafc18342"
+      },
+      {
+        "name": "pie-calibrate",
+        "sha256": "6f07627b5415a0f9d71bf7ddbe9cc5ceef168fa512cf393af971017556d48d53",
+        "source_sha256": "0b60e1b4ad075425b8e0266d9f1026ec623cc3b31274dc6137f3ea78aa0cedd9"
+      },
+      {
+        "name": "pie-certify",
+        "sha256": "da6026e1c0fcdcc9cf5ad6954ffb2f981e4dc7c77e965c1b2b26ca2a1e3ab9d0",
+        "source_sha256": "2b95751a82bd209945016927368c4d6df5c354c61f6d83e304d0a4715ee669b7"
+      },
+      {
+        "name": "pie-engine",
+        "sha256": "547091a3a3c77793f79d7ced725736adf3d7ff9b9db3cb004c6e6cb043417dde",
+        "source_sha256": "e6d719c5d1743fb43bbd1c14128e957bcbdf6870f0ee1dec31b86333911cdbbb"
+      },
+      {
+        "name": "pie-host-runtime",
+        "sha256": "fb5eff1ed5ce090625760926506bab0d7100c50e1d2bbb5cf2cfa3ec996e0628",
+        "source_sha256": "37ee0c8c63f09c5ee5eddbc57edaf49966961b1ef4e6d66da3d93d5c5da99421"
+      },
+      {
+        "name": "pie-inquiry",
+        "sha256": "01108c8f8ec7e13064a210e57c2d84244e0e57fed148002a80b8c18041d3be93",
+        "source_sha256": "a1e77c2e1267076601b093e8534299eb9bc8c1e935620e949c41f45d757060cf"
+      },
+      {
+        "name": "pie-null",
+        "sha256": "bbe720c47287ecf4629d995d8c528d2bd19d98f99adf42a43a34702ecc385f71",
+        "source_sha256": "d0067fe995fec46526d475036c1cebf6782d7cde63159de67b31bdfda3e2eba2"
+      },
+      {
+        "name": "pie-paper",
+        "sha256": "7c3b961a0b9692fed0c7acce56fe36b45895f6a41b7d7e3dc4bec9994bf6d7eb",
+        "source_sha256": "8e9e71d53b8cd10b9cb6ab54499de6e3b50f48fe2b8aedf10404198316c1a53d"
+      },
+      {
+        "name": "pie-pile",
+        "sha256": "459e7ff686186ed688382d9e73397ffd2d5396631818fa48458b809ceed691d9",
+        "source_sha256": "e8603f0c2db32f05867319a876528ace28c7b6a38b9df9b637a23d62a1af2fcd"
+      },
+      {
+        "name": "pie-plan",
+        "sha256": "2f5624273d468e84266ebc476aae8cadc8318b2546f19075268d7ae312437560",
+        "source_sha256": "d6d6221f0f4afc88c684b216bf8410f0d93dfc0ab90459a9b9d428c76f9c1af4"
+      },
+      {
+        "name": "pie-tools",
+        "sha256": "51fed39f4660459239d16903d288e7f28da75eff281331df4775a1de403a4735",
+        "source_sha256": "fbb67e55ec9b9088fc587466fd2e7ac85abc292bbbd49641d2ef126ae5e49a0e"
+      },
+      {
+        "name": "pie-understanding",
+        "sha256": "7e7e6824b1a65b04aa7b1562d966600e7f205165e353d03376faa0e6082c31d0",
+        "source_sha256": "0a1d937820b65d390f5e26c49b14e59634d5d5dfb53e8e6d147d2d2df009c698"
+      },
+      {
+        "name": "pie-update",
+        "sha256": "1c0cf03c660de4517a2bcd13534bc5c0f1a55d6b45cdc627252da57d44aaf4d4",
+        "source_sha256": "e0488a6deded8c89409616034ab67b6bc1077b9cd66c717594a038eb0e50a9ea"
+      },
+      {
+        "name": "pie-verify",
+        "sha256": "e0b158423d21520446f34e58a8015aa52b3edff2c81c22779ae86c072495064b",
+        "source_sha256": "8824508e513c901f6fc9df4641b7bcdd6907992cd8235a5680d6219b3265e8f5"
+      },
+      {
+        "name": "present-arms",
+        "sha256": "f9856d7ed40ddb05140f65d6567dca9381f4b75cf2db76a79d6dd6bc7d975155",
+        "source_sha256": "be5b042c4bb816d0508b8d377c2a2590ef4cda31f5c38b5a62f84ac569c8bd41"
+      }
+    ],
+    "same_content_both_hosts": true
+  },
+  "release_certified": false,
+  "later_residue": [
+    "simultaneous Codex/Claude operation on one PC",
+    "receiver clean-PC dependency installation and app hook trust"
+  ],
+  "license": "MIT",
+  "dependency_inventory": "DEPENDENCIES.json"
+}

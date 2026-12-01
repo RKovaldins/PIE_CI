@@ -1,0 +1,126 @@
+{
+  "schema": "pie-readout-transport-case-v0.1",
+  "scope": {
+    "domain": "Actual two-member clean response family",
+    "basis": "g diagonal and signed determinant measured before metric-only export",
+    "units": "g entries: scale squared; det_R: scale cubed; declared dimensionless source coordinates"
+  },
+  "sources": [
+    {
+      "path": "./PRODUCERS.json",
+      "sha256": "369abc8b5eb4a1bddda3a069def0076cabf1dd61c3726c4568ba22a962ad075f"
+    },
+    {
+      "path": "./NULL_CONTRACT.json",
+      "sha256": "9c7a6dc61dcb0f60a1d7a5c37002ba1c0a52e913093835089f5de52a4556646c"
+    }
+  ],
+  "input_axes": [
+    "g00",
+    "g11",
+    "g22",
+    "det_R"
+  ],
+  "visible_rows": [
+    0,
+    1,
+    2
+  ],
+  "residue_rows": [
+    3
+  ],
+  "states": [
+    {
+      "id": "producer_0",
+      "values": [
+        "121/32",
+        "121/32",
+        "121/16",
+        "-1331/128"
+      ]
+    },
+    {
+      "id": "producer_1",
+      "values": [
+        "121/32",
+        "121/32",
+        "121/16",
+        "1331/128"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "signed_source_determinant",
+      "on": "source",
+      "terms": [
+        {
+          "coefficient": 1,
+          "powers": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metric_volume_squared",
+      "on": "visible",
+      "terms": [
+        {
+          "coefficient": 1,
+          "powers": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "metric_export_retained",
+      "input_axes": [
+        "g00",
+        "g11",
+        "g22",
+        "det_R"
+      ],
+      "output_axes": [
+        "g00",
+        "g11",
+        "g22",
+        "det_R"
+      ],
+      "matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}

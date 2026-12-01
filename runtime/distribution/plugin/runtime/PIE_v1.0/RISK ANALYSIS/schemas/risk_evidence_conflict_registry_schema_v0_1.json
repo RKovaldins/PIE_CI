@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-evidence-conflict-registry-v0.1",
+  "title": "PIE Risk Evidence Conflict Reconciliation Registry",
+  "type": "object",
+  "required": ["schema", "registry_id", "domain_id", "completeness_claim", "routes"],
+  "properties": {
+    "schema": {"const": "pie-risk-evidence-conflict-registry-v0.1"},
+    "registry_id": {"type": "string", "minLength": 1},
+    "domain_id": {"type": "string", "minLength": 1},
+    "completeness_claim": {"const": "DECLARED_CONFLICTS_ONLY"},
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route_id", "conflict_id", "invariant_id", "resolution_kind",
+          "conflict_evidence_ids", "adjudicator_evidence_id", "decision_rule",
+          "scope", "provenance"
+        ],
+        "properties": {
+          "route_id": {"type": "string", "minLength": 1},
+          "conflict_id": {"type": "string", "minLength": 1},
+          "invariant_id": {"type": "string", "minLength": 1},
+          "resolution_kind": {"const": "independent_adjudication"},
+          "conflict_evidence_ids": {
+            "type": "array",
+            "minItems": 2,
+            "items": {"type": "string"},
+            "uniqueItems": true
+          },
+          "adjudicator_evidence_id": {"type": "string", "minLength": 1},
+          "decision_rule": {"const": "adjudicator_predicate_read"},
+          "scope": {"type": "string", "minLength": 1},
+          "provenance": {
+            "type": "object",
+            "required": ["source_ids", "method_id", "assumptions"],
+            "properties": {
+              "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+              "method_id": {"type": "string", "minLength": 1},
+              "assumptions": {"type": "array", "items": {"type": "string"}}
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

@@ -1,0 +1,72 @@
+{
+  "schema": "pie_self_projection_primitive_core_update_audit_v0_1",
+  "checks": {
+    "frozen_parent_is_v0_31": true,
+    "parent_and_child_exist": true,
+    "operator_owner_is_v22": true,
+    "primitive_parent_is_local_cut": true,
+    "anchors_exact": true,
+    "signed_faces_exact": true,
+    "role_map_exact": true,
+    "owner_coordinates_exact": true,
+    "conjugate_interface_realizes_wobble": true,
+    "live_cut_is_generated": true,
+    "live_cut_has_pressure_evidence": true,
+    "recovered_partition_exact": true,
+    "monotone_partition_exact": true,
+    "free_partition_exact": true,
+    "no_false_sort_residue": true,
+    "partition_has_no_duplicate_fields": true,
+    "free_motion_is_admitted": true,
+    "recovered_break_is_detected": true,
+    "monotone_break_is_detected": true,
+    "rehydrate_preserves_generated_owner": true,
+    "rehydrate_migrates_legacy_declaration": true,
+    "project_consumes_generated_cut": true,
+    "parent_recovery_declared": true
+  },
+  "passed": 23,
+  "total": 23,
+  "live_cut": {
+    "source": "generated_from_pressure_records",
+    "record_count": 139,
+    "recovered": [
+      "conserved_names",
+      "law_id",
+      "pack_id",
+      "shared_support"
+    ],
+    "monotone": [
+      "age_ticks",
+      "carried_residue"
+    ],
+    "free": [
+      "conserved_values",
+      "occupancy"
+    ],
+    "sort_residue": [],
+    "tau_role_map": {
+      "1": {
+        "block": "selected",
+        "operator": "Identify"
+      },
+      "0": {
+        "block": "interface",
+        "operator": "Generate"
+      },
+      "-1": {
+        "block": "reservoir",
+        "operator": "DescribeRecover"
+      }
+    },
+    "anchors": {
+      "Lambda": 2.75,
+      "beta": 0.016666666666666666,
+      "zeta": 1.4142135623730951
+    }
+  },
+  "verdict": "SELF_PROJECTION_PRIMITIVE_CORE_UPDATE_CANDIDATE_PASS",
+  "direct_read": "the v0.31 conjugate interface, signed triad, and anchor grading now own a pressure-generated aperture with place-cut, recover-basis, and evaluate-read coordinates",
+  "intuitive_read": "The ornament now carries its own mounting socket: it can place the axis, learn which parts stay fixed, and read the wobble without the desk silently choosing for it.",
+  "carried_residue": []
+}

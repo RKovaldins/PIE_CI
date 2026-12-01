@@ -1,0 +1,48 @@
+{
+  "schema": "fin-resident-dual-qwen-active-v0.1",
+  "generation_id": "dual_qwen_derivation_atlas_v0_5",
+  "qualification": "STRUCTURALLY_SEPARATE_4X_HELD_FACE_QUALIFIED_DEVELOPMENT_ADVISORY_ONLY",
+  "authority": "This file selects the resident Qwen representation only. Factorio remains the independent world witness and the deterministic PIE warden remains fixed.",
+  "base_model": "models/base/Qwen3-0.6B",
+  "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+  "model_root": "models/dual_qwen_derivation_atlas_v0_5",
+  "training_root": "training/dual_qwen_derivation_atlas_v0_4",
+  "typed_face_qualification": "models/dual_qwen_derivation_atlas_v0_5/typed-face-qualification.json",
+  "typed_face_qualification_sha256": "35dd10de4f12bdf4074eb15b7f60511e58858cce48f619354c08320faea8d2f5",
+  "roles": {
+    "Q_sys": {
+      "adapter": "models/dual_qwen_derivation_atlas_v0_5/Q_sys/adapter_model.safetensors",
+      "adapter_sha256": "4ad9d8df7991e5ab232465ab177ce92946fdb8f71e3053b7819d44acad3a016e",
+      "training_manifest": "training/dual_qwen_derivation_atlas_v0_4/Q_sys/face_manifest.json",
+      "training_manifest_sha256": "934b79b4b09303f7a36e31a71016a3cf34514194a4f99562e633191a14763545",
+      "training_receipt": "models/dual_qwen_derivation_atlas_v0_5/Q_sys/training-receipt.json",
+      "training_receipt_sha256": "0fa2752a5c6cb7eab3d09e59793370c8acbfdb28231eff8b96fdf5aeec8db787"
+    },
+    "Q_dom": {
+      "adapter": "models/dual_qwen_derivation_atlas_v0_5/Q_dom/adapter_model.safetensors",
+      "adapter_sha256": "1a84ba369328032649e38013a1dab3de2f484c3c7c664065cafaacc2324d98c4",
+      "training_manifest": "training/dual_qwen_derivation_atlas_v0_4/Q_dom/face_manifest.json",
+      "training_manifest_sha256": "ae8c06420bc6f4eb75703dfde0a00faf5716a5fd8f048819b7ef03fd04aa72f8",
+      "training_receipt": "models/dual_qwen_derivation_atlas_v0_5/Q_dom/training-receipt.json",
+      "training_receipt_sha256": "46c35c460900813a5db4f067cf3148c8bf04f991bf1781dd8cc087e4b931f9a7"
+    }
+  },
+  "world_certified_trajectory_ids": {
+    "Q_sys": [],
+    "Q_dom": []
+  },
+  "parent_active_manifest_sha256": "594baad6691213001b4dde703ee7e44d8ffa03a608578848fec8aa4ee4074952",
+  "gradient_owners": [
+    "Q_sys.theta",
+    "Q_dom.theta"
+  ],
+  "fixed_non_gradient_structure": [
+    "Pi",
+    "tau",
+    "Cut",
+    "B",
+    "P0",
+    "warden",
+    "world_ledger"
+  ]
+}

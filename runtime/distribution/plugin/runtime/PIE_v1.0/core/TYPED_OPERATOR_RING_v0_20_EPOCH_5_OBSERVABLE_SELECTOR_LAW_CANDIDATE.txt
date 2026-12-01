@@ -1,0 +1,77 @@
+﻿TYPED_OPERATOR_RING_v0_20_EPOCH_5_OBSERVABLE_SELECTOR_LAW_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_19_EPOCH_5_OBSERVABLE_BRANCH_CANDIDATE
+SUCCESSOR_CHANGE: ObservableSelectorPolicyRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.19 descendants
+remain unchanged. This child refines the constants intake again by seating an
+explicit selector-policy object on top of the observable branch object.
+
+  M_star^(v0_20) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,Close/Carry,Reseed)
+
+Operational route:
+  X -> (Pi X Pi, I_X, QXQ) -> Anchor_pack(X;Pi) -> Lam_eff_pack(X;Pi) -> B_obs(O;X;Pi) -> Sel_obs(X;Pi;W_ext) -> I_O^(sel)(X;Pi) -> registry/evidence split -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Lam_read, Lam_eff_read, Lam_obs, and Lam_* selector descendants denote
+  closure/readout descendants of the lawful split only.
+  They are not P_lambdacdm and they are not a cosmological dark-energy label.
+  The imported cosmology packet remains P_lambdacdm.
+
+NEW DESCENDANTS:
+  CleanClass_obs
+    CleanClass_obs = {sin2_theta_W, alpha_s}
+    meaning: observable descendants that remain on the clean class under the current orientation
+  SplitClass_obs
+    SplitClass_obs = {alpha_inv, p_over_e}
+    meaning: observable descendants that force selector seating
+  chi_alpha_boundary
+    chi_alpha(O_alpha;X;Pi | Orientation_ext) = 0
+    meaning: alpha is pinned to the clean branch boundary under the current external orientation
+  I_pe_clean_face
+    I_pe_clean_face(X;Pi) = (Om_load / Eps_read)(1 + Beta_read / 4)(1 + s0_face Beta_read / 44)
+    meaning: clean p/e descendant before live selector seating
+  I_pe_eff_face
+    I_pe_eff_face(X;Pi) = (Om_eff_load / Eps_read)(1 + Beta_read / 4)(1 + s0_eff_face Beta_read / 44)
+    meaning: effective p/e descendant before live selector seating
+  chi_pe_live
+    chi_pe_live(O_pe;X;Pi;W_pe_ext) = Proj_[0,1]((W_pe_ext - I_pe_clean_face(X;Pi)) / (I_pe_eff_face(X;Pi) - I_pe_clean_face(X;Pi)))
+    meaning: live p/e selector derived from external witness pressure on Lam-dependent descendants
+  Sel_obs
+    Sel_obs(X;Pi;W_ext) = {CleanClass_obs, SplitClass_obs, chi_alpha_boundary, chi_pe_live}
+    meaning: selector-policy object seated after branch formation and before observable descendant readout
+  I_alpha_sel_inv
+    I_alpha_sel_inv(O_alpha;X;Pi) = I_alpha_obs_inv(O_alpha;X;Pi)|_{chi_alpha = 0}
+    meaning: boundary-seated alpha descendant
+  I_pe_sel_face
+    I_pe_sel_face(O_pe;X;Pi;W_pe_ext) = I_pe_obs_face(O_pe;X;Pi)|_{chi_obs = chi_pe_live}
+    meaning: live-selector p/e descendant
+
+NEW LAWS:
+  AlphaBoundaryLawCandidate
+    chi_alpha(O_alpha;X;Pi | Orientation_ext) = 0
+  PeLiveSelectorLawCandidate
+    chi_pe_live(O_pe;X;Pi;W_pe_ext) = Proj_[0,1]((W_pe_ext - I_pe_clean_face(X;Pi)) / (I_pe_eff_face(X;Pi) - I_pe_clean_face(X;Pi)))
+  SharedSelectorRejected
+    chi_alpha = chi_pe is not sufficient to close the normalized alpha_inv / p_over_e pair
+  QPositiveDomainForPe
+    q_Q(X;Pi) in (0,1] for chi_pe_live; q_Q = 0 is a clean/effective boundary degeneration
+  CleanClassWitnesses
+    sin2_theta_W and alpha_s remain in CleanClass_obs with chi = 0 under the current orientation
+  WitnessRowsStayExternal
+    ppm evidence rows, observed/NIST rows, and raw unscreened alpha0_inv / R_p/e witness rows remain external
+  NoLambdaCDMCollapse
+    Lam_* != P_lambdacdm
+
+FORCING_RESIDUE: rho_constants_q_live_driver
+OPEN_OBLIGATION: O_epoch5_q_live_driver_seating
+CAUSAL_HISTORY_MODE: system_necessary_selector_policy_refinement
+DOMINANT_SECTOR: constants_calibration_registry
+TOP_MISMATCHES: q_live_driver_external_only, alpha_boundary_not_promoted, pe_selector_not_internalized, Lam_to_LambdaCDM_collapse_risk
+
+RECOVERY:
+  Pi_parent(K_v0_20) = K_v0_19 on the admissible parent domain
+  Delete(ObservableSelectorPolicyRefinement_v0_1) => selector policy collapses back to a branch object without seated observable-specific law
+  B_obs remains seated; Sel_obs becomes the lawful bridge between B_obs and selector-generated observable descendants.

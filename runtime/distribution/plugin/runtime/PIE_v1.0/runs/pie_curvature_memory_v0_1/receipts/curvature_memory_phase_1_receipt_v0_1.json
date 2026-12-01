@@ -1,0 +1,25 @@
+{
+  "schema": "pie_curvature_memory_phase_1_receipt_v0_1",
+  "generated_at": "2026-08-19T16:07:27.335115+00:00",
+  "mode": "OFF",
+  "phase": "CHART_ONLY",
+  "chart_id": "epoch_13_curvature_memory_chart_v0_1",
+  "shape_sensitive_requirements": [
+    "rank_signature",
+    "interface_signature",
+    "pi_x_q_signature",
+    "q_x_pi_signature",
+    "chart_id",
+    "orientation",
+    "provenance_signature"
+  ],
+  "limits": {
+    "mode_bound": "SHADOW_READ",
+    "max_memory_count": 64,
+    "max_per_write_norm": 0.0,
+    "max_total_curvature_norm": 0.0,
+    "max_selection_influence": 0.2,
+    "ablation_supported": true
+  },
+  "verdict": "CURVATURE_MEMORY_PHASE_1_CHART_SEATED"
+}

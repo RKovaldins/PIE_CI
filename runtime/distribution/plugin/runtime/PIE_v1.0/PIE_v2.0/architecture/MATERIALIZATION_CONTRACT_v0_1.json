@@ -1,0 +1,18 @@
+{
+  "schema": "architecture-materialization-effects-v0.1",
+  "producer": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\tools\\materialize_architecture_pile_v0_1.py",
+    "sha256": "34286561025f21d34693e8068fc3770f0fe8c3b1748733508fb277549478e645"
+  },
+  "outputs": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_SPEC_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_READ_v0_1.md",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\CONSTITUENT_LEDGER_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\CONSTITUENT_LEDGER_v0_1.md",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FACTORY_RECEIPT_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FACTORY_EXECUTION_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\SOURCE_SNAPSHOT_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\MATERIALIZATION_CHECK_v0_1.json"
+  ],
+  "mechanism": "Copy the actual native factory product/receipt, retain source bindings, and verify original source bytes. No alternative constructor."
+}

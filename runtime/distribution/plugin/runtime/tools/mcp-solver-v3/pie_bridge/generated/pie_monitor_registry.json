@@ -1,0 +1,95 @@
+{
+  "schema": "pie_monitor_registry_v0_1",
+  "automatic_constraint_feedback": false,
+  "channels": [
+    {
+      "id": "cycle_11_basin_monitor",
+      "role": "guidance_emitter",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_11_basin_monitor_v0_4\\cycle_11_basin_monitor_v0_4.json",
+      "selectors": {
+        "runtime_status": [
+          "runtime_typing",
+          "status"
+        ],
+        "monitor_status": [
+          "stable_recurrence_monitor",
+          "status"
+        ],
+        "dominant_proposition": [
+          "proposition_interface",
+          "dominant_proposition"
+        ],
+        "dominant_next_operator": [
+          "proposition_interface",
+          "dominant_next_operator"
+        ]
+      }
+    },
+    {
+      "id": "epoch_5_constraint_yield",
+      "role": "development_diagnostic_and_guidance",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_constraint_yield_diagnostic_v0_1\\epoch_5_constraint_yield_diagnostic_v0_1.json",
+      "selectors": {
+        "regime": [
+          "diagnosis",
+          "gravity_regime"
+        ],
+        "best_next_move": [
+          "diagnosis",
+          "best_next_move"
+        ],
+        "headline_metrics": [
+          "headline_metrics"
+        ]
+      }
+    },
+    {
+      "id": "lane_b_constants_monitor",
+      "role": "route_gate_and_residue_monitor",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\runs\\lane_b_cycle_14_constants_monitor_v0_1\\lane_b_cycle_14_constants_monitor_v0_1.json",
+      "selectors": {
+        "status": [
+          "status"
+        ],
+        "validation_verdict": [
+          "validation",
+          "verdict"
+        ],
+        "checks_passed": [
+          "validation",
+          "passed"
+        ],
+        "checks_total": [
+          "validation",
+          "total"
+        ],
+        "route_registry_verdict": [
+          "registry_validation",
+          "verdict"
+        ]
+      }
+    },
+    {
+      "id": "local_dynamics_diagnostic",
+      "role": "passive_dynamics_diagnostic",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 11\\exports\\LOCAL_DYNAMICS_DIAGNOSTIC_v0_1.json",
+      "selectors": {
+        "tail_end_status": [
+          "tail_end_status"
+        ],
+        "gross_outlier_ticks": [
+          "gross_outlier_ticks"
+        ],
+        "clean_fixed_point_signatures": [
+          "clean_fixed_point_signatures"
+        ]
+      }
+    },
+    {
+      "id": "pie_v1_1_promotion_diagnostics",
+      "role": "on_demand_gate_suite",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_pie_v1_1_promotion_diagnostics_v0_1.py",
+      "selectors": {}
+    }
+  ]
+}

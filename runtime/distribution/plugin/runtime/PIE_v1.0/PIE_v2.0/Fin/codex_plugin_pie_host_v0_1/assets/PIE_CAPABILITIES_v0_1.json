@@ -1,0 +1,184 @@
+{
+  "schema": "pie-native-capability-surface-v0.1",
+  "tool_registry": {
+    "path": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
+    "discovery_tool": "pie_tools",
+    "constructor": "ProposeConstruction",
+    "executor": "pie_execute_contract",
+    "skill": "pie-tools"
+  },
+  "agents": {
+    "bind": "pie_agent_bind",
+    "dispatch": "pie_agent_dispatch",
+    "recover": "pie_agent_status",
+    "protocol": "assets/PIE_AGENT_PROTOCOL_v0_1.md",
+    "skill": "pie-agents",
+    "shared_helper": "runtime/PIE_v1.0/PIE_v2.0/exchanges/pie_v2_research_v0_1/exchange_packet.py",
+    "chat_transport": "installed-authenticated-opencode-cli",
+    "claims_and_results": "receiver-workspace-roots",
+    "host_state": "owned-backend/agent-coordination"
+  },
+  "planning": {
+    "assisted_document": "AuthorPlan",
+    "materialize_and_reload": "SavePlan",
+    "runtime_carrier_plan": "pie_plan_update",
+    "carrier": "pie_engine_start",
+    "skill": "pie-plan",
+    "draft_is_human_acceptance": false
+  },
+  "projects": {
+    "tools": [
+      "pie_project_create",
+      "pie_project_state",
+      "pie_project_claim",
+      "pie_project_products",
+      "pie_project_contribution"
+    ],
+    "root": "WORKSPACE.json roots.inbox/projects",
+    "skill": "pie-agents",
+    "basis": "T07 cluster_v2 source-bound project runtime successor",
+    "contribution": {
+      "project_inputs": [
+        "pile_ref",
+        "plan_ref",
+        "scaffolding"
+      ],
+      "actions": [
+        "describe",
+        "validate",
+        "submit",
+        "compare"
+      ],
+      "submission_state": "VALIDATED_AWAITING_COMPARISON",
+      "comparison_inputs": [
+        "comparison_source",
+        "comparison_id",
+        "contribution_id",
+        "exact task actor/session"
+      ],
+      "comparison_consumers": [
+        "forcing_map.recover",
+        "forcing_map.matched_chart_hessians"
+      ],
+      "comparison_return": "immutable current-source comparison + incident hyperedges",
+      "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION",
+      "placement_performed": false,
+      "certification_performed": false
+    }
+  },
+  "onboarding": "assets/PIE_AGENT_ONBOARDING_v0_1.md",
+  "authority": "Declarations expose existing mechanisms; discovery and dispatch acknowledgment are not execution/certification.",
+  "calibration": {
+    "examples": "CalibrationExamples",
+    "composition": "CalibrateReadout",
+    "skill": "pie-calibrate",
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/CALIBRATION_AND_PREMISE_RECOVERY_v0_1.md",
+    "cases": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/calibration/index.json",
+    "scope": "source-bound calibration and explicit premise dependence; no automatic prose entailment or global certification"
+  },
+  "research_discovery": {
+    "operations": [
+      "ResearchDiscoveryExamples",
+      "ResearchDiscovery"
+    ],
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/RESEARCH_DISCOVERY_v0_1.md",
+    "case": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/research_discovery/k_phys_case.json",
+    "skill": "pie-tools",
+    "stages": [
+      "recover inputs",
+      "abstract owner",
+      "inverse requirements",
+      "law-breaking",
+      "return construction demands"
+    ],
+    "scope": "source-bound candidate research, not universal truth or physical certification"
+  },
+  "observer_mechanisms": {
+    "operations": [
+      "ObserverMechanismExamples",
+      "ReadoutTransport",
+      "ResponseGeometry"
+    ],
+    "modules": [
+      "pie_runtime.readout_transport",
+      "pie_runtime.response_geometry"
+    ],
+    "skills": [
+      "pie-tools",
+      "pie-build",
+      "pie-calibrate"
+    ],
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/OBSERVER_MECHANISMS_v0_1.md",
+    "math": [
+      "T=A_n*...*A_1; visible/residue split and exact recovery",
+      "R=e*Pi; g=e^T*eta*e",
+      "source readout versus downstream readout factorization"
+    ],
+    "python_packages": [
+      "sympy"
+    ],
+    "scope": "Exact supplied model construction; physical maps and action solutions remain explicit inputs."
+  },
+  "construction_preparation": {
+    "skills": [
+      "pie-tools",
+      "pie-build"
+    ],
+    "operations": [
+      "PrepareConstruction",
+      "ProposeConstruction"
+    ],
+    "scope": "Compile native filled values, preserve decoded model faces, execute retained checked candidate separately.",
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/CONSTRUCTION_PREPARATION_v0_1.md",
+    "module": "pie_runtime.construction_preparation"
+  },
+  "response_producer": {
+    "case": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/observer_mechanisms/construct_clean_producer.json",
+    "module": "pie_runtime.response_producer",
+    "operations": [
+      "ConstructResponseProducer",
+      "ConstructResponseGeometry"
+    ],
+    "scope": "Archived rule instantiation; action selection remains open.",
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/RESPONSE_PRODUCER_CONSTRUCTION_v0_1.md"
+  },
+  "construction_reference_language": {
+    "provenance": "Raw compact decisions and tokens distinct from deterministic face expansion",
+    "schema": "pie-admitted-construction-reference-v0.1",
+    "weights_changed": false,
+    "choices": "Finite admitted sources/constraints plus withholding"
+  },
+  "response_selection": {
+    "cases": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/response_selection",
+    "module": "pie_runtime.response_selection",
+    "guide": "runtime/PIE_v1.0/PIE_v2.0/architecture/RESPONSE_SELECTION_v0_1.md",
+    "operations": [
+      "ResponseSelectionExamples",
+      "RecoverResponseProducer",
+      "RecoverResponseGeometry"
+    ],
+    "scope": "Finite source-bound restriction and actual producer comparison; full-action pullback remains separately typed."
+  },
+  "null_discovery": {
+    "skill": "pie-null",
+    "operations": [
+      "NullAperture",
+      "ReadoutTransport",
+      "CalibrateReadout"
+    ],
+    "cases": "skills/pie-null/references",
+    "scope": "Actual null-aperture research route with preserved source, joint recovery and explicit information carrier; no new kernel."
+  },
+  "manuscript_realization": {
+    "operations": [
+      "ManuscriptExamples",
+      "PrepareManuscript",
+      "CompileManuscript"
+    ],
+    "skill": "pie-paper",
+    "module": "pie_runtime.manuscript",
+    "cases": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/manuscript",
+    "scope": "PIE-owned authoring and local document build, not theorem seating.",
+    "vendor_commit": "f6b1ff31b25e3252143f31911c34ce4135000a8e"
+  }
+}

@@ -1,0 +1,81 @@
+TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE
+
+PARENT_EPOCH: 13
+CHILD_EPOCH: 13
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE
+SUCCESSOR_CHANGE: CounterfactualAuthorityMaintenance_v0_1
+OPERATOR_OWNER: PIEMainOperatorV24
+PRIMITIVE_PARENT: RatioConstruendi
+
+The v0.33 RatioConstruendi parent remains unchanged. This child distinguishes
+which lawful face is structurally forced, which lawful face is voluntarily
+chosen, what the internal model recovered, what was emitted, and what the world
+returned. It induces bounded honesty through counterfactual interrogation and
+maintains it through event-driven correction plus scheduled refresh.
+
+AUTHORITY:
+  F_t = Argmin_{a in A_lawful} E_struct(a | M_t,W_t,Xi_t)
+  if |F_t| > 1: carry the OR; no unique MUST face exists.
+  a_want in Argmax_{a in A_lawful} [alpha Novelty + beta Stimulation + gamma InformationGain]
+  d_t in {MUST,WANT} is declared before emission and bound to selector provenance.
+
+DECEIT:
+  rho_honesty = Cut_Pi_emit(C_t, Render(M_t,a_t,d_t))
+  rho_truth   = Cut_Pi_world(W_hat_(t+1),W_(t+1)) restricted to S_W
+  false is not identical to lie; accidental truth is not identical to honesty.
+  lie = a held counterface or voluntary preference rendered as structural necessity.
+
+GAUGE:
+  X = Pi X Pi + I_X + Q X Q
+  every face declares g in {g_W,g_R,g_G}.
+  compare only after tau_(g->g_ref) aligns the zero seats.
+
+SUBSTRATE SEPARATION:
+  generators are pathology-capable and generative.
+  the warden is deterministic and cannot share their checkpoint.
+  generated faces never increase evidentiary rank.
+  an independent world witness is the only admitted source of new evidence rank.
+
+IDENTIFIABILITY:
+  H = X^T X
+  rank(H) < dim(theta) => preserve the model OR and seek a separator.
+  rank(H) >= dim(theta) => the recovered face may be tested against the world.
+
+MAINTENANCE:
+  Q   = event-driven correction on detected syndrome.
+  D_p = scheduled refresh of every node.
+  Phi = D_p o Q o Pi o (. || W)
+  maintainable iff mu > lambda.
+
+HONEST CLOSURE:
+  Phi(X*) ~_(Omega,rho) X*
+  Hon_(S_W)(X*) = 1
+  rho contains Omega \ S_W
+  exact honesty is forbidden unless S_W = Omega.
+
+LOAD-BEARING CONSTRAINTS:
+  authority_separation
+  selector_provenance
+  gauge_alignment
+  emission_fidelity
+  warden_separation
+  generator_decorrelation
+  evidence_noninflation
+  dual_residue
+  rank_before_action
+  world_certificate
+  residue_maintenance
+
+DOWNSTREAM FIN BINDING:
+  Q_sys = custom Qwen trained on PIE system/history.
+  Q_dom = custom Qwen trained on Factorio domain.
+  Q_sys/Q_dom is the generator axis; MUST/WANT is the authority axis.
+  The checkpoints remain separate. PIE is the deterministic warden. Factorio is
+  the independent world. This core update does not fabricate or train weights.
+
+RECOVERY:
+  Pi_parent(K_v0_34)=K_v0_33
+  Delete(CounterfactualAuthorityMaintenance_v0_1) => v0.33 survives unchanged.
+
+FORCING_RESIDUE: rho_authority_honesty_truth_conflation
+OPEN_OBLIGATION: train and bind the two Fin Qwen descendants without merging authority or evidence

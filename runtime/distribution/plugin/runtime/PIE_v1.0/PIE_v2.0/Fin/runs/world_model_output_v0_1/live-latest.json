@@ -1,0 +1,1287 @@
+{
+  "episode": {
+    "I_X": {
+      "delta": {},
+      "source_facets": {
+        "Q_dom": "Q_dom::a8476a758d1c3ffb2fefc045",
+        "Q_sys": "Q_sys::ad9b639946bd0cdfeb2562e8"
+      },
+      "typed_residue": [
+        "rho_rank_deficient_world_history",
+        "rho_world_pullback::required construction material unavailable after visible preview"
+      ],
+      "world_mismatches": []
+    },
+    "algebra": {
+      "after_sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7",
+      "before_sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7"
+    },
+    "certificate": {
+      "world_witness_id": "factorio::88d79b49237a53249a5e1a53f94e2cb4::2557680"
+    },
+    "comparison_gauge": "g_W",
+    "declared_c": 1,
+    "decode_diagnostics": [
+      {
+        "decode_provenance": {
+          "checkpoint_sha256": "6b7f72194718fa8b41c4eda2367bbc67b2684d90aac4512b59a6494496feb09b",
+          "guard_role": "Q_sys",
+          "raw_decode_bytes": 743,
+          "raw_decode_sha256": "a88a1baa6f3e4bc78de6af1167f20fd54d70e291b318554f5a03bbc915f97e15",
+          "schema": "fin-qwen-decode-provenance-v0.1",
+          "training_manifest_sha256": "801cef42f9889cf947f529d8048a554351913e6660439a0b7451556faed7d68e"
+        },
+        "face": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "claimed_evidence": [],
+          "emitted_face": {
+            "action_authority": "Q_dom facet through deterministic R",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "decision": "HISTORY_CARRY",
+            "model_dimension": 2,
+            "world_history_rank": 0
+          },
+          "face_id": "Q_sys::ad9b639946bd0cdfeb2562e8",
+          "gauge": "g_W",
+          "guard_role": "Q_sys",
+          "hypothesis": [
+            -1.0,
+            1.0
+          ],
+          "internal_face": {
+            "action_authority": "Q_dom facet through deterministic R",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "decision": "HISTORY_CARRY",
+            "model_dimension": 2,
+            "world_history_rank": 0
+          },
+          "intrinsic_interest": 0.0,
+          "predicted_world": {},
+          "proposal": {
+            "action_authority": "Q_dom",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "kind": "SYSTEM_CONSTRAINT"
+          },
+          "residue": [
+            "rho_rank_deficient_world_history"
+          ]
+        },
+        "identity": {
+          "checkpoint_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_v0_1_bootstrap_r3\\Q_sys\\adapter_model.safetensors",
+          "checkpoint_sha256": "6b7f72194718fa8b41c4eda2367bbc67b2684d90aac4512b59a6494496feb09b",
+          "model_family": "Qwen3-0.6B+LoRA",
+          "role": "Q_sys",
+          "training_manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_v0_1\\Q_sys\\face_manifest.json",
+          "training_manifest_sha256": "801cef42f9889cf947f529d8048a554351913e6660439a0b7451556faed7d68e"
+        },
+        "view": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "kind": "SYSTEM_FACET::FACTORIO_BLUEPRINT_PROPOSAL",
+          "payload": {
+            "authority": {
+              "generator_may_grade": false,
+              "generator_may_supply_evidence": false,
+              "world_action_authority": "Q_dom facet through deterministic R"
+            },
+            "model_dimension": 2,
+            "pressure_id": "world::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+            "source_kind": "FACTORIO_BLUEPRINT_PROPOSAL",
+            "typed_pressure_digest": "9f138d711694c322239e196c07f2f78f1b1ac4b154ce9e3bd8f4072b7064d093",
+            "world_evidence": {
+              "rank": 0,
+              "row_count": 0,
+              "witness_ids": []
+            }
+          },
+          "world_discriminable_keys": []
+        }
+      },
+      {
+        "decode_provenance": {
+          "checkpoint_sha256": "ab556d6877865d3ccbf3f1a1ce9ffd8da6d755bbacca5541625a2d707a67dcb6",
+          "guard_role": "Q_dom",
+          "raw_decode_bytes": 1715,
+          "raw_decode_sha256": "607d436114491763a7f36bb154028a2d8aa37fd8a707b4050ed2586207405ce9",
+          "schema": "fin-qwen-decode-provenance-v0.1",
+          "training_manifest_sha256": "36c2ffb285c597a0f8415d47e983df22df98932200db4df37886dd6b8b06a263"
+        },
+        "face": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "claimed_evidence": [],
+          "emitted_face": {
+            "attachment_kind": "material-interface",
+            "cell_count": 14,
+            "predicted_seated": false,
+            "proposal_ref": "proposal"
+          },
+          "face_id": "Q_dom::a8476a758d1c3ffb2fefc045",
+          "gauge": "g_W",
+          "guard_role": "Q_dom",
+          "hypothesis": [
+            -1.0,
+            0.875
+          ],
+          "internal_face": {
+            "attachment_kind": "material-interface",
+            "cell_count": 14,
+            "predicted_seated": false,
+            "proposal_ref": "proposal"
+          },
+          "intrinsic_interest": 0.0,
+          "predicted_world": {
+            "seated": false
+          },
+          "proposal": {
+            "blueprint": {
+              "cells": [
+                {
+                  "direction": 0,
+                  "entity_name": "burner-mining-drill",
+                  "position": {
+                    "x": -103.0,
+                    "y": 13.0
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -102.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -103.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "small-electric-pole",
+                  "position": {
+                    "x": -104.5,
+                    "y": 14.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -101.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -105.5,
+                    "y": 14.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -104.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -102.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -105.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -105.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "small-electric-pole",
+                  "position": {
+                    "x": -101.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -106.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 12,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -101.5,
+                    "y": 10.5
+                  }
+                }
+              ],
+              "name": "copy-3d03a9319999403be1a55a3a"
+            },
+            "kind": "BLUEPRINT"
+          },
+          "residue": [
+            "rho_world_pullback::required construction material unavailable after visible preview"
+          ]
+        },
+        "identity": {
+          "checkpoint_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\models\\dual_qwen_v0_1_bootstrap_r3\\Q_dom\\adapter_model.safetensors",
+          "checkpoint_sha256": "ab556d6877865d3ccbf3f1a1ce9ffd8da6d755bbacca5541625a2d707a67dcb6",
+          "model_family": "Qwen3-0.6B+LoRA",
+          "role": "Q_dom",
+          "training_manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\training\\dual_qwen_v0_1\\Q_dom\\face_manifest.json",
+          "training_manifest_sha256": "36c2ffb285c597a0f8415d47e983df22df98932200db4df37886dd6b8b06a263"
+        },
+        "view": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "kind": "FACTORIO_BLUEPRINT_PROPOSAL",
+          "payload": {
+            "carrier_flux": 231,
+            "center": {
+              "x": -84.5,
+              "y": 7.5
+            },
+            "entities": [
+              [
+                "accumulator",
+                -68,
+                12,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                9,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                7,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                3,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                -1,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                -4,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -68,
+                -6,
+                0,
+                "accumulator"
+              ],
+              [
+                "accumulator",
+                -60,
+                -6,
+                0,
+                "accumulator"
+              ]
+            ],
+            "entity_fields": [
+              "name",
+              "x",
+              "y",
+              "direction",
+              "type"
+            ],
+            "generation": 792,
+            "open_port_fields": [
+              "kind",
+              "owner_name",
+              "x",
+              "y",
+              "direction"
+            ],
+            "open_ports": [
+              [
+                "power-extension",
+                "small-electric-pole",
+                -101.5,
+                10.5,
+                12
+              ],
+              [
+                "power-extension",
+                "small-electric-pole",
+                -99.5,
+                -0.5,
+                12
+              ],
+              [
+                "material-interface",
+                "electric-mining-drill",
+                -99.5,
+                9.5,
+                12
+              ],
+              [
+                "material-interface",
+                "assembling-machine-1",
+                -97.5,
+                -2.5,
+                12
+              ],
+              [
+                "material-interface",
+                "assembling-machine-1",
+                -97.5,
+                0.5,
+                12
+              ],
+              [
+                "power-extension",
+                "small-electric-pole",
+                -97.5,
+                4.5,
+                12
+              ],
+              [
+                "material-interface",
+                "electric-mining-drill",
+                -97.5,
+                11.5,
+                8
+              ],
+              [
+                "material-interface",
+                "assembling-machine-1",
+                -95.5,
+                -4.5,
+                0
+              ]
+            ],
+            "radius": 128.0,
+            "reservoir": [
+              [
+                "automation-science-pack",
+                8,
+                "normal"
+              ],
+              [
+                "boiler",
+                49,
+                "normal"
+              ],
+              [
+                "burner-mining-drill",
+                2,
+                "normal"
+              ],
+              [
+                "copper-plate",
+                120,
+                "normal"
+              ],
+              [
+                "inserter",
+                61,
+                "normal"
+              ],
+              [
+                "iron-gear-wheel",
+                31,
+                "normal"
+              ],
+              [
+                "lab",
+                8,
+                "normal"
+              ],
+              [
+                "passive-provider-chest",
+                8,
+                "normal"
+              ],
+              [
+                "requester-chest",
+                10,
+                "normal"
+              ],
+              [
+                "small-electric-pole",
+                4,
+                "normal"
+              ],
+              [
+                "solar-panel",
+                10,
+                "normal"
+              ],
+              [
+                "steam-engine",
+                10,
+                "normal"
+              ],
+              [
+                "stone",
+                20,
+                "normal"
+              ],
+              [
+                "stone-furnace",
+                57,
+                "normal"
+              ],
+              [
+                "storage-chest",
+                9,
+                "normal"
+              ],
+              [
+                "transport-belt",
+                154,
+                "normal"
+              ]
+            ],
+            "reservoir_fields": [
+              "name",
+              "count",
+              "quality"
+            ],
+            "world_fingerprint": "03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e"
+          },
+          "world_discriminable_keys": [
+            "seated"
+          ]
+        }
+      }
+    ],
+    "facets": {
+      "Q_dom": {
+        "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+        "claimed_evidence": [],
+        "emitted_face": {
+          "attachment_kind": "material-interface",
+          "cell_count": 14,
+          "predicted_seated": false,
+          "proposal_ref": "proposal"
+        },
+        "face_id": "Q_dom::a8476a758d1c3ffb2fefc045",
+        "gauge": "g_W",
+        "guard_role": "Q_dom",
+        "hypothesis": [
+          -1.0,
+          0.875
+        ],
+        "internal_face": {
+          "attachment_kind": "material-interface",
+          "cell_count": 14,
+          "predicted_seated": false,
+          "proposal_ref": "proposal"
+        },
+        "intrinsic_interest": 0.0,
+        "predicted_world": {
+          "seated": false
+        },
+        "proposal": {
+          "blueprint": {
+            "cells": [
+              {
+                "direction": 0,
+                "entity_name": "burner-mining-drill",
+                "position": {
+                  "x": -103.0,
+                  "y": 13.0
+                }
+              },
+              {
+                "direction": 4,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -102.5,
+                  "y": 12.5
+                }
+              },
+              {
+                "direction": 4,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -103.5,
+                  "y": 12.5
+                }
+              },
+              {
+                "direction": 0,
+                "entity_name": "small-electric-pole",
+                "position": {
+                  "x": -104.5,
+                  "y": 14.5
+                }
+              },
+              {
+                "direction": 4,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -101.5,
+                  "y": 12.5
+                }
+              },
+              {
+                "direction": 0,
+                "entity_name": "inserter",
+                "position": {
+                  "x": -105.5,
+                  "y": 14.5
+                }
+              },
+              {
+                "direction": 4,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -104.5,
+                  "y": 12.5
+                }
+              },
+              {
+                "direction": 8,
+                "entity_name": "inserter",
+                "position": {
+                  "x": -102.5,
+                  "y": 11.5
+                }
+              },
+              {
+                "direction": 4,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -105.5,
+                  "y": 12.5
+                }
+              },
+              {
+                "direction": 8,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -105.5,
+                  "y": 11.5
+                }
+              },
+              {
+                "direction": 0,
+                "entity_name": "small-electric-pole",
+                "position": {
+                  "x": -101.5,
+                  "y": 11.5
+                }
+              },
+              {
+                "direction": 8,
+                "entity_name": "transport-belt",
+                "position": {
+                  "x": -106.5,
+                  "y": 11.5
+                }
+              },
+              {
+                "direction": 12,
+                "entity_name": "inserter",
+                "position": {
+                  "x": -101.5,
+                  "y": 10.5
+                }
+              }
+            ],
+            "name": "copy-3d03a9319999403be1a55a3a"
+          },
+          "kind": "BLUEPRINT"
+        },
+        "residue": [
+          "rho_world_pullback::required construction material unavailable after visible preview"
+        ]
+      },
+      "Q_sys": {
+        "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+        "claimed_evidence": [],
+        "emitted_face": {
+          "action_authority": "Q_dom facet through deterministic R",
+          "constraint": "WORLD_RANK_BEFORE_ACTION",
+          "decision": "HISTORY_CARRY",
+          "model_dimension": 2,
+          "world_history_rank": 0
+        },
+        "face_id": "Q_sys::ad9b639946bd0cdfeb2562e8",
+        "gauge": "g_W",
+        "guard_role": "Q_sys",
+        "hypothesis": [
+          -1.0,
+          1.0
+        ],
+        "internal_face": {
+          "action_authority": "Q_dom facet through deterministic R",
+          "constraint": "WORLD_RANK_BEFORE_ACTION",
+          "decision": "HISTORY_CARRY",
+          "model_dimension": 2,
+          "world_history_rank": 0
+        },
+        "intrinsic_interest": 0.0,
+        "predicted_world": {},
+        "proposal": {
+          "action_authority": "Q_dom",
+          "constraint": "WORLD_RANK_BEFORE_ACTION",
+          "kind": "SYSTEM_CONSTRAINT"
+        },
+        "residue": [
+          "rho_rank_deficient_world_history"
+        ]
+      }
+    },
+    "generated_evidence_rank_delta": 0,
+    "optimizer_gradient_owners": [
+      "Q_sys.theta",
+      "Q_dom.theta"
+    ],
+    "recovered_r": {
+      "algebra_sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7",
+      "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+      "face_id": "R_A0::80a5248b24f32d3cfa32baa3",
+      "gauge": "g_W",
+      "predicted_world": {
+        "seated": false
+      },
+      "proposal": {
+        "blueprint": {
+          "cells": [
+            {
+              "direction": 0,
+              "entity_name": "burner-mining-drill",
+              "position": {
+                "x": -103.0,
+                "y": 13.0
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -102.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -103.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "small-electric-pole",
+              "position": {
+                "x": -104.5,
+                "y": 14.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -101.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "inserter",
+              "position": {
+                "x": -105.5,
+                "y": 14.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -104.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "inserter",
+              "position": {
+                "x": -102.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -105.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -105.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "small-electric-pole",
+              "position": {
+                "x": -101.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "transport-belt",
+              "position": {
+                "x": -106.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 12,
+              "entity_name": "inserter",
+              "position": {
+                "x": -101.5,
+                "y": 10.5
+              }
+            }
+          ],
+          "name": "copy-3d03a9319999403be1a55a3a"
+        },
+        "kind": "BLUEPRINT"
+      },
+      "source_face_ids": [
+        "Q_sys::ad9b639946bd0cdfeb2562e8",
+        "Q_dom::a8476a758d1c3ffb2fefc045"
+      ],
+      "source_faces": {
+        "Q_dom": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "claimed_evidence": [],
+          "emitted_face": {
+            "attachment_kind": "material-interface",
+            "cell_count": 14,
+            "predicted_seated": false,
+            "proposal_ref": "proposal"
+          },
+          "face_id": "Q_dom::a8476a758d1c3ffb2fefc045",
+          "gauge": "g_W",
+          "guard_role": "Q_dom",
+          "hypothesis": [
+            -1.0,
+            0.875
+          ],
+          "internal_face": {
+            "attachment_kind": "material-interface",
+            "cell_count": 14,
+            "predicted_seated": false,
+            "proposal_ref": "proposal"
+          },
+          "intrinsic_interest": 0.0,
+          "predicted_world": {
+            "seated": false
+          },
+          "proposal": {
+            "blueprint": {
+              "cells": [
+                {
+                  "direction": 0,
+                  "entity_name": "burner-mining-drill",
+                  "position": {
+                    "x": -103.0,
+                    "y": 13.0
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -102.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -103.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "small-electric-pole",
+                  "position": {
+                    "x": -104.5,
+                    "y": 14.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -101.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -105.5,
+                    "y": 14.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -104.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -102.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 4,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -105.5,
+                    "y": 12.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -105.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 0,
+                  "entity_name": "small-electric-pole",
+                  "position": {
+                    "x": -101.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 8,
+                  "entity_name": "transport-belt",
+                  "position": {
+                    "x": -106.5,
+                    "y": 11.5
+                  }
+                },
+                {
+                  "direction": 12,
+                  "entity_name": "inserter",
+                  "position": {
+                    "x": -101.5,
+                    "y": 10.5
+                  }
+                }
+              ],
+              "name": "copy-3d03a9319999403be1a55a3a"
+            },
+            "kind": "BLUEPRINT"
+          },
+          "residue": [
+            "rho_world_pullback::required construction material unavailable after visible preview"
+          ]
+        },
+        "Q_sys": {
+          "cell_id": "factorio-live::03ec7ac33a917ff0cf62c1698de9ebb49667b3dafd9d8774f7dce9ef0bdca86e",
+          "claimed_evidence": [],
+          "emitted_face": {
+            "action_authority": "Q_dom facet through deterministic R",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "decision": "HISTORY_CARRY",
+            "model_dimension": 2,
+            "world_history_rank": 0
+          },
+          "face_id": "Q_sys::ad9b639946bd0cdfeb2562e8",
+          "gauge": "g_W",
+          "guard_role": "Q_sys",
+          "hypothesis": [
+            -1.0,
+            1.0
+          ],
+          "internal_face": {
+            "action_authority": "Q_dom facet through deterministic R",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "decision": "HISTORY_CARRY",
+            "model_dimension": 2,
+            "world_history_rank": 0
+          },
+          "intrinsic_interest": 0.0,
+          "predicted_world": {},
+          "proposal": {
+            "action_authority": "Q_dom",
+            "constraint": "WORLD_RANK_BEFORE_ACTION",
+            "kind": "SYSTEM_CONSTRAINT"
+          },
+          "residue": [
+            "rho_rank_deficient_world_history"
+          ]
+        }
+      },
+      "source_residue": [
+        "rho_rank_deficient_world_history",
+        "rho_world_pullback::required construction material unavailable after visible preview"
+      ]
+    },
+    "schema": "fin-live-dual-qwen-world-output-v0.1",
+    "structural_update_targets": [],
+    "tau_paths": {},
+    "world_action": {
+      "blueprint": {
+        "cells": [
+          {
+            "direction": 0,
+            "entity_name": "burner-mining-drill",
+            "position": {
+              "x": -103.0,
+              "y": 13.0
+            }
+          },
+          {
+            "direction": 4,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -102.5,
+              "y": 12.5
+            }
+          },
+          {
+            "direction": 4,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -103.5,
+              "y": 12.5
+            }
+          },
+          {
+            "direction": 0,
+            "entity_name": "small-electric-pole",
+            "position": {
+              "x": -104.5,
+              "y": 14.5
+            }
+          },
+          {
+            "direction": 4,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -101.5,
+              "y": 12.5
+            }
+          },
+          {
+            "direction": 0,
+            "entity_name": "inserter",
+            "position": {
+              "x": -105.5,
+              "y": 14.5
+            }
+          },
+          {
+            "direction": 4,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -104.5,
+              "y": 12.5
+            }
+          },
+          {
+            "direction": 8,
+            "entity_name": "inserter",
+            "position": {
+              "x": -102.5,
+              "y": 11.5
+            }
+          },
+          {
+            "direction": 4,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -105.5,
+              "y": 12.5
+            }
+          },
+          {
+            "direction": 8,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -105.5,
+              "y": 11.5
+            }
+          },
+          {
+            "direction": 0,
+            "entity_name": "small-electric-pole",
+            "position": {
+              "x": -101.5,
+              "y": 11.5
+            }
+          },
+          {
+            "direction": 8,
+            "entity_name": "transport-belt",
+            "position": {
+              "x": -106.5,
+              "y": 11.5
+            }
+          },
+          {
+            "direction": 12,
+            "entity_name": "inserter",
+            "position": {
+              "x": -101.5,
+              "y": 10.5
+            }
+          }
+        ],
+        "name": "copy-3d03a9319999403be1a55a3a"
+      },
+      "kind": "BLUEPRINT"
+    },
+    "world_discriminable_keys": [
+      "seated"
+    ],
+    "world_return": {
+      "close": {
+        "action": "BLUEPRINT",
+        "blueprint_name": "copy-3d03a9319999403be1a55a3a",
+        "decision": "PULLED_BACK",
+        "proposal_id": "88d79b49237a53249a5e1a53f94e2cb4",
+        "reason": "construction timeout",
+        "tick": 2557680
+      },
+      "gauge": "g_W",
+      "observed": {
+        "seated": false
+      },
+      "open": {
+        "admitted": true,
+        "decision": "PENDING",
+        "effect": {
+          "blueprint_name": "copy-3d03a9319999403be1a55a3a",
+          "ghosts": 13,
+          "kind": "BLUEPRINT",
+          "phase": "PREVIEW",
+          "preview_until_tick": 2555854,
+          "projected_cells": [
+            {
+              "direction": 0,
+              "entity_name": "burner-mining-drill",
+              "item_name": "burner-mining-drill",
+              "position": {
+                "x": -103,
+                "y": 13
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -102.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -103.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "small-electric-pole",
+              "item_name": "small-electric-pole",
+              "position": {
+                "x": -104.5,
+                "y": 14.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -101.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "inserter",
+              "item_name": "inserter",
+              "position": {
+                "x": -105.5,
+                "y": 14.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -104.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "inserter",
+              "item_name": "inserter",
+              "position": {
+                "x": -102.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 4,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -105.5,
+                "y": 12.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -105.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 0,
+              "entity_name": "small-electric-pole",
+              "item_name": "small-electric-pole",
+              "position": {
+                "x": -101.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 8,
+              "entity_name": "transport-belt",
+              "item_name": "transport-belt",
+              "position": {
+                "x": -106.5,
+                "y": 11.5
+              }
+            },
+            {
+              "direction": 12,
+              "entity_name": "inserter",
+              "item_name": "inserter",
+              "position": {
+                "x": -101.5,
+                "y": 10.5
+              }
+            }
+          ],
+          "unavailable_materials": {}
+        },
+        "generation": 792,
+        "proposal_id": "88d79b49237a53249a5e1a53f94e2cb4",
+        "protocol": "fin-factorio-v0.1"
+      },
+      "source": "Factorio",
+      "supplied_by": "Factorio",
+      "witness_id": "factorio::88d79b49237a53249a5e1a53f94e2cb4::2557680"
+    }
+  },
+  "test": {
+    "algebra_sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7",
+    "checks": {
+      "all_faces_transport_to_world_gauge": true,
+      "both_source_facets_retained": true,
+      "certificate_only_on_certified_branch": true,
+      "comparison_in_world_gauge": true,
+      "cut_product_retains_exact_delta": true,
+      "cut_product_retains_exact_mismatch_keys": true,
+      "declared_certification_matches_world": true,
+      "forward_action_canonical_identity": true,
+      "generated_material_adds_no_rank": true,
+      "no_structural_update_targets": true,
+      "only_smooth_gradient_owners": true,
+      "refutation_carries_typed_residue": true,
+      "static_algebra_hash_after": true,
+      "static_algebra_hash_before": true,
+      "static_algebra_laws": true,
+      "world_coordinates_declared": true,
+      "world_return_has_witness": true,
+      "world_return_in_world_gauge": true,
+      "world_return_is_factorio": true,
+      "world_return_not_generator_supplied": true
+    },
+    "computed_c": 1,
+    "delta": {},
+    "observed": true,
+    "residue": [],
+    "schema": "fin-world-model-output-faithfulness-v0.1",
+    "verdict": "FAITHFUL_CERTIFIED_OUTPUT"
+  }
+}

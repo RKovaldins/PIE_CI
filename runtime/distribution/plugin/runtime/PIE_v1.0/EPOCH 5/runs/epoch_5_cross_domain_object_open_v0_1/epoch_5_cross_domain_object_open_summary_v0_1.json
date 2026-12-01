@@ -1,0 +1,46 @@
+{
+  "schema": "epoch_5_cross_domain_object_open_summary_v0_1",
+  "epoch": 5,
+  "parent_epoch": 4,
+  "opening_mode": "cross-domain parent promotion",
+  "local_entry_cycle": 1,
+  "cycles_completed": [
+    1
+  ],
+  "stopping_rule": "Epoch 5 local Cycle 1 permission gate opened",
+  "stop": "epoch_5_cycle_1_can_open",
+  "epoch_5_open": true,
+  "epoch_5_cycle_1_can_open": true,
+  "governing_update_changed": true,
+  "delta_gov": 1,
+  "seed_checks": {
+    "parent_core_hash_matches": true,
+    "candidate_core_hash_matches": true,
+    "handoff_hash_matches": true,
+    "ontology_hash_matches": true,
+    "handoff_ready": true,
+    "quotient_only_family": true,
+    "recoverable_promotion": true,
+    "passes": true
+  },
+  "parent_core_sha256": "8591a2b97cc4dbad36f4b56881cb59a2ab7a2cf54ef405be147dd738a5bf9eb9",
+  "candidate_core_sha256": "e0624418862e71f230e5950506195a979d08c4a3a6bdf7cae5b281511d611567",
+  "handoff_receipt_sha256": "6d1988a6c8ef66014a78d095f648ca7e60886f68d1267e7b5d120b20f2eeeb99",
+  "core_paths": {
+    "parent_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE.txt",
+    "candidate_core": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt",
+    "epoch_core_snapshot": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\core\\TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt"
+  },
+  "receipts": [
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_core_update_audit_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_open_summary_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_core_update_audit_v0_1.json",
+    "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_cross_domain_object_open_v0_1\\epoch_5_cross_domain_object_open_summary_v0_1.json"
+  ],
+  "residue": [
+    "rho_cross_domain_parent_promotion",
+    "rho_quotient_faces_not_yet_split",
+    "rho_epoch5_requires_live_pressure_to_force_nonquotient_witness"
+  ],
+  "reason": "Epoch 5 opens because the Epoch 4 handoff object is recoverable, quotient-stable, and explicitly promoted as the parent cross-domain mechanism."
+}

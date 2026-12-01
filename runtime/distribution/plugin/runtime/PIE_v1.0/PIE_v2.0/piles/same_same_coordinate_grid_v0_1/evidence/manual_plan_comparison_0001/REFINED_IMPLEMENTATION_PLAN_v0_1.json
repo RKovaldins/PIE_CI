@@ -1,0 +1,1298 @@
+{
+  "schema": "pie_manual_inversion_refined_implementation_plan_v0_1",
+  "pile_id": "same_same_coordinate_grid_v0_1",
+  "request": "Make a plan to implement this pile in the plugin system.",
+  "ancestry": {
+    "pile_specification": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+    "forcing_specification": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+    "source_snapshot": "piles/same_same_coordinate_grid_v0_1/SOURCE_SNAPSHOT_v0_1.json",
+    "pile_generation": 5,
+    "parent_diagnostic": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/REFINEMENT_RETURN_v0_1.json",
+    "domain_solver_parent": {
+      "domain_id": "plugin_development",
+      "solver_parent": "sha256:c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+      "grammar_ref": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+      "memory_head": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/SOLVER_FINAL_MONITOR_v0_1.json"
+    },
+    "anchors": [
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+        "sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+        "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\FORCING_MAP_SPEC_v0_1.md",
+        "sha256": "39957ea359380c7802680955e23b52a7b31d9880521e784fef4d974fee446c2c"
+      },
+      {
+        "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SOURCE_SNAPSHOT_v0_1.json",
+        "sha256": "91a237749850e75c454ffdd5a028da6c6ca58feb8bc0e65795999fb0140e3b1e"
+      }
+    ],
+    "implementation_source_snapshot": [
+      {
+        "path": "Fin/pie_runtime/development_assistant.py",
+        "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea"
+      },
+      {
+        "path": "Fin/pie_runtime/lemma_cache.py",
+        "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de"
+      },
+      {
+        "path": "Fin/pie_runtime/derivation_atlas.py",
+        "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014"
+      },
+      {
+        "path": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "sha256": "627246758775d5309650cf8304346a5bcb50be1247ab298568b0fe86f1cf0ea1"
+      },
+      {
+        "path": "Fin/tests/test_pie_development_assistant.py",
+        "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8"
+      },
+      {
+        "path": "Fin/tests/test_derivation_atlas.py",
+        "sha256": "32294f72a074f16d5f16b1abc23370f670c6403c32eb7f4184ed637100698d9d"
+      },
+      {
+        "path": "Fin/tests/test_pie_plugin_hook.py",
+        "sha256": "7f211aab9a73021b4b794fef3d6186a51c10a08dffbd4aff3b28e8f8cf7eead1"
+      }
+    ],
+    "owner_resolution": "Core v0.34 names PIEMainOperatorV24; its declared compiler resolves that class to operators/pie_main_operator_v1_14.py. Root anchors are pinned; transitive operator imports must be pinned before an executable trace is admitted."
+  },
+  "target": {
+    "equation": "(W_t,R_formal,R_context,rho_unencoded) -> C_X -> chart/ancestry lookup -> recover/check D_i -> K_X -> existing tool/composition -> execution return -> updated lineage/cache",
+    "reuse_equation": "construction: G_min(c) -> tau_c -> cache; normal runtime: current obligation -> recover necessity/applicability of cached tau, not regenerate tau",
+    "missing_object": "Executable forcing-map recovery over source-linked contracts/compositions, connected to the existing atlas, cache, solver, route/return and orchestration.",
+    "retain": [
+      "Existing PIE core/operators and main tool surfaces",
+      "Existing HexDecLemmaCache byte/dependency recovery",
+      "PIEDerivationAtlas and native incremental Sort_2",
+      "Existing universal-translation intake surface",
+      "Existing Qwen proposer pair and scoped warden",
+      "Distinct plugin-owned ZP and domain-owned ZS",
+      "Existing hook threads, monitors and client-owned Xi"
+    ],
+    "no_new_parent_system": true,
+    "no_new_dashboard_or_solver_daemon": true,
+    "scope": "Implement the pile's runtime relationships. Do not replace known operators with hand-written name/category heuristics or infer tool authority from coordinate proximity."
+  },
+  "state": "REFINED_NOT_IMPLEMENTED",
+  "parent_plan": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+    "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4"
+  },
+  "construction_faces": [
+    {
+      "id": "F_target",
+      "source": "/target",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Realize the requested demand-to-known-method path using the existing operators, service and cache. Recover the operation's current contract and forcing ancestry before selecting its realization; bind an explicit missing realization to the existing generation machinery. Extend the existing runtime and public surfaces to supply the requested capability.",
+      "invariant": "The requested PIE runtime relationships and source-derived operator authority; coordinate proximity is a locator, not a forcing witness.",
+      "original_constraints": {
+        "equation": "(W_t,R_formal,R_context,rho_unencoded) -> C_X -> chart/ancestry lookup -> recover/check D_i -> K_X -> existing tool/composition -> execution return -> updated lineage/cache",
+        "reuse_equation": "construction: G_min(c) -> tau_c -> cache; normal runtime: current obligation -> recover necessity/applicability of cached tau, not regenerate tau",
+        "missing_object": "Executable forcing-map recovery over source-linked contracts/compositions, connected to the existing atlas, cache, solver, route/return and orchestration.",
+        "retain": [
+          "Existing PIE core/operators and main tool surfaces",
+          "Existing HexDecLemmaCache byte/dependency recovery",
+          "PIEDerivationAtlas and native incremental Sort_2",
+          "Existing universal-translation intake surface",
+          "Existing Qwen proposer pair and scoped warden",
+          "Distinct plugin-owned ZP and domain-owned ZS",
+          "Existing hook threads, monitors and client-owned Xi"
+        ],
+        "no_new_parent_system": true,
+        "no_new_dashboard_or_solver_daemon": true,
+        "scope": "Implement the pile's runtime relationships. Do not replace known operators with hand-written name/category heuristics or infer tool authority from coordinate proximity."
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_working_set",
+      "source": "/implementation_rules/phase_working_set",
+      "residents": [
+        "K_lineage",
+        "K_forcing"
+      ],
+      "positive": "Derive the source-edit aperture and producer-effect cone from the active obligation and tool contract. Partition larger work into linked six-source cells; bind read-only anchors and generated outputs separately and recover the next cell through its witnessed interface.",
+      "invariant": "Exact source admission, explicit producer effects and the existing host working budget.",
+      "original_constraints": "Recover and admit the exact files for each phase, at most six editable source files; read-only anchors and producer-declared outputs have separate typed roles. Reroute before changing the cell, rather than append arbitrary files.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_lifecycle",
+      "source": "/implementation_rules/lifecycle",
+      "residents": [
+        "K_history",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Recover a current, user-authorized plan and its anchors; compile the next ENGINE input from that plan and finish each declared layer with a durable return. Recompile a stale plan from its changed referents before resuming it.",
+      "invariant": "Authorization and recoverable completed layers.",
+      "original_constraints": "Start ENGINE only after implementation is authorized. Use the stored plan if its anchors/cell are still valid; otherwise recover/recompile it. Complete each phase and report its useful finished layer.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_models",
+      "source": "/implementation_rules/model_ownership",
+      "residents": [
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Compile source-derived system laws into ZP for the transaction and instantiate current-domain premises in recoverable ZS descendants. Derive chi on the protected shared coordinates and transport differences through it; compile an explicit successor between transactions when a core-update decision requires one.",
+      "invariant": "Distinct system/domain authorities and a recoverable frozen transaction reference.",
+      "original_constraints": "ZP holds versioned protected laws and remains frozen within a transaction. ZS holds mutable current-domain premises, alternatives, translations and tests. Compare through chi, not structural equality.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_static",
+      "source": "/implementation_rules/static_vs_dynamic",
+      "residents": [
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Key the protected compiled structure to its relevant source versions and reuse it across candidate checks. Bind smooth proposer training and discrete structural certification to their separate update mechanisms.",
+      "invariant": "Versioned structural recovery and the discrete cut's authority.",
+      "original_constraints": "Compile the protected structure once per relevant source version, not per candidate/token. Check new domain obligations against it; no gradient through the cut.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_provenance",
+      "source": "/implementation_rules/provenance",
+      "residents": [
+        "K_history",
+        "K_zoo",
+        "K_lineage"
+      ],
+      "positive": "Recover and store every participant's actual parent and source relation, including the source/observation/inference boundary. Use those relations to transport an admitted external claim into a scoped comparison and, where required, a separately decided core-update candidate.",
+      "invariant": "Ancestry and source attribution survive transport.",
+      "original_constraints": "Every participating contract, coordinate, trace and composition interface has a recoverable source/parent. Imported theory observations remain source facts, not automatic core authority.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_cache_scope",
+      "source": "/implementation_rules/cache_compatibility",
+      "residents": [
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Retain each certificate's original claim and scope; construct additional forcing, execution or world witnesses as distinct descendants linked to the old route certificate when those claims are needed.",
+      "invariant": "Certificate scope and witness identity.",
+      "original_constraints": "Old PIE_TOOL_ROUTE_ONLY entries remain narrow route entries. Never silently migrate them into necessity, implementation or world certificates.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_surfaces",
+      "source": "/implementation_rules/tools",
+      "residents": [
+        "K_lineage",
+        "K_forcing"
+      ],
+      "positive": "Bind the recovered operation/composition contracts to the existing route, return, status and hook ports. Derive any necessary payload/port extension from an observed missing capability and version its transport.",
+      "invariant": "Existing tool ancestry and explicit interface changes.",
+      "original_constraints": "Keep the existing public route/return/status and hook surfaces where possible; extend typed payloads rather than introduce a new tool for every phase.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_generation",
+      "source": "/implementation_rules/generation",
+      "residents": [
+        "K_history",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Locate the exact missing trace, seam or realization; recover the corresponding generation contract and invoke its semantic or executable face under the current authorization. Return a typed candidate to the checking/admission path and cache its recovered ancestry after admission.",
+      "invariant": "Generation addresses the located gap and does not grant itself authority.",
+      "original_constraints": "Use existing derivation/generation tools only for the identified missing trace/interface/realization, with continuation authority kept explicit.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_deployment",
+      "source": "/implementation_rules/deployment",
+      "residents": [
+        "K_lineage",
+        "K_cache"
+      ],
+      "positive": "Produce and test the source successor, package its exact hashes, activate the client-owned installed copy, and obtain user participation where app restart is required.",
+      "invariant": "Recoverable deployment identity and user-controlled app restart.",
+      "original_constraints": "Implement in repository source, verify, then update the installed plugin and reload the Codex-owned backend. Any app restart is requested from the user.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_stop",
+      "source": "/implementation_rules/stop",
+      "residents": [
+        "K_history",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Compute which remaining obligations belong to the authorized plan and which are exterior children. Continue through a witnessed already-authorized same-plan edge; close and report a finished layer and retain exterior child/core-promotion requests for a separate decision.",
+      "invariant": "Residue survives valid closure without becoming continuation authority.",
+      "original_constraints": "No automatic execution of carried children, core promotion or next research experiment.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P0",
+      "source": "/phases/0",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Derive separate source-edit, read-only-parent and generated-effect declarations from the actual producer contract. Normalize identities, return exact outside-effect witnesses, and use the existing three closure verdicts. Exercise declared-output success, unrelated-source rejection and valid-close-with-child cases through that same mechanism.",
+      "invariant": "The six-source aperture and actual producer effects stay distinguishable; closure is not revoked by exterior residue.",
+      "original_constraints": {
+        "id": "P0",
+        "name": "Repair the demonstrated cell/effect boundary",
+        "depends_on": [],
+        "edit_files": [
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_development_assistant.py"
+        ],
+        "symbols": [
+          "PIEDevelopmentAssistant._cell_boundary",
+          "PIEDevelopmentAssistant.return_result",
+          "_normalize_route_inventory",
+          "_project_cell"
+        ],
+        "build": [
+          "Give a cell separate editable-source admission and producer-bound generated-output declarations. Use the actual tool contract to declare ledger/snapshot/receipt outputs; no blanket directory exemption.",
+          "Normalize identities consistently and return a compact reason/witness for a reopen while preserving the three closure verdicts.",
+          "Keep the six-source working budget and the existing outsider rejection. Treat read-only ancestry and generated data as different roles."
+        ],
+        "completion": [
+          "A successful producer return with only its declared outputs closes, with exterior residue carried if present.",
+          "An unrelated changed file still returns REOPEN_CURRENT.",
+          "The existing valid-close/child-stop tests remain true."
+        ],
+        "not_needed": [
+          "A new orchestration daemon",
+          "A guard protecting this guard"
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P1",
+      "source": "/phases/1",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Construct typed identity/mechanism/description, conditions, ports, forcing ancestry, certificates and residues in the existing hex/dec store. For a needed unsupported description, derive its trace from recovered premises. For known parts with a missing seam, derive and check the intermediate port/invariant transport before indexing the ordered composition. Demonstrate exact recovery and dependency invalidation with legacy scopes retained.",
+      "invariant": "Executable admission requires a source-linked checked trace; missing structure is a located construction demand.",
+      "original_constraints": {
+        "id": "P1",
+        "name": "Seat typed contract/trace entries in the existing cache",
+        "depends_on": [
+          "P0"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "proposed_new_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "build": [
+          "Define versioned identity/mechanism/description, typed preconditions and consequence, input/output ports, invariant/gauge/scope, forcing trace, alternative/elimination witnesses, parents/dependencies, certificate scope and residue.",
+          "Represent a single operation and an ordered composition with explicit intermediate-interface records.",
+          "Extend the existing canonical-dec/hex store and index with an entry-kind discriminator and trace/contract identifiers. Preserve legacy route lookup and admission semantics.",
+          "Allow only source-linked supported trace records into the executable index; unsupported descriptions remain intake residue."
+        ],
+        "completion": [
+          "Exact entry round-trip and hash/dependency invalidation pass.",
+          "Old route certificates cannot be read as forcing or world certificates.",
+          "A composition without its intermediate interface remains incomplete rather than acquire a guessed connection."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P2",
+      "source": "/phases/2",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Recover actual module-import and mathematical-predecessor edges as distinct relations. Bind conditions, traces and interfaces to labeled source-derived coordinates. Use historical locators to recover the bounded ancestry needed now; attempt ancestry pullback for a required unlinked object before deciding its participation. Propagate a changed interface through its dependent cone and return witnessed candidates for forcing checks.",
+      "invariant": "Ancestry, coordinate conventions and witnessed equivalence determine admission; retrieval alone does not choose a tool.",
+      "original_constraints": {
+        "id": "P2",
+        "name": "Connect labeled coordinates, Sort_2 and ancestry to those entries",
+        "depends_on": [
+          "P1"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_derivation_atlas.py"
+        ],
+        "symbols": [
+          "PIEDerivationAtlas._extract",
+          "_python_import_candidates",
+          "PIEDerivationAtlas._partial_refresh",
+          "PIEDerivationAtlas._apply_incremental_sort_2",
+          "PIEDerivationAtlas.neighborhood"
+        ],
+        "build": [
+          "Resolve module-import edges on the changed-artifact path, reusing the existing import resolver. Tag executable reference versus mathematical predecessor/forcing relation separately.",
+          "Add source-derived coordinate bindings for contract conditions, operation/composition identity, trace ancestry and affected interfaces; retain labels, value conventions, types, gauge and witnesses.",
+          "Index source-linked roots and explicit outputs already relevant to the active tool basis. Use the existing historical atlas inventory as locators; do not re-ingest 182,354 excerpts into working context.",
+          "Return bounded candidate contracts/traces from coordinates and ancestry. Retrieval produces candidates, never a nearest-name tool decision."
+        ],
+        "completion": [
+          "A fresh bounded import example recovers the actual dependency edge.",
+          "A changed interface reopens only dependent entries; unrelated history remains cached.",
+          "Missing ancestry prevents executable participation, and equal hashes do not fabricate equal-force witnesses."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P3",
+      "source": "/phases/3",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Partition formal demand, contextual contribution and unencoded content. Recover the domain grammar and derive the remaining required predicate translations; instantiate premises and alternative fibers in ZS against the versioned ZP projection. Use consistency and counterexample checks to recover entailment, exclusions and nonempty survivors. Derive a requested discriminator when distinct survivors require separation, and retain lawful plurality otherwise. Recover/check each composition seam and expose the precise next construction demand.",
+      "invariant": "Actual predicates and witnessed transport replace asserted readiness; necessity remains aperture-relative and nonvacuous.",
+      "original_constraints": {
+        "id": "P3",
+        "name": "Implement executable forcing and composition recovery",
+        "depends_on": [
+          "P1",
+          "P2"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "proposed_new_files": [
+          "Fin/pie_runtime/forcing_map.py"
+        ],
+        "symbols": [
+          "New forcing_map contract checker",
+          "Existing universal translator via _universal_translator_module",
+          "_compile_plugin_projection",
+          "_verify_brain_sync"
+        ],
+        "build": [
+          "Partition formal demand, context-cluster contribution and unencoded residue against the active field. Translate supported obligations using the existing translator and actual newest core/operator contracts.",
+          "Extend the protected ZP projection with the relevant source-derived laws. Add current typed premises/contracts/alternative fibers to recoverable domain ZS without rewriting ZP or falsely aliasing the older bootstrap.",
+          "Check Gamma consistency, transported preconditions and requested consequences using SAT/counterexample queries. Gamma AND NOT transported_premise must be UNSAT for an entailment claim; unknown/untranslated results remain residue.",
+          "Compile the finite declared alternative fiber and its coverage boundary; recover exclusion reasons and the nonempty survivor fiber. Preserve distinct survivors and witnessed equivalence classes rather than select an arbitrary representative.",
+          "Check composition transitions, intermediate obligations/ports and invariant-preserving transport. Recover compact trace witnesses from the cache instead of rerunning the original discovery.",
+          "Expose distinct outcomes: known applicable/forced family, unresolved OR, stale premise/dependency, missing trace, missing composition interface, missing realization, inconsistent/unknown translation."
+        ],
+        "completion": [
+          "Mutation tests remove a premise, alter a gauge/port, introduce an alternative and corrupt a dependency; each changes the correct result.",
+          "An empty/inconsistent fiber cannot be claimed as necessity.",
+          "The finite arity example from the pile generalizes into real contract records and elimination witnesses, not asserted ready flags.",
+          "ZP/ZS comparison checks protected shared coordinates without demanding identical structures."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P4",
+      "source": "/phases/4",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Recover current applicability before choosing a semantic or executable realization of the existing operation. Bind its current source/effect boundary, perform the admitted action, and return its actual consequence. On a cache miss, recover or construct the located trace/seam/realization through existing PIE generation and checking, with the Qwen proposals' role explicit. Start with the declared refresh/affected-cone/Sort_2 composition, then recover the same forcing trace for a warm request and repair only changed premises on invalidation.",
+      "invariant": "A cache certificate and a new execution result are separate claims; the current implementation scope does not include Qwen retraining.",
+      "original_constraints": {
+        "id": "P4",
+        "name": "Make the first ordinary plugin route/return/cache slice usable",
+        "depends_on": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_pie_development_assistant.py"
+        ],
+        "symbols": [
+          "PIEDevelopmentAssistant.query",
+          "PIEDevelopmentAssistant._route_only_receipt",
+          "PIEDevelopmentAssistant.return_result",
+          "DualQwenCPUSlot.run",
+          "_project_cell",
+          "_call_tool"
+        ],
+        "build": [
+          "Place checked forcing-map recovery on the ordinary pie_route_task path after typed obligation intake and before unnecessary face generation/actuation. The old route signature remains a candidate locator, not an applicability proof.",
+          "Project current obligation, trace/certificate scope, lawful survivor route and exact artifact/interface boundary into the existing compact cell.",
+          "Execute the selected existing tool only within the authorized cell; return its actual consequence and update the entry's scoped witness/lineage. A checked applicability hit never substitutes for a new world result.",
+          "On a miss, call the existing PIE derivation path for the located gap. Qwens may propose typed faces; the checker/warden retains admission authority. Do not add Qwen retraining to this implementation.",
+          "First pilot: request a changed-artifact coordinate refresh with unaffected-history preservation. Recover the existing refresh_changed -> affected cone -> Sort_2 -> saved delta composition, run it, return it, then reuse its forcing trace on a second matching typed demand."
+        ],
+        "completion": [
+          "Cold run creates a scoped entry with actual ancestry and consequence.",
+          "Warm run recovers current applicability without broad search, full receipt reads or unnecessary Qwen generation.",
+          "Changed assumptions cannot reuse a stale hit; a missing trace does not silently manufacture a new primitive.",
+          "A finished in-scope layer closes even when a recorded implementation/research child survives."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P5",
+      "source": "/phases/5",
+      "residents": [
+        "K_zoo",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Recover common structure across the labeled incidence, zoo-response, packet-Hessian and lane-Hessian charts. Derive and verify coordinate transitions and any shared metric from that structure. Bind the existing descriptor/admission/transport/quotient/second-order comparison composition to the requested pair, with its actual action, basis and sources explicit. Carry unsupported connections as located derivation obligations and measured observations separately from text-response conventions.",
+      "invariant": "Chart identities and source meanings survive a witnessed transition; arity-two comparison is not replaced by within-lane variance.",
+      "original_constraints": {
+        "id": "P5",
+        "name": "Attach the zoo and comparative-curvature chart faces",
+        "depends_on": [
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "read_only_sources": [
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_1.py",
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_4.py",
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+          "piles/same_same_coordinate_grid_v0_1/evidence/EXISTING_COORDINATE_CHARTS_v0_1.json",
+          "piles/same_same_coordinate_grid_v0_1/evidence/CROSS_LANE_HESSIAN_REPLAY_v0_1.json"
+        ],
+        "build": [
+          "Bind typed zoo facts/observations/rules and validity boundaries to the existing chart coordinates with exact source ancestry.",
+          "Register the existing common-face/transport/Hessian composition contract and call its pure existing functions only when the current obligation requires a matched second-order comparison.",
+          "Keep sparse incidence, eight-axis zoo response, seven-axis packet Hessian and sixteen-axis lane Hessian as distinct labeled charts. Derive/check only the supported transitions; store noncomparability instead of an invented global metric.",
+          "Recover cross-chart contracts and composition edges through the same forcing map used by the pilot, not a parallel name-based selector."
+        ],
+        "completion": [
+          "A comparative request recovers the correct arity-two composition; within-lane variance cannot replace it.",
+          "Unsupported chart transport produces the precise missing-interface residue.",
+          "Measured source structure and heuristic text-response weights remain distinguishable in the readout."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P6",
+      "source": "/phases/6",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Compute the affected ancestry/effect cone of each actual monitor or return change, feed it through incremental Sort_2 and recheck dependent traces. Carry compact contract, model-parent and return IDs through the existing hook threads. Derive the next authorized edge from remaining current obligations; checkpoint and recover the same source/model/cache heads and bounded retries across restart.",
+      "invariant": "Incremental changes preserve unaffected history and continuity; child residue remains separate from authorized current-plan progress.",
+      "original_constraints": {
+        "id": "P6",
+        "name": "Wire monitor and existing hook-thread continuity",
+        "depends_on": [
+          "P4",
+          "P5"
+        ],
+        "edit_files": [
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_pie_plugin_hook.py"
+        ],
+        "symbols": [
+          "DerivationAtlasMonitor._run",
+          "_dispatch_hook_event",
+          "_hook_apply_tool_result",
+          "_hook_apply_explicit_return",
+          "_hook_unique_edge",
+          "_xi_checkpoint",
+          "_xi_recover"
+        ],
+        "build": [
+          "Feed actual changed artifacts and affected interfaces from monitoring/returns into incremental Sort_2, trace invalidation and coordinate updates; never full-refresh merely because a hook fired.",
+          "Carry compact obligation/trace/cache/domain-memory/certificate IDs in existing intake, planning, building, testing and report threads.",
+          "Make hook continuation depend on remaining current obligations and already authorized edges. Preserve CLOSE_AND_CARRY_CHILD and report_stop; cache misses and residue do not authorize their own execution.",
+          "Restore stored cache heads, trace ancestry, solver reference/domain parents and pending residues after process restart in the Codex-owned run root."
+        ],
+        "completion": [
+          "Process restart recovers the same compact referents without replaying all history.",
+          "A completed cell with child residue stops; an authorized same-cell mechanical retry remains bounded.",
+          "A monitor change touches only the affected ancestry/trace cone; no new receipt-dump hook is introduced."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_P7",
+      "source": "/phases/7",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Derive the focused verification set from changed contracts and interfaces, then package and activate the verified source identity. Run installed-tool cold/warm, stale-interface, matched-pair and restart witnesses. Record actual available cost counters and source-to-consequence ancestry, save each finished layer, and report the requested integration's completed scope and exterior residue.",
+      "invariant": "Verification observes the installed requested system; unavailable counters are not fabricated and unrelated Factorio execution is outside this task.",
+      "original_constraints": {
+        "id": "P7",
+        "name": "Install, reload and demonstrate the completed integration",
+        "depends_on": [
+          "P0",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6"
+        ],
+        "edit_files": [],
+        "build": [
+          "Run only the focused affected contract/cache/atlas/route/return/hook tests plus source-matched solver diagnostics.",
+          "Package the verified repository plugin, install/update the Codex copy and reload the Codex-owned backend. Ask the user for any required app restart; do not launch Factorio.",
+          "Run the cold/warm pilot, a changed-interface request and a matched comparative request through the installed tools, not just direct Python helpers.",
+          "Record files read, commands/tool calls, cache/solver/CPU activity, completion layer and drift. Record token/compaction counts only if the product supplies them; do not estimate unavailable counters.",
+          "Save the install/source hashes, scoped runtime results and carried outside-chart/translation residue in Xi; report completion and stop."
+        ],
+        "completion": [
+          "Installed plugin handles known methods through recovered necessity/applicability.",
+          "Cold/warm and stale-interface runs demonstrate actual cache behavior.",
+          "Ordinary requests do not cause full-repo searches or raw-history loading.",
+          "Source -> coordinate -> forcing trace -> realization -> consequence ancestry is recoverable.",
+          "Every phase has a saved completed layer; no undefined child is executed to postpone completion."
+        ]
+      },
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A0",
+      "source": "/acceptance_cases/0",
+      "residents": [
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Recover the same typed obligation and transported trace from different wording, with formal and contextual contributions retained as their own input faces.",
+      "invariant": "Wording is not sufficient forcing authority.",
+      "original_constraints": "Matching typed obligation, different wording: recover the same applicable trace without treating question text as authority.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A1",
+      "source": "/acceptance_cases/1",
+      "residents": [
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Bind reuse to the actual current premises and transport; derive distinct cache outcomes for different premise sets sharing a broad obstruction label.",
+      "invariant": "Current applicability, not label equality, authorizes reuse.",
+      "original_constraints": "Same broad obstruction label, different premises: no false cache hit.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A2",
+      "source": "/acceptance_cases/2",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Recover the changed dependency's affected trace cone and rederive/recheck its broken interface while retaining every unaffected entry.",
+      "invariant": "A current dependency witness is required for reuse.",
+      "original_constraints": "Changed dependency/interface: invalidate and reopen only affected traces.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A3",
+      "source": "/acceptance_cases/3",
+      "residents": [
+        "K_comparison",
+        "K_forcing"
+      ],
+      "positive": "Recover what distinction the demand requires between lawful survivors, construct/check that separator if required, and export their common forced behavior and remaining OR.",
+      "invariant": "Plurality is resolved only by an admitted separator or explicit choice.",
+      "original_constraints": "Plural distinct lawful survivors: preserve OR and the missing separator; no first-result selection.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A4",
+      "source": "/acceptance_cases/4",
+      "residents": [
+        "K_lineage",
+        "K_forcing"
+      ],
+      "positive": "Recover the existing parts' ports, derive their joining invariant-preserving seam, and retain the completed composition with its ordered forcing ancestry.",
+      "invariant": "Known primitive identity is preserved while the missing glue is constructed.",
+      "original_constraints": "Known primitive parts, missing composition seam: locate the interface gap; do not regenerate the primitive basis.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A5",
+      "source": "/acceptance_cases/5",
+      "residents": [
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Keep the narrow route certificate and derive the additional witness required for each broader implementation or world claim.",
+      "invariant": "Every claim retains its own certification scope.",
+      "original_constraints": "Narrow old route certificate: never becomes a new implementation/world certificate.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A6",
+      "source": "/acceptance_cases/6",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Recover the actual producer-effect declaration, accept its witnessed generated outputs, and expose any unrelated source change as an exact boundary conflict.",
+      "invariant": "Declared effects and source-edit authority are different roles.",
+      "original_constraints": "Declared generated receipts: valid close; unrelated source escape: reopen.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A7",
+      "source": "/acceptance_cases/7",
+      "residents": [
+        "K_hessian",
+        "K_comparison"
+      ],
+      "positive": "Recover a common face with matched gauges, ports, arity, normalization and action; compute both transported second-order responses and compare their Hessians through that face.",
+      "invariant": "Second-order comparison preserves its comparison parent and matched perturbations.",
+      "original_constraints": "Cross-lane comparison: verify common face/gauge/ports/arity before Hessian subtraction.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A8",
+      "source": "/acceptance_cases/8",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Reconstruct the exact compact system/domain parents, trace/cache heads and pending obligations from durable lineage at a fresh-process start.",
+      "invariant": "Recovery is anchored in stored identity, not assumed live memory.",
+      "original_constraints": "Restart: recover compact ZP/ZS/trace/cache lineage, not an assumed surviving in-memory mutation.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    },
+    {
+      "id": "F_A9",
+      "source": "/acceptance_cases/9",
+      "residents": [
+        "K_history",
+        "K_cache",
+        "K_forcing"
+      ],
+      "positive": "Close and preserve a completed in-scope layer, name its exterior residue and obtain a new decision before entering that child's work.",
+      "invariant": "A valid close and a surviving child can coexist.",
+      "original_constraints": "Surviving exterior residue: close the finished layer and stop without executing the child.",
+      "interpretation_status": "MANUAL_CONSTRUCTIVE_FACE_WITH_RETAINED_PARENT"
+    }
+  ],
+  "interfaces_to_construct": [
+    {
+      "id": "I_request_field",
+      "from": "partitioned request",
+      "to": "current obligation",
+      "residents": [
+        "K_history",
+        "K_zoo",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_pressure",
+        "E_force"
+      ],
+      "construct": "Recover the active world-state constraints and distinguish formal demand, context-cluster contribution and unencoded residue before deriving a tool requirement."
+    },
+    {
+      "id": "I_admission_effect",
+      "from": "tool contract",
+      "to": "source/effect aperture",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_reuse",
+        "E_composition"
+      ],
+      "construct": "Bind producer-declared output paths and directly affected interfaces to an admitted source cell and its return/monitor checkpoint."
+    },
+    {
+      "id": "I_coordinate_trace",
+      "from": "chart candidate",
+      "to": "transported forcing trace",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_grid",
+        "E_force"
+      ],
+      "construct": "Recover the candidate's source-to-current ancestry transport and check the obligation premises rather than choose by proximity."
+    },
+    {
+      "id": "I_part_glue",
+      "from": "component consequence",
+      "to": "next component input",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_composition"
+      ],
+      "construct": "Derive the intermediate obligation, port binding and conserved invariant; retain its witness with the ordered composition."
+    },
+    {
+      "id": "I_system_domain",
+      "from": "ZP source-version reference",
+      "to": "recoverable ZS premises",
+      "residents": [
+        "K_comparison",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_force"
+      ],
+      "construct": "Derive the domain-relative chi interface and distinguish current-domain learning from an explicitly decided system successor."
+    },
+    {
+      "id": "I_gap_generation",
+      "from": "located missing trace/interface/realization",
+      "to": "candidate construction and checking",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_force",
+        "E_composition"
+      ],
+      "construct": "Recover the admissible construction face of the existing generation pile and Ratio Construendi construction plan, then bind its typed output to this sorting/recovery plan. GENERATION_LINEAGE_RECOVERY_v0_1.json retains the source paths and the outstanding domain-specific seam; physics G, pile creation and tool recovery are distinct realizations."
+    },
+    {
+      "id": "I_chart_curvature",
+      "from": "source-linked charts",
+      "to": "matched second-order face",
+      "residents": [
+        "K_zoo",
+        "K_hessian",
+        "K_comparison",
+        "K_lineage"
+      ],
+      "hyperedges": [
+        "E_grid",
+        "E_curvature"
+      ],
+      "construct": "Recover common descriptors, embeddings, transport and quotient; bind an actual action and matched perturbations before the existing Hessian comparison."
+    },
+    {
+      "id": "I_return_schedule",
+      "from": "scoped consequence and residue",
+      "to": "next authorized current-plan edge or report",
+      "residents": [
+        "K_history",
+        "K_cache",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_pressure",
+        "E_reuse"
+      ],
+      "construct": "Discharge the current obligation, retain exterior child pressure, and recover whether the next edge is already authorized by the requested plan."
+    },
+    {
+      "id": "I_change_restart",
+      "from": "changed source/interface",
+      "to": "current trace/cache/model heads",
+      "residents": [
+        "K_lineage",
+        "K_cache",
+        "K_comparison"
+      ],
+      "hyperedges": [
+        "E_reuse"
+      ],
+      "construct": "Propagate invalidation through explicit dependencies, recheck the affected interface and recover its versioned heads at restart."
+    },
+    {
+      "id": "I_install_witness",
+      "from": "source successor",
+      "to": "installed-system consequence",
+      "residents": [
+        "K_history",
+        "K_lineage",
+        "K_cache",
+        "K_forcing"
+      ],
+      "hyperedges": [
+        "E_pressure",
+        "E_reuse"
+      ],
+      "construct": "Bind source and installed identities to focused cold/warm/change/restart tests and return a durable completed layer."
+    }
+  ],
+  "semantic_authority": "CODEX_MANUAL_SEMANTIC_APPLICATION_NOT_AUTOMATIC_ENTAILMENT",
+  "initial_pile": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\initial_pile_v0_1.json",
+    "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Repair the demonstrated cell/effect boundary",
+      "depends_on": [],
+      "edit_files": [
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_development_assistant.py"
+      ],
+      "symbols": [
+        "PIEDevelopmentAssistant._cell_boundary",
+        "PIEDevelopmentAssistant.return_result",
+        "_normalize_route_inventory",
+        "_project_cell"
+      ],
+      "build": [
+        "Derive separate source-edit, read-only-parent and generated-effect declarations from the actual producer contract. Normalize identities, return exact outside-effect witnesses, and use the existing three closure verdicts. Exercise declared-output success, unrelated-source rejection and valid-close-with-child cases through that same mechanism."
+      ],
+      "completion": [
+        "A successful producer return with only its declared outputs closes, with exterior residue carried if present.",
+        "An unrelated changed file still returns REOPEN_CURRENT.",
+        "The existing valid-close/child-stop tests remain true."
+      ],
+      "not_needed": [
+        "A new orchestration daemon",
+        "A guard protecting this guard"
+      ],
+      "parent_build": [
+        "Give a cell separate editable-source admission and producer-bound generated-output declarations. Use the actual tool contract to declare ledger/snapshot/receipt outputs; no blanket directory exemption.",
+        "Normalize identities consistently and return a compact reason/witness for a reopen while preserving the three closure verdicts.",
+        "Keep the six-source working budget and the existing outsider rejection. Treat read-only ancestry and generated data as different roles."
+      ],
+      "preserved_invariant": "The six-source aperture and actual producer effects stay distinguishable; closure is not revoked by exterior residue.",
+      "derived_interfaces": [
+        "I_admission_effect",
+        "I_return_schedule"
+      ]
+    },
+    {
+      "id": "P1",
+      "name": "Seat typed contract/trace entries in the existing cache",
+      "depends_on": [
+        "P0"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "proposed_new_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "build": [
+        "Construct typed identity/mechanism/description, conditions, ports, forcing ancestry, certificates and residues in the existing hex/dec store. For a needed unsupported description, derive its trace from recovered premises. For known parts with a missing seam, derive and check the intermediate port/invariant transport before indexing the ordered composition. Demonstrate exact recovery and dependency invalidation with legacy scopes retained."
+      ],
+      "completion": [
+        "Exact entry round-trip and hash/dependency invalidation pass.",
+        "Old route certificates cannot be read as forcing or world certificates.",
+        "A composition without its intermediate interface remains incomplete rather than acquire a guessed connection."
+      ],
+      "parent_build": [
+        "Define versioned identity/mechanism/description, typed preconditions and consequence, input/output ports, invariant/gauge/scope, forcing trace, alternative/elimination witnesses, parents/dependencies, certificate scope and residue.",
+        "Represent a single operation and an ordered composition with explicit intermediate-interface records.",
+        "Extend the existing canonical-dec/hex store and index with an entry-kind discriminator and trace/contract identifiers. Preserve legacy route lookup and admission semantics.",
+        "Allow only source-linked supported trace records into the executable index; unsupported descriptions remain intake residue."
+      ],
+      "preserved_invariant": "Executable admission requires a source-linked checked trace; missing structure is a located construction demand.",
+      "derived_interfaces": [
+        "I_coordinate_trace",
+        "I_part_glue",
+        "I_change_restart"
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Connect labeled coordinates, Sort_2 and ancestry to those entries",
+      "depends_on": [
+        "P1"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_derivation_atlas.py"
+      ],
+      "symbols": [
+        "PIEDerivationAtlas._extract",
+        "_python_import_candidates",
+        "PIEDerivationAtlas._partial_refresh",
+        "PIEDerivationAtlas._apply_incremental_sort_2",
+        "PIEDerivationAtlas.neighborhood"
+      ],
+      "build": [
+        "Recover actual module-import and mathematical-predecessor edges as distinct relations. Bind conditions, traces and interfaces to labeled source-derived coordinates. Use historical locators to recover the bounded ancestry needed now; attempt ancestry pullback for a required unlinked object before deciding its participation. Propagate a changed interface through its dependent cone and return witnessed candidates for forcing checks."
+      ],
+      "completion": [
+        "A fresh bounded import example recovers the actual dependency edge.",
+        "A changed interface reopens only dependent entries; unrelated history remains cached.",
+        "Missing ancestry prevents executable participation, and equal hashes do not fabricate equal-force witnesses."
+      ],
+      "parent_build": [
+        "Resolve module-import edges on the changed-artifact path, reusing the existing import resolver. Tag executable reference versus mathematical predecessor/forcing relation separately.",
+        "Add source-derived coordinate bindings for contract conditions, operation/composition identity, trace ancestry and affected interfaces; retain labels, value conventions, types, gauge and witnesses.",
+        "Index source-linked roots and explicit outputs already relevant to the active tool basis. Use the existing historical atlas inventory as locators; do not re-ingest 182,354 excerpts into working context.",
+        "Return bounded candidate contracts/traces from coordinates and ancestry. Retrieval produces candidates, never a nearest-name tool decision."
+      ],
+      "preserved_invariant": "Ancestry, coordinate conventions and witnessed equivalence determine admission; retrieval alone does not choose a tool.",
+      "derived_interfaces": [
+        "I_coordinate_trace",
+        "I_chart_curvature",
+        "I_change_restart"
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Implement executable forcing and composition recovery",
+      "depends_on": [
+        "P1",
+        "P2"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "proposed_new_files": [
+        "Fin/pie_runtime/forcing_map.py"
+      ],
+      "symbols": [
+        "New forcing_map contract checker",
+        "Existing universal translator via _universal_translator_module",
+        "_compile_plugin_projection",
+        "_verify_brain_sync"
+      ],
+      "build": [
+        "Partition formal demand, contextual contribution and unencoded content. Recover the domain grammar and derive the remaining required predicate translations; instantiate premises and alternative fibers in ZS against the versioned ZP projection. Use consistency and counterexample checks to recover entailment, exclusions and nonempty survivors. Derive a requested discriminator when distinct survivors require separation, and retain lawful plurality otherwise. Recover/check each composition seam and expose the precise next construction demand."
+      ],
+      "completion": [
+        "Mutation tests remove a premise, alter a gauge/port, introduce an alternative and corrupt a dependency; each changes the correct result.",
+        "An empty/inconsistent fiber cannot be claimed as necessity.",
+        "The finite arity example from the pile generalizes into real contract records and elimination witnesses, not asserted ready flags.",
+        "ZP/ZS comparison checks protected shared coordinates without demanding identical structures."
+      ],
+      "parent_build": [
+        "Partition formal demand, context-cluster contribution and unencoded residue against the active field. Translate supported obligations using the existing translator and actual newest core/operator contracts.",
+        "Extend the protected ZP projection with the relevant source-derived laws. Add current typed premises/contracts/alternative fibers to recoverable domain ZS without rewriting ZP or falsely aliasing the older bootstrap.",
+        "Check Gamma consistency, transported preconditions and requested consequences using SAT/counterexample queries. Gamma AND NOT transported_premise must be UNSAT for an entailment claim; unknown/untranslated results remain residue.",
+        "Compile the finite declared alternative fiber and its coverage boundary; recover exclusion reasons and the nonempty survivor fiber. Preserve distinct survivors and witnessed equivalence classes rather than select an arbitrary representative.",
+        "Check composition transitions, intermediate obligations/ports and invariant-preserving transport. Recover compact trace witnesses from the cache instead of rerunning the original discovery.",
+        "Expose distinct outcomes: known applicable/forced family, unresolved OR, stale premise/dependency, missing trace, missing composition interface, missing realization, inconsistent/unknown translation."
+      ],
+      "preserved_invariant": "Actual predicates and witnessed transport replace asserted readiness; necessity remains aperture-relative and nonvacuous.",
+      "derived_interfaces": [
+        "I_request_field",
+        "I_coordinate_trace",
+        "I_part_glue",
+        "I_system_domain",
+        "I_gap_generation"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Make the first ordinary plugin route/return/cache slice usable",
+      "depends_on": [
+        "P0",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_pie_development_assistant.py"
+      ],
+      "symbols": [
+        "PIEDevelopmentAssistant.query",
+        "PIEDevelopmentAssistant._route_only_receipt",
+        "PIEDevelopmentAssistant.return_result",
+        "DualQwenCPUSlot.run",
+        "_project_cell",
+        "_call_tool"
+      ],
+      "build": [
+        "Recover current applicability before choosing a semantic or executable realization of the existing operation. Bind its current source/effect boundary, perform the admitted action, and return its actual consequence. On a cache miss, recover or construct the located trace/seam/realization through existing PIE generation and checking, with the Qwen proposals' role explicit. Start with the declared refresh/affected-cone/Sort_2 composition, then recover the same forcing trace for a warm request and repair only changed premises on invalidation."
+      ],
+      "completion": [
+        "Cold run creates a scoped entry with actual ancestry and consequence.",
+        "Warm run recovers current applicability without broad search, full receipt reads or unnecessary Qwen generation.",
+        "Changed assumptions cannot reuse a stale hit; a missing trace does not silently manufacture a new primitive.",
+        "A finished in-scope layer closes even when a recorded implementation/research child survives."
+      ],
+      "parent_build": [
+        "Place checked forcing-map recovery on the ordinary pie_route_task path after typed obligation intake and before unnecessary face generation/actuation. The old route signature remains a candidate locator, not an applicability proof.",
+        "Project current obligation, trace/certificate scope, lawful survivor route and exact artifact/interface boundary into the existing compact cell.",
+        "Execute the selected existing tool only within the authorized cell; return its actual consequence and update the entry's scoped witness/lineage. A checked applicability hit never substitutes for a new world result.",
+        "On a miss, call the existing PIE derivation path for the located gap. Qwens may propose typed faces; the checker/warden retains admission authority. Do not add Qwen retraining to this implementation.",
+        "First pilot: request a changed-artifact coordinate refresh with unaffected-history preservation. Recover the existing refresh_changed -> affected cone -> Sort_2 -> saved delta composition, run it, return it, then reuse its forcing trace on a second matching typed demand."
+      ],
+      "preserved_invariant": "A cache certificate and a new execution result are separate claims; the current implementation scope does not include Qwen retraining.",
+      "derived_interfaces": [
+        "I_request_field",
+        "I_admission_effect",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_return_schedule"
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Attach the zoo and comparative-curvature chart faces",
+      "depends_on": [
+        "P2",
+        "P3",
+        "P4"
+      ],
+      "edit_files": [
+        "Fin/pie_runtime/runtime_contracts.py",
+        "Fin/pie_runtime/forcing_map.py",
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/tests/test_pie_forcing_map.py"
+      ],
+      "read_only_sources": [
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_1.py",
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_4.py",
+        "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+        "piles/same_same_coordinate_grid_v0_1/evidence/EXISTING_COORDINATE_CHARTS_v0_1.json",
+        "piles/same_same_coordinate_grid_v0_1/evidence/CROSS_LANE_HESSIAN_REPLAY_v0_1.json"
+      ],
+      "build": [
+        "Recover common structure across the labeled incidence, zoo-response, packet-Hessian and lane-Hessian charts. Derive and verify coordinate transitions and any shared metric from that structure. Bind the existing descriptor/admission/transport/quotient/second-order comparison composition to the requested pair, with its actual action, basis and sources explicit. Carry unsupported connections as located derivation obligations and measured observations separately from text-response conventions."
+      ],
+      "completion": [
+        "A comparative request recovers the correct arity-two composition; within-lane variance cannot replace it.",
+        "Unsupported chart transport produces the precise missing-interface residue.",
+        "Measured source structure and heuristic text-response weights remain distinguishable in the readout."
+      ],
+      "parent_build": [
+        "Bind typed zoo facts/observations/rules and validity boundaries to the existing chart coordinates with exact source ancestry.",
+        "Register the existing common-face/transport/Hessian composition contract and call its pure existing functions only when the current obligation requires a matched second-order comparison.",
+        "Keep sparse incidence, eight-axis zoo response, seven-axis packet Hessian and sixteen-axis lane Hessian as distinct labeled charts. Derive/check only the supported transitions; store noncomparability instead of an invented global metric.",
+        "Recover cross-chart contracts and composition edges through the same forcing map used by the pilot, not a parallel name-based selector."
+      ],
+      "preserved_invariant": "Chart identities and source meanings survive a witnessed transition; arity-two comparison is not replaced by within-lane variance.",
+      "derived_interfaces": [
+        "I_chart_curvature"
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Wire monitor and existing hook-thread continuity",
+      "depends_on": [
+        "P4",
+        "P5"
+      ],
+      "edit_files": [
+        "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "Fin/pie_runtime/development_assistant.py",
+        "Fin/pie_runtime/derivation_atlas.py",
+        "Fin/pie_runtime/lemma_cache.py",
+        "Fin/tests/test_pie_forcing_map.py",
+        "Fin/tests/test_pie_plugin_hook.py"
+      ],
+      "symbols": [
+        "DerivationAtlasMonitor._run",
+        "_dispatch_hook_event",
+        "_hook_apply_tool_result",
+        "_hook_apply_explicit_return",
+        "_hook_unique_edge",
+        "_xi_checkpoint",
+        "_xi_recover"
+      ],
+      "build": [
+        "Compute the affected ancestry/effect cone of each actual monitor or return change, feed it through incremental Sort_2 and recheck dependent traces. Carry compact contract, model-parent and return IDs through the existing hook threads. Derive the next authorized edge from remaining current obligations; checkpoint and recover the same source/model/cache heads and bounded retries across restart."
+      ],
+      "completion": [
+        "Process restart recovers the same compact referents without replaying all history.",
+        "A completed cell with child residue stops; an authorized same-cell mechanical retry remains bounded.",
+        "A monitor change touches only the affected ancestry/trace cone; no new receipt-dump hook is introduced."
+      ],
+      "parent_build": [
+        "Feed actual changed artifacts and affected interfaces from monitoring/returns into incremental Sort_2, trace invalidation and coordinate updates; never full-refresh merely because a hook fired.",
+        "Carry compact obligation/trace/cache/domain-memory/certificate IDs in existing intake, planning, building, testing and report threads.",
+        "Make hook continuation depend on remaining current obligations and already authorized edges. Preserve CLOSE_AND_CARRY_CHILD and report_stop; cache misses and residue do not authorize their own execution.",
+        "Restore stored cache heads, trace ancestry, solver reference/domain parents and pending residues after process restart in the Codex-owned run root."
+      ],
+      "preserved_invariant": "Incremental changes preserve unaffected history and continuity; child residue remains separate from authorized current-plan progress.",
+      "derived_interfaces": [
+        "I_admission_effect",
+        "I_return_schedule",
+        "I_change_restart",
+        "I_install_witness"
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Install, reload and demonstrate the completed integration",
+      "depends_on": [
+        "P0",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "edit_files": [],
+      "build": [
+        "Derive the focused verification set from changed contracts and interfaces, then package and activate the verified source identity. Run installed-tool cold/warm, stale-interface, matched-pair and restart witnesses. Record actual available cost counters and source-to-consequence ancestry, save each finished layer, and report the requested integration's completed scope and exterior residue."
+      ],
+      "completion": [
+        "Installed plugin handles known methods through recovered necessity/applicability.",
+        "Cold/warm and stale-interface runs demonstrate actual cache behavior.",
+        "Ordinary requests do not cause full-repo searches or raw-history loading.",
+        "Source -> coordinate -> forcing trace -> realization -> consequence ancestry is recoverable.",
+        "Every phase has a saved completed layer; no undefined child is executed to postpone completion."
+      ],
+      "parent_build": [
+        "Run only the focused affected contract/cache/atlas/route/return/hook tests plus source-matched solver diagnostics.",
+        "Package the verified repository plugin, install/update the Codex copy and reload the Codex-owned backend. Ask the user for any required app restart; do not launch Factorio.",
+        "Run the cold/warm pilot, a changed-interface request and a matched comparative request through the installed tools, not just direct Python helpers.",
+        "Record files read, commands/tool calls, cache/solver/CPU activity, completion layer and drift. Record token/compaction counts only if the product supplies them; do not estimate unavailable counters.",
+        "Save the install/source hashes, scoped runtime results and carried outside-chart/translation residue in Xi; report completion and stop."
+      ],
+      "preserved_invariant": "Verification observes the installed requested system; unavailable counters are not fabricated and unrelated Factorio execution is outside this task.",
+      "derived_interfaces": [
+        "I_change_restart",
+        "I_install_witness"
+      ]
+    }
+  ],
+  "generation_ancestry": {
+    "schema": "source_recovered_generation_side_v0_1",
+    "status": "EXISTING_GENERATION_PILE_AND_CONSTRUCTION_CONTRACT_LOCATED",
+    "generation_pile": {
+      "path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+      "readouts": [
+        "/candidate_question",
+        "/candidate_contract",
+        "/construction_triad",
+        "/execution_order"
+      ],
+      "meaning": "The existing cross-domain G construction pile, not a newly invented generic toolage pile. Its physics residents and their obligations remain intact."
+    },
+    "generation_construction_plan": {
+      "grammar": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "grammar_sections": [
+        "13: Ratio Construendi developmental recursion",
+        "18: ordered workspace construction",
+        "21: intake/compiler faces",
+        "22: forced G architecture and open realization"
+      ],
+      "machine_contract": "architecture/ratio_construendi_workspace_contract_v0_1.json",
+      "execution_order_pointer": "/execution_order",
+      "instantiation": "The same eleven-step construction order is present in the existing generation pile's /execution_order. This is a plan object; no separate filename containing PLAN was located for it."
+    },
+    "existing_executables": [
+      {
+        "path": "tools/construct_forced_generator_g_v0_1.py",
+        "relation": "Explicit PILE_SPEC_PATH binds the generation pile; load_ratio_operator binds its compilation to Ratio Construendi."
+      },
+      {
+        "path": "tools/run_constraint_pile_factory_v0_1.py",
+        "relation": "Processes the typed construction specification and produces pile receipts."
+      },
+      {
+        "path": "tools/build_constraint_pile_workspace_v0_1.py",
+        "relation": "Builds the source/constraint workspace used by the factory."
+      },
+      {
+        "path": "piles/same_same_coordinate_grid_v0_1/build_pile.py",
+        "relation": "This pile's recorded genesis: source rows -> residents/hyperedges -> Ratio Construendi receipt -> registered generation."
+      }
+    ],
+    "sort_side": {
+      "pile": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "plan": "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+      "relationship": "The plan assumes its input pile already exists. Generation of that parent happened before P0; runtime recovery is normal reuse, while a located missing construction returns to the upstream generation face."
+    },
+    "generation_to_sort_seam": {
+      "output": "Source-linked typed constituents, residents, joint obligations, candidate contract, ordered construction ancestry and residue.",
+      "input": "An admitted construction object whose conditions, interfaces and generating ancestry can be sorted/recovered into a current method/composition contract.",
+      "required_transport": "Recover the active demand's admissible face of the upstream construction; preserve source identity, scope, gauge, ports, independence and residue.",
+      "remaining_work": "Bind the G pile's construction capability to this plugin/toolage demand at those ports. The physics G, the pile factory and the plugin's tool-recovery map are not declared identical just because all involve generation."
+    },
+    "holonomy_and_gauge": {
+      "source": "Fin/spec/FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "gauge_source": "architecture/GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "rule": "Recover each account through the same declared chart and R. The multi-part interface product, provenance, omissions and alternative accounts survive beside any scalar projection.",
+      "direction": "Action and information/recovery are opposite directions; witnessing byte recovery or incidence curvature does not certify forward runtime behavior.",
+      "manual_comparison_gauge": "A relation-fixed source-declaration chart, not a claim to have measured the world-fixed Fin holonomy or a seat-free global metric."
+    },
+    "authority": "SOURCE_RECOVERY_AND_MANUAL_INTERFACE_SPECIFICATION; no new generation pile, plugin implementation, historical G rerun or promotion"
+  },
+  "preimplementation_pass": {
+    "operation": "UnoReverso -> recover common descriptors -> CompareRecoverably -> matched Hessians -> Hessian comparison -> return",
+    "upstream_generation": "Existing generation pile plus Ratio Construendi construction contract recovered; bind the remaining toolage-domain seam rather than create another pile.",
+    "authority": "Finish the plan only; source implementation/installation is not executed by this replay."
+  }
+}

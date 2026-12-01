@@ -1,0 +1,46 @@
+{
+  "schema": "fin-resident-dual-qwen-active-v0.1",
+  "generation_id": "dual_qwen_v0_1_bootstrap_r3",
+  "qualification": "STRUCTURALLY_SEPARATE_HELD_FACE_QUALIFIED_WORLD_RESIDENT_OPEN",
+  "authority": "This file selects the resident Qwen representation only. Factorio remains the independent world witness and the deterministic PIE warden remains fixed.",
+  "base_model": "models/base/Qwen3-0.6B",
+  "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+  "model_root": "models/dual_qwen_v0_1_bootstrap_r3",
+  "training_root": "training/dual_qwen_v0_1",
+  "roles": {
+    "Q_sys": {
+      "adapter": "models/dual_qwen_v0_1_bootstrap_r3/Q_sys/adapter_model.safetensors",
+      "adapter_sha256": "6b7f72194718fa8b41c4eda2367bbc67b2684d90aac4512b59a6494496feb09b",
+      "training_manifest": "training/dual_qwen_v0_1/Q_sys/face_manifest.json",
+      "training_manifest_sha256": "801cef42f9889cf947f529d8048a554351913e6660439a0b7451556faed7d68e",
+      "training_receipt": "models/dual_qwen_v0_1_bootstrap_r3/Q_sys/training-receipt.json",
+      "training_receipt_sha256": "0a62a94134f44ca97437c6e7967847d37a820759570926418cf8cbe4bd356293"
+    },
+    "Q_dom": {
+      "adapter": "models/dual_qwen_v0_1_bootstrap_r3/Q_dom/adapter_model.safetensors",
+      "adapter_sha256": "ab556d6877865d3ccbf3f1a1ce9ffd8da6d755bbacca5541625a2d707a67dcb6",
+      "training_manifest": "training/dual_qwen_v0_1/Q_dom/face_manifest.json",
+      "training_manifest_sha256": "36c2ffb285c597a0f8415d47e983df22df98932200db4df37886dd6b8b06a263",
+      "training_receipt": "models/dual_qwen_v0_1_bootstrap_r3/Q_dom/training-receipt.json",
+      "training_receipt_sha256": "d8339e28061dcf3fb90ba861671e52d2fa35ef56b8501284411a6831c702d478"
+    }
+  },
+  "world_certified_trajectory_ids": {
+    "Q_sys": [],
+    "Q_dom": []
+  },
+  "parent_active_manifest_sha256": null,
+  "gradient_owners": [
+    "Q_sys.theta",
+    "Q_dom.theta"
+  ],
+  "fixed_non_gradient_structure": [
+    "Pi",
+    "tau",
+    "Cut",
+    "B",
+    "P0",
+    "warden",
+    "world_ledger"
+  ]
+}

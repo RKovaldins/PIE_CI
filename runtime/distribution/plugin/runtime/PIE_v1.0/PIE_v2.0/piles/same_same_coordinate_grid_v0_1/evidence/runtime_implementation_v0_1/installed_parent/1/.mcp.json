@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "pie-host-runtime": {
+      "command": "python",
+      "args": ["Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py"],
+      "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0",
+      "env_vars": [
+        "PIE_ASSISTANT_HOST",
+        "PIE_ASSISTANT_PORT",
+        "PIE_HOST_XI_ROOT",
+        "PATH",
+        "SYSTEMROOT",
+        "SYSTEMDRIVE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "PYTHONUTF8",
+        "PYTHONIOENCODING"
+      ],
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 600
+    },
+    "pie-plugin-solver": {
+      "command": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\tools\\mcp-solver-v3\\.venv\\Scripts\\mcp-solver-z3.exe",
+      "args": [],
+      "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\tools\\mcp-solver-v3",
+      "env_vars": [
+        "PATH",
+        "SYSTEMROOT",
+        "SYSTEMDRIVE",
+        "APPDATA",
+        "LOCALAPPDATA",
+        "TEMP",
+        "TMP",
+        "PYTHONUTF8",
+        "PYTHONIOENCODING"
+      ],
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 600
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "clean_closure": "ACCEPTED_WITH_RESIDUE",
+  "complement_corruption_rejected": true,
+  "cycle_id": "risk_analysis_cycle_0006",
+  "explicit_witness_recovery": true,
+  "label_permutation_invariance": true,
+  "next_routes": [
+    "seat_common_cause_feedback_and_control_routes",
+    "expand_weighted_and_cardinality_predicates",
+    "replay_generalized_predicates_across_independent_domains",
+    "expand_conflict_and_likelihood_adapters_to_set_valued_evidence"
+  ],
+  "non_string_observation_rejected": true,
+  "parent_theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+  "promotion_state": "FINITE_SET_PREDICATE_FAMILY_SEATED_SCALAR_CORE_PRESERVED",
+  "scalar_backward_compatibility": true,
+  "schema": "pie-risk-analysis-cycle-summary-v0.6",
+  "status": "PASS",
+  "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+  "three_set_relations_seated": true
+}

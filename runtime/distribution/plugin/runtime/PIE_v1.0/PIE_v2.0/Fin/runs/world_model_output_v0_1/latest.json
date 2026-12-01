@@ -1,0 +1,88 @@
+{
+  "episode_source": null,
+  "fixed_algebra": {
+    "checks": {
+      "B_equals_deficiency_support": true,
+      "C_C_dagger_has_rank_60": true,
+      "C_dagger_C_is_identity_on_domain": true,
+      "C_image_lies_in_codomain": true,
+      "C_is_injective": true,
+      "Pi_Q_are_orthogonal": true,
+      "Pi_is_projection": true,
+      "Q_is_complementary_projection": true,
+      "codimension_matches_deficiency": true,
+      "cut_equals_double_commutator": true,
+      "deficiency_is_rank_one": true,
+      "discrete_objects_have_no_gradient_owner": true,
+      "peirce_decomposition_recovers_X": true,
+      "world_gauge_is_fixed": true
+    },
+    "descriptor": {
+      "B": {
+        "basis_coordinates": [
+          60
+        ],
+        "definition": "codomain(C)-range(C)=range(P0)"
+      },
+      "complement": "Q=1-Pi",
+      "compression": "E_Pi(X)=Pi X Pi",
+      "cut": "I_X=Pi X Q+Q X Pi=[Pi,[Pi,X]]",
+      "deficiency_projection": "P0=projection onto codomain minus range(C)",
+      "deficiency_rank": 1,
+      "deficiency_support": [
+        60
+      ],
+      "discrete_objects": [
+        "Pi",
+        "Q",
+        "E_Pi",
+        "C",
+        "P0",
+        "tau",
+        "Cut_Pi",
+        "B",
+        "S_W"
+      ],
+      "gauge": "g_W",
+      "gradient_owners": [
+        "Q_sys.theta",
+        "Q_dom.theta"
+      ],
+      "peirce_decomposition": "X=Pi X Pi + (Pi X Q+Q X Pi) + Q X Q",
+      "projection": "Pi",
+      "representation_collapse_classes": [
+        "action-substitution",
+        "erased-world-mismatch",
+        "generated-evidence-as-world-evidence",
+        "generator-as-world-witness",
+        "gradient-through-cut",
+        "runtime-rank-redefines-structural-index"
+      ],
+      "schema": "fin-static-operator-algebra-v0.1",
+      "shift": "C: H_60 -> H_61; C(e_i)=e_i",
+      "shift_codomain_dimension": 61,
+      "shift_domain_dimension": 60,
+      "shift_laws": {
+        "C_C_dagger": "I_61-P0",
+        "C_dagger_C": "I_60"
+      },
+      "tau": "declared-gauge-transport",
+      "world_subspace": "S_W"
+    },
+    "sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7"
+  },
+  "mutated_algebra": false,
+  "test": {
+    "algebra_sha256": "031fa217222bca26ca72773cceac92c82034c36852739fe168e8364863705bb7",
+    "checks": {},
+    "computed_c": null,
+    "delta": {},
+    "observed": false,
+    "residue": [
+      "no --episode supplied; representation was not observed"
+    ],
+    "schema": "fin-world-model-output-faithfulness-v0.1",
+    "verdict": "NOT_OBSERVED"
+  },
+  "trained_models": false
+}

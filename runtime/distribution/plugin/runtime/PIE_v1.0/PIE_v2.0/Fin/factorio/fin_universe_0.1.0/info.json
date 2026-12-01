@@ -1,0 +1,9 @@
+{
+  "name": "fin_universe",
+  "version": "0.4.8",
+  "title": "Fin Universe Carrier",
+  "author": "Ricards Racs",
+  "factorio_version": "2.0",
+  "description": "A 256x256 square Factorio world lane for Fin: typed causal telemetry, player-example recovery, resource-law grounding, ghost/bot realization, and pressure-preserving observer closure.",
+  "dependencies": ["base >= 2.0.0", "? space-age >= 2.0.0"]
+}

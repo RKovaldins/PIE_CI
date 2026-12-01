@@ -1,0 +1,160 @@
+{
+  "schema": "pie_repository_sort_policy_v0_1",
+  "intent": {
+    "system": "PIE is the research system; tools are operational helpers; epochs are pressure-specific workspaces; CABBAGE UNIVERSE is the stable runtime/play package.",
+    "sorting": "Recover the lawful role and canonical seat of every artifact without erasing its current location, ancestry, mirrors, or unresolved residue.",
+    "compile_boundary": "The sorter emits a move plan. It does not move or delete artifacts in v0.1."
+  },
+  "ignore": [
+    ".git",
+    "tmp",
+    "__pycache__",
+    ".pytest_cache"
+  ],
+  "declared_seats": [
+    {
+      "id": "runtime_package",
+      "path": "CABBAGE UNIVERSE",
+      "role": "stable runtime package and Tamagotchi-style play surface",
+      "required": true
+    },
+    {
+      "id": "candidate_field",
+      "path": "candidates",
+      "role": "unseated or competing candidate objects",
+      "required": true
+    },
+    {
+      "id": "core",
+      "path": "core",
+      "role": "seated core language and typed operator surfaces",
+      "required": true
+    },
+    {
+      "id": "docs",
+      "path": "docs",
+      "role": "persistent architecture, geometry, hypothesis, workflow, and version contracts",
+      "required": true
+    },
+    {
+      "id": "exports",
+      "path": "exports",
+      "role": "root cross-system export surface",
+      "required": false
+    },
+    {
+      "id": "durable_observer_lane",
+      "path": "lane_q_observer_recovery_v0_1",
+      "role": "durable cross-human observer and recovery lane",
+      "required": true
+    },
+    {
+      "id": "durable_world_lane",
+      "path": "lane_x_world_runtime_v0_1",
+      "role": "durable cross-human world and runtime lane",
+      "required": true
+    },
+    {
+      "id": "operators",
+      "path": "operators",
+      "role": "executable operator implementations",
+      "required": true
+    },
+    {
+      "id": "orchestrator",
+      "path": "orchestrator",
+      "role": "orchestration surface",
+      "required": true
+    },
+    {
+      "id": "other_residue",
+      "path": "other",
+      "role": "carried artifacts whose canonical role is not yet promoted",
+      "required": false
+    },
+    {
+      "id": "output",
+      "path": "output",
+      "role": "compiled user-facing output artifacts",
+      "required": false
+    },
+    {
+      "id": "plugins",
+      "path": "plugins",
+      "role": "plugin implementations",
+      "required": false
+    },
+    {
+      "id": "root_runs",
+      "path": "runs",
+      "role": "root recurring run receipts and cross-epoch execution evidence",
+      "required": true
+    },
+    {
+      "id": "root_runner",
+      "path": "runner",
+      "role": "root recurring execution entry points that are not tool audits",
+      "required": false
+    },
+    {
+      "id": "simulation",
+      "path": "sim",
+      "role": "simulation implementations",
+      "required": true
+    },
+    {
+      "id": "sources",
+      "path": "sources",
+      "role": "external and internal source material",
+      "required": true
+    },
+    {
+      "id": "root_tests",
+      "path": "tests",
+      "role": "cross-system tests that do not belong to one runtime package",
+      "required": false
+    },
+    {
+      "id": "main_theorems",
+      "path": "theorems",
+      "role": "authoritative main numbered theorem seat",
+      "required": true
+    },
+    {
+      "id": "root_tools",
+      "path": "tools",
+      "role": "recurring root operational helper surface",
+      "required": true
+    },
+    {
+      "id": "ui",
+      "path": "ui",
+      "role": "root user-interface surface",
+      "required": false
+    },
+    {
+      "id": "workflows",
+      "path": "workflows",
+      "role": "typed cross-system operating workflows",
+      "required": false
+    }
+  ],
+  "allowed_root_files": [
+    ".gitignore",
+    "README.md",
+    "PIE_LLM_CYCLE_README_v0_1.md",
+    "PIE_V1_0_CONSTRUCTIVE_CHARTER.md",
+    "PIE_V1_0_MISSION_STATEMENT.md"
+  ],
+  "provenance_prefixes": [
+    "CABBAGE UNIVERSE/theory"
+  ],
+  "dynamic_rules": {
+    "epoch_tool_pattern": "^run_epoch_(\\d+)_.*\\.py$",
+    "theorem_pattern": "^THEOREM_(\\d+)_.*\\.(md|pdf)$",
+    "core_pattern": "^TYPED_OPERATOR_RING_.*\\.txt$",
+    "operator_pattern": "^pie_main_operator_.*\\.py$"
+  },
+  "mirror_registry": "tools/TOOLS_EPOCH_SPLIT_MANIFEST_v0_1.json",
+  "large_file_hash_limit_bytes": 16777216
+}

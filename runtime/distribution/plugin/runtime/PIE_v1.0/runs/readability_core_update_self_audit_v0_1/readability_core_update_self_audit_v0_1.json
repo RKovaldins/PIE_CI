@@ -1,0 +1,51 @@
+{
+  "schema": "pie_readability_core_update_self_audit_v0_1",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\readability_core_update_package_v0_1\\readability_core_update_package_v0_1.json",
+  "prior_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\readability_core_update_prior_audit_v0_1\\readability_core_update_prior_audit_v0_1.json",
+  "legality_checks": {
+    "prior_core_passed": true,
+    "misread_seed_explicit": true,
+    "primitive_promotion_blocked": true,
+    "causal_history_mode_correct": true
+  },
+  "projection_checks": {
+    "projection_stage_present": true,
+    "metric_stage_present": true,
+    "projection_before_readability": true,
+    "projection_descendant_family_present": true
+  },
+  "readability_checks": {
+    "readability_stage_present": true,
+    "kernel_stage_present": true,
+    "unreadable_not_absent_rule_present": true,
+    "null_means_aperture_relative": true
+  },
+  "comparability_checks": {
+    "comparator_stage_present": true,
+    "debt_stage_present": true,
+    "transport_before_subtraction_rule_present": true,
+    "comparator_intrinsic_to_candidate": true
+  },
+  "curvature_checks": {
+    "hessian_stage_present": true,
+    "hessian_after_admission_rule_present": true,
+    "hessian_descendant_of_comparator": true,
+    "hessian_intrinsic_to_candidate": true
+  },
+  "residue_checks": {
+    "rho_present_in_comparator_family": true,
+    "nu_present_in_comparator_family": true,
+    "witness_present_in_comparator_family": true,
+    "debt_output_named": true
+  },
+  "response_profile": {
+    "legality": 1.0,
+    "projection": 1.0,
+    "readability": 1.0,
+    "comparability": 1.0,
+    "curvature": 1.0,
+    "residue": 1.0
+  },
+  "verdict": "SELF_AUDIT_PACKAGE_PASS",
+  "reason": "the update package is internally coherent as a causal stack: projection bridge, readability null, comparator debt, and Hessian audit sit in lawful order"
+}

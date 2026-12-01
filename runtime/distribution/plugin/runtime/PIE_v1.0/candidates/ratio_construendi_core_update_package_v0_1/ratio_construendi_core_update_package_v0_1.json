@@ -1,0 +1,148 @@
+{
+  "schema": "pie_ratio_construendi_core_update_package_v0_1",
+  "candidate_name": "ratio_construendi",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_32_EPOCH_13_SELF_PROJECTION_PRIMITIVE_CANDIDATE",
+  "candidate_core_version": "TYPED_OPERATOR_RING_v0_33_EPOCH_13_RATIO_CONSTRUENDI_CANDIDATE",
+  "operator_surface": "PIEMainOperatorV23",
+  "operator_owner": {
+    "operator_surface": "PIEMainOperatorV23",
+    "primitive_parent": "PrimitiveGenerator",
+    "role": "convert typed residue into a minimal constraint pile, intersect lawful construction routes, compile and bind the unique operational witness, and return remaining residue as pressure",
+    "ancestral_pressures": {
+      "Noether-pressure": "admitted variation must expose invariant carry",
+      "Wolfram-pressure": "a compact generator does not replace the required trajectory"
+    }
+  },
+  "ancestral_pressures": {
+    "Noether-pressure": {
+      "equations": [
+        "delta_B Psi != 0",
+        "delta_B L = partial_mu K_B^mu",
+        "J_B^mu = dL/d(partial_mu Psi) delta_B Psi - K_B^mu",
+        "partial_mu J_B^mu = 0 on solutions"
+      ],
+      "system_pressure": "admitted change must expose and preserve the governing invariant carry",
+      "attribution_scope": "ancestral pressure, not a quotation or complete account of Noether's work"
+    },
+    "Wolfram-pressure": {
+      "equations": [
+        "S_n = F^n(S_0)",
+        "y_n = Read(S_n)",
+        "compact F plus invariants does not imply a cheap route to y_n"
+      ],
+      "system_pressure": "the required trajectory and its resource account cannot be replaced by a compact rule description",
+      "attribution_scope": "ancestral pressure, not a quotation or complete account of Wolfram's work"
+    }
+  },
+  "construction_law": {
+    "constraint_intersection": "K = K_math intersect K_eng",
+    "minimal_sufficient_pile": "B_star = Argmin_{P' subset P}{|P'| : K(P') = K(P)}",
+    "witness_realization": "x_hat = Bind(Execute(Compile(B_star)), Z_t)",
+    "developmental_state": "Z_t = (P_t, M_t, Xi_t, rho_t)",
+    "recursion": "rho_t -> GenerateCondition -> Intersect -> Compile -> Bind -> Perturb -> rho_(t+1)"
+  },
+  "constraint_members": [
+    "diagnostic_fit",
+    "invariant_preservation",
+    "trajectory_accounting",
+    "witness_realization",
+    "provenance_binding"
+  ],
+  "sample_survivor": [
+    "Gamma::operator_refinement"
+  ],
+  "sample_witness": {
+    "witness_id": "witness::rho_ratio_construendi_seed::Gamma::operator_refinement",
+    "route_id": "Gamma::operator_refinement",
+    "action_class": "operator_refinement",
+    "realization_state": "BOUND_OPERATIONAL_WITNESS",
+    "trajectory": [
+      "generate",
+      "admit",
+      "intersect",
+      "compile",
+      "bind",
+      "perturb"
+    ],
+    "bound_to": "rho_ratio_construendi_seed",
+    "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+    "preserves_parent": true,
+    "receipt_id": "actuation::CoreMechanismPullUp::rho_ratio_construendi_seed",
+    "provenance": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\orchestrator\\run_pie_actuation_bridge_v0_1.py",
+      "run_main_core_mechanism_pull_up_tool_v0_1",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_core_mechanism_pull_up_v0_1.py"
+    ]
+  },
+  "valentia": {
+    "member_valences": {
+      "Noether-pressure": [
+        "invariant_transport",
+        "conserved_carry",
+        "parent_recovery"
+      ],
+      "Wolfram-pressure": [
+        "trajectory_execution",
+        "resource_account",
+        "readout_after_work"
+      ],
+      "constraint_intersection": [
+        "survivor_fiber",
+        "minimal_basis",
+        "conflict_location"
+      ],
+      "witness_realization": [
+        "compiled_witness",
+        "state_binding",
+        "future_affordance"
+      ],
+      "residue_recursion": [
+        "next_pressure"
+      ]
+    },
+    "internally_consumed_ports": [
+      "compiled_witness",
+      "invariant_transport",
+      "survivor_fiber",
+      "trajectory_execution"
+    ],
+    "outward_ports": [
+      "conflict_location",
+      "conserved_carry",
+      "future_affordance",
+      "minimal_basis",
+      "next_pressure",
+      "parent_recovery",
+      "readout_after_work",
+      "resource_account",
+      "state_binding"
+    ]
+  },
+  "new_laws": [
+    "DiagnosticForcesConstructionAction",
+    "InvariantCarrySurvivesAdmittedVariation",
+    "CompactGeneratorDoesNotEraseTrajectoryCost",
+    "MinimalPilePreservesSurvivorFiber",
+    "CompiledWitnessMustBindIntoState",
+    "ConstructionResidueReentersGeneration",
+    "ConstructionClassValentiaIsOutwardUnconsumedPorts"
+  ],
+  "source_cluster": {
+    "invariant_intake": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\reality_invariant_intake_v0_1.py",
+    "self_sort_parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+    "self_projection_parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+    "construction_description": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+    "failure_runtime": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_failure_reintegrate_v0_1.py"
+  },
+  "runtime_binding": {
+    "surface": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_failure_reintegrate_v0_1.py",
+    "change": "typed obstruction now selects and binds a construction witness before exporting its next action",
+    "downstream_interfaces_modified": false
+  },
+  "recovery": {
+    "parent_projection": "Pi_parent(K_v0_33)=K_v0_32",
+    "delete_read": "deleting RatioConstruendi restores label-only failure reintegration while v0.32 remains intact"
+  },
+  "carried_residue": []
+}

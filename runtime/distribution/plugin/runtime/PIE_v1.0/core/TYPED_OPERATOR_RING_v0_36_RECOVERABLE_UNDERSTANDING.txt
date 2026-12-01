@@ -1,0 +1,134 @@
+TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING
+
+PARENT_EPOCH: 13
+CHILD_EPOCH: 13
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE
+PARENT_CORE_SHA256: ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a
+OPERATOR_PARENT: operators/pie_main_operator_v1_14.py :: PIEMainOperatorV24
+OPERATOR_PARENT_SHA256: c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5
+SUCCESSOR_CHANGE: RecoverableUnderstanding_v0_1
+STATUS: CONSTRUCTED_CANDIDATE_PENDING_VERIFICATION_AND_PROMOTION
+IMPLEMENTATION_BINDING: PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py
+OPERATOR_BINDING: operators/pie_main_operator_v1_15.py :: PIEMainOperatorV25
+
+The governing core and executable operator have separately bound parents.
+The v1_14 operator's older core_version metadata is retained as inherited
+metadata, not silently rewritten into an execution of the v0_35 description.
+All parent files and historical records remain unchanged.
+
+TYPES:
+  Y = Task[id,role,family,required_channels,allowed_operations]
+  G : SourceObjectOrConstruction
+  E_Y(G) : RetainedFaces[channels,source_bindings,claims,residue,history]
+  R_Y : Receiver[task_id,role,family,available_channels,operation]
+  A_now : CallerBoundCurrentRequest[task_id,operation,grant_id]
+  C_Y : ObservedContinuationReturn[recovery,execution,consequence,issues]
+  N_Y : SuccessorCandidate[parent_digest,revision,feedback,last_continuation]
+  SourceBinding = (source_id,absolute_path,whole_file_sha256,pointer?)
+  ChannelReturn = VALUE(value) + NULL + MISSING(reason) + ERROR(reason)
+
+TARGET-RELATIVE RECOVERY:
+  Recover_Y(E_Y(G),R_Y) = [G]_(I_Y), only on the declared finite domain.
+  Y.role and Y.family are load-bearing coordinates, not presentation labels.
+  A receiver role/family change requires an explicit new task binding and
+  re-evaluation of required retained channels. No universal decoder is seated.
+  VALUE and NULL are available returns; MISSING and ERROR are distinct
+  obstructions. A JSON null is not a missing pointer or an absent source.
+  A whole-file hash mismatch withholds changed source content.
+  Source-byte integrity does not prove a semantic claim.
+
+CONTINUATION AND TRANSPORT:
+  For a declared admitted operation T, retain and test a receiver operation
+  T_bar against E_Y(T(G)) = T_bar(E_Y(G)) on the tested face.
+  A role inventory or readout equality alone does not establish this square.
+  Actual continuation is a caller-supplied allowlisted callable over a frozen
+  receiver recovery. Raw semantic/model commands never become callables.
+  Execution requires A_now independently of historical packet text, old GO,
+  cell/ENGINE handles or retained authorization assertions.
+  A_now is an explicit structural caller binding; authenticity and application
+  authorization remain the host adapter's responsibility.
+
+OBSERVED RETURN AND SUCCESSOR:
+  Continue(E_Y(G),R_Y,A_now,T_bar) -> C_Y
+  Successor(E_Y(G),C_Y,feedback) -> N_Y
+  Preserve baseline, failed/blocked call, error, actual consequence and repair.
+  A valid operation return need not imply semantic improvement or target
+  satisfaction. Regression/no-change remain valid observed consequences.
+  A successor cannot be constructed from a dict merely asserting execution.
+  The in-process observation guard is not a durable scientific certificate.
+  Historical receipts can be recovered as evidence; their serialization does
+  not grant a new execution or manufacture a new observed call.
+  Feedback is append-only for this constructor. The previous candidate's
+  canonical digest is retained; source bindings are not retuned to fit outputs.
+  The successor has proposal authority and carries no active inherited grant.
+
+FIBRE ANCESTOR (UNCHANGED CONVENTION):
+  equivalent = comparator(left) == comparator(right)
+  separated = any(witness(left) != witness(right) for witness in witnesses)
+  lawful_identity = equivalent and separated
+  Invoke the existing PIEMainOperatorV12.fiber_audit; do not redefine separator.
+  lawful_identity is the inherited scoped field convention, not ordinary
+  equality, complete injectivity or a universal identity theorem.
+  Witness availability before export and after erasing export are different
+  constructions. A sender-only witness cannot satisfy receiver recovery.
+
+THOUGHT THREADS AND PHYSICAL FACES:
+  Pulling a thought thread notices a structured recurrence, recovers its role,
+  constructs discriminating alternatives, tests a cheap high-impact face, and
+  changes downstream branches/status when warranted. Physical examples make
+  these distinctions consequential; they do not rename or exhaust the role.
+  Cognitive ancestry, finite comparator fibres and differential nullspaces
+  remain distinct constituents with separately testable joins.
+  The scalar rho-deletion counterexample is a finite constraint-breaking
+  intervention; it is not a tangent preserving Omega+rho=1.
+  Omega_retained, omega_q, count and operator norm retain distinct types.
+
+NATIVE NAVIGATION SEAM:
+  recover_navigation_packet wraps the existing byte-pinned PacketRecovery.
+  Source recovery retains ambiguity, declarations, source-chat snapshots and
+  NOT_CHECKED current applicability. It cannot certify installation or execute.
+  An absent legacy helper is an explicit CAPABILITY_GAP, not invented recovery.
+  Native registration/deployment of this candidate is a separate root action.
+  operation_rows(root) declares RecoverableUnderstanding and NavigationRecover
+  using immutable case_source intake and the original helper as ancestry.
+  The generic native case admits validate/recover/fibre/transport actions.
+  Transport uses fixed collect/sum readouts and separately supplied current
+  caller authorization; case-stored grants are discarded. It executes both
+  source and receiving routes and retains mismatch/unavailable outcomes.
+  The terminal processed flag means a scoped return, not target certification.
+
+DISCRIMINATING CONTROLS:
+  witness deletion preserves comparator equivalence and removes separation;
+  role change reopens required-channel sufficiency;
+  metric-only export cannot recover determinant sign without its carrier;
+  changed source bytes are withheld while original records remain preserved;
+  null, missing pointer, malformed pointer and unavailable source differ;
+  historical authority does not execute, caller-bound admitted authority can;
+  failed continuation and prior feedback survive successor construction;
+  fabricated or modified execution-return assertions cannot create successors;
+  original and receiver operation consequences agree only on the tested face.
+
+SOURCE BINDINGS:
+  PIE_v2.0/piles/present_arms_onboarding/PILE_SPEC.json
+    K_operator_fidelity, K_thread_recovery, K_reuse_jurisdiction;
+    E_thread_learning, E_episode_reuse.
+  PIE_v2.0/piles/present_arms_onboarding/episodes/live_001/navigation_001/navigation_packet_003.json
+    one observed continuation; unresolved common construction and admission.
+  PIE_v2.0/piles/present_arms_onboarding/episodes/live_001/navigation_001/feedback_001/FEEDBACK.json
+    actual failed/repair loop; design pressure != executable ancestry.
+  PIE_v2.0/piles/just_cuz_i_put_it_together_doesnt_mean_it_goes_together_v0_1/PILE_SPEC.json
+    K_colocation, K_fiber, K_recovery, E_cut_identity, E_fiber_and_null.
+  PIE_v2.0/piles/just_cuz_i_put_it_together_doesnt_mean_it_goes_together_v0_1/sources/recovery_handoff.source
+    new_formalization is a bounded model synthesis, not a recovered theorem.
+
+RECOVERY:
+  Pi_parent(K_v0_36) = K_v0_35.
+  Delete(RecoverableUnderstanding_v0_1) => all parent behavior remains.
+  The new operator inherits V24 and every earlier operator unchanged.
+
+OPEN_RESIDUE:
+  Finite controls do not establish sufficiency for every future next move.
+  Semantic synthesis is produced by the actual bounded model worker, not by
+  this deterministic validator. Current hashes do not certify semantic truth.
+  Native verification, promotion, packaging, loaded-runtime deployment and
+  certification remain separate operations with actual returned evidence.

@@ -1,0 +1,36 @@
+
+{
+  "mods": 
+  [
+    
+    {
+      "name": "base",
+      "enabled": true
+    },
+    
+    {
+      "name": "elevated-rails",
+      "enabled": true
+    },
+    
+    {
+      "name": "fin_universe",
+      "enabled": true
+    },
+    
+    {
+      "name": "pie_h121_interface",
+      "enabled": false
+    },
+    
+    {
+      "name": "quality",
+      "enabled": true
+    },
+    
+    {
+      "name": "space-age",
+      "enabled": true
+    }
+  ]
+}

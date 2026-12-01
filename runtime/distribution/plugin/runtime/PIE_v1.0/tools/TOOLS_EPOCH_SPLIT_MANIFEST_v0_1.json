@@ -1,0 +1,808 @@
+{
+  "status": "ok",
+  "moved_epoch_specialized_tools": [
+    {
+      "tool": "run_epoch_10_identifiable_absence_seed_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_identifiable_absence_seed_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_joint_parent_hessian_collision_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_joint_parent_hessian_collision_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_missing_ancestor_search_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_missing_ancestor_search_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_operator_ownership_cleanup_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_operator_ownership_cleanup_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_10_shell_folding_collision_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_shell_folding_collision_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_shell_folding_collision_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_shell_folding_collision_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_10_theory_zoo_parent_hessian_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_theory_zoo_parent_hessian_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_2_to_epoch_3_causal_synthesis_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 2\\specialized tools\\transitions\\run_epoch_2_to_epoch_3_causal_synthesis_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_4_counterfactual_sky_tournament_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\specialized tools\\run_epoch_4_counterfactual_sky_tournament_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_4_cross_domain_object_promotion_splitter_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\specialized tools\\run_epoch_4_cross_domain_object_promotion_splitter_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_4_ontology_equivalence_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\specialized tools\\run_epoch_4_ontology_equivalence_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_4_readability_causal_stack_open_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\specialized tools\\run_epoch_4_readability_causal_stack_open_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_ancestral_replay_tests_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_ancestral_replay_tests_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_ancestral_replay_tests_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_ancestral_replay_tests_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_ancestral_replay_tests_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_ancestral_replay_tests_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_backward_parent_recovery_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_backward_parent_recovery_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_blinded_ancestral_identifiability_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_blinded_ancestral_identifiability_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_blocked_high_spec_reimport_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_blocked_high_spec_reimport_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_bridge_and_lambda_witness_pack_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_bridge_and_lambda_witness_pack_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_bridge_witness_zoo_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_bridge_witness_zoo_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_bridge_witness_zoo_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_bridge_witness_zoo_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_causal_necessity_delete_parent_stress_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_causal_necessity_delete_parent_stress_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_constraint_yield_diagnostic_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_constraint_yield_diagnostic_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_cross_domain_object_open_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_cross_domain_object_open_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_classification_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_classification_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_dual_network_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_dual_network_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_eddington_affine_import_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_eddington_affine_import_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_eddington_gr_jacobson_bridge_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_eddington_gr_jacobson_bridge_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_einstein_eddington_jacobson_historical_thread_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_einstein_eddington_jacobson_historical_thread_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_exact_equivalence_controls_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_exact_equivalence_controls_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_fiber_compare_core_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_fiber_compare_core_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_gr_anchor_tournament_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gr_anchor_tournament_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_gr_reclassification_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gr_reclassification_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_gr_same_same_hessian_compare_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gr_same_same_hessian_compare_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_10.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_10.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_7.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_7.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_8.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_8.py"
+    },
+    {
+      "tool": "run_epoch_5_gravity_bridge_family_v0_9.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gravity_bridge_family_v0_9.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_guardian_refinement_v0_7.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_guardian_refinement_v0_7.py"
+    },
+    {
+      "tool": "run_epoch_5_hessian_hinge_population_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_hessian_hinge_population_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_hinge_projection_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_hinge_projection_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_import_loss_receipts_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_import_loss_receipts_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_lambdacdm_recovery_demo_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_recovery_demo_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_lambdacdm_sm_scoped_promotion_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_scoped_promotion_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_lcdm_reduction_face_tournament_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lcdm_reduction_face_tournament_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_live_edge_operator_application_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_live_edge_operator_application_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_midpoint_turn_organizer_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_midpoint_turn_organizer_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_near_observable_source_grounding_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_near_observable_source_grounding_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_observable_branch_constants_open_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_observable_branch_constants_open_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_observable_branch_selector_probe_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_observable_branch_selector_probe_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_observable_q_fiber_family_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_observable_q_fiber_family_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_observable_q_live_driver_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_observable_q_live_driver_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_observable_selector_law_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_observable_selector_law_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_q_constants_positivity_quotient_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_q_constants_positivity_quotient_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_refinement_square_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_refinement_square_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_runner_lambdacdm_edge_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_runner_lambdacdm_edge_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_runner_lambdacdm_hessian_transport_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_runner_lambdacdm_hessian_transport_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_runner_packet_and_state_check_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_runner_packet_and_state_check_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_s_family_probe_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_s_family_probe_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_same_source_ancestry_tournament_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_same_source_ancestry_tournament_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_same_source_ancestry_tournament_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_same_source_ancestry_tournament_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_same_source_ancestry_tournament_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_same_source_ancestry_tournament_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_same_source_ancestry_tournament_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_same_source_ancestry_tournament_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_10.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_10.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_11.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_11.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_12.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_12.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_13.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_13.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_14.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_14.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_7.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_7.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_8.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_8.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_provenance_projector_v0_9.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_provenance_projector_v0_9.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_10.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_10.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_7.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_7.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_8.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_8.py"
+    },
+    {
+      "tool": "run_epoch_5_second_phase_runtime_update_v0_9.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_second_phase_runtime_update_v0_9.py"
+    },
+    {
+      "tool": "run_epoch_5_sm_sequence_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_sm_sequence_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_sm_sequence_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_sm_sequence_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_6.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_6.py"
+    },
+    {
+      "tool": "run_epoch_5_staged_theory_atlas_v0_7.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_7.py"
+    },
+    {
+      "tool": "run_epoch_5_standard_model_action_seed_discharge_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_standard_model_action_seed_discharge_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_family_cluster_test_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_family_cluster_test_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_family_cluster_test_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_family_cluster_test_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_family_cluster_test_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_family_cluster_test_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_family_population_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_family_population_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_family_population_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_family_population_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_stress_isolate_refinement_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_stress_isolate_refinement_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_derivation_pipeline_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_derivation_pipeline_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_derivation_pipeline_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_derivation_pipeline_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_derivation_pipeline_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_derivation_pipeline_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_derivation_pipeline_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_derivation_pipeline_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_derivation_pipeline_v0_5.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_derivation_pipeline_v0_5.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_import_scaffold_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_import_scaffold_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_import_scaffold_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_import_scaffold_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_label_reality_audit_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_label_reality_audit_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_network_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_network_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_network_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_network_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_zoo_expansion_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_zoo_expansion_v0_3.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_3.py"
+    },
+    {
+      "tool": "run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_6_bedrock_support_doodles_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_bedrock_support_doodles_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_chaotic_intuition_doodles_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_chaotic_intuition_doodles_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_conservation_only_doodles_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_conservation_only_doodles_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_core_to_constants_bridge_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_core_to_constants_bridge_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_core_to_constants_bridge_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_6_doodle_integration_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_doodle_integration_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_doodle_render_route_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_doodle_render_route_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_doodle_snap_trial_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_doodle_snap_trial_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_doodle_world_floor_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_doodle_world_floor_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_fine_structure_conservation_slap_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_fine_structure_conservation_slap_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_fine_structure_curvature_family_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_fine_structure_curvature_family_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_fine_structure_tournament_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_fine_structure_tournament_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_finestructure_doodle_pullback_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_finestructure_doodle_pullback_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_kmodel_inferred_curvature_probe_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_kmodel_inferred_curvature_probe_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_local_organizer_legality_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_local_organizer_legality_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_local_perturbation_backtrace_to_conservation_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_omega_residue_seat_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_omega_residue_seat_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_residue_field_doodle_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_residue_field_doodle_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_residue_mobility_perturbation_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_residue_mobility_perturbation_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_s4_s5_amplification_mine_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_s4_s5_amplification_mine_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_sauerkraut_back_projection_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_sauerkraut_back_projection_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_toy_moving_projector_doodle_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_toy_moving_projector_doodle_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_cycle_7_gate_check_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_cycle_7_gate_check_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_local_cut_primitive_families_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+    }
+  ],
+  "root_main_tool_duplicates": [
+    {
+      "tool": "run_epoch_10_missing_ancestor_search_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_missing_ancestor_search_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_10_missing_ancestor_search_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_operator_ownership_cleanup_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_operator_ownership_cleanup_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_10_operator_ownership_cleanup_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_10_primitive_generator_evaluator_v0_4.py"
+    },
+    {
+      "tool": "run_epoch_4_readability_causal_stack_open_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 4\\specialized tools\\run_epoch_4_readability_causal_stack_open_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_4_readability_causal_stack_open_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_core_to_constants_bridge_v0_2.py"
+    },
+    {
+      "tool": "run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_temporal_pullback_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_local_cut_primitive_families_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py"
+    },
+    {
+      "tool": "run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "canonical_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "duplicate_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py"
+    }
+  ],
+  "attention_names": [
+    {
+      "tool": "run_cross_chat_reward_handoff_packet_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_chat_reward_handoff_packet_v0_1.py",
+      "reason": "cross-chat reward / handoff sounding"
+    },
+    {
+      "tool": "run_current_reality_placement_probe_v1_1_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_current_reality_placement_probe_v1_1_v0_1.py",
+      "reason": "current-reality placement sounding"
+    },
+    {
+      "tool": "run_epoch_10_identifiable_absence_seed_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_identifiable_absence_seed_v0_1.py",
+      "reason": "identifiable-absence sounding"
+    },
+    {
+      "tool": "run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\specialized tools\\run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "reason": "primitive-generator sounding"
+    },
+    {
+      "tool": "run_epoch_5_gr_same_same_hessian_compare_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_gr_same_same_hessian_compare_v0_1.py",
+      "reason": "same-same Hessian sounding"
+    },
+    {
+      "tool": "run_epoch_5_same_source_ancestry_tournament_v0_4.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_same_source_ancestry_tournament_v0_4.py",
+      "reason": "same-source ancestry sounding"
+    },
+    {
+      "tool": "run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "reason": "core-to-constants bridge sounding"
+    },
+    {
+      "tool": "run_epoch_6_fine_structure_tournament_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_fine_structure_tournament_v0_1.py",
+      "reason": "fine-structure tournament sounding"
+    },
+    {
+      "tool": "run_epoch_6_omega_residue_seat_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\specialized tools\\run_epoch_6_omega_residue_seat_v0_1.py",
+      "reason": "omega / residue sounding"
+    },
+    {
+      "tool": "run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "reason": "local-cut primitive-family sounding"
+    },
+    {
+      "tool": "run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "reason": "recursive-control-shell sounding"
+    },
+    {
+      "tool": "run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 9\\specialized tools\\run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "reason": "trigger-pullback sounding"
+    },
+    {
+      "tool": "run_runtime_ancestor_candidate_formalizer_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_runtime_ancestor_candidate_formalizer_v0_1.py",
+      "reason": "ancestor-vocabulary / owner-role sounding"
+    },
+    {
+      "tool": "run_runtime_singular_route_discovery_v0_1.py",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_runtime_singular_route_discovery_v0_1.py",
+      "reason": "singular-route sounding"
+    }
+  ]
+}

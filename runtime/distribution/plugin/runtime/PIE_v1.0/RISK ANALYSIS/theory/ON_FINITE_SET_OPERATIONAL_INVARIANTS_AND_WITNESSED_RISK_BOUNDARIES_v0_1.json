@@ -1,0 +1,35 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+  "parent_theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+  "status": "CYCLE_0006_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral_finite_set_predicates_with_domain_bound_labels",
+  "protected_operators": ["contains_all", "contains_any", "subset_of"],
+  "complement_pairs": [
+    ["contains_all", "missing_any"],
+    ["contains_any", "disjoint_from"],
+    ["subset_of", "contains_outside"]
+  ],
+  "claims": [
+    "finite_set_boundary_closure",
+    "explicit_violation_witness_recoverability",
+    "label_permutation_invariance",
+    "scalar_backward_compatibility",
+    "set_member_type_obstruction"
+  ],
+  "nonclaims": [
+    "cross_label_semantic_equivalence",
+    "fuzzy_membership",
+    "weighted_label_semantics",
+    "infinite_set_computability",
+    "universal_ontology"
+  ],
+  "required_controls": [
+    "three_set_relation_closure",
+    "missing_and_outside_witness_recovery",
+    "target_and_evidence_permutation_invariance",
+    "complement_corruption_rejection",
+    "non_string_observation_rejection",
+    "scalar_structural_replay"
+  ]
+}

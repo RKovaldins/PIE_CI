@@ -1,0 +1,192 @@
+{
+  "assumptions": {
+    "pitch_reference": "A4=440 Hz",
+    "synthesis_event_duration": "one normalized 52-BPM dotted pulse per chord; analytical normalization, not performance transcription",
+    "tuning_system": "12-tone equal temperament",
+    "waveform_model": "additive guitar-like partials; not extracted recording audio"
+  },
+  "exact_equivalences": {
+    "capo_2": {
+      "pitch_class_transport_exact": true,
+      "shape_to_sounding": {
+        "Am": "Bm",
+        "C": "D",
+        "D": "E",
+        "G": "A"
+      }
+    },
+    "clock_grain": {
+      "52_times_3": 156,
+      "acousticbrainz_156_residual_bpm": 0,
+      "epsilon": 0.0006631455962162307,
+      "epsilon_verdict": "MANIFOLD_SNAP_FOR_157_AS_EXACT_EQUALITY",
+      "other_157_relative_residual": 0.006369426751592357,
+      "other_157_residual_bpm": 1
+    }
+  },
+  "interface_edges": [
+    {
+      "common_count": 1,
+      "common_pitch_classes": [
+        4
+      ],
+      "edge": "A->E",
+      "jaccard": 0.2,
+      "minimum_triad_voice_leading_semitones": 3.0
+    },
+    {
+      "common_count": 1,
+      "common_pitch_classes": [
+        11
+      ],
+      "edge": "E->Bm",
+      "jaccard": 0.2,
+      "minimum_triad_voice_leading_semitones": 4.0
+    },
+    {
+      "common_count": 0,
+      "common_pitch_classes": [],
+      "edge": "Bm->A",
+      "jaccard": 0.0,
+      "minimum_triad_voice_leading_semitones": 5.0
+    },
+    {
+      "common_count": 1,
+      "common_pitch_classes": [
+        4
+      ],
+      "edge": "A->E",
+      "jaccard": 0.2,
+      "minimum_triad_voice_leading_semitones": 3.0
+    },
+    {
+      "common_count": 1,
+      "common_pitch_classes": [
+        11
+      ],
+      "edge": "E->Bm",
+      "jaccard": 0.2,
+      "minimum_triad_voice_leading_semitones": 4.0
+    },
+    {
+      "common_count": 2,
+      "common_pitch_classes": [
+        2,
+        6
+      ],
+      "edge": "Bm->D",
+      "jaccard": 0.5,
+      "minimum_triad_voice_leading_semitones": 2.0
+    },
+    {
+      "common_count": 1,
+      "common_pitch_classes": [
+        9
+      ],
+      "edge": "D->A",
+      "jaccard": 0.2,
+      "minimum_triad_voice_leading_semitones": 3.0
+    }
+  ],
+  "object": {
+    "artist": "Mazzy Star",
+    "title": "Fade Into You"
+  },
+  "perturbations": {
+    "change_clock_grain": "52 BPM dotted-pulse and 156 BPM subdivision-pulse preserve event ordering",
+    "promote_157_to_exact": "rejected at epsilon threshold; carry as estimator/release residue",
+    "remove_D": {
+      "boundary_return": [
+        {
+          "common_count": 2,
+          "common_pitch_classes": [
+            2,
+            6
+          ],
+          "edge": "Bm->D",
+          "jaccard": 0.5,
+          "minimum_triad_voice_leading_semitones": 2.0
+        },
+        {
+          "common_count": 1,
+          "common_pitch_classes": [
+            9
+          ],
+          "edge": "D->A",
+          "jaccard": 0.2,
+          "minimum_triad_voice_leading_semitones": 3.0
+        }
+      ],
+      "direct_return": {
+        "common_count": 0,
+        "common_pitch_classes": [],
+        "edge": "Bm->A",
+        "jaccard": 0.0,
+        "minimum_triad_voice_leading_semitones": 5.0
+      },
+      "result": "removing D preserves the recurrent identity but deletes the smoother two-edge closure interface"
+    },
+    "transpose_all": "I-V-ii-(IV) and all pitch-class overlaps are invariant"
+  },
+  "pie_readout": {
+    "I_X": "products of the observational cut: chord transitions, pulse-grain conversion, and D boundary insertion",
+    "PiXPi": "minimal recurrent generator A->E->Bm, transported as I->V->ii",
+    "QXQ": "world/reservoir omitted by chord abstraction: vocal phrasing, slide-guitar line, reverb, dynamics, microtiming, voicing, recording mix",
+    "X": "source-bound harmonic, melodic, meter, and timing observations",
+    "closure": "the generator repeats without D; the observed chorus boundary uses D to create a higher-overlap route from Bm back to A",
+    "selection": "retain the smallest repeated cell that survives capo and clock transports; carry D separately because it is sparse but changes closure"
+  },
+  "pie_translation_receipt": {
+    "packet_digest": "74867cb69149e4837668d109d1955bd0ae809cdd0ffc97efd0075b1eb65c4f11",
+    "receipt_sha256": "57de18f7f0a1fcc111d244218b04e95e29fd36c9c9767de791f4d27356f2a80d",
+    "text_sha256": "5df32d096284a038e513736bbf930441fe40fe67c83b333e7ec5caf4294b9dc1",
+    "verdict": "TOKENIZED_NO_OPERATION_FACE"
+  },
+  "residue": [
+    "exact chord durations and strumming pattern from a licensed score or aligned performance",
+    "full melody event sequence",
+    "slide-guitar transcription and articulation",
+    "recording-specific tempo drift and microtiming",
+    "production-state measurements from the mastered audio"
+  ],
+  "schema": "pie.music_readout.fade_into_you.v0_1",
+  "source_facts": {
+    "capo": 2,
+    "clock_faces_bpm": [
+      52,
+      156,
+      157
+    ],
+    "hooktheory_metrics": {
+      "chord_complexity": 4,
+      "chord_melody_tension": 83,
+      "chord_tone_percent": 51,
+      "diatonic_percent": 100,
+      "melodic_complexity": 12
+    },
+    "key": "A major",
+    "melody_range": "G#3-E4",
+    "meters_reported": [
+      "6/8",
+      "3/4"
+    ],
+    "sounding_boundary_insertion": "D",
+    "sounding_face": [
+      "A",
+      "E",
+      "Bm"
+    ],
+    "tab_boundary_insertion": "C",
+    "tab_shape_face": [
+      "G",
+      "D",
+      "Am"
+    ]
+  },
+  "sources": {
+    "acousticbrainz": "https://acousticbrainz.org/2fb9bc6b-d4da-497e-ad3f-fabf12fe72cf",
+    "hooktheory": "https://api.hooktheory.com/theorytab/view/mazzy-star/fade-into-you",
+    "musicbrainz": "https://musicbrainz.org/work/b4f482a6-3052-38f3-ae1f-f8c02dae8d6c",
+    "songsterr": "https://www.songsterr.com/a/wsa/mazzy-star-fade-into-you-chords-s12522"
+  }
+}

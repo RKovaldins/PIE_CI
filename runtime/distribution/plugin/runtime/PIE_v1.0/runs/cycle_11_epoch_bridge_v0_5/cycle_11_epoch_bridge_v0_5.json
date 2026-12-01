@@ -1,0 +1,10 @@
+{
+  "schema": "pie_v1_0_cycle_11_epoch_bridge_v0_5",
+  "source_cycle": 11,
+  "source_probe": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\automated\\remake and continue_newer\\100_cycle_11\\70_epoch_close_stabilization_probe\\cycle_11_epoch_close_stabilization_probe_v0_1\\cycle_11_epoch_close_stabilization_probe_v0_1.json",
+  "cycle_12_can_open": true,
+  "pie_v1_0_cycle_1_can_open": true,
+  "transition_law": "Cycle 11 decides both Cycle 12 permission and PIE_v1.0 Cycle 1 permission; the second is the epoch-extension of the first.",
+  "blocking_frontiers": [],
+  "resolved_question": "Cycle 12 and PIE_v1.0 Cycle 1 now lawfully open together because Epoch 1 closed under unchanged v0.14 and Seed_2 is seated."
+}

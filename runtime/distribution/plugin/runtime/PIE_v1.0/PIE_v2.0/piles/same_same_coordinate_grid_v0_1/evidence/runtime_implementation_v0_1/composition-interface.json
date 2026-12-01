@@ -1,0 +1,11 @@
+{
+  "from": "first_refresh",
+  "to": "second_refresh",
+  "output_port": "AtlasDelta",
+  "input_port": "ChangedArtifacts",
+  "runtime_binding": {
+    "pointer": "/affected",
+    "target": "changed_artifacts"
+  },
+  "relation": "the observed first affected-cone path list becomes the second input; original history remains"
+}

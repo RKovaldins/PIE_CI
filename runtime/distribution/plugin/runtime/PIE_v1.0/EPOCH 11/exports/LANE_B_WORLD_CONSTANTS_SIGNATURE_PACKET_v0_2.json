@@ -1,0 +1,135 @@
+{
+  "constant_routes": {
+    "G_candidate": [
+      {
+        "closure_status": "REJECTED",
+        "normalized_value": null,
+        "raw_value": null,
+        "residual": null,
+        "residue": [
+          "compiled_runtime_law_not_admitted"
+        ],
+        "route_id": "R_G_CANDIDATE_ARCHIVED"
+      }
+    ],
+    "Lambda_obs_m_minus2": [
+      {
+        "closure_status": "ACCEPTED",
+        "normalized_value": 1.0891388337006832e-52,
+        "raw_value": 1.0891388337006832e-52,
+        "residual": {
+          "absolute_ppm": 0.0,
+          "carry_tolerance_ppm": 1e-06,
+          "exact_tolerance_ppm": 1e-09,
+          "signed_ppm": 0.0
+        },
+        "residue": [],
+        "route_id": "R_LAMBDA_OBS_CORE"
+      },
+      {
+        "closure_status": "ACCEPTED",
+        "normalized_value": 1.0891388337006836e-52,
+        "raw_value": 1.0891388337006836e-52,
+        "residual": {
+          "absolute_ppm": 4.440892098500626e-10,
+          "carry_tolerance_ppm": 1e-06,
+          "exact_tolerance_ppm": 1e-09,
+          "signed_ppm": 4.440892098500626e-10
+        },
+        "residue": [],
+        "route_id": "R_LAMBDA_OBS_INTEGER"
+      }
+    ],
+    "Z0_read": [
+      {
+        "closure_status": "ACCEPTED",
+        "normalized_value": 376.9911184307752,
+        "raw_value": 376.9911184307752,
+        "residual": {
+          "absolute_ppm": 0.0,
+          "carry_tolerance_ppm": 1e-06,
+          "exact_tolerance_ppm": 1e-09,
+          "signed_ppm": 0.0
+        },
+        "residue": [],
+        "route_id": "R_Z0_FROM_BETA"
+      }
+    ],
+    "alpha_inv": [
+      {
+        "closure_status": "ACCEPTED_WITH_RESIDUE",
+        "normalized_value": 137.0360816202444,
+        "raw_value": 137.03577194000158,
+        "residual": {
+          "absolute_ppm": 0.6016174209921843,
+          "carry_tolerance_ppm": 1.0,
+          "exact_tolerance_ppm": 1e-09,
+          "signed_ppm": 0.6016174209921843
+        },
+        "residue": [
+          "nonzero_constant_reconciliation_residue_carried"
+        ],
+        "route_id": "R_ALPHA_INV_CLEAN"
+      }
+    ],
+    "alpha_s": [
+      {
+        "closure_status": "DERIVED_NO_EXTERNAL_RECONCILIATION",
+        "normalized_value": 0.118002929022819,
+        "raw_value": 0.118002929022819,
+        "residual": null,
+        "residue": [
+          "external_comparison_not_declared_for_route"
+        ],
+        "route_id": "R_ALPHA_S_CLEAN"
+      }
+    ],
+    "proton_electron_ratio": [
+      {
+        "closure_status": "ACCEPTED_WITH_RESIDUE",
+        "normalized_value": 1836.151027917239,
+        "raw_value": 1836.1551773425178,
+        "residual": {
+          "absolute_ppm": 0.8961720803224438,
+          "carry_tolerance_ppm": 1.0,
+          "exact_tolerance_ppm": 1e-09,
+          "signed_ppm": -0.8961720803224438
+        },
+        "residue": [
+          "nonzero_constant_reconciliation_residue_carried"
+        ],
+        "route_id": "R_P_OVER_E_LIVE"
+      }
+    ],
+    "sin2_theta_W": [
+      {
+        "closure_status": "DERIVED_NO_EXTERNAL_RECONCILIATION",
+        "normalized_value": 0.2312190760706717,
+        "raw_value": 0.2312190760706717,
+        "residual": null,
+        "residue": [
+          "external_comparison_not_declared_for_route"
+        ],
+        "route_id": "R_SIN2_THETA_W_CLEAN"
+      }
+    ]
+  },
+  "convergence_class": "LOCAL_CONSTANTS_MONITOR_COMPATIBILITY_REPLAY",
+  "cycle": 14,
+  "excluded_receipt_classes": [
+    "wrong_normalization_orientation_counterfactual",
+    "incomplete_route_counterfactual",
+    "route_outside_registry_counterfactual"
+  ],
+  "intake_boundary": "STANDARD_WORLD_ROUTE_RECEIPTS_ONLY",
+  "invariant_contract_id": "current_seated_constants_compatibility_scope",
+  "object": "LANE_B_WORLD_CONSTANTS_SIGNATURE_PACKET",
+  "player_can_edit_values": false,
+  "route_receipt_count": 8,
+  "route_registry_id": "CONSTANTS_ROUTE_REGISTRY_CURRENT_SEATED_COMPATIBILITY_v0_1",
+  "route_registry_scope": "CURRENT_SEATED_CONSTANTS_COMPATIBILITY_ROUTES",
+  "schema": "epoch-11-lane-b-world-constants-signature-packet-v0.2",
+  "source_triad_id": "CORE_SEATED_ID_TRIAD_LAM_BETA_ZETA_v0_1",
+  "use": "row for generated-world convergence, constants-basin, and fine-tuning scans",
+  "world_id": "compatibility_world_v0_1"
+}

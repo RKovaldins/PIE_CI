@@ -1,0 +1,30 @@
+{
+  "schema": "pie_core_update_candidate_audit_v0_1",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\ten_body_return_core_update_package_v0_1\\ten_body_return_core_update_package_v0_1.json",
+  "candidate_name": "ten_body_dual_chart_with_hidden_return",
+  "checks": {
+    "current_core_preserves_ten_operator_ring": true,
+    "hidden_return_seated": true,
+    "epochclose_11_seated": true,
+    "reconstruct_slot_7": true,
+    "close_slot_8": true,
+    "render_slot_9": true,
+    "carry_slot_10": true,
+    "world_octet_cardinality": true,
+    "ten_body_rule_present": true,
+    "return_rule_present": true,
+    "slot_1_Triad_sort": true,
+    "slot_2_All_split": true,
+    "slot_3_Face_cat": true,
+    "slot_4_Canon_select": true,
+    "slot_5_Pack_face": true,
+    "slot_6_Two_split": true,
+    "slot_7_Fer": true,
+    "slot_8_Close_one": true,
+    "slot_9_Render_face": true,
+    "slot_10_Transport_nonerase": true
+  },
+  "verdict": "CORE_UPDATE_CANDIDATE_PASS",
+  "reason": "ten-body plus hidden-return candidate closes coherently: reconstruct is slot 7, close is slot 8, carry is slot 10, and 11 remains a return seat",
+  "direct_read": "10 = world octet + reconstruct + close; 11 = return after carry"
+}

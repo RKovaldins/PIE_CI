@@ -1,0 +1,23 @@
+{
+  "primitive": "separator_generation_kernel",
+  "executed": true,
+  "finding": "generated SeparateByAuthorityState from witness authority_state to separate left_clause from right_clause with minimal admitted key size 1",
+  "selected_operator": "SeparateByAuthorityState",
+  "separator_role": "partition surviving classes",
+  "descendant_surface": "separator_search",
+  "survivor_pair": [
+    "left_clause",
+    "right_clause"
+  ],
+  "candidate_count": 1,
+  "candidate_witnesses": [
+    "authority_state"
+  ],
+  "key_size": 1,
+  "rho_zero": true,
+  "partitions_survivors": true,
+  "closure": "ACCEPTED_WITH_RESIDUE",
+  "carried_residue": [
+    "separator_operator_SeparateByAuthorityState_seated_for_left_clause_right_clause"
+  ]
+}

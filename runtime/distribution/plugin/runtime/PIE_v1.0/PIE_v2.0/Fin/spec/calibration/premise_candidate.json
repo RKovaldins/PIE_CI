@@ -1,0 +1,62 @@
+{
+  "schema": "pie-runtime-contract-v0.1",
+  "identity": "recognizable_follows",
+  "description": "Synthetic claim that recognizability follows from the retained working observation plus selected premises.",
+  "scope": "synthetic_recognition_premise",
+  "gauge": "declared_boolean_model",
+  "invariant": "working observation retained",
+  "variables": {
+    "works": "Bool",
+    "recognizable": "Bool",
+    "short_name": "Bool"
+  },
+  "parents": [
+    {
+      "path": "./premise_axioms.json",
+      "sha256": "e93022cfa2216bf23b615f66de143166ee12e5905cbc4cb8bd1a61f6e273c324"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "./premise_axioms.json",
+      "sha256": "e93022cfa2216bf23b615f66de143166ee12e5905cbc4cb8bd1a61f6e273c324"
+    },
+    {
+      "path": "./premise_fixture.py",
+      "sha256": "cdfae1de50fa24ca71545de979cf1bd34f85317309705ad31500de180b50eea0"
+    }
+  ],
+  "precondition": true,
+  "transition": true,
+  "consequence": {
+    "op": "eq",
+    "args": [
+      {
+        "var": "recognizable"
+      },
+      true
+    ]
+  },
+  "trace": {
+    "construction": "Synthetic neutral mechanism; the recognition conclusion must come from actual encoded premises, not this mechanism.",
+    "premises": []
+  },
+  "mechanism": {
+    "steps": [
+      {
+        "identity": "neutral",
+        "implementation": {
+          "path": "./premise_fixture.py",
+          "sha256": "cdfae1de50fa24ca71545de979cf1bd34f85317309705ad31500de180b50eea0"
+        },
+        "symbol": "identity",
+        "input_port": "State",
+        "output_port": "State",
+        "precondition": true,
+        "transition": true,
+        "consequence": true
+      }
+    ],
+    "interfaces": []
+  }
+}

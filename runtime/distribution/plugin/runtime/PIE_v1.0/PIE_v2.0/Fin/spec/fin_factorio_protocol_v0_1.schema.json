@@ -1,0 +1,778 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fin-factorio-v0.1",
+  "title": "Fin Factorio carrier request",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/connect"
+    },
+    {
+      "$ref": "#/$defs/apertures"
+    },
+    {
+      "$ref": "#/$defs/observe"
+    },
+    {
+      "$ref": "#/$defs/cat"
+    },
+    {
+      "$ref": "#/$defs/propose"
+    },
+    {
+      "$ref": "#/$defs/catalog"
+    },
+    {
+      "$ref": "#/$defs/blueprint"
+    },
+    {
+      "$ref": "#/$defs/deconstruct"
+    },
+    {
+      "$ref": "#/$defs/research"
+    },
+    {
+      "$ref": "#/$defs/bind_task"
+    },
+    {
+      "$ref": "#/$defs/task_status"
+    },
+    {
+      "$ref": "#/$defs/suspend_task"
+    },
+    {
+      "$ref": "#/$defs/operation"
+    },
+    {
+      "$ref": "#/$defs/operation_status"
+    },
+    {
+      "$ref": "#/$defs/observe_frame"
+    },
+    {
+      "$ref": "#/$defs/catalog_state"
+    }
+  ],
+  "$defs": {
+    "session": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$"
+    },
+    "base": {
+      "type": "object",
+      "required": [
+        "op",
+        "session"
+      ],
+      "properties": {
+        "session": {
+          "$ref": "#/$defs/session"
+        }
+      }
+    },
+    "connect": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        },
+        {
+          "properties": {
+            "op": {
+              "const": "connect"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "apertures": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        },
+        {
+          "properties": {
+            "op": {
+              "const": "apertures"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "terminal": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/base"
+        },
+        {
+          "required": [
+            "terminal_unit"
+          ],
+          "properties": {
+            "terminal_unit": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        }
+      ]
+    },
+    "observe": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        },
+        {
+          "properties": {
+            "op": {
+              "const": "observe"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "cat": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        },
+        {
+          "properties": {
+            "op": {
+              "const": "cat"
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "propose": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        },
+        {
+          "required": [
+            "expected_generation",
+            "proposal_id",
+            "action_id"
+          ],
+          "properties": {
+            "op": {
+              "const": "propose"
+            },
+            "expected_generation": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "proposal_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "action_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "identity": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "task": {
+      "type": "object",
+      "required": [
+        "schema",
+        "task_id",
+        "mode",
+        "world",
+        "completion",
+        "authority",
+        "max_actions"
+      ],
+      "properties": {
+        "schema": {
+          "const": "fin-player-assist-task-v0.1"
+        },
+        "task_id": {
+          "$ref": "#/$defs/identity"
+        },
+        "parent_task_id": {
+          "$ref": "#/$defs/identity"
+        },
+        "mode": {
+          "const": "FINISH_AND_IMPROVE_PLAYER_STRUCTURES"
+        },
+        "status": {
+          "enum": [
+            "ACTIVE",
+            "SUSPENDED",
+            "COMPLETE"
+          ]
+        },
+        "allow_expansion": {
+          "type": "boolean"
+        },
+        "world": {
+          "type": "object",
+          "required": [
+            "terminal_unit",
+            "surface"
+          ],
+          "properties": {
+            "terminal_unit": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "surface": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "player_indexes": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        },
+        "target_units": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        },
+        "completion": {
+          "type": "object",
+          "required": [
+            "output_item",
+            "minimum_output_count",
+            "observation_ticks"
+          ],
+          "properties": {
+            "output_item": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minimum_output_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "observation_ticks": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "authority": {
+          "type": "object",
+          "properties": {
+            "build": {
+              "type": "boolean"
+            },
+            "configure": {
+              "type": "boolean"
+            },
+            "research": {
+              "type": "boolean"
+            },
+            "deconstruct": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "max_actions": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "player_indexes"
+          ],
+          "properties": {
+            "player_indexes": {
+              "minItems": 1
+            }
+          }
+        },
+        {
+          "required": [
+            "target_units"
+          ],
+          "properties": {
+            "target_units": {
+              "minItems": 1
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "catalog": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "catalog"
+        },
+        "names": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [],
+      "unevaluatedProperties": false
+    },
+    "blueprint": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "blueprint"
+        },
+        "expected_generation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "proposal_id": {
+          "$ref": "#/$defs/identity"
+        },
+        "blueprint": {
+          "type": "object",
+          "required": [
+            "cells"
+          ],
+          "properties": {
+            "cells": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 64,
+              "items": {
+                "type": "object",
+                "required": [
+                  "entity_name",
+                  "position"
+                ],
+                "properties": {
+                  "entity_name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "position": {
+                    "type": "object",
+                    "required": [
+                      "x",
+                      "y"
+                    ],
+                    "properties": {
+                      "x": {
+                        "type": "number"
+                      },
+                      "y": {
+                        "type": "number"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "direction": {
+                    "type": "integer"
+                  },
+                  "recipe": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "expected_generation",
+        "proposal_id",
+        "blueprint"
+      ],
+      "unevaluatedProperties": false
+    },
+    "deconstruct": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "deconstruct"
+        },
+        "expected_generation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "proposal_id": {
+          "$ref": "#/$defs/identity"
+        },
+        "unit_numbers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "expected_generation",
+        "proposal_id",
+        "unit_numbers"
+      ],
+      "unevaluatedProperties": false
+    },
+    "research": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "research"
+        },
+        "technology": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        }
+      },
+      "required": [
+        "technology"
+      ],
+      "unevaluatedProperties": false
+    },
+    "bind_task": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "bind_task"
+        },
+        "task": {
+          "$ref": "#/$defs/task"
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "unevaluatedProperties": false
+    },
+    "task_status": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "task_status"
+        }
+      },
+      "required": [],
+      "unevaluatedProperties": false
+    },
+    "suspend_task": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "suspend_task"
+        },
+        "task_id": {
+          "$ref": "#/$defs/identity"
+        }
+      },
+      "required": [
+        "task_id"
+      ],
+      "unevaluatedProperties": false
+    },
+    "operation_packet": {
+      "type": "object",
+      "required": [
+        "schema",
+        "operation_id",
+        "task_id",
+        "assist_target_units",
+        "assist_purpose",
+        "read_set",
+        "steps"
+      ],
+      "properties": {
+        "schema": {
+          "const": "fin-bounded-operation-v0.1"
+        },
+        "operation_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        },
+        "task_id": {
+          "$ref": "#/$defs/identity"
+        },
+        "assist_target_units": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "uniqueItems": true
+        },
+        "assist_purpose": {
+          "enum": [
+            "CONNECT_SUPPLY",
+            "CONNECT_POWER",
+            "CONNECT_OUTPUT"
+          ]
+        },
+        "read_set": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "unit_number",
+              "configuration"
+            ],
+            "properties": {
+              "unit_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "configuration": {
+                "type": "object"
+              },
+              "minimum_items": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "blueprint"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "BLUEPRINT"
+                  },
+                  "blueprint": {
+                    "$ref": "#/$defs/blueprint/properties/blueprint"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "requests"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "REQUEST_ITEMS"
+                  },
+                  "unit_number": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "position": {
+                    "type": "object",
+                    "required": [
+                      "x",
+                      "y"
+                    ],
+                    "properties": {
+                      "x": {
+                        "type": "number"
+                      },
+                      "y": {
+                        "type": "number"
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "entity_name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "requests": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 32,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "name",
+                        "count"
+                      ],
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "count": {
+                          "type": "integer",
+                          "minimum": 1
+                        },
+                        "quality": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "anyOf": [
+                  {
+                    "required": [
+                      "unit_number"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "position",
+                      "entity_name"
+                    ]
+                  }
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "operation": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "operation"
+        },
+        "operation": {
+          "$ref": "#/$defs/operation_packet"
+        }
+      },
+      "required": [
+        "operation"
+      ],
+      "unevaluatedProperties": false
+    },
+    "operation_status": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "operation_status"
+        },
+        "operation_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 96
+        }
+      },
+      "required": [
+        "operation_id"
+      ],
+      "unevaluatedProperties": false
+    },
+    "observe_frame": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "observe_frame"
+        },
+        "parent_head": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "catalog_state": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/terminal"
+        }
+      ],
+      "properties": {
+        "op": {
+          "const": "catalog_state"
+        }
+      },
+      "unevaluatedProperties": false
+    }
+  }
+}

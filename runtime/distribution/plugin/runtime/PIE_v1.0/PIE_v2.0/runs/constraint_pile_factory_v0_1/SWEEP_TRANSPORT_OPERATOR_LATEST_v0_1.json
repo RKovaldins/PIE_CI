@@ -1,0 +1,285 @@
+{
+  "candidate_fiber": {
+    "evaluated_count": 1,
+    "minimal_sufficient_pile": "ABLATION_REQUIRED",
+    "open_by_candidate": {
+      "S_regular_dihedral_carrier_v0_1": [
+        {
+          "constraint_id": "K_axion_candidate_readout",
+          "residue": [
+            "15.6250 Hz at SNR 13.342 is a retained candidate, not a certified axion signal",
+            "instrumental, anthropogenic, and natural origins remain unresolved",
+            "no morphism yet connects the sweep spectrum to the terrestrial-field forward model",
+            "the recurring 10^3 scale has no established physical owner"
+          ],
+          "status": "EXTERNAL_CANDIDATE_BOUND_FOLLOWUP_OPEN"
+        }
+      ]
+    },
+    "rejected": [],
+    "state": "STRUCTURAL_SURVIVOR_WITH_OPEN_REALIZATION",
+    "survivors": [
+      "S_regular_dihedral_carrier_v0_1"
+    ]
+  },
+  "closure": "CONSTRAINT_PILE_STRUCTURAL_G_CONSTRUCTED_REALIZATION_OPEN",
+  "constituent_intake": {
+    "count": 8,
+    "direct_compile_forbidden": true,
+    "ids": [
+      "v1_ring_return_constituent",
+      "v1_projector_lane_constituent",
+      "sweep_group_constituent",
+      "numerical_residue_constituent",
+      "lcdm_readout_constituent",
+      "axion_hunter_terrestrial_magnetic_fields_2025",
+      "axion_terrestrial_field_theory_2026",
+      "axion_terrestrial_field_analysis_2026"
+    ],
+    "resident_support_complete": true,
+    "state": "CONSTITUENT_EXACT_COVER_ADMITTED"
+  },
+  "execution_order": [
+    "intake",
+    "admit",
+    "attach",
+    "intersect",
+    "classify_fiber",
+    "recover_minimal_basis",
+    "compile",
+    "execute",
+    "bind",
+    "perturb",
+    "carry"
+  ],
+  "generated_at": "2026-09-25T15:13:49.892214+00:00",
+  "generation": 10,
+  "historical_parent_epoch": "EPOCH 13",
+  "history_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\constraint_pile_factory_v0_1\\sweep_transport_operator_v0_1\\generation_0010_v0_1.json",
+  "joint_edges": [
+    {
+      "id": "E_reel_projector_conjugacy",
+      "joint_obligations": [
+        "separate the moving carrier from the moving cut",
+        "preserve the exact exposure identity"
+      ],
+      "members": [
+        "K_projector_wobble",
+        "K_transform_group",
+        "K_projection_conjugacy"
+      ],
+      "relation": "RELATIVE_MOTION"
+    },
+    {
+      "id": "E_rank_chart_separator",
+      "joint_obligations": [
+        "do not realize 5<->6 by similarity",
+        "retain interface cardinality 60 under complement"
+      ],
+      "members": [
+        "K_projector_wobble",
+        "K_conjugate_rank"
+      ],
+      "relation": "RANK_PRESERVATION_VERSUS_COMPLEMENT_EXCHANGE"
+    },
+    {
+      "id": "E_cycle_transport",
+      "joint_obligations": [
+        "advance the exact carrier at seat 10",
+        "recover the next seat-9 exposure through return"
+      ],
+      "members": [
+        "K_ring_cycle",
+        "K_transform_group",
+        "K_projection_conjugacy"
+      ],
+      "relation": "NEXT_FRAME_TRANSPORT"
+    },
+    {
+      "id": "E_numerical_readout",
+      "joint_obligations": [
+        "derive rather than select the exponent or period",
+        "carry the 10^3 owner as residue"
+      ],
+      "members": [
+        "K_transform_group",
+        "K_numeric_residue"
+      ],
+      "relation": "TRANSFORM_ORBIT_TO_NUMERICAL_FACE"
+    },
+    {
+      "id": "E_cosmology_readout",
+      "joint_obligations": [
+        "test a non-constant dynamics-preserving J",
+        "retain all recoverable alternative charts"
+      ],
+      "members": [
+        "K_projection_conjugacy",
+        "K_readout_equivalence"
+      ],
+      "relation": "DOMAIN_READOUT_INTERTWINING"
+    },
+    {
+      "id": "E_axion_candidate_binding",
+      "joint_obligations": [
+        "compare the generated projected spectrum with the reported candidate without inserting 15.6250 Hz into the generator",
+        "preserve frequency, SNR, provenance, forward-model assumptions, and unresolved background as separate coordinates"
+      ],
+      "members": [
+        "K_numeric_residue",
+        "K_projection_conjugacy",
+        "K_axion_candidate_readout"
+      ],
+      "relation": "GENERATED_NUMERICAL_FACE_TO_EXTERNAL_CANDIDATE_COMPARISON"
+    }
+  ],
+  "next_pressure": "instantiate and test the open physical coordinates of the structurally forced G; do not generate another parent architecture",
+  "parent_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\constraint_pile_factory_v0_1\\sweep_transport_operator_v0_1\\generation_0009_v0_1.json",
+  "pile_id": "sweep_transport_operator_v0_1",
+  "residue": [
+    "active PIE v1 front door classified the operator as under_specified and routed operator_refinement",
+    "similarity wobble cannot change rank 5 into rank 6",
+    "the left-regular carrier representation is not yet implemented",
+    "60+4 has no admitted common counted carrier",
+    "the exponent 12 and recurring 10^3 owner are unresolved",
+    "LambdaCDM remains a downstream equivalence-class readout surface",
+    "15.6250 Hz is bound as the hunter's highest-SNR retained candidate, while axion origin, background veto, sweep morphism, and the owner of the 10^3 displacement remain open",
+    "15.6250 Hz at SNR 13.342 is a retained candidate, not a certified axion signal",
+    "instrumental, anthropogenic, and natural origins remain unresolved",
+    "no morphism yet connects the sweep spectrum to the terrestrial-field forward model",
+    "the recurring 10^3 scale has no established physical owner"
+  ],
+  "schema": "pie_v2_constraint_pile_factory_receipt_v0_1",
+  "source_integrity": {
+    "failures": [],
+    "status": "VALID"
+  },
+  "specification": {
+    "failures": [],
+    "status": "VALID"
+  },
+  "unknown": "Which recoverable carrier-side motion law advances exact constructional content through the existing PIE projection aperture without duplicating projector wobble, collapsing complementary rank charts, or erasing unresolved numerical and readout residue?",
+  "valere": [
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_cycle_transport"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_ring_cycle",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "render_remains_projector",
+        "return_preserves_path",
+        "sweep_descends_through_seat_10"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_rank_chart_separator",
+        "E_reel_projector_conjugacy"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_projector_wobble",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "do_not_duplicate_projector",
+        "relative_motion_only",
+        "similarity_preserves_rank"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_rank_chart_separator"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_conjugate_rank",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "complement_exchange_is_typed_separately",
+        "k_is_rank_in_v1_11",
+        "rank_5_not_similar_to_rank_6"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_cycle_transport",
+        "E_numerical_readout",
+        "E_reel_projector_conjugacy"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_transform_group",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "carrier_motion_not_projector_motion",
+        "group_relation_exact",
+        "inverse_recovers"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_axion_candidate_binding",
+        "E_cosmology_readout",
+        "E_cycle_transport",
+        "E_reel_projector_conjugacy"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_projection_conjugacy",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "exact_conjugacy",
+        "hidden_state_not_erased",
+        "projected_motion_is_conditional"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_axion_candidate_binding",
+        "E_numerical_readout"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_numeric_residue",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "derive_any_period_64",
+        "do_not_assume_60_plus_4",
+        "do_not_privilege_clock_interpretation"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_cosmology_readout"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_readout_equivalence",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "dynamics_preserved_nontrivially",
+        "no_unique_ontology_claim",
+        "readout_not_inserted_as_generator"
+      ]
+    },
+    {
+      "hyperedges_broken_by_ablation": [
+        "E_axion_candidate_binding"
+      ],
+      "physical_discrimination": "OPEN_UNTIL_CANDIDATES_AND_DOMAIN_WITNESSES",
+      "resident_id": "K_axion_candidate_readout",
+      "shared_obligations_touched": [],
+      "structural_state": "LOAD_BEARING_PRESSURE",
+      "unique_obligations_removed_by_ablation": [
+        "candidate_not_detection",
+        "hunter_is_primary_empirical_source",
+        "preserve_snr_and_frequency_exactly",
+        "retain_unvetoed_background_residue",
+        "separate_forward_model_from_empirical_origin"
+      ]
+    }
+  ]
+}

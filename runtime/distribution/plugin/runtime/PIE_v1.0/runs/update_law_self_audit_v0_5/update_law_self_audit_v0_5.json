@@ -1,0 +1,49 @@
+{
+  "schema": "pie_v1_1_update_law_self_audit_v0_5",
+  "core_version": "TYPED_OPERATOR_RING_v0_15",
+  "candidate_name": "causal_residue_update_action_candidate",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\update_law_candidate_v0_1\\update_law_candidate_v0_1.json",
+  "tests": {
+    "constitutive_bookkeeping_support": true,
+    "carried_residue_support": true,
+    "causal_face_recovery_support": true,
+    "causal_multitraversal_support": true,
+    "causal_multitraversal_count": 113400,
+    "project_update_shape_support": true,
+    "h0_cross_domain_support": true,
+    "s8_cross_domain_support": true,
+    "baryon_cross_domain_support": true,
+    "constants_crosslane_support": true,
+    "independent_action_correspondence_forced": false,
+    "remaining_cross_domain_pressures": 0,
+    "operator_relative_witness_demo": {
+      "equivalent": true,
+      "separated": true,
+      "lawful_identity": true,
+      "residue": "identity promotion compatible with separating witness"
+    },
+    "cross_domain_defect_support": true,
+    "cross_domain_multi_defect": 0.0017431552446897309,
+    "analytic_completion_present": true,
+    "typed_incident_intake_present": true,
+    "no_teleology_boundary_present": true,
+    "branch_classifier_present": true,
+    "quotient_before_generator_present": true,
+    "metric_guard_present": true,
+    "law_failure_typed_residue_present": true,
+    "prior_epoch_bridge_carried": true,
+    "version_boundary_promoted": true
+  },
+  "verdict": "PROMOTE_VERSION_INTERNAL",
+  "reason": "the prior internal candidate survives intact, the carried epoch bridge is preserved, and the self-interaction/update sector is now explicitly seated as a lawful analytic completion rather than implicit scaffolding",
+  "next_pressure": [
+    "run the PIE_v1.1 cycle gate on the carried epoch bridge",
+    "run the PIE_v1.1 domain probe under the promoted operator",
+    "keep the domain crown external unless a new physical lane forces promotion beyond operational acceptance"
+  ],
+  "version_name": "PIE_v1.1",
+  "pun_monitor": {
+    "detected": false,
+    "witnesses": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "candidate_id": "G_ratio_construendi_forced_v0_1",
+  "candidate_sha256": "0a5c16e4b5624c8376ba0736e848d97522fb9bdfc5bc4368051bb7140e29715c",
+  "checks": {
+    "all_hyperedges_bound": true,
+    "all_residents_covered": true,
+    "every_component_load_bearing": true,
+    "parent_compiler_bound_witness": true,
+    "parent_is_seated_self_projection": true,
+    "physical_realization_remains_open": true,
+    "semantic_perturbations_fire": true
+  },
+  "generated_at": "2026-09-25T15:13:49.621102+00:00",
+  "generation": 15,
+  "history_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\forced_generator_g_v0_1\\generation_0015_v0_1.json",
+  "next_pressure": "derive or import one explicit S_G realization, solve its field equations, and execute matched domain readouts without changing the forced G architecture",
+  "open_realization_coordinates": [
+    "K_LRD",
+    "K_axiomatic_realization",
+    "K_background_independence",
+    "K_compatible_exactness",
+    "K_consequence_transport",
+    "K_conservation",
+    "K_constants",
+    "K_cosmology",
+    "K_definite_readout",
+    "K_observer_inclusion",
+    "K_particles",
+    "K_source"
+  ],
+  "parent_compiler_receipt": {
+    "active_constraints": [
+      "diagnostic_fit",
+      "invariant_preservation",
+      "trajectory_accounting",
+      "witness_realization",
+      "provenance_binding"
+    ],
+    "active_invariants": [
+      "parent_recovery",
+      "total_exchange_balance",
+      "typed_residue_carry"
+    ],
+    "admissible_transforms": [
+      "component_ablation",
+      "semantic_guard_perturbation",
+      "parent_projection"
+    ],
+    "ancestral_pressures": {
+      "Noether-pressure": "variation -> invariant carry",
+      "Wolfram-pressure": "generator + invariants does not erase trajectory cost"
+    },
+    "candidate_count": 1,
+    "carried_residue": [
+      "candidate G architecture is structurally forced; its physical realization remains open",
+      "the partitioned invariant ceiling has no unique physical calibration witness",
+      "S_G has a constrained variational realization; a unique multiplier-free physical reduction remains open",
+      "the linguistic missing-S event carries zero derivational force",
+      "reservoir-to-matter conversion current Q remains open",
+      "shared generator parent is bound; domain readout equations and witnesses remain open",
+      "LRD phase correlation does not itself construct source entry",
+      "cross-domain witness and matched perturbation packet remain owed",
+      "compatible exactness has not yet been evaluated against candidate G",
+      "observer, apparatus, and certification have not yet been bound into one executed readout",
+      "background-independent geometry has not yet been coupled to the candidate dynamics",
+      "cat-robin consequence transport is a typed user cross-connection, not a witnessed physical law",
+      "the 15.6250 Hz terrestrial-field candidate is empirically retained but its physical source and relation to the sweep construction remain unresolved",
+      "task-relative formal sufficiency has not yet survived candidate perturbation"
+    ],
+    "closure": "CONSTRUCTION_WITNESS_BOUND",
+    "constraint_valere": {
+      "diagnostic_fit": {
+        "load_bearing": false,
+        "survivors_without_constraint": [
+          "G_ratio_construendi_forced_v0_1"
+        ],
+        "valere_eliminated_routes": 0
+      },
+      "invariant_preservation": {
+        "load_bearing": false,
+        "survivors_without_constraint": [
+          "G_ratio_construendi_forced_v0_1"
+        ],
+        "valere_eliminated_routes": 0
+      },
+      "provenance_binding": {
+        "load_bearing": false,
+        "survivors_without_constraint": [
+          "G_ratio_construendi_forced_v0_1"
+        ],
+        "valere_eliminated_routes": 0
+      },
+      "trajectory_accounting": {
+        "load_bearing": false,
+        "survivors_without_constraint": [
+          "G_ratio_construendi_forced_v0_1"
+        ],
+        "valere_eliminated_routes": 0
+      },
+      "witness_realization": {
+        "load_bearing": false,
+        "survivors_without_constraint": [
+          "G_ratio_construendi_forced_v0_1"
+        ],
+        "valere_eliminated_routes": 0
+      }
+    },
+    "diagnostic": "under_specified",
+    "disabled_constraints": [],
+    "expected_action_class": "operator_refinement",
+    "minimal_sufficient_pile": [],
+    "owner": "PIEMainOperatorV23.ratio_construendi",
+    "parent_projection": "Pi_parent(K_v0_33)=K_v0_32",
+    "pressure_id": "epoch_5_theory_zoo_generative_structure_v0_1",
+    "schema": "pie_ratio_construendi_receipt_v0_1",
+    "selected_route": {
+      "action_class": "operator_refinement",
+      "binds_state": true,
+      "executable": true,
+      "preserves_invariants": true,
+      "preserves_parent": true,
+      "provenance": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\core\\geometric_generator_binding_v0_1.json"
+      ],
+      "receipt_id": "forced_generator_g_v0_1",
+      "recoverable_after_transform": true,
+      "route_id": "G_ratio_construendi_forced_v0_1",
+      "shortcut_claim": false,
+      "trajectory": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ]
+    },
+    "survivor_routes": [
+      "G_ratio_construendi_forced_v0_1"
+    ],
+    "valentia": {
+      "internally_consumed_ports": [
+        "compiled_witness",
+        "invariant_transport",
+        "survivor_fiber",
+        "trajectory_execution"
+      ],
+      "member_valences": {
+        "Noether-pressure": [
+          "invariant_transport",
+          "conserved_carry",
+          "parent_recovery"
+        ],
+        "Wolfram-pressure": [
+          "trajectory_execution",
+          "resource_account",
+          "readout_after_work"
+        ],
+        "constraint_intersection": [
+          "survivor_fiber",
+          "minimal_basis",
+          "conflict_location"
+        ],
+        "residue_recursion": [
+          "next_pressure"
+        ],
+        "witness_realization": [
+          "compiled_witness",
+          "state_binding",
+          "future_affordance"
+        ]
+      },
+      "outward_ports": [
+        "conflict_location",
+        "conserved_carry",
+        "future_affordance",
+        "minimal_basis",
+        "next_pressure",
+        "parent_recovery",
+        "readout_after_work",
+        "resource_account",
+        "state_binding"
+      ]
+    },
+    "witness": {
+      "action_class": "operator_refinement",
+      "bound_to": "epoch_5_theory_zoo_generative_structure_v0_1",
+      "parent_projection": "drop child-local witness binding and recover the v0.32 parent",
+      "preserves_parent": true,
+      "provenance": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\core\\geometric_generator_binding_v0_1.json"
+      ],
+      "realization_state": "BOUND_OPERATIONAL_WITNESS",
+      "receipt_id": "forced_generator_g_v0_1",
+      "route_id": "G_ratio_construendi_forced_v0_1",
+      "trajectory": [
+        "intake",
+        "admit",
+        "attach",
+        "intersect",
+        "classify_fiber",
+        "recover_minimal_basis",
+        "compile",
+        "execute",
+        "bind",
+        "perturb",
+        "carry"
+      ],
+      "witness_id": "witness::epoch_5_theory_zoo_generative_structure_v0_1::G_ratio_construendi_forced_v0_1"
+    }
+  },
+  "parent_receipt": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\runs\\forced_generator_g_v0_1\\generation_0014_v0_1.json",
+  "schema": "pie_v2_forced_generator_construction_receipt_v0_1",
+  "status": "FORCED_GENERATOR_ARCHITECTURE_CONSTRUCTED_PHYSICAL_REALIZATION_OPEN"
+}

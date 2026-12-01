@@ -1,0 +1,62 @@
+﻿TYPED_OPERATOR_RING_v0_21_EPOCH_5_OBSERVABLE_Q_LIVE_DRIVER_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_20_EPOCH_5_OBSERVABLE_SELECTOR_LAW_CANDIDATE
+SUCCESSOR_CHANGE: ObservableQLiveDriverRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.20 descendants
+remain unchanged. This child refines the selector-law intake by seating a live
+survey-facing q driver derived from the H0 shell gradient bridge.
+
+  M_star^(v0_21) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Close/Carry,Reseed)
+
+Operational route:
+  X -> (Pi X Pi, I_X, QXQ) -> survey H0 pair/residue bridge -> q_obs_live(X;Pi;W_H0^ext) -> Lam_eff_live_read -> Sel_obs(X;Pi;W_ext) -> I_O^(sel)(X;Pi) -> registry/evidence split -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Lam_* descendants denote closure/readout descendants of the lawful split only.
+  They are not P_lambdacdm and they are not a cosmological dark-energy label.
+  The imported cosmology packet remains P_lambdacdm.
+
+NEW DESCENDANTS:
+  q_H0_shell_live
+    q_{H_0,j}^{live}(X;Pi;W_H0^ext) = (beta_z^gen G_{H_0,j}^{ray}(X;Pi)) / (alpha_z^gen B_{H_0,j}^{ray}(X;Pi) + beta_z^gen G_{H_0,j}^{ray}(X;Pi))
+    meaning: shellwise H0 gradient-share witness derived from the current ray-law bridge
+  q_H0_live
+    q_{H_0}^{live}(X;Pi;W_H0^ext) = sum_j omega_j^{H_0} q_{H_0,j}^{live}(X;Pi;W_H0^ext)
+    meaning: weighted H0 survey-facing q driver
+  q_Q_live
+    q_Q^{live}(X;Pi;W_H0^ext) = q_{H_0}^{live}(X;Pi;W_H0^ext)
+    meaning: the selector law receives q from H0 gradient pressure rather than constants fitting
+  Lam_eff_live_read
+    Lam_eff^{live-read}(X;Pi;W_H0^ext) = 11 / (4 + q_Q^{live}(X;Pi;W_H0^ext))
+    meaning: live Lam descendant driven by survey-facing q
+  chi_pe_H0_live
+    chi_{p/e}^{H_0-live}(O_pe;X;Pi;W_H0^ext,W_pe^ext) = Proj_[0,1]((W_pe^ext - I_pe_clean_face(X;Pi)) / (I_pe_eff_face(q_Q^{live}) - I_pe_clean_face(X;Pi)))
+    meaning: inherited p/e selector law with H0-driven q input
+
+NEW LAWS:
+  H0GradientSeedsQDriver
+    q_Q^{live} descends from H0 pair/residue shell readout, not from constants fitting
+  RaylawStructuralSupportRequired
+    StructuralScore_{H_0}^{ray} = 1
+  QDriverPositiveAndAdmissible
+    0 < q_Q^{live} <= 1 and 0 <= chi_{p/e}^{H_0-live} <= 1
+  AlphaBoundaryUnaffected
+    chi_alpha(O_alpha;X;Pi | Orientation_ext) = 0
+  ScopeLimitedToH0Witness
+    q_Q^{live} is currently seated from H0 witness only; S8 and baryon q witnesses remain open
+  NoLambdaCDMCollapse
+    Lam_* != P_lambdacdm
+
+FORCING_RESIDUE: rho_q_driver_family_scope
+OPEN_OBLIGATION: O_epoch5_multi_lane_q_driver_extension
+CAUSAL_HISTORY_MODE: system_necessary_h0_gradient_q_driver_refinement
+DOMINANT_SECTOR: survey_constants_bridge
+TOP_MISMATCHES: q_family_not_closed, S8_q_driver_not_seated, baryon_q_driver_not_seated, Lam_to_LambdaCDM_collapse_risk
+
+RECOVERY:
+  Pi_parent(K_v0_21) = K_v0_20 on the admissible parent domain
+  Delete(ObservableQLiveDriverRefinement_v0_1) => selector policy collapses back to a q-open branch law without a survey-derived live driver
+  Sel_obs remains seated; q_obs_live becomes the lawful survey-facing q witness feeding the selector law.

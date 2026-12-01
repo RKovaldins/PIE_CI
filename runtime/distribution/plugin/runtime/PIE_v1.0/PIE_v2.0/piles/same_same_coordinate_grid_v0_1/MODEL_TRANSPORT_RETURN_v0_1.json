@@ -1,0 +1,147 @@
+{
+  "schema": "pie-model-transport-return-v0.1",
+  "scope": "SUPPORTED_V35_REFERENCE_AND_TYPED_DEVELOPMENT_DOMAIN",
+  "protected": {
+    "owner": "PIEplugin.BRAIN",
+    "tool": "pie-plugin-solver",
+    "index": 0,
+    "source": "# Owner: PIEplugin.BRAIN; supported protected projection, not all core laws\r\n# source: C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/core/TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt sha256=ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a\r\n# source: C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/operators/pie_main_operator_v1_14.py sha256=c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5\r\nfrom z3 import Solver, sat\r\nsolver = Solver()\r\nfrom z3 import Bool, Int, Implies, Not, Or\r\ncandidate_is_meta = Bool('candidate_is_meta')\r\ncandidate_route = Int('candidate_route')\r\ncandidate_is_description = Bool('candidate_is_description')\r\ncandidate_has_actual_return = Bool('candidate_has_actual_return')\r\ncandidate_enacts_change = Bool('candidate_enacts_change')\r\nsolver.add(Implies(candidate_is_meta, candidate_route == 1))\r\nsolver.add(Implies(Not(candidate_is_meta), Or(candidate_route == 0, candidate_route == 2)))\r\nsolver.add(Implies(candidate_enacts_change, candidate_has_actual_return))\r\nsolver.add(Implies(candidate_is_description, Not(candidate_enacts_change)))\r\nvariables = {'candidate_is_meta': candidate_is_meta, 'candidate_route': candidate_route, 'candidate_is_description': candidate_is_description, 'candidate_has_actual_return': candidate_has_actual_return, 'candidate_enacts_change': candidate_enacts_change}\r\nif solver.check() == sat:\r\n    export_solution(solver=solver, variables=variables)\r\nelse:\r\n    export_solution(satisfiable=False, variables=variables)\n",
+    "startup_transport": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_system_solver_v0_1.py",
+    "actual_solve": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{'success': True, 'message': 'Model solved', 'status': 'success', 'output': ['Solution found.'], 'execution_time': 0.021004438400268555, 'satisfiable': True, 'values': {'candidate_is_meta': False, 'candidate_route': 2, 'candidate_is_description': True, 'candidate_has_actual_return': False, 'candidate_enacts_change': False}}"
+        }
+      ],
+      "isError": false
+    },
+    "fresh_process_recovery": {
+      "tested_processes": 2,
+      "actual_solve_checked": true,
+      "test": "Fin/codex_plugin_pie_host_v0_1/tests/test_pie_mcp_proxy_v0_1.py::test_protected_model_recovers_in_each_fresh_solver_process"
+    }
+  },
+  "domain": {
+    "owner": "PIEsolver.BRAIN",
+    "tool": "pie-solver",
+    "index": 51,
+    "parent_digest": "c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+    "parent_item_count": 51,
+    "parent_item_50": {
+      "content": [
+        {
+          "type": "text",
+          "text": "50 | # Append-only domain diagnostic. Does not replace bootstrap or promote core.\n# Sources and purpose: SOURCE_SNAPSHOT_v0_1.json and USER_PRESSURE_v0_1.md.\n# This checks the translated comparison/reuse/forcing boundaries, not a completed grid.\ngrid_route_admitted = Bool('coordinate_grid__route_admitted')\ngrid_result_certified = Bool('coordinate_grid__result_certified')\ngrid_result_witness = Bool('coordinate_grid__result_witness')\ngrid_hash_equal = Bool('coordinate_grid__hash_equal')\ngrid_equal_force = Bool('coordinate_grid__equal_force')\ngrid_equivalence_witness = Bool('coordinate_grid__equivalence_witness')\ngrid_common_face = Bool('coordinate_grid__common_face')\ngrid_transport_witness = Bool('coordinate_grid__transport_witness')\ngrid_pair_hessian_admitted = Bool('coordinate_grid__pair_hessian_admitted')\ngrid_within_lane_variance = Bool('coordinate_grid__within_lane_variance')\ngrid_lineage = Bool('coordinate_grid__lineage')\ngrid_runtime_participation = Bool('coordinate_grid__runtime_participation')\ngrid_global_basis_resolved = Bool('coordinate_grid__global_basis_resolved')\ngrid_global_transition_resolved = Bool('coordinate_grid__global_transition_resolved')\ngrid_implementation_complete = Bool('coordinate_grid__implementation_complete')\n\ngrid_laws = [\n    # lemma_cache.route_admission/admit: no world or implementation claim.\n    Implies(grid_result_certified, grid_result_witness),\n    # Ratio Construendi 7: content identity is not an asserted equal-force class.\n    Implies(grid_equal_force, grid_equivalence_witness),\n    # P_same_same_comparator / gauge atlas: admission before pair subtraction.\n    Implies(grid_pair_hessian_admitted, And(grid_common_face, grid_transport_witness)),\n    # Current user pressure: unconnected artifacts do not participate in runtime.\n    Implies(grid_runtime_participation, grid_lineage),\n    # Pile is a construction pressure; its global coordinate chart is not supplied.\n    Implies(grid_implementation_complete, And(grid_global_basis_resolved, grid_global_transition_resolved)),\n]\n\n# Leave the choice of global basis/metric free; do not choose it by SAT assignment.\nsolver.add(*grid_laws)\ngrid_tests = {}\nfor grid_test_name, grid_test_constraints, grid_expected in [\n    ('route_without_result', [grid_route_admitted, Not(grid_result_certified)], sat),\n    ('certification_without_witness', [grid_result_certified, Not(grid_result_witness)], unsat),\n    ('same_bytes_without_equal_force', [grid_hash_equal, Not(grid_equal_force)], sat),\n    ('variance_without_pair_admission', [grid_within_lane_variance, Not(grid_pair_hessian_admitted)], sat),\n    ('hessian_without_transport', [grid_pair_hessian_admitted, Not(grid_transport_witness)], unsat),\n    ('runtime_without_lineage', [grid_runtime_participation, Not(grid_lineage)], unsat),\n    ('unfinished_grid', [Not(grid_global_basis_resolved), Not(grid_implementation_complete)], sat),\n    ('complete_without_basis', [grid_implementation_complete, Not(grid_global_basis_resolved)], unsat),\n]:\n    grid_local_check = Solver()\n    grid_local_check.add(*grid_laws, *grid_test_constraints)\n    grid_observed = grid_local_check.check()\n    grid_tests[grid_test_name] = {'observed': str(grid_observed), 'expected': str(grid_expected)}\n    assert grid_observed == grid_expected, (grid_test_name, grid_observed)\n\n# Refinement: current applicability/necessity is not inferred from cache proximity.\n# These predicates are specification obligations, not asserted live witnesses.\nforce_dependencies_current = Bool('coordinate_grid__force_dependencies_current')\nforce_trace_discharged = Bool('coordinate_grid__force_trace_discharged')\nforce_transport_valid = Bool('coordinate_grid__force_transport_valid')\nforce_reuse_admitted = Bool('coordinate_grid__force_reuse_admitted')\nforce_necessity_claimed = Bool('coordinate_grid__force_necessity_claimed')\nforce_nonempty_fiber = Bool('coordinate_grid__force_nonempty_fiber')\nforce_consistent_premises = Bool('coordinate_grid__force_consistent_premises')\nforce_coverage_witness = Bool('coordinate_grid__force_coverage_witness')\nforce_single_witnessed_class = Bool('coordinate_grid__force_single_witnessed_class')\nforce_name_match = Bool('coordinate_grid__force_name_match')\nforce_known_realization = Bool('coordinate_grid__force_known_realization')\nforce_new_primitive_needed = Bool('coordinate_grid__force_new_primitive_needed')\nforce_composition_admitted = Bool('coordinate_grid__force_composition_admitted')\nforce_interface_witness = Bool('coordinate_grid__force_interface_witness')\nforce_laws = [\n    Implies(force_reuse_admitted, And(force_dependencies_current,\n                                    force_trace_discharged, force_transport_valid,\n                                    grid_lineage)),\n    Implies(force_necessity_claimed, And(force_nonempty_fiber,\n                                       force_consistent_premises,\n                                       force_coverage_witness,\n                                       force_single_witnessed_class)),\n    Implies(force_composition_admitted, force_interface_witness),\n]\nsolver.add(*force_laws)\nforce_tests = {}\nfor force_test_name, force_test_constraints, force_expected in [\n    ('name_match_not_force', [force_name_match, Not(force_necessity_claimed)], sat),\n    ('reuse_without_trace', [force_reuse_admitted, Not(force_trace_discharged)], unsat),\n    ('reuse_stale_dependencies', [force_reuse_admitted, Not(force_dependencies_current)], unsat),\n    ('reuse_without_transport', [force_reuse_admitted, Not(force_transport_valid)], unsat),\n    ('force_empty_fiber', [force_necessity_claimed, Not(force_nonempty_fiber)], unsat),\n    ('force_inconsistent_premises', [force_necessity_claimed, Not(force_consistent_premises)], unsat),\n    ('force_without_coverage', [force_necessity_claimed, Not(force_coverage_witness)], unsat),\n    ('distinct_survivors_not_one_class', [force_necessity_claimed, Not(force_single_witnessed_class)], unsat),\n    ('missing_trace_not_new_primitive', [force_known_realization, Not(force_trace_discharged), Not(force_new_primitive_needed)], sat),\n    ('composition_without_interface', [force_composition_admitted, Not(force_interface_witness)], unsat),\n    ('route_certificate_not_force', [grid_route_admitted, Not(force_necessity_claimed)], sat),\n]:\n    force_check = Solver()\n    force_check.add(*grid_laws, *force_laws, *force_test_constraints)\n    force_observed = force_check.check()\n    force_tests[force_test_name] = {'observed': str(force_observed), 'expected': str(force_expected)}\n    assert force_observed == force_expected, (force_test_name, force_observed)\n\n# A finite declared fiber exercises actual elimination and ablation, not only flags.\n# Candidate 1 supplies an arity-one response; candidate 2 supplies an arity-two\n# response. Only the arity obligation is modeled, not either physical mechanism.\nforce_candidate_arity = Int('coordinate_grid__example_candidate_arity')\nforce_example_basis = Or(force_candidate_arity == 1, force_candidate_arity == 2)\nfor force_test_name, force_test_constraints, force_expected in [\n    ('pair_demand_eliminates_unary', [force_candidate_arity == 2, force_candidate_arity == 1], unsat),\n    ('pair_demand_retains_binary', [force_candidate_arity == 2], sat),\n    ('ablate_pair_demand_restores_unary', [force_candidate_arity == 1], sat),\n]:\n    force_check = Solver()\n    force_check.add(force_example_basis, *force_test_constraints)\n    force_observed = force_check.check()\n    force_tests[force_test_name] = {'observed': str(force_observed), 'expected': str(force_expected)}\n    assert force_observed == force_expected, (force_test_name, force_observed)\n\nvariables.update({\n    'coordinate_grid__law_count': IntVal(len(grid_laws)),\n    'coordinate_grid__translation_checks': StringVal(str(grid_tests)),\n    'coordinate_grid__certificate_scope': StringVal('SOURCE_DERIVED_BOUNDARY_DIAGNOSTIC_NOT_GRID_CERTIFICATION'),\n    'coordinate_grid__pile': StringVal('same_same_coordinate_grid_v0_1'),\n    'coordinate_grid__forcing_law_count': IntVal(len(force_laws)),\n    'coordinate_grid__forcing_translation_checks': StringVal(str(force_tests)),\n    'coordinate_grid__check_count': IntVal(len(grid_tests) + len(force_tests)),\n    'coordinate_grid__forcing_scope': StringVal('SPECIFICATION_AND_FINITE_ARITY_DIAGNOSTIC_NOT_LIVE_FORCING_MAP'),\n})\nif solver.check() == sat:\n    export_solution(solver=solver, variables=variables)\nelse:\n    export_solution(satisfiable=False, variables=variables)\n"
+        }
+      ],
+      "isError": false
+    },
+    "model_record": {
+      "owner": "PIEsolver.BRAIN",
+      "parent": "ec8a822f8a4b9dd1547ae834835cbdeff11dbd904b199cfc3623efa80057c9f1",
+      "request": {
+        "scope": "pilot_incremental_atlas",
+        "gauge": "exact_source_binding",
+        "invariant": "retained unaffected ancestry",
+        "variables": {
+          "inputs": "Int",
+          "affected": "Int",
+          "history_preserved": "Bool"
+        },
+        "field": [],
+        "formal": [
+          {
+            "expression": {
+              "op": "eq",
+              "args": [
+                {
+                  "var": "inputs"
+                },
+                1
+              ]
+            },
+            "source": {
+              "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\request-inputs.json",
+              "sha256": "5e9324be43bec20bdaa730dc683992cd7ae097e91f9667c8005c98479a41c22c"
+            }
+          }
+        ],
+        "context": [],
+        "unencoded_residue": [],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "history_preserved"
+            },
+            true
+          ]
+        },
+        "alternative_ids": [
+          "pilot::incremental_atlas"
+        ],
+        "candidate": {
+          "level": "process",
+          "route": "Sort_2",
+          "description_only": false,
+          "enacts_change": false
+        },
+        "coverage": {
+          "complete": true,
+          "boundary": "this single declared source-bound pilot capability, not every possible tool",
+          "source": {
+            "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\request-inputs.json",
+            "sha256": "5e9324be43bec20bdaa730dc683992cd7ae097e91f9667c8005c98479a41c22c"
+          }
+        }
+      },
+      "domain_model": {
+        "premises": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun inputs () Int)\n(assert\n (= 1 inputs))\n(check-sat)\n",
+        "goal": "history_preserved == True"
+      },
+      "system_model": {
+        "satisfiable": true,
+        "system_smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun candidate_route () Int)\n(declare-fun candidate_is_meta () Bool)\n(declare-fun candidate_has_actual_return () Bool)\n(declare-fun candidate_enacts_change () Bool)\n(declare-fun candidate_is_description () Bool)\n(assert\n (let (($x11 (= candidate_route 1)))\n (=> candidate_is_meta $x11)))\n(assert\n (let (($x30 (not candidate_is_meta)))\n (=> $x30 (or (= candidate_route 0) (= candidate_route 2)))))\n(assert\n (=> candidate_enacts_change candidate_has_actual_return))\n(assert\n (let (($x40 (not candidate_enacts_change)))\n (=> candidate_is_description $x40)))\n(assert\n (= candidate_is_meta false))\n(assert\n (= candidate_route 0))\n(assert\n (= candidate_is_description false))\n(assert\n (= candidate_has_actual_return false))\n(assert\n (= candidate_enacts_change false))\n(check-sat)\n"
+      }
+    },
+    "source": "# Owner: PIEsolver.BRAIN; append-only current typed domain; preserves older bootstrap\nfrom z3 import parse_smt2_string, Const, substitute\nfrom z3.z3util import get_vars\npie_forcing_raw = parse_smt2_string(\"; benchmark generated from python API\\n(set-info :status unknown)\\n(declare-fun inputs () Int)\\n(assert\\n (= 1 inputs))\\n(check-sat)\\n\")\npie_forcing_vars = {value.get_id():value for row in pie_forcing_raw for value in get_vars(row)}\npie_forcing_substitutions = [(value,Const('development::forcing_v35::'+str(value),value.sort())) for value in pie_forcing_vars.values()]\nsolver.add(*[substitute(row,*pie_forcing_substitutions) for row in pie_forcing_raw])\nvariables.update({str(target): target for _, target in pie_forcing_substitutions})\nif solver.check() == sat:\n    export_solution(solver=solver, variables=variables)\nelse:\n    export_solution(satisfiable=False, variables=variables)\n",
+    "actual_solve": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{'success': True, 'message': 'Model solved', 'status': 'success', 'output': ['Solution found.'], 'execution_time': 0.13402986526489258, 'satisfiable': True, 'values': {'pie_payload_digest': '\"fcfbf37e74edafe2bcad05076bb7d98e714a1c09eaab2d37c2c8d8c6d06292da\"', 'conjugacy_readout_present': True, 'compiled_Cat_reality': True, 'compiled_E_face_I': True, 'compiled_Faith_transport_I': True, 'compiled_I_X_reality': True, 'compiled_I_act': True, 'compiled_I_caus': True, 'compiled_I_cons': True, 'compiled_I_cov': True, 'compiled_I_diss': True, 'compiled_I_ent': True, 'compiled_I_erase': True, 'compiled_I_gen': True, 'compiled_I_obs': True, 'compiled_I_prob': True, 'compiled_I_reality': True, 'compiled_I_stab': True, 'compiled_InvOK': True, 'compiled_OperatorOwnership': True, 'compiled_PiXPi_reality': True, 'compiled_Pi_star_I': True, 'compiled_QXQ_reality': True, 'compiled_RealityOK': True, 'compiled_Render_reality': True, 'compiled_Route_1_Audit intake': True, 'compiled_Route_2_Build reality face category': True, 'compiled_Route_3_Canonical reality selection': True, 'compiled_Route_4_Reality all-split': True, 'compiled_Route_5_Mode selection': True, 'compiled_Route_6_Transport and faithful non-erasure': True, 'compiled_Route_7_Render with coupling': True, 'compiled_Route_8_Close or carry residue': True, 'compiled_Route_reality': True, 'compiled_SelfProjectionPrimitive': True, 'compiled_Transport_reality': True, 'compiled_rho_I': True, 'pie_round_trip_accounted': True, 'I_cov': True, 'delta_S': 0.0, 'delta2_S': 0.0, 'stability_mode': 0, 'divergence_J': 0.0, 'v_signal': 0.0, 'c': 1.0, 'probability_total': 1.0, 'entropy_rate': 0.0, 'free_energy_rate': 0.0, 'erase_energy': 0.0, 'H_int': 0.0, 'transferred_readout': False, 'Faith_transport_I': True, 'RealityOK': True, 'Pi_star_I': 'PIE_Projector!val!0', 'PiXPi_reality': True, 'I_X_reality': True, 'QXQ_reality': True, 'Render_reality': False, 'Transport_reality': True, 'Close_I': True, 'rho_I': False, 'anchor_Lambda': 2.75, 'anchor_beta': 0.016666666666666666, 'anchor_zeta': 1.4142135623730951, 'Witness_count': 10, 'Internal_close': True, 'Readable_close': False, 'readout_residue': True, 'coordinate_grid__law_count': 5, 'coordinate_grid__translation_checks': '\"{\\'route_without_result\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'certification_without_witness\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'same_bytes_without_equal_force\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'variance_without_pair_admission\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'hessian_without_transport\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'runtime_without_lineage\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'unfinished_grid\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'complete_without_basis\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}}\"', 'coordinate_grid__certificate_scope': '\"SOURCE_DERIVED_BOUNDARY_DIAGNOSTIC_NOT_GRID_CERTIFICATION\"', 'coordinate_grid__pile': '\"same_same_coordinate_grid_v0_1\"', 'coordinate_grid__forcing_law_count': 3, 'coordinate_grid__forcing_translation_checks': '\"{\\'name_match_not_force\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'reuse_without_trace\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'reuse_stale_dependencies\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'reuse_without_transport\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'force_empty_fiber\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'force_inconsistent_premises\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'force_without_coverage\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'distinct_survivors_not_one_class\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'missing_trace_not_new_primitive\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'composition_without_interface\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'route_certificate_not_force\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'pair_demand_eliminates_unary\\': {\\'observed\\': \\'unsat\\', \\'expected\\': \\'unsat\\'}, \\'pair_demand_retains_binary\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}, \\'ablate_pair_demand_restores_unary\\': {\\'observed\\': \\'sat\\', \\'expected\\': \\'sat\\'}}\"', 'coordinate_grid__check_count': 22, 'coordinate_grid__forcing_scope': '\"SPECIFICATION_AND_FINITE_ARITY_DIAGNOSTIC_NOT_LIVE_FORCING_MAP\"', 'development::forcing_v35::inputs': 1}}"
+        }
+      ],
+      "isError": false
+    },
+    "actual_monitor": {
+      "revision": 3,
+      "last_solved_revision": 3,
+      "solved_current_revision": true,
+      "item_count": 52,
+      "total_chars": 549567,
+      "max_item_chars": 54240,
+      "bootstrap_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+      "current_digest": "a51ca0c8868f71b3446dab0ad5c30c20119558d4583144288537019755f35ade",
+      "bootstrap_unchanged": false,
+      "changed_indices": [
+        50,
+        51
+      ],
+      "solve_status": "success",
+      "solve_time_seconds": 0.13402986526489258,
+      "satisfiable": true
+    }
+  },
+  "boundary": "The legacy standalone MCP store and the backend's durable per-domain SMT heads are distinct. This replay binds their current typed projection; it does not promote a new standalone bootstrap or claim all core laws are compiled.",
+  "coverage": {
+    "protected_core_projection": [
+      "process/meta routing",
+      "description does not enact",
+      "enactment requires actual return"
+    ],
+    "not_all_core_laws": true,
+    "domain_scope": "namespaced actual premise constraints; goal remains a tested return obligation, not an asserted premise"
+  }
+}

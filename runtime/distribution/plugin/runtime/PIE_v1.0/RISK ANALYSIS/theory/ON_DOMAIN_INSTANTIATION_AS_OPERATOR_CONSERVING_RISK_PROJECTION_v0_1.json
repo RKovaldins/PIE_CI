@@ -1,0 +1,37 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "parent_theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "status": "CYCLE_0009_EXECUTABLE_VALIDATION_PASSED",
+  "domain_scope": "three_structurally_distinct_domain_instantiations",
+  "claims": [
+    "operator_interface_conservation",
+    "domain_fact_noncollapse",
+    "typed_input_debt",
+    "source_provenance_recoverability",
+    "domain_representation_invariance"
+  ],
+  "nonclaims": [
+    "operational_completeness",
+    "medical_or_engineering_authorization",
+    "financing_or_legal_advice",
+    "calibrated_likelihood",
+    "control_effectiveness",
+    "cross_domain_risk_ranking"
+  ],
+  "required_controls": [
+    "three_domain_closure",
+    "owner_signature_conservation",
+    "domain_profile_separation",
+    "domain_order_permutation_invariance",
+    "unknown_invariant_target_rejection",
+    "missing_source_rejection",
+    "false_input_seating_rejection",
+    "global_ranking_overclaim_rejection"
+  ],
+  "validation_artifacts": {
+    "runner": "runner/run_risk_analysis_cycle_0009_v0_1.py",
+    "summary": "runs/cycle_0009/cycle_summary.json",
+    "result": "PASS"
+  }
+}

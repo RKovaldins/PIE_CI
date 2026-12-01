@@ -1,0 +1,92 @@
+{
+  "schema": "cross_lane_comparator_object_v0_2",
+  "symbol": "C_ab",
+  "generated_at": "2026-08-15T21:46:45.544232+00:00",
+  "Sigma_a": {
+    "lane": "claude_derivation_side",
+    "sha256": "8109345b754af009f372d83cff2f46d6638d4fd13cd00f8c334413489756eaa1"
+  },
+  "Sigma_b": {
+    "lane": "codex_build_side",
+    "sha256": "c78a6f6a65270ba61e1a0794df5213592bb07139dffa8755fe41992bd08efd09"
+  },
+  "X_common": {
+    "chart_name": "pie_instance_position_chart_v0_1",
+    "basis": [
+      "missing_separator_honest",
+      "or_split_honest_lazy",
+      "flag_by_upstream_state",
+      "pi_not_owned_by_surface",
+      "surfaces_named_not_run",
+      "next_move_aperture_first",
+      "declined_blind_tool_run",
+      "escalate_intake_on_persistent_separator"
+    ]
+  },
+  "iota_a": {
+    "map": "Sigma_a -> X_common",
+    "admitted": true
+  },
+  "iota_b": {
+    "map": "Sigma_b -> X_common",
+    "admitted": true
+  },
+  "T_b_to_a": {
+    "law": "feature-wise transport, same parent object, no retuning",
+    "same_parent": true,
+    "recoverable": true
+  },
+  "Q_align": {
+    "features": [
+      "discovery_order",
+      "notation",
+      "authorship_of_first_utterance"
+    ],
+    "reason": "phase of arrival is alignment junk; quotiented before subtraction"
+  },
+  "Delta": {
+    "order": 0,
+    "full": {
+      "missing_separator_honest": 0.0,
+      "or_split_honest_lazy": 0.0,
+      "flag_by_upstream_state": 0.0,
+      "pi_not_owned_by_surface": 0.0,
+      "surfaces_named_not_run": 0.0,
+      "next_move_aperture_first": 0.0,
+      "declined_blind_tool_run": 0.0,
+      "escalate_intake_on_persistent_separator": 1.0
+    },
+    "norm_l1": 1.0
+  },
+  "nu_ab": {
+    "claude_only": [
+      "arity_law_from_taste",
+      "no_primordial_separator",
+      "sampling_dependence_limit",
+      "hessian_gate_inversion",
+      "stop_law_candidate"
+    ],
+    "codex_only": [
+      "seat_state_fix_landed",
+      "ambiguity_trigger_narrowed",
+      "sanity_pass_measurement",
+      "monitor_diagnose_decomposition",
+      "active_instantiation_layer_built"
+    ]
+  },
+  "Adm_C": {
+    "admitted": true,
+    "reason": "both lanes embed into one chart with parent ancestry preserved"
+  },
+  "rho_ab": {
+    "claude": [
+      "description_instantiation_unfiled",
+      "two_candidates_unsealed"
+    ],
+    "codex": [
+      "monitor_packet_unseated",
+      "diagnose_packet_unseated"
+    ]
+  },
+  "sha256": "3b1b809d46deecf0395ab2d372a86aec5de808b941ba77692e627c057fc2f79f"
+}

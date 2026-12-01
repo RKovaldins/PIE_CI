@@ -1,0 +1,640 @@
+{
+  "schema": "cross_lane_comparator_object_v0_2",
+  "symbol": "C_ab",
+  "Sigma_a": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\SIGMA_REFINED_PLAN_v0_1.json",
+    "sha256": "d1729bb7f300454776be21fa2ea050390ce19e5b97fff6f9258de6c6fdc99f8b",
+    "probe_sha256": "43ca5c520ec16ce00d7e0f1b8aefc66240bc4afd747332e17ebe8ace66c78136",
+    "lane": "refined_plan",
+    "compare_state": {
+      "kind": "SPECIFICATION_STRUCTURE_NOT_IMPLEMENTATION",
+      "epoch": 5
+    },
+    "core_state": {
+      "parent_pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+      "document_sha256": "f82478592bef8f7b70536c7482df0a5fa5575bd6d9ecb009cc44e8a191bbd888"
+    },
+    "state_diagnostics": {
+      "units": 39
+    },
+    "residue_state": {
+      "external_pressure": [
+        "construction obligations require implementation"
+      ],
+      "next_seed": [],
+      "typed_residue_remaining": [
+        "Program execution and world consequences are not observed by this specification-incidence comparison.",
+        "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+        "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+      ]
+    },
+    "input_payload": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\REFINED_IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "f82478592bef8f7b70536c7482df0a5fa5575bd6d9ecb009cc44e8a191bbd888"
+    },
+    "witness_artifacts": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+    ],
+    "source_paths": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\REFINED_IMPLEMENTATION_PLAN_v0_1.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+    ]
+  },
+  "Sigma_b": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\SIGMA_INITIAL_PILE_v0_1.json",
+    "sha256": "d2bc2174b247cb12547a96b88663bc2ad165ffd815556548f9b4b21a108b3de9",
+    "probe_sha256": "99a764dcbcd3901351ca419963cfc780d5ca0f9e5116ea4615a5686a539e01ac",
+    "lane": "initial_pile",
+    "compare_state": {
+      "kind": "SPECIFICATION_STRUCTURE_NOT_IMPLEMENTATION",
+      "epoch": 5
+    },
+    "core_state": {
+      "parent_pile_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274",
+      "document_sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+    },
+    "state_diagnostics": {
+      "units": 31
+    },
+    "residue_state": {
+      "external_pressure": [
+        "construction obligations require implementation"
+      ],
+      "next_seed": [],
+      "typed_residue_remaining": [
+        "Program execution and world consequences are not observed by this specification-incidence comparison.",
+        "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+        "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+      ]
+    },
+    "input_payload": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\initial_pile_v0_1.json",
+      "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+    },
+    "witness_artifacts": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+    ],
+    "source_paths": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\initial_pile_v0_1.json",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json"
+    ]
+  },
+  "iota_a": {
+    "name": "iota_a",
+    "map": "Sigma_a -> X_common (+ side-face carry)",
+    "source_sigma_sha256": "d1729bb7f300454776be21fa2ea050390ce19e5b97fff6f9258de6c6fdc99f8b",
+    "source_probe_sha256": "43ca5c520ec16ce00d7e0f1b8aefc66240bc4afd747332e17ebe8ace66c78136",
+    "admitted": true
+  },
+  "iota_b": {
+    "name": "iota_b",
+    "map": "Sigma_b -> X_common (+ side-face carry)",
+    "source_sigma_sha256": "d2bc2174b247cb12547a96b88663bc2ad165ffd815556548f9b4b21a108b3de9",
+    "source_probe_sha256": "99a764dcbcd3901351ca419963cfc780d5ca0f9e5116ea4615a5686a539e01ac",
+    "admitted": true
+  },
+  "X_common": {
+    "chart_name": "source_linked_contract_incidence_over_initial_pile_residents_v0_1",
+    "basis": [
+      "K_history",
+      "K_zoo",
+      "K_lineage",
+      "K_cache",
+      "K_hessian",
+      "K_comparison",
+      "K_forcing",
+      "document_kind",
+      "plan_interface::I_request_field",
+      "plan_interface::I_admission_effect",
+      "plan_interface::I_coordinate_trace",
+      "plan_interface::I_part_glue",
+      "plan_interface::I_system_domain",
+      "plan_interface::I_gap_generation",
+      "plan_interface::I_chart_curvature",
+      "plan_interface::I_return_schedule",
+      "plan_interface::I_change_restart",
+      "plan_interface::I_install_witness",
+      "pile_constituent::C_request",
+      "pile_constituent::C_ratio",
+      "pile_constituent::C_gauge",
+      "pile_constituent::C_zoo_packet",
+      "pile_constituent::C_zoo_comparator",
+      "pile_constituent::C_zoo_index",
+      "pile_constituent::C_zoo_pile",
+      "pile_constituent::C_zoo_ledger",
+      "pile_constituent::C_staged_atlas",
+      "pile_constituent::C_staged_receipt",
+      "pile_constituent::C_runtime_atlas",
+      "pile_constituent::C_atlas_cli",
+      "pile_constituent::C_sort2",
+      "pile_constituent::C_sort_exact",
+      "pile_constituent::C_cache",
+      "pile_constituent::C_assistant",
+      "pile_constituent::C_cache_readme",
+      "pile_constituent::C_cache_tests",
+      "pile_constituent::C_cross_tool",
+      "pile_constituent::C_cross_comparator",
+      "pile_constituent::C_cross_receipt",
+      "pile_constituent::C_response_tool",
+      "pile_constituent::C_lane_arity",
+      "pile_constituent::C_rank_atlas",
+      "pile_constituent::C_physics_atlas",
+      "pile_constituent::C_sector_atlas",
+      "pile_constituent::C_field_atlas",
+      "pile_constituent::C_inventory",
+      "pile_constituent::C_runtime_status",
+      "pile_constituent::C_forcing_request",
+      "pile_constituent::C_forcing_spec"
+    ],
+    "common_features": [
+      "K_history",
+      "K_zoo",
+      "K_lineage",
+      "K_cache",
+      "K_hessian",
+      "K_comparison",
+      "K_forcing",
+      "document_kind"
+    ],
+    "substantive_features": [
+      "K_history",
+      "K_zoo",
+      "K_lineage",
+      "K_cache",
+      "K_hessian",
+      "K_comparison",
+      "K_forcing"
+    ],
+    "user_only_features": [
+      "plan_interface::I_request_field",
+      "plan_interface::I_admission_effect",
+      "plan_interface::I_coordinate_trace",
+      "plan_interface::I_part_glue",
+      "plan_interface::I_system_domain",
+      "plan_interface::I_gap_generation",
+      "plan_interface::I_chart_curvature",
+      "plan_interface::I_return_schedule",
+      "plan_interface::I_change_restart",
+      "plan_interface::I_install_witness"
+    ],
+    "nouser_only_features": [
+      "pile_constituent::C_request",
+      "pile_constituent::C_ratio",
+      "pile_constituent::C_gauge",
+      "pile_constituent::C_zoo_packet",
+      "pile_constituent::C_zoo_comparator",
+      "pile_constituent::C_zoo_index",
+      "pile_constituent::C_zoo_pile",
+      "pile_constituent::C_zoo_ledger",
+      "pile_constituent::C_staged_atlas",
+      "pile_constituent::C_staged_receipt",
+      "pile_constituent::C_runtime_atlas",
+      "pile_constituent::C_atlas_cli",
+      "pile_constituent::C_sort2",
+      "pile_constituent::C_sort_exact",
+      "pile_constituent::C_cache",
+      "pile_constituent::C_assistant",
+      "pile_constituent::C_cache_readme",
+      "pile_constituent::C_cache_tests",
+      "pile_constituent::C_cross_tool",
+      "pile_constituent::C_cross_comparator",
+      "pile_constituent::C_cross_receipt",
+      "pile_constituent::C_response_tool",
+      "pile_constituent::C_lane_arity",
+      "pile_constituent::C_rank_atlas",
+      "pile_constituent::C_physics_atlas",
+      "pile_constituent::C_sector_atlas",
+      "pile_constituent::C_field_atlas",
+      "pile_constituent::C_inventory",
+      "pile_constituent::C_runtime_status",
+      "pile_constituent::C_forcing_request",
+      "pile_constituent::C_forcing_spec"
+    ]
+  },
+  "T_b_to_a": {
+    "name": "T_b_to_a",
+    "law": "Source-witnessed resident-ID transport; exact shared labels/units; declaration incidence only",
+    "direction": "b_to_a",
+    "same_parent": true,
+    "same_child": false,
+    "recoverable": true
+  },
+  "alpha": {
+    "name": "alpha_cmp",
+    "disclosure_order": [
+      "weak",
+      "medium",
+      "strong"
+    ],
+    "weak_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\TRANSFER_WEAK_v0_1.json",
+    "medium_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\TRANSFER_MEDIUM_v0_1.json",
+    "strong_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\manual_plan_comparison_0001\\TRANSFER_STRONG_v0_1.json",
+    "substantive_mask": [
+      "K_history",
+      "K_zoo",
+      "K_lineage",
+      "K_cache",
+      "K_hessian",
+      "K_comparison",
+      "K_forcing"
+    ],
+    "do_not_rule": [
+      "Do not reinterpret declaration-incidence curvature as execution quality, semantic completeness or physical curvature."
+    ]
+  },
+  "Q_align": {
+    "name": "Q_align",
+    "features": [
+      "document_kind"
+    ],
+    "delta": {
+      "document_kind": 1.0
+    },
+    "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+  },
+  "Delta": {
+    "name": "Delta_ab",
+    "order": 0,
+    "carrier": "source-linked declaration-incidence delta",
+    "full": {
+      "K_history": 8.0,
+      "K_zoo": 0.0,
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_hessian": -1.0,
+      "K_comparison": 8.0,
+      "K_forcing": 32.0,
+      "document_kind": 1.0
+    },
+    "substantive": {
+      "K_history": 8.0,
+      "K_zoo": 0.0,
+      "K_lineage": 18.0,
+      "K_cache": 20.0,
+      "K_hessian": -1.0,
+      "K_comparison": 8.0,
+      "K_forcing": 32.0
+    },
+    "sector_blocks": {
+      "E_grid": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_comparison": 8.0
+      },
+      "E_curvature": {
+        "K_zoo": 0.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0
+      },
+      "E_reuse": {
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0
+      },
+      "E_pressure": {
+        "K_history": 8.0,
+        "K_cache": 20.0
+      },
+      "E_force": {
+        "K_forcing": 32.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_comparison": 8.0
+      },
+      "E_composition": {
+        "K_forcing": 32.0,
+        "K_lineage": 18.0,
+        "K_history": 8.0
+      }
+    },
+    "group_norms": {
+      "E_grid": 21.2602916254693,
+      "E_curvature": 8.06225774829855,
+      "E_reuse": 42.567593307585526,
+      "E_pressure": 21.540659228538015,
+      "E_force": 42.567593307585526,
+      "E_composition": 37.57658845611187
+    },
+    "top_substantive_features": [
+      "K_forcing",
+      "K_cache",
+      "K_lineage",
+      "K_history",
+      "K_comparison"
+    ]
+  },
+  "rho_ab": {
+    "user_external_pressure": [
+      "construction obligations require implementation"
+    ],
+    "user_next_seed": [],
+    "no_user_typed_residue": [
+      "Program execution and world consequences are not observed by this specification-incidence comparison.",
+      "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+      "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+    ],
+    "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+  },
+  "nu_ab": {
+    "user_only_features": [
+      "plan_interface::I_request_field",
+      "plan_interface::I_admission_effect",
+      "plan_interface::I_coordinate_trace",
+      "plan_interface::I_part_glue",
+      "plan_interface::I_system_domain",
+      "plan_interface::I_gap_generation",
+      "plan_interface::I_chart_curvature",
+      "plan_interface::I_return_schedule",
+      "plan_interface::I_change_restart",
+      "plan_interface::I_install_witness"
+    ],
+    "no_user_only_features": [
+      "pile_constituent::C_request",
+      "pile_constituent::C_ratio",
+      "pile_constituent::C_gauge",
+      "pile_constituent::C_zoo_packet",
+      "pile_constituent::C_zoo_comparator",
+      "pile_constituent::C_zoo_index",
+      "pile_constituent::C_zoo_pile",
+      "pile_constituent::C_zoo_ledger",
+      "pile_constituent::C_staged_atlas",
+      "pile_constituent::C_staged_receipt",
+      "pile_constituent::C_runtime_atlas",
+      "pile_constituent::C_atlas_cli",
+      "pile_constituent::C_sort2",
+      "pile_constituent::C_sort_exact",
+      "pile_constituent::C_cache",
+      "pile_constituent::C_assistant",
+      "pile_constituent::C_cache_readme",
+      "pile_constituent::C_cache_tests",
+      "pile_constituent::C_cross_tool",
+      "pile_constituent::C_cross_comparator",
+      "pile_constituent::C_cross_receipt",
+      "pile_constituent::C_response_tool",
+      "pile_constituent::C_lane_arity",
+      "pile_constituent::C_rank_atlas",
+      "pile_constituent::C_physics_atlas",
+      "pile_constituent::C_sector_atlas",
+      "pile_constituent::C_field_atlas",
+      "pile_constituent::C_inventory",
+      "pile_constituent::C_runtime_status",
+      "pile_constituent::C_forcing_request",
+      "pile_constituent::C_forcing_spec"
+    ],
+    "quotient_features": [
+      "document_kind"
+    ],
+    "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+  },
+  "Adm_C": {
+    "name": "Adm_C",
+    "admitted": true,
+    "reason": "lawful embeddings into one common chart exist and parent ancestry is preserved"
+  },
+  "R_C": {
+    "name": "R_C",
+    "recoverable_fields": [
+      "Sigma_a",
+      "Sigma_b",
+      "iota_a",
+      "iota_b",
+      "T_b_to_a",
+      "alpha_cmp",
+      "Q_align"
+    ],
+    "recoverable": true
+  },
+  "W_C": {
+    "name": "W_C",
+    "compare_receipt_sha256": "72da542fcbb7ea0fa159067e53f70bf2dc9a6deca5f782ecc780b22beb69a663",
+    "transfer_receipt_sha256": "83d1a7acb047f4eab667db5086c67def0cb77852d36ee7964961aacd827e9d8c",
+    "same_parent": true,
+    "same_child_false": true,
+    "alignment_declared": true,
+    "substantive_mask_declared": true,
+    "deletion_leaves_residue": true,
+    "weak_instruction_preserved": true
+  },
+  "ChartInvariant_C": {
+    "name": "ChartInvariant_C",
+    "law": "D_ab^C ~_gen D_ab^Cprime after lawful transport and quotient",
+    "status": "declared_not_yet_stressed_on_new_pair",
+    "residue_if_fail": "rho_chart"
+  },
+  "Audit_C": {
+    "name": "Audit_C",
+    "target": "Audit(S_a,S_b,C_ab,D_ab)",
+    "mode": "reflexive_comparator_audit"
+  },
+  "manual_binding": {
+    "user_port": "refined_plan",
+    "no_user_port": "initial_pile",
+    "labels": {
+      "K_history": "history",
+      "K_zoo": "zoo",
+      "K_lineage": "lineage",
+      "K_cache": "cache",
+      "K_hessian": "hessian",
+      "K_comparison": "comparison",
+      "K_forcing": "forcing"
+    },
+    "incidence_a": {
+      "K_history": [
+        "F_A9",
+        "F_P2",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_generation",
+        "F_lifecycle",
+        "F_provenance",
+        "F_stop",
+        "F_target",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule"
+      ],
+      "K_zoo": [
+        "F_P5",
+        "F_provenance",
+        "I_chart_curvature",
+        "I_request_field"
+      ],
+      "K_lineage": [
+        "F_A2",
+        "F_A4",
+        "F_A6",
+        "F_A8",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_deployment",
+        "F_provenance",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue"
+      ],
+      "K_cache": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_deployment",
+        "F_generation",
+        "F_lifecycle",
+        "F_static",
+        "F_stop",
+        "F_target",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_return_schedule"
+      ],
+      "K_hessian": [
+        "F_A7",
+        "F_P5",
+        "I_chart_curvature"
+      ],
+      "K_comparison": [
+        "F_A3",
+        "F_A7",
+        "F_P2",
+        "F_P3",
+        "F_P5",
+        "F_P7",
+        "F_models",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_system_domain"
+      ],
+      "K_forcing": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A3",
+        "F_A4",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P5",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_generation",
+        "F_lifecycle",
+        "F_models",
+        "F_static",
+        "F_stop",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule",
+        "I_system_domain"
+      ]
+    },
+    "incidence_b": {
+      "K_history": [
+        "C_field_atlas",
+        "C_inventory",
+        "C_physics_atlas",
+        "C_rank_atlas",
+        "C_request",
+        "C_sector_atlas",
+        "C_staged_atlas",
+        "C_staged_receipt"
+      ],
+      "K_zoo": [
+        "C_zoo_index",
+        "C_zoo_ledger",
+        "C_zoo_packet",
+        "C_zoo_pile"
+      ],
+      "K_lineage": [
+        "C_atlas_cli",
+        "C_ratio",
+        "C_runtime_atlas",
+        "C_sort2",
+        "C_sort_exact"
+      ],
+      "K_cache": [
+        "C_assistant",
+        "C_cache",
+        "C_cache_readme",
+        "C_cache_tests",
+        "C_runtime_status"
+      ],
+      "K_hessian": [
+        "C_cross_receipt",
+        "C_cross_tool",
+        "C_lane_arity",
+        "C_response_tool"
+      ],
+      "K_comparison": [
+        "C_cross_comparator",
+        "C_gauge",
+        "C_zoo_comparator"
+      ],
+      "K_forcing": [
+        "C_forcing_request",
+        "C_forcing_spec"
+      ]
+    },
+    "scope": {
+      "chart": "source_linked_contract_incidence_over_initial_pile_residents_v0_1",
+      "axes": "Exact initial-pile resident IDs, labels and meanings; no new word embedding or global metric.",
+      "pile_value": "For each resident, count unique constituent IDs explicitly mapped to it in the frozen initial pile.",
+      "plan_value": "For each resident, count distinct manual constructive-face/interface IDs explicitly bound to it in this artifact.",
+      "value_unit": "source-linked contract-bearing structural unit incidence; not evidentiary rank, truth, completeness, progress or implementation quality",
+      "manual_relations": "All plan-to-resident bindings are visible semantic interpretation witnesses from this manual pass, not automatic entailment or pre-existing measured facts.",
+      "coupling_sectors": "Initial-pile hyperedge memberships induce the resident-axis sectors; preserve their exact IDs and member lists.",
+      "normalization": "Existing cross-lane normalize_vectors: max(1,abs(a),abs(b)) per axis.",
+      "action": "Existing cross-lane local_action and sector_weights with zero extra historical user/no_user residue bias in both lanes.",
+      "noncomparability": [
+        "Program execution and world consequences are not observed by this specification-incidence comparison.",
+        "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+        "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+      ]
+    }
+  },
+  "sha256": "703e11ead0448546008b3e88421ead978e6678edb204236096ce1aad46b6ba38"
+}

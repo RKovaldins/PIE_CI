@@ -1,0 +1,107 @@
+{
+  "date": "2026-08-04",
+  "generator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\doodling conservation laws\\lawful_doodle_generator_v0_1.py",
+  "inputs": {
+    "residue_field": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_field_doodle_v0_1\\epoch_6_residue_field_doodle_v0_1.json",
+    "world_floor": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_doodle_world_floor_v0_1\\epoch_6_doodle_world_floor_v0_1.json"
+  },
+  "packets": {
+    "01_mobile_residue": {
+      "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\audits\\visual_recoverability_audit.json",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\visual_manifest.json",
+      "operator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\visual_operator.md",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1",
+      "payload_hash": "d63dd2592bbbf63457c8645fd78596a4ec24d3ad56b99a103c026beed9cd7658",
+      "payload_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\visual_payload.json",
+      "question_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\visual_question.md",
+      "render_hash": "2f5577ad1f30241f69353965ca96efc199c0619734afb9b16fcd660af2c8530a",
+      "render_mode": "comparison_face",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\renders\\epoch_6_01_mobile_residue_packet_v0_1.svg",
+      "verdict": "PASS"
+    },
+    "02_pinned_residue": {
+      "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\audits\\visual_recoverability_audit.json",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\visual_manifest.json",
+      "operator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\visual_operator.md",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1",
+      "payload_hash": "4eacbf2b0642ee9a19e43e6e514afe6409833757a5bcaa600c107f4ad0b409ea",
+      "payload_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\visual_payload.json",
+      "question_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\visual_question.md",
+      "render_hash": "cab2d19bc4669411317bb01cba5591a083467907b70cc6e4e63ebffd2c0276bb",
+      "render_mode": "direct_state_representation",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\renders\\epoch_6_02_pinned_residue_packet_v0_1.svg",
+      "verdict": "PASS"
+    },
+    "03_mobility_vs_pinning": {
+      "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\audits\\visual_recoverability_audit.json",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\visual_manifest.json",
+      "operator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\visual_operator.md",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1",
+      "payload_hash": "05bb735a5dae0996a23e77dba58811f0ff8c74d84263b5f81119c6ff25743bc6",
+      "payload_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\visual_payload.json",
+      "question_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\visual_question.md",
+      "render_hash": "f943b32f9ded43e806e8f449086e85576a5155d69172bf92e6b321b52faae8af",
+      "render_mode": "comparison_face",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\renders\\epoch_6_03_mobility_vs_pinning_packet_v0_1.svg",
+      "verdict": "PASS"
+    },
+    "04_local_epoch6_reorg": {
+      "audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\audits\\visual_recoverability_audit.json",
+      "manifest_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\visual_manifest.json",
+      "operator_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\visual_operator.md",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1",
+      "payload_hash": "174f6e5398b6a44e1951df239d751fc1f8e4fd2824cea829fe6240368a512db8",
+      "payload_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\visual_payload.json",
+      "question_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\visual_question.md",
+      "render_hash": "7566c23e743df903c0607d137492de84e0aaa057bba77aef12e0869944e0c2cc",
+      "render_mode": "direct_state_representation",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\renders\\epoch_6_04_local_epoch6_reorg_packet_v0_1.svg",
+      "verdict": "PASS"
+    }
+  },
+  "perturbation_event": {
+    "branch_a": "mobile_reorganization",
+    "branch_b": "pinned_reorganization",
+    "event_claim": "perturbation becomes a local reorg when the residue starts defining a privileged organizer seat inside the field",
+    "input_kind": "same residue class",
+    "name": "epoch6_residue_mobility_threshold"
+  },
+  "render_rule_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\PIE_DIRECT_STATE_RENDER_RULE_v0_1.json",
+  "route_helper_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_6_doodle_render_route_v0_1.py",
+  "schema": "epoch_6_residue_mobility_perturbation_v0_1",
+  "stages": {
+    "01_mobile_residue": {
+      "copy_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\images\\01_mobile_residue.svg",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1",
+      "render_mode": "comparison_face",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_01_mobile_residue_packet_v0_1\\renders\\epoch_6_01_mobile_residue_packet_v0_1.svg",
+      "subtitle": "The wound remains lawful and nonzero, but it is not yet seated to one carrier location strongly enough to act as a fixed organizer.",
+      "title": "01 mobile residue in a field"
+    },
+    "02_pinned_residue": {
+      "copy_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\images\\02_pinned_residue.svg",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1",
+      "render_mode": "direct_state_representation",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_02_pinned_residue_packet_v0_1\\renders\\epoch_6_02_pinned_residue_packet_v0_1.svg",
+      "subtitle": "The same kind of wound is now fixed strongly enough to act as a local organizer without dissolving the field.",
+      "title": "02 stable pinned residue in a field"
+    },
+    "03_mobility_vs_pinning": {
+      "copy_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\images\\03_mobility_vs_pinning.svg",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1",
+      "render_mode": "comparison_face",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_03_mobility_vs_pinning_packet_v0_1\\renders\\epoch_6_03_mobility_vs_pinning_packet_v0_1.svg",
+      "subtitle": "The perturbation question is not whether the residue exists, but whether it reorganizes the field weakly or strongly enough to define a local seat.",
+      "title": "03 mobility versus pinning"
+    },
+    "04_local_epoch6_reorg": {
+      "copy_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\images\\04_local_epoch6_reorg.svg",
+      "packet_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1",
+      "render_mode": "direct_state_representation",
+      "render_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_residue_mobility_perturbation_v0_1\\visual_packets\\epoch_6_04_local_epoch6_reorg_packet_v0_1\\renders\\epoch_6_04_local_epoch6_reorg_packet_v0_1.svg",
+      "subtitle": "The event is the mobility-to-pinning transition: the same residue kind crosses a threshold and starts organizing the local field more strongly.",
+      "title": "04 local epoch 6 perturbation reorg"
+    }
+  },
+  "verdict": "LOCAL_EPOCH6_PERTURBATION_REORG_SEATED"
+}

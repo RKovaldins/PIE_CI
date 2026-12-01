@@ -1,0 +1,124 @@
+TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE
+
+PARENT_EPOCH: 13
+CHILD_EPOCH: 13
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE
+PARENT_CORE_SHA256: 5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5
+SUCCESSOR_CHANGE: ReflexivePilePlanDevelopment_v0_1
+STATUS: USER_AUTHORIZED_CORE_SPECIFICATION_UPDATE
+IMPLEMENTATION_BINDING: PENDING_PLUGIN_Z3_AND_RUNTIME_INTEGRATION
+
+The v0.34 parent remains unchanged. This child seats the already constructed
+meta-process description: development can produce both ordinary constructions
+and changes to the process by which constructions are developed. Describing
+that development does not replace its execution. The constructor is itself
+subject to the admitted constraints.
+
+TYPES:
+  K_b : ConstraintPile, P_b : ImplementationPlan, b in {S,G}
+  F_t : DerivationField
+  D_t : DevelopmentState[(K_S,P_S),(K_G,P_G)]
+  R_t : RefinementProcessDescription
+  I_t : InterfaceProduct
+  C_process_t : Set[ProcessCandidate]
+  C_meta_t : Set[MetaCandidate]
+  Xi_strategy : AncestryTrace[InheritedGeneralStrategy]
+  Xi_description : AncestryTrace[ThisDescriptionDerivation]
+  Xi_process : Optional[ExecutionTrace[ThisPilePlanDevelopment]]
+
+CANDIDATE ROUTING:
+  Route(c_process) = (Sort_2, Gen_2)
+  Route(c_meta) = CoreUpdatePath
+  ProcessCandidate + MetaCandidate is a typed sum, not one unmarked payload.
+  Process refinement cannot silently install a governing-process change.
+
+INITIAL DESCRIPTION:
+  R_0 = Describe(request, Xi_strategy, Xi_description)
+  Xi_process is not required to exist before the described process executes.
+  Inherited strategy ancestry does not fabricate this object's execution trace.
+
+REFLEXIVE DEVELOPMENT:
+  Develop_Rt(F_t,D_t)
+    = (F_(t+1),D_(t+1),I_t,C_process_t,C_meta_t)
+  c_meta -> CoreUpdatePath -> R_(t+1)^candidate
+  A successor description may change available refinement paths, plan
+  production, comparison interfaces, activation conditions and stopping.
+  Its application has a returned ancestry; proposal alone does not enact it.
+
+DESCRIBED PROCESS:
+  Trace(P_S,Description(Sort_2,T_S)) -> (chi_S,I_S)
+    Trace demand -> contract -> operator -> executable tool -> ancestry.
+  (K_S^0,P_S^0) -> inversion and recovered refinement paths
+    -> (K_S^1,P_S^1) -> pile-plan comparison -> (C_S,I_S^1).
+  Recover the Gen_2 pair and its conjugacy through the Sort_2 correlation.
+    Required(J_H): J_H^2 = 1 and H o J_H = H.
+    This requirement is not an assertion that its concrete map is derived.
+  (K_G^0,P_G^0) -> inversion and recovered refinement paths
+    -> (K_G^1,P_G^1) -> pile-plan comparison -> (C_G,I_G^1).
+  CrossReference({K_b^0,K_b^1,P_b^1}_{b in {S,G}}, literature)
+    -> (F_(t+1),I_literature) -> affected refinement paths.
+  Re-admit new plans/results; refine piles; remake/refine plans; compare.
+  Derive activation and continuation/stopping from the resulting obligations
+  and interfaces. An available path is not by itself an instruction to run it.
+
+RETURNED DESCRIPTION REFINEMENT:
+  After execution supplies Xi_process:
+    Refine(R_t,Xi_process,I_t) -> C_process_t + C_meta_t.
+  The process itself can become a refinement object, including its tools and
+  runtime. Its specific execution evidence must be retained as evidence,
+  rather than inferred from this description or from unrelated prior runs.
+
+COMPARISON AND PASSES:
+  PassIndex != ComparisonOrder.
+  returned plans/results -> typed admission -> changed field
+    -> second-pass refinement -> comparison-ready objects.
+  pile <-> plan, Sort_2 <-> Gen_2, and construction <-> literature are
+  distinct comparison relations. None substitutes for another.
+  A role catalogue does not determine composition order or compatibility.
+  Retain the interface product, ancestry, omissions and residue beside any
+  scalar comparison projection.
+
+GENERATION PARENT:
+  K_G = PIE_v2.0/piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json
+  This retrospective pile explains construction of the original EPOCH 5 zoo.
+  Ratio Construendi supplies its construction grammar. Its physics residents
+  are constituents, not the limit of the encompassing construction question:
+    What can be constructed, remain distinguishable, and be recovered when
+    all admitted constraints act together, including on the constructor?
+  (K_G,Gamma_Ratio,d_toolage) -> P_G_plugin -> callable tool realization
+  is the implementation target, not an executed realization of this update.
+
+LOAD-BEARING CONSTRAINTS:
+  candidate_level_separation
+  constructor_under_admitted_constraints
+  description_execution_separation
+  first_description_has_actual_ancestry
+  returned_plans_are_new_typed_data
+  governing_process_is_refinable
+  composition_order_and_compatibility_are_recovered
+  pass_count_does_not_assign_comparison_order
+  interface_product_and_residue_are_retained
+  parent_generation_pile_is_preserved
+
+SOURCE BINDING:
+  PIE_v2.0/piles/same_same_coordinate_grid_v0_1/META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json
+    SHA256: ab2a7d1112064d3af476327ef2c2200d0e361f1f10b5ca5ecd470d62f39c5e38
+  PIE_v2.0/piles/same_same_coordinate_grid_v0_1/META_PROCESS_REASONING_RECORD_v0_1.json
+    supplies the corrected first-description ancestry and author identification.
+  PIE_v2.0/piles/same_same_coordinate_grid_v0_1/GENERATION_LINEAGE_RECOVERY_v0_1.json
+    supplies the existing Gen_2 parent and its Ratio construction binding.
+  PIE_v2.0/architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md
+    sections 13, 14 and 23: developmental recursion, compiled use, comparator.
+  theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md
+    sections 2 and 8: generative composition and role-inventory insufficiency.
+
+RECOVERY:
+  Pi_parent(K_v0_35) = K_v0_34.
+  Delete(ReflexivePilePlanDevelopment_v0_1) => v0.34 survives byte-identically.
+  Source artifacts remain retained; historical receipts are not rewritten.
+
+FORCING_RESIDUE: rho_refinement_process_untyped_and_outside_its_own_construction
+OPEN_IMPLEMENTATION: integrate this successor and its typed sources into
+  plugin Z^P, domain Z^{S,d} and runtime; current plugin anchors remain older.
+OPEN_PROCESS: execute the described Sort_2/Gen_2 developments and derive their
+  concrete conjugacy, activation, stopping and higher-order comparison.

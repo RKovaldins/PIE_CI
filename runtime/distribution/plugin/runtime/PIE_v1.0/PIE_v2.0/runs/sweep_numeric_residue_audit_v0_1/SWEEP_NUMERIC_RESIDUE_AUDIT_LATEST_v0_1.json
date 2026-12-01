@@ -1,0 +1,96 @@
+{
+  "carried_child_residue": [
+    "what supplies or warrants the recurring 10^3 readout displacement",
+    "whether the experiment has an independently specified 10^3 clock/unit/apparatus face",
+    "the role of the numerator 11 beyond the already seated carrier"
+  ],
+  "checks": {
+    "15_625_equals_1000_over_64": true,
+    "advance_has_no_intrinsic_finite_period": true,
+    "prime_five_scale_not_generated_by_sqrt2_and_reciprocal": true,
+    "reciprocal_after_power_12_is_1_over_64": true,
+    "sixty_plus_four_uses_absent_addition": true,
+    "sqrt2_power_12_is_64": true,
+    "target_15_625_not_in_11_over_4_orbit": true,
+    "target_15_625_not_in_60_orbit": true,
+    "target_15_625_not_in_unit_orbit": true
+  },
+  "classification": {
+    "native": [
+      "64 and 1/64 are exact scalar faces of the admitted transform group",
+      "the advance carrier itself has no finite period 64"
+    ],
+    "not_native_without_new_operator": [
+      "60+4=64 because addition is absent from the admitted transform group",
+      "15.625=1000/64 because the prime-5 scale is absent from the admitted transform group"
+    ],
+    "target_leak_boundary": "n=12 is recoverable from the requested face 64, but is not independently forced as the carrier period"
+  },
+  "exact_faces": {
+    "a_power_12_on_1": "64",
+    "iota_after_a_power_12_on_1": "1/64",
+    "ten_cubed_times_inverse_64": "125/8"
+  },
+  "generated_at": "2026-09-24T16:40:05.552412+00:00",
+  "generation": 1,
+  "layer_close": "the numerical orbit is classified without assigning the external scale owner",
+  "native_group": "G_sqrt2=<a,iota | iota^2=e, iota a iota=a^-1>",
+  "orbit_hits_within_abs_n_40": {
+    "anchor_11_over_4_to_15_625": [],
+    "anchor_60_to_15_625": [],
+    "unit_to_15_625": [],
+    "unit_to_64": [
+      {
+        "epsilon": 0,
+        "n": 12
+      },
+      {
+        "epsilon": 1,
+        "n": 12
+      }
+    ],
+    "unit_to_inverse_64": [
+      {
+        "epsilon": 0,
+        "n": -12
+      },
+      {
+        "epsilon": 1,
+        "n": -12
+      }
+    ]
+  },
+  "pass": true,
+  "perturbations": [
+    {
+      "change": "replace 12 by 11",
+      "detected": true,
+      "id": "P_exponent_11",
+      "result": "irrational sqrt(2) factor remains"
+    },
+    {
+      "change": "replace 12 by 13",
+      "detected": true,
+      "id": "P_exponent_13",
+      "result": "irrational sqrt(2) factor remains"
+    },
+    {
+      "change": "insert addition into a multiplicative/reciprocal group",
+      "detected": true,
+      "id": "P_promote_60_plus_4",
+      "result": "requires a new operator outside G_sqrt2"
+    },
+    {
+      "change": "adjoin x -> 10x",
+      "detected": true,
+      "id": "P_admit_scale_10_generator",
+      "result": "10^3 becomes reachable in three new-generator steps"
+    }
+  ],
+  "schema": "pie_v2_sweep_numeric_residue_audit_receipt_v0_1",
+  "source_hashes": {
+    "sweep_receipt": "3401beb1d7efce9137b6f96782f43884fe2286ed85b233bca703d0dbe2a919d3",
+    "sweep_runtime": "0db49e475fa0b7c9fc93a6917ec3c613cb5eb6f12200b0ded7b1b3dc8ac55114"
+  },
+  "status": "NATIVE_INVERSE_64_ORBIT_SEATED_EXTERNAL_10_CUBED_SCALE_CARRIED"
+}

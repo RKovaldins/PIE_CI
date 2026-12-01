@@ -1,0 +1,11 @@
+{
+  "schema": "pie-serena-document-packs-v0.1",
+  "packs": {
+    "pdf": {"enabled": true, "extensions": [".pdf"], "dependency": "pypdf==6.4.1"},
+    "word": {"enabled": true, "extensions": [".docx", ".docm"], "dependency": "Python zipfile + ElementTree"}
+  },
+  "read_only": true,
+  "coordinates": "Extracted-text lines with original page or OOXML part/paragraph anchors; not binary source-code lines",
+  "legacy_doc": "CONVERSION_REQUIRED",
+  "ocr": "NO_EXTRACTABLE_TEXT is retained; OCR is not silently invented"
+}

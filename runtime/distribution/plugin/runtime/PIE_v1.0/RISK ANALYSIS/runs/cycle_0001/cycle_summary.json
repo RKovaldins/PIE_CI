@@ -1,0 +1,26 @@
+{
+  "clean_closure": "ACCEPTED_WITH_RESIDUE",
+  "clean_residue": [
+    "category_auto_derived",
+    "likelihood_unseated",
+    "pressure_coverage_not_claimed_complete"
+  ],
+  "clean_risk_count": 2,
+  "corrupted_closure": "REJECTED",
+  "corrupted_fatal_residue": [
+    "parent_invariant_missing"
+  ],
+  "cycle_id": "risk_analysis_cycle_0001",
+  "domain_relabel_invariance": true,
+  "next_routes": [
+    "calibrate_likelihood",
+    "add_dependency_and_compound_pressure_generation",
+    "test_second_domain_binding",
+    "promote_theorem_only_after_cross_domain_replay"
+  ],
+  "pack_id": "monthly_payment_viability_v0_1",
+  "relative_completeness_boundary": "declared_invariants_x_admitted_pressure_compatibility_only",
+  "schema": "pie-risk-analysis-cycle-summary-v0.1",
+  "status": "PASS",
+  "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+}

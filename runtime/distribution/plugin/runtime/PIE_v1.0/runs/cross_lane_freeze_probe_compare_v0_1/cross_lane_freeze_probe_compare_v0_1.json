@@ -1,0 +1,312 @@
+{
+  "schema": "cross_lane_freeze_probe_compare_v0_1",
+  "comparison_claim": "canonical JSON for freezing, hash for identity, probe-space transport for lawful cross-lane compare, render paths retained as witness only",
+  "lane_hashes": {
+    "user_sigma": "630427ac7f8950ff8b10bccf6ffdb7d529d480d9ef62fa2529194095be39616c",
+    "nouser_sigma": "ae358694244f91887e63bf4fed4ebba979a7279c32a5c61076582dee47451c42",
+    "user_probe": "d75d496ee6ea234962c72f506f68c5ec99b05587be7dccca25865e2ff4f1fa78",
+    "nouser_probe": "1ce31664accb54fe3a48a57123deee1680db56d899354648bf3e8c439ef400a7"
+  },
+  "core_relation": {
+    "same_parent": true,
+    "same_child": false,
+    "user_parent_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+    "nouser_parent_sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+    "user_child_sha256": "a4c1729cf7e9b0bf1591bf7a89e86b242acc1edb415dd78b070a251466b0587a",
+    "nouser_child_sha256": "e17332a503de5e10d42e8e7985bb827009802cd433fa73e2322c361c13dae5af"
+  },
+  "lane_states": {
+    "user": {
+      "compare_state": "epoch3_cycle2_externalization_open",
+      "epoch": 3,
+      "cycle": 2,
+      "ask_class": "external_physical_pressure_justification"
+    },
+    "no_user": {
+      "compare_state": "epoch3_cycle15_structural_reference_only",
+      "epoch": 3,
+      "cycle": 15,
+      "ask_class": "structural_reference_only"
+    }
+  },
+  "probe_spaces": {
+    "user": {
+      "schema": "pie_cross_lane_probe_space_v0_1",
+      "lane": "user_influenced",
+      "basis": [
+        "epoch",
+        "cycle_index",
+        "survey_compare_open",
+        "survey_witness_live",
+        "domain_accepted",
+        "cycle_1_can_close",
+        "cycle_2_can_open",
+        "faithful_transport_ok",
+        "no_teleology",
+        "representative_epoch",
+        "placement_loss",
+        "stabilization_candidate",
+        "exact_identity_found",
+        "new_distinction_count",
+        "structural_concordance_count",
+        "ca_render_pass",
+        "ca_state_distinct",
+        "survey_comparison_executed",
+        "external_pressure_count",
+        "next_seed_count",
+        "internal_open_count",
+        "typed_residue_count",
+        "parent_frozen",
+        "core_mutated_in_place",
+        "candidate_core_used",
+        "invariant_count"
+      ],
+      "values": {
+        "epoch": 3.0,
+        "cycle_index": 2.0,
+        "survey_compare_open": 1.0,
+        "survey_witness_live": 1.0,
+        "domain_accepted": 1.0,
+        "cycle_1_can_close": 1.0,
+        "cycle_2_can_open": 1.0,
+        "faithful_transport_ok": 1.0,
+        "no_teleology": 1.0,
+        "representative_epoch": 9.0,
+        "placement_loss": 1.0,
+        "stabilization_candidate": null,
+        "exact_identity_found": null,
+        "new_distinction_count": null,
+        "structural_concordance_count": null,
+        "ca_render_pass": null,
+        "ca_state_distinct": null,
+        "survey_comparison_executed": null,
+        "external_pressure_count": 2.0,
+        "next_seed_count": 2.0,
+        "internal_open_count": 0.0,
+        "typed_residue_count": 0.0,
+        "parent_frozen": 1.0,
+        "core_mutated_in_place": 0.0,
+        "candidate_core_used": 1.0,
+        "invariant_count": 10.0
+      },
+      "hash": "d75d496ee6ea234962c72f506f68c5ec99b05587be7dccca25865e2ff4f1fa78"
+    },
+    "no_user": {
+      "schema": "pie_cross_lane_probe_space_v0_1",
+      "lane": "no_user_influence",
+      "basis": [
+        "epoch",
+        "cycle_index",
+        "survey_compare_open",
+        "survey_witness_live",
+        "domain_accepted",
+        "cycle_1_can_close",
+        "cycle_2_can_open",
+        "faithful_transport_ok",
+        "no_teleology",
+        "representative_epoch",
+        "placement_loss",
+        "stabilization_candidate",
+        "exact_identity_found",
+        "new_distinction_count",
+        "structural_concordance_count",
+        "ca_render_pass",
+        "ca_state_distinct",
+        "survey_comparison_executed",
+        "external_pressure_count",
+        "next_seed_count",
+        "internal_open_count",
+        "typed_residue_count",
+        "parent_frozen",
+        "core_mutated_in_place",
+        "candidate_core_used",
+        "invariant_count"
+      ],
+      "values": {
+        "epoch": 3.0,
+        "cycle_index": 15.0,
+        "survey_compare_open": 0.0,
+        "survey_witness_live": 1.0,
+        "domain_accepted": 0.0,
+        "cycle_1_can_close": 0.0,
+        "cycle_2_can_open": 0.0,
+        "faithful_transport_ok": 1.0,
+        "no_teleology": 1.0,
+        "representative_epoch": null,
+        "placement_loss": null,
+        "stabilization_candidate": 1.0,
+        "exact_identity_found": 0.0,
+        "new_distinction_count": 4.0,
+        "structural_concordance_count": 8.0,
+        "ca_render_pass": 1.0,
+        "ca_state_distinct": 1.0,
+        "survey_comparison_executed": 1.0,
+        "external_pressure_count": 0.0,
+        "next_seed_count": 0.0,
+        "internal_open_count": 0.0,
+        "typed_residue_count": 2.0,
+        "parent_frozen": 1.0,
+        "core_mutated_in_place": 0.0,
+        "candidate_core_used": 1.0,
+        "invariant_count": 10.0
+      },
+      "hash": "1ce31664accb54fe3a48a57123deee1680db56d899354648bf3e8c439ef400a7"
+    }
+  },
+  "transport_compare": {
+    "schema": "pie_cross_lane_transport_compare_v0_1",
+    "common_chart": {
+      "basis": [
+        "epoch",
+        "cycle_index",
+        "survey_compare_open",
+        "survey_witness_live",
+        "domain_accepted",
+        "cycle_1_can_close",
+        "cycle_2_can_open",
+        "faithful_transport_ok",
+        "no_teleology",
+        "representative_epoch",
+        "placement_loss",
+        "stabilization_candidate",
+        "exact_identity_found",
+        "new_distinction_count",
+        "structural_concordance_count",
+        "ca_render_pass",
+        "ca_state_distinct",
+        "survey_comparison_executed",
+        "external_pressure_count",
+        "next_seed_count",
+        "internal_open_count",
+        "typed_residue_count",
+        "parent_frozen",
+        "core_mutated_in_place",
+        "candidate_core_used",
+        "invariant_count"
+      ],
+      "transport_rule": "feature-wise transport into shared gate/survey/state probe chart",
+      "common_features": [
+        "epoch",
+        "cycle_index",
+        "survey_compare_open",
+        "survey_witness_live",
+        "domain_accepted",
+        "cycle_1_can_close",
+        "cycle_2_can_open",
+        "faithful_transport_ok",
+        "no_teleology",
+        "external_pressure_count",
+        "next_seed_count",
+        "internal_open_count",
+        "typed_residue_count",
+        "parent_frozen",
+        "core_mutated_in_place",
+        "candidate_core_used",
+        "invariant_count"
+      ],
+      "user_only_features": [
+        "representative_epoch",
+        "placement_loss"
+      ],
+      "nouser_only_features": [
+        "stabilization_candidate",
+        "exact_identity_found",
+        "new_distinction_count",
+        "structural_concordance_count",
+        "ca_render_pass",
+        "ca_state_distinct",
+        "survey_comparison_executed"
+      ]
+    },
+    "transported_delta": {
+      "epoch": 0.0,
+      "cycle_index": -13.0,
+      "survey_compare_open": 1.0,
+      "survey_witness_live": 0.0,
+      "domain_accepted": 1.0,
+      "cycle_1_can_close": 1.0,
+      "cycle_2_can_open": 1.0,
+      "faithful_transport_ok": 0.0,
+      "no_teleology": 0.0,
+      "external_pressure_count": 2.0,
+      "next_seed_count": 2.0,
+      "internal_open_count": 0.0,
+      "typed_residue_count": -2.0,
+      "parent_frozen": 0.0,
+      "core_mutated_in_place": 0.0,
+      "candidate_core_used": 0.0,
+      "invariant_count": 0.0
+    },
+    "group_norms": {
+      "admission": 3.4641016151377544,
+      "identity_transport": 2.0,
+      "stabilization": 0.0,
+      "survey_witness": 0.0,
+      "core_ancestry": 13.0
+    },
+    "largest_mismatches": [
+      {
+        "feature": "cycle_index",
+        "delta": -13.0,
+        "abs_delta": 13.0
+      },
+      {
+        "feature": "external_pressure_count",
+        "delta": 2.0,
+        "abs_delta": 2.0
+      },
+      {
+        "feature": "next_seed_count",
+        "delta": 2.0,
+        "abs_delta": 2.0
+      },
+      {
+        "feature": "typed_residue_count",
+        "delta": -2.0,
+        "abs_delta": 2.0
+      },
+      {
+        "feature": "survey_compare_open",
+        "delta": 1.0,
+        "abs_delta": 1.0
+      },
+      {
+        "feature": "domain_accepted",
+        "delta": 1.0,
+        "abs_delta": 1.0
+      },
+      {
+        "feature": "cycle_1_can_close",
+        "delta": 1.0,
+        "abs_delta": 1.0
+      },
+      {
+        "feature": "cycle_2_can_open",
+        "delta": 1.0,
+        "abs_delta": 1.0
+      },
+      {
+        "feature": "epoch",
+        "delta": 0.0,
+        "abs_delta": 0.0
+      },
+      {
+        "feature": "survey_witness_live",
+        "delta": 0.0,
+        "abs_delta": 0.0
+      }
+    ]
+  },
+  "dominant_sector": "admission_externalization",
+  "typed_guidance_class": {
+    "name": "transported_susceptibility_guidance",
+    "meaning": "share curvature-class disagreement in a common probe chart without handing over the lower-order admission answer"
+  },
+  "reason": "The compare is lawful only after both lanes are frozen into canonical recoverability packets and transported into one shared feature chart. The resulting delta lives in probe geometry, not raw bytes or rendered pixels.",
+  "sources": {
+    "user_sigma": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_user_lane_v0_1.json",
+    "nouser_sigma": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_no_user_lane_v0_1.json",
+    "user_cycle2": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_2_pie_v1_1_gate_check_v0_1\\cycle_2_pie_v1_1_gate_check_v0_1.json",
+    "nouser_cycle15": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0 - no user influence\\EPOCH 3\\runs\\epoch_3_cycle_run_v0_1\\cycle_15\\epoch_3_cycle_15_receipt.json"
+  }
+}

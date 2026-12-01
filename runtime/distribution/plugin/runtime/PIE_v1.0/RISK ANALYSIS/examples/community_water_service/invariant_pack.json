@@ -1,0 +1,130 @@
+{
+  "schema": "pie-risk-operational-invariant-pack-v0.2",
+  "pack_id": "community_water_service_v0_1",
+  "domain_binding": {
+    "domain_id": "community_water_service_example",
+    "domain_label": "small community water continuity",
+    "binding_note": "A physical-service replay domain for the Cycle 0002 portability controls."
+  },
+  "operational_invariants": [
+    {
+      "invariant_id": "minimum_storage_volume",
+      "statement": "Usable stored water must remain at or above 500 cubic metres to preserve the declared continuity window.",
+      "scope": "water_continuity",
+      "metric": "usable_storage_volume",
+      "comparator": ">=",
+      "threshold": 500,
+      "unit": "cubic_metre",
+      "horizon": {"kind": "rolling", "value": 24, "unit": "hour"},
+      "consequence": {
+        "end_state_id": "continuity_window_loss",
+        "description": "The declared minimum water-service continuity window cannot be maintained.",
+        "severity_ordinal": 4
+      },
+      "observables": ["verified_tank_volume"]
+    },
+    {
+      "invariant_id": "primary_pump_available",
+      "statement": "At least one admitted primary delivery pump must remain available.",
+      "scope": "water_delivery",
+      "metric": "available_primary_pump_count",
+      "comparator": ">=",
+      "threshold": 1,
+      "unit": "pump",
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "minute"},
+      "consequence": {
+        "end_state_id": "delivery_route_loss",
+        "description": "Stored water cannot be delivered through the declared primary route.",
+        "severity_ordinal": 4
+      },
+      "observables": ["pump_availability_signal", "verified_delivery_flow"]
+    },
+    {
+      "invariant_id": "minimum_delivery_flow",
+      "statement": "Verified delivery flow must remain at or above 5 flow units while service is declared available.",
+      "scope": "water_service",
+      "metric": "verified_delivery_flow",
+      "comparator": ">=",
+      "threshold": 5,
+      "unit": "flow_unit",
+      "horizon": {"kind": "rolling", "value": 15, "unit": "minute"},
+      "consequence": {
+        "end_state_id": "service_delivery_failure",
+        "description": "The declared minimum water delivery service is not maintained.",
+        "severity_ordinal": 4
+      },
+      "observables": ["verified_delivery_flow"]
+    },
+    {
+      "invariant_id": "maximum_contaminant_level",
+      "statement": "The monitored contaminant concentration must remain at or below 10 concentration units.",
+      "scope": "water_quality",
+      "metric": "contaminant_concentration",
+      "comparator": "<=",
+      "threshold": 10,
+      "unit": "concentration_unit",
+      "horizon": {"kind": "sample_window", "value": 1, "unit": "hour"},
+      "consequence": {
+        "end_state_id": "quality_release_block",
+        "description": "Water release must be blocked under the admitted quality contract.",
+        "severity_ordinal": 5
+      },
+      "observables": ["validated_quality_sample"]
+    }
+  ],
+  "admitted_pressures": [
+    {
+      "pressure_id": "sustained_source_shortfall",
+      "kind": "negative_level_shift",
+      "target_metric": "usable_storage_volume",
+      "affected_invariants": ["minimum_storage_volume"],
+      "description": "Incoming water remains below demand long enough to cross the storage floor."
+    },
+    {
+      "pressure_id": "pump_mechanical_failure",
+      "kind": "availability_loss",
+      "target_metric": "available_primary_pump_count",
+      "affected_invariants": ["primary_pump_available"],
+      "description": "Mechanical failure removes the admitted primary delivery route."
+    },
+    {
+      "pressure_id": "contaminant_inflow",
+      "kind": "positive_level_shift",
+      "target_metric": "contaminant_concentration",
+      "affected_invariants": ["maximum_contaminant_level"],
+      "description": "Contaminant inflow crosses the admitted quality ceiling."
+    },
+    {
+      "pressure_id": "demand_surge",
+      "kind": "negative_level_shift",
+      "target_metric": "usable_storage_volume",
+      "affected_invariants": ["minimum_storage_volume"],
+      "description": "Demand rises enough to accelerate storage depletion."
+    }
+  ],
+  "dependency_links": [
+    {
+      "dependency_id": "delivery_depends_on_pump",
+      "support_invariant_id": "primary_pump_available",
+      "target_invariant_id": "minimum_delivery_flow",
+      "description": "The declared delivery-flow floor depends on an available primary pump."
+    },
+    {
+      "dependency_id": "delivery_depends_on_storage",
+      "support_invariant_id": "minimum_storage_volume",
+      "target_invariant_id": "minimum_delivery_flow",
+      "description": "The declared delivery-flow floor depends on sufficient usable stored water."
+    }
+  ],
+  "compound_pressures": [
+    {
+      "compound_id": "shortfall_plus_demand_surge",
+      "member_pressure_ids": ["sustained_source_shortfall", "demand_surge"],
+      "affected_invariants": ["minimum_storage_volume"],
+      "combination_rule": "all",
+      "description": "Supply shortfall and demand surge jointly accelerate loss of the storage floor."
+    }
+  ],
+  "risk_categories": [],
+  "likelihood_models": []
+}

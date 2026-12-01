@@ -1,0 +1,18 @@
+{
+  "repository": {
+    "id": 12345,
+    "full_name": "owner/pie-dev",
+    "default_branch": "main"
+  },
+  "sender": {
+    "id": 101,
+    "login": "maintainer",
+    "type": "User"
+  },
+  "inputs": {
+    "operation": "review",
+    "kind": "pr",
+    "number": "8",
+    "event_key": ""
+  }
+}

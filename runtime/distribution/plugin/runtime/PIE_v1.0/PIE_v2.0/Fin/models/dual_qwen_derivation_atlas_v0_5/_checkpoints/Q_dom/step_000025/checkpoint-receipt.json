@@ -1,0 +1,11 @@
+{
+  "schema": "fin-qwen-guard-face-sft-checkpoint-v0.1",
+  "role": "Q_dom",
+  "step": 25,
+  "requested_total_steps": 50,
+  "adapter_model_sha256": "07ce4915d1d916e55b54f1814a95950605f0a075c028ea291ff1b99a387ed901",
+  "optimizer_sha256": "9349c3d98f5571c118aa067f84feac623d04cfa7e63136401b7c5d11f5473fba",
+  "face_manifest_sha256": "ae8c06420bc6f4eb75703dfde0a00faf5716a5fd8f048819b7ef03fd04aa72f8",
+  "base_weight_sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+  "recover_with": "--resume-from Fin\\models\\dual_qwen_derivation_atlas_v0_5\\_checkpoints\\Q_dom\\step_000025 --steps 50 --max-length 2048"
+}

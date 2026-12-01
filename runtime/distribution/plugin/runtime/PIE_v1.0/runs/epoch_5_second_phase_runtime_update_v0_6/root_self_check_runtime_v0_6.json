@@ -1,0 +1,28 @@
+{
+  "schema": "epoch_5_root_self_check_runtime_v0_6",
+  "name": "root_self_check",
+  "round_trip_equation": "C\\xrightarrow{\\operatorname{Generate}}\\mathcal D\\xrightarrow{\\operatorname{RecoverParent}}[C]",
+  "fixed_point_equation": "C_{n+1}=\\operatorname{RecoverParent}\\left(\\operatorname{GenerateDescendants}(C_n)\\right)",
+  "seat_condition": "[C_{n+1}]=[C_n]",
+  "runtime_gate_status": {
+    "ForwardRecoverySeededOK": true,
+    "BroadReplayCoverageOK": true,
+    "ExactConstraintRouteSeededOK": true,
+    "BackwardRecoveryOK": true,
+    "CausalNecessityOK": true,
+    "NontrivialityOK": true,
+    "NoPrivateCheatingOK": false,
+    "SelfAuditRecoveryOK": false,
+    "RoundTripSeatOK": false
+  },
+  "counts": {
+    "replay_pass": 32,
+    "replay_partial_or_fail": 0,
+    "needs_common_furnace_dynamic_descendant": 0,
+    "blocked_at_ancestry_admission": 3
+  },
+  "status_interpretation": {
+    "seeded": "forward replay, backward parent recovery, and delete-parent stress now all add constraint in the same direction",
+    "not_yet_closed": "the next pressure no longer singles out one exact route: anti-ad-hoc proof and self-audit recovery now sit side by side"
+  }
+}

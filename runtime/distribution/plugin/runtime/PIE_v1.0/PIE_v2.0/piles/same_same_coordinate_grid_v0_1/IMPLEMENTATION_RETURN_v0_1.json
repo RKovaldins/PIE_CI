@@ -1,0 +1,491 @@
+{
+  "schema": "pie-pile-collision-implementation-return-v0.1",
+  "date": "2026-10-07",
+  "state": "SUPPORTED_JOINT_RUNTIME_IMPLEMENTED_INSTALLED_AND_VERIFIED_APP_RELOAD_REQUIRED",
+  "pile_role": "pile collisions; original folder path and parents retained",
+  "goal": "Current field plus a partitioned typed request -> recover a known forced/applicable operation or construct located missing composition -> actual tool return -> scoped reusable trace, incremental field update, retained residue.",
+  "reference_objects": [
+    "PILE_SPEC_v0_1.json",
+    "IMPLEMENTATION_PLAN_v0_1.json",
+    "FORCING_MAP_SPEC_v0_1.md",
+    "GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+    "SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+    "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+    "architecture/ratio_construendi_workspace_contract_v0_1.json"
+  ],
+  "phase_returns": [
+    {
+      "id": "P0",
+      "completed_layer": "Separate editable sources and exact producer-bound outputs; actual normalized return rejects outsiders and preserves valid closure with child residue.",
+      "tests": "test_pie_development_assistant"
+    },
+    {
+      "id": "P1",
+      "completed_layer": "Versioned source-bound contracts and ordered interfaces in the existing DEC/HEX index. Legacy route certification remains separate.",
+      "tests": "test_pie_forcing_map"
+    },
+    {
+      "id": "P2",
+      "completed_layer": "Incremental native Sort_2 with executable import ancestry, explicit returned constructor parents, condition/trace/operation coordinates; only incident trace invalidation.",
+      "tests": "test_derivation_atlas"
+    },
+    {
+      "id": "P3",
+      "completed_layer": "Executable typed Z3 consistency, entailment/counterexample, finite fiber/coverage, plural survivors/bases, ports/gauge/invariant checks; source-bound supported v35 reference and recoverable domain heads.",
+      "tests": "test_pie_forcing_map"
+    },
+    {
+      "id": "P4",
+      "completed_layer": "MCP route/execute/actual-return/cache path. Located construction uses the existing Ratio compiler; generated compositions require actual intermediate data transport and returned Ratio binding before reuse.",
+      "evidence": [
+        "cold_execution",
+        "warm_reuse",
+        "changed_interface",
+        "generated_composition",
+        "generated_composition_reuse"
+      ]
+    },
+    {
+      "id": "P5",
+      "completed_layer": "Existing source-bound zoo profiles and matched cross-lane pure functions use the same forcing/return path, retaining native chart labels/gauges/source faces.",
+      "evidence": [
+        "matched_comparison",
+        "zoo_matched_comparison"
+      ]
+    },
+    {
+      "id": "P6",
+      "completed_layer": "Existing monitor feeds targeted deltas/invalidation; hook referents retain obligations, contract/cache/model heads and stop on OR/unmet current obligations or carried children. Execution snapshots and composed steps share the existing atlas transaction lock.",
+      "tests": [
+        "test_pie_plugin_hook",
+        "test_execution_snapshot_uses_the_existing_atlas_transaction"
+      ],
+      "evidence": "restart_recovery"
+    },
+    {
+      "id": "P7",
+      "completed_layer": "66 focused tests passed; installed package hashes matched; backend restarted and cache/domain-parent continuity recovered. Fresh protected solver process recovered and solved twice.",
+      "app_reload": "User must restart Codex to reload MCP tool metadata and the new protected solver startup."
+    }
+  ],
+  "gen_returns": [
+    {
+      "id": "G0",
+      "binding": "Typed located gap plus retained component contracts and source-bound glue"
+    },
+    {
+      "id": "G1",
+      "binding": "Actual current Z3 survivor checks and declared coverage before construction"
+    },
+    {
+      "id": "G2",
+      "binding": "Existing ratio_construendi called with no false execution binding; compile returned CONSTRUCTION_OPEN_CARRIED awaiting actual work"
+    },
+    {
+      "id": "G3",
+      "binding": "Two existing atlas calls executed in order, observed first cone fed to next input, immutable return checked, existing Ratio tool returned CONSTRUCTION_WITNESS_BOUND, then contract admitted"
+    },
+    {
+      "id": "G4",
+      "binding": "Generated composition cache hit skips regeneration/execution; stale dependency/port/condition and plural-fiber tests remain scoped and preserve parents"
+    }
+  ],
+  "runtime_capabilities": [
+    "PIEDerivationAtlas.refresh_changed",
+    "source-bound matched_chart_hessians via the existing finite_difference_hessian"
+  ],
+  "composition_transport": "Explicit source-bound runtime_binding: previous actual result pointer -> next changed_artifacts or chart_pair input. A list of tool names is not transport.",
+  "core_split": {
+    "protected": "PIEplugin.BRAIN ZP; source-derived supported v35 candidate/return laws; frozen within backend transaction and recovered at MCP startup",
+    "domain": "PIEsolver.BRAIN; mutable typed request models and parent heads persisted by the backend; standalone MCP older bootstrap retained with appended namespaced premise diagnostic",
+    "comparison": "Supported protected interface only, not structural equality. Current standalone MCP diagnostic/replay is not promotion of a new complete bootstrap.",
+    "model_transport": "MODEL_TRANSPORT_RETURN_v0_1.json",
+    "supported_laws": [
+      "process candidates -> Sort_2 or Gen_2",
+      "meta candidates -> CoreUpdatePath",
+      "description alone cannot enact change",
+      "enactment requires actual return"
+    ],
+    "full_core_compilation": false,
+    "legacy_untyped_router": "Inherited v0.34 route remains explicitly labeled; not represented as a fully rebased v35 router."
+  },
+  "pilot_evidence": [
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\cold_execution.json",
+      "sha256": "7dafb76aa509d43e6721601ee2efcd02a0d172d341d776bc18c3e108fb5821ff",
+      "phase": "cold_execution",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": {
+        "inputs": 1,
+        "affected": 2,
+        "history_preserved": true
+      },
+      "passed": true,
+      "steps": 1,
+      "return": "CLOSE_CURRENT",
+      "ratio": null,
+      "witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\ff93a7db316d2501c75fab57e25c05a1dc9de61d9a04fd53196f3b6f0fcb4e3e.json",
+        "sha256": "425e68c47c3da494e0f8dc6ef93621106cd69b90672ebb30779fc97994363b70"
+      },
+      "model_head": "2346b9da1746c0b6332b2daae513edafc6efadb2fd967f01be18f7f05c03336c"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\warm_reuse.json",
+      "sha256": "1e8e9b8f2aada4546d88f2eafe997e705d731ebe6efd7c78d899fd3e7d5be754",
+      "phase": "warm_reuse",
+      "cache": "FORCING_CACHE_HIT",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": null,
+      "passed": null,
+      "steps": null,
+      "return": null,
+      "ratio": null,
+      "witness": null,
+      "model_head": "732d70cc6021db90421d29b18eb404303f3aa9a2fde85dff43713345c6a16ff6"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\changed_interface.json",
+      "sha256": "3f4b296fab786b444cabc2fa25eda65e5ab6b06b046b4c50f5856845bfe22c80",
+      "phase": "changed_interface",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "MISSING_TRACE_OR_INTERFACE",
+      "values": null,
+      "passed": null,
+      "steps": null,
+      "return": null,
+      "ratio": null,
+      "witness": null,
+      "model_head": "643f2781afe97f19c8c5582ba04beebb654bdf47c1bcd8e42ff3337d3f673573"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\current_interface_execution.json",
+      "sha256": "b0f6d6d25ed2b5830b7eba4c8480b7a721f3f1946e59ec0dd2e3417cbe4dceaf",
+      "phase": "current_interface_execution",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": {
+        "inputs": 1,
+        "affected": 2,
+        "history_preserved": true
+      },
+      "passed": true,
+      "steps": 1,
+      "return": "CLOSE_CURRENT",
+      "ratio": null,
+      "witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\5da3f3a06ab39f533e26270b7fa5fd66c533c4091293ad29f685bda8726a87f4.json",
+        "sha256": "05a0ead6c40e63c09a63faf69f24147a20cd227d2f2e483549a2096050700241"
+      },
+      "model_head": "a6b7a26b4b639df278854692d484871908124ed76cb8213961062c5e70c241bf"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\generated_composition.json",
+      "sha256": "ad053bdb82ed394b65215d5b028219cbd90a0717a1cc52677f210ef014f49261",
+      "phase": "generated_composition",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": {
+        "inputs": 1,
+        "affected": 2,
+        "history_preserved": true
+      },
+      "passed": true,
+      "steps": 2,
+      "return": "CLOSE_CURRENT",
+      "ratio": "CONSTRUCTION_WITNESS_BOUND",
+      "witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\7d6edc1fd7a5ef6425c7d92db8015916978b611d9bcde6217db2ddef9467d47a.json",
+        "sha256": "4c0e2980418c0d47cb635812cea820a186f7d895416f3f1deb36cdc12c28eab9"
+      },
+      "model_head": "77c961935067ba024f5f451daf78c17e9493e808a35f794a8d56207b0a452231"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\generated_composition_reuse.json",
+      "sha256": "5efdcda713a6d3c8f4a9d2e62e3a3cb3effef82ca20cf055c85428e35c10687e",
+      "phase": "generated_composition_reuse",
+      "cache": "FORCING_CACHE_HIT",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": null,
+      "passed": null,
+      "steps": null,
+      "return": null,
+      "ratio": null,
+      "witness": null,
+      "model_head": "9c395639dc3f6f1cd6226f2945e864cb2b0b15b250915eb7fa0c45c49b537ed5"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\matched_comparison.json",
+      "sha256": "f516551fc7723dd2a7919458fc5ba784d91db6bb8f4c7b03b9863b584e88a40c",
+      "phase": "matched_comparison",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": {
+        "inputs": 2,
+        "verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+      },
+      "passed": true,
+      "steps": 1,
+      "return": "CLOSE_CURRENT",
+      "ratio": null,
+      "witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\cef810a550ce66f914479a3141542d685a42e03bbf33cbd6e77dc03cdf00dc49.json",
+        "sha256": "9e8ea5bf738c597e091a881c82faf107279fbbe34c6713cdc830145ed1f5939d"
+      },
+      "model_head": "185931c549b1150327f8583aac1e20175518ccf3dec2b77f1a7e0a6d673e0e53"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\zoo_matched_comparison.json",
+      "sha256": "034fbbf4abb6adbc4f070e1dbadd7aebbf53d753bd292be5eb520e29987a9e05",
+      "phase": "zoo_matched_comparison",
+      "cache": "FORCING_CACHE_COLD",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": {
+        "inputs": 2,
+        "verdict": "MATCHED_SOURCE_BOUND_HESSIANS"
+      },
+      "passed": true,
+      "steps": 1,
+      "return": "CLOSE_CURRENT",
+      "ratio": null,
+      "witness": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\d63145e8652822bf4eef0865577facbc2989f04fe8a1d2950371b77fca48103c.json",
+        "sha256": "d5ecbf272525793e2a4e95e1237f7461d3c74703b7747586cf0c56df43cd5cff"
+      },
+      "model_head": "683635b460221b499a7cb666dc6394c1e33702fccb5793044b42facc7060e1e5"
+    },
+    {
+      "path": "piles\\same_same_coordinate_grid_v0_1\\evidence\\runtime_implementation_v0_1\\restart_recovery.json",
+      "sha256": "67d3ed23380dcd24f99029dbe9655435ec104f9e12f6515ce3ed87df02f18b80",
+      "phase": "restart_recovery",
+      "cache": "FORCING_CACHE_HIT",
+      "recovery": "FORCED_WITHIN_DECLARED_FIBER",
+      "values": null,
+      "passed": null,
+      "steps": null,
+      "return": null,
+      "ratio": null,
+      "witness": null,
+      "model_head": "eefbfdc6d0a9c200a842d834a4dde1c24b6d11e24f4ca9e7ee9220e49dcf7fd7"
+    }
+  ],
+  "restart_head": {
+    "digest": "eefbfdc6d0a9c200a842d834a4dde1c24b6d11e24f4ca9e7ee9220e49dcf7fd7",
+    "parent": "9c395639dc3f6f1cd6226f2945e864cb2b0b15b250915eb7fa0c45c49b537ed5",
+    "scope": "pilot_incremental_atlas"
+  },
+  "restart_parent_equals_pre_restart_domain_head": true,
+  "validation": {
+    "focused_tests": 66,
+    "passed": true,
+    "skill_validator": "PASS",
+    "test_command": "python -m unittest Fin.tests.test_pie_forcing_map Fin.tests.test_derivation_atlas Fin.tests.test_pie_development_assistant Fin.tests.test_pie_plugin_hook Fin.codex_plugin_pie_host_v0_1.tests.test_pie_mcp_proxy_v0_1 Fin.codex_plugin_pie_host_v0_1.tests.test_pie_session_start_v0_1",
+    "fresh_protected_processes": 2,
+    "actual_solve_status_checked": true,
+    "protected_live_solve": "success / satisfiable",
+    "domain_live_solve": "success / satisfiable"
+  },
+  "install": {
+    "source": "Fin/codex_plugin_pie_host_v0_1",
+    "marketplace_source": "C:/Users/Administrator/plugins/pie-host-runtime (junction to repository source)",
+    "installed_cache": "C:/Users/Administrator/.codex/plugins/cache/personal/pie-host-runtime/0.1.0+codex.20260928180854",
+    "hashes": [
+      {
+        "path": ".mcp.json",
+        "source_sha256": "2a36853e7ef6f93ab37cd30bd714ec988d9cbf891e109727ccad5ef247ebb9ca",
+        "installed_sha256": "2a36853e7ef6f93ab37cd30bd714ec988d9cbf891e109727ccad5ef247ebb9ca"
+      },
+      {
+        "path": ".codex-plugin/plugin.json",
+        "source_sha256": "0dffd47493d019bdb7f31eb78fb582ec74a51fc93bfeca22facfc6b8f786ca5e",
+        "installed_sha256": "0dffd47493d019bdb7f31eb78fb582ec74a51fc93bfeca22facfc6b8f786ca5e"
+      },
+      {
+        "path": "hooks/hooks.json",
+        "source_sha256": "ded9fe3d95b3222f2ff8992908f8785d78102acbe9e8cfe716439dc988487f2c",
+        "installed_sha256": "ded9fe3d95b3222f2ff8992908f8785d78102acbe9e8cfe716439dc988487f2c"
+      },
+      {
+        "path": "hooks/pie_pre_tool_use_v0_1.py",
+        "source_sha256": "d3f1373f54c183c4df6a9021ee52a4f1c2884e16243370f0c67f5ed1d1348a17",
+        "installed_sha256": "d3f1373f54c183c4df6a9021ee52a4f1c2884e16243370f0c67f5ed1d1348a17"
+      },
+      {
+        "path": "hooks/pie_session_start_v0_1.py",
+        "source_sha256": "dd13def96385c0100618e4c69ab34f3c6a78dc99051e705c400bd15fc770d620",
+        "installed_sha256": "dd13def96385c0100618e4c69ab34f3c6a78dc99051e705c400bd15fc770d620"
+      },
+      {
+        "path": "mcp_proxy/pie_mcp_proxy_v0_1.py",
+        "source_sha256": "56ef452de32b160173c49a8a11158b796b10a34ecfc275cb5550a0a8fbba2106",
+        "installed_sha256": "56ef452de32b160173c49a8a11158b796b10a34ecfc275cb5550a0a8fbba2106"
+      },
+      {
+        "path": "mcp_proxy/pie_system_solver_v0_1.py",
+        "source_sha256": "c69311566e5c6dad5f6567d90e3b81eadfb385e7eb00ca5692322efdc843f070",
+        "installed_sha256": "c69311566e5c6dad5f6567d90e3b81eadfb385e7eb00ca5692322efdc843f070"
+      },
+      {
+        "path": "skills/pie-host-runtime/SKILL.md",
+        "source_sha256": "d2d8c20347ea22778d8a94228bad8065ea5e8165b7bef58e207e2f6c8c6de364",
+        "installed_sha256": "d2d8c20347ea22778d8a94228bad8065ea5e8165b7bef58e207e2f6c8c6de364"
+      },
+      {
+        "path": "tests/test_pie_mcp_proxy_v0_1.py",
+        "source_sha256": "7dbbb07569c7d74555b44004a9ace8ce353f2ad99d781073af8e6e3b5978afca",
+        "installed_sha256": "7dbbb07569c7d74555b44004a9ace8ce353f2ad99d781073af8e6e3b5978afca"
+      },
+      {
+        "path": "tests/test_pie_session_start_v0_1.py",
+        "source_sha256": "cd0e1fb235ca5645d79f102c4b1fa1f192d56552202add4555e60793c78ea987",
+        "installed_sha256": "cd0e1fb235ca5645d79f102c4b1fa1f192d56552202add4555e60793c78ea987"
+      }
+    ],
+    "all_recorded_files_equal": true,
+    "backend": {
+      "pid": 15768,
+      "state": "READY",
+      "host": "127.0.0.1",
+      "port": 27631,
+      "monitor_enabled": true
+    },
+    "app_restarted_by_agent": false
+  },
+  "source_hashes": [
+    {
+      "path": "Fin/pie_runtime/runtime_contracts.py",
+      "sha256": "bdb1d2a9add1d7ad397b3d082ec9176f248028c8f46785518321704025502e48"
+    },
+    {
+      "path": "Fin/pie_runtime/forcing_map.py",
+      "sha256": "7b41b66d363f1097380ae931243947f929a2dd8a2089fd5091d3ba3cfde740d2"
+    },
+    {
+      "path": "Fin/pie_runtime/lemma_cache.py",
+      "sha256": "b3cb6c8f34ce44d70a3db60f8dc695c3742a6198746e504589f017eb58db72d0"
+    },
+    {
+      "path": "Fin/pie_runtime/derivation_atlas.py",
+      "sha256": "5adf51a155c785a5c42ed8d47a2439e6e3b457fd4d67e2d516002461d133d146"
+    },
+    {
+      "path": "Fin/pie_runtime/development_assistant.py",
+      "sha256": "0284192ad1dd125246f9c5a3ac12d68ba753d6338e007bb6e3dcffab1795def6"
+    },
+    {
+      "path": "Fin/tools/run_pie_forcing_pilot_v0_1.py",
+      "sha256": "3a0909f2251e89440891b1edeaba490815fa56b362e1c152009752d12dfc6325"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+      "sha256": "56ef452de32b160173c49a8a11158b796b10a34ecfc275cb5550a0a8fbba2106"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_system_solver_v0_1.py",
+      "sha256": "c69311566e5c6dad5f6567d90e3b81eadfb385e7eb00ca5692322efdc843f070"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/.mcp.json",
+      "sha256": "2a36853e7ef6f93ab37cd30bd714ec988d9cbf891e109727ccad5ef247ebb9ca"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/.codex-plugin/plugin.json",
+      "sha256": "0dffd47493d019bdb7f31eb78fb582ec74a51fc93bfeca22facfc6b8f786ca5e"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/skills/pie-host-runtime/SKILL.md",
+      "sha256": "d2d8c20347ea22778d8a94228bad8065ea5e8165b7bef58e207e2f6c8c6de364"
+    },
+    {
+      "path": "Fin/tests/test_pie_forcing_map.py",
+      "sha256": "971e5b0a36fd3c9bbaa86318dab75d7bbebfeffbb7e195e3a46e84218c367e14"
+    },
+    {
+      "path": "Fin/tests/test_derivation_atlas.py",
+      "sha256": "d49b24ce273d4e621cf707d277b3de5ebd73002655b2d3b008cb0b13532f4ba0"
+    },
+    {
+      "path": "Fin/tests/test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8"
+    },
+    {
+      "path": "Fin/tests/test_pie_plugin_hook.py",
+      "sha256": "112fc85cf91b597ba19086e2ae40ed6a0c0e5ff7bdc009001eff25f4ae8375fc"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/tests/test_pie_mcp_proxy_v0_1.py",
+      "sha256": "7dbbb07569c7d74555b44004a9ace8ce353f2ad99d781073af8e6e3b5978afca"
+    },
+    {
+      "path": "Fin/codex_plugin_pie_host_v0_1/tests/test_pie_session_start_v0_1.py",
+      "sha256": "cd0e1fb235ca5645d79f102c4b1fa1f192d56552202add4555e60793c78ea987"
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4"
+    },
+    {
+      "path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+      "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+    },
+    {
+      "path": "../core/TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+      "sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+    },
+    {
+      "path": "../core/TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+      "sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5"
+    },
+    {
+      "path": "../operators/pie_main_operator_v1_14.py",
+      "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+    },
+    {
+      "path": "piles/same_same_coordinate_grid_v0_1/MODEL_TRANSPORT_RETURN_v0_1.json",
+      "sha256": "4a4789940bfc5c1a01879109ea0c66cfc6790c271e5ed54db0524bcb65e6f51c"
+    }
+  ],
+  "retained_observed_failure": {
+    "scope": "MONITOR_INTERLEAVED_EXECUTION_SNAPSHOTS",
+    "witness": {
+      "path": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backend/forcing-returns/e1afc98b353f231ee7a2b2956859458495a59e8dc982222f960b89d33e9055bb.json",
+      "sha256": "dc73ca222455a3aa0f7432d9a5a840890d933ddff97eee5354486260dad07641"
+    },
+    "result": "Observed goal was not established; failed result not cached as success. Corrected using the existing atlas RLock; final live witness passed."
+  },
+  "metrics": {
+    "final_live_pilot_tool_calls": 14,
+    "final_live_pilot_non_notification_rpc_calls": 18,
+    "scope": "Final successful cold phase plus restart phase only; not a total ledger of development.",
+    "source_and_test_files_enumerated": true,
+    "total_files_read": null,
+    "total_commands": null,
+    "tokens": null,
+    "compactions": null,
+    "unavailable_reason": "No exact per-operation product usage/read ledger was provided; no estimated counters."
+  },
+  "meta_process_return": {
+    "initial_description": "META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+    "specific_trace": "pilot_evidence",
+    "typed_refinement": "Compile != execute; a generated composition becomes reusable only after its actual transported consequence is returned. Concurrency is part of the context of the before/after ancestry witness, not a claim attached to labels.",
+    "candidate_level": "meta",
+    "route": "CoreUpdatePath",
+    "promotion_requested": false
+  },
+  "outside_scope_residue": [
+    "Arbitrary prose is not silently translated; unencoded demand is retained.",
+    "Necessity is only within the declared finite fiber, not every possible operation.",
+    "Only the two seated capabilities and their explicitly witnessed compositions execute; other realizations need their own binding.",
+    "All source sections/native charts remain beside any common projection. No global metric or outside-chart transition was invented.",
+    "Full v35 core/Z3 translation and inherited untyped router rebase are not claimed.",
+    "Standalone mutable MCP append replay is saved, not promoted as a new bootstrap; backend domain heads recover separately.",
+    "No external literature expansion / repeat research cycle (user-excluded steps 4 and 5).",
+    "No automatic child execution, new core promotion, Qwen retraining, Factorio launch, new daemon or dashboard."
+  ],
+  "stop": "Completed scoped joint implementation; report and wait for the user-required app restart. Exterior residue does not reopen the passed pilot."
+}

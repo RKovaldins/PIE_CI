@@ -1,0 +1,81 @@
+﻿{
+    "schema":  "pie_tool_registry_v0_6",
+    "active_version":  "PIE_v1.1",
+    "families":  [
+                     {
+                         "family":  "bridge",
+                         "members":  [
+                                         "cycle_11_self_diagnostic_closure_check_v0_1.py",
+                                         "run_pie_v1_1_cycle_gate_check_v0_1.py"
+                                     ]
+                     },
+                     {
+                         "family":  "probe",
+                         "members":  [
+                                         "run_current_reality_placement_probe_v0_1.py",
+                                         "run_pie_v1_0_cycle_1_epoch_domain_probe_v0_1.py",
+                                         "run_pie_v1_1_epoch_domain_probe_v0_1.py",
+                                         "run_current_reality_placement_probe_v1_1_v0_1.py"
+                                     ]
+                     },
+                     {
+                         "family":  "cross-lane",
+                         "members":  [
+                                         "run_cross_lane_freeze_probe_compare_v0_1.py",
+                                         "run_cross_lane_transfer_package_v0_1.py",
+                                         "run_cross_lane_comparator_apparatus_v0_1.py",
+                                         "run_cross_lane_hessian_upgrade_v0_1.py"
+                                     ]
+                     },
+                     {
+                         "family":  "update_law",
+                         "members":  [
+                                         "compile_update_law_candidate_packet_v0_1.py",
+                                         "run_update_law_self_audit_v0_1.py",
+                                         "run_update_law_self_audit_v0_2.py",
+                                         "run_update_law_self_audit_v0_3.py",
+                                         "run_update_law_self_audit_v0_4.py",
+                                         "run_update_law_self_audit_v0_5.py"
+                                     ]
+                     },
+                     {
+                         "family":  "identity",
+                         "members":  [
+                                         "run_identity_boundary_check_v0_1.py",
+                                         "run_identity_boundary_check_v0_2.py"
+                                     ]
+                     },
+                     {
+                         "family":  "sim_ca",
+                         "members":  [
+                                         "..\\sim\\ca\\run_carried_residue_epoch_lane_v0_2.py",
+                                         "..\\sim\\ca\\run_carried_residue_epoch_lane_v1_1_v0_1.py",
+                                         "..\\sim\\ca\\run_recurrent_epoch_family_v1_1_v0_1.py"
+                                     ]
+                     },
+                     {
+                         "family":  "iteration",
+                         "members":  [
+                                         "run_pie_v1_1_promotion_diagnostics_v0_1.py",
+                                         "run_pie_v1_1_live_iteration_v0_1.py",
+                                         "run_pie_v1_1_live_iteration_v0_2.py"
+                                     ]
+                     },
+                     {
+                         "family":  "promotion",
+                         "members":  [
+                                         "run_epoch_4_ontology_equivalence_audit_v0_1.py",
+                                         "run_epoch_4_cross_domain_object_promotion_splitter_v0_1.py",
+                                         "run_epoch_5_cross_domain_object_open_v0_1.py"
+                                     ]
+                     },
+                     {
+                         "family":  "theory-import",
+                         "members":  [
+                                         "run_epoch_5_theory_import_scaffold_v0_1.py",
+                                         "run_epoch_5_theory_import_scaffold_v0_2.py"
+                                     ]
+                     }
+                 ],
+    "status":  "PIE_v1.1 active; theory-import family hardened with Epoch 5 v0.2 compiler-boundary scaffold"
+}

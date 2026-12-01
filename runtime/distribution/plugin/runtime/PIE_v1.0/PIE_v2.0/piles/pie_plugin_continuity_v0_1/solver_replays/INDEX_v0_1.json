@@ -1,0 +1,107 @@
+{
+  "schema": "pie_mcp_solver_replay_index_v0_1",
+  "pile_id": "pie_plugin_continuity_v0_1",
+  "storage_policy": "APPEND_ONLY_CONTENT_ADDRESSED_REPLAY_INDEX",
+  "authority_boundary": "This index records observed live-model events and available replay payloads. A replay payload is not a promoted bootstrap, update decision, or full PIE receipt.",
+  "live_history_observed": {
+    "event_count": 10,
+    "bounded_interface": true,
+    "events_complete_for_observed_process": true,
+    "persistence_across_process_restart": "TWO_PROCESSES_RECORDED_IN_ONE_CONTENT_ADDRESSED_INDEX"
+  },
+  "revisions": [
+    {
+      "revision": 0,
+      "event": "bootstrap",
+      "timestamp_unix": 1790526439.981998,
+      "item_count": 50,
+      "model_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+      "solve_status": null,
+      "satisfiable": null,
+      "payload_status": "EXTERNAL_PROTECTED_BOOTSTRAP_NOT_DUPLICATED_AS_ITEM_50_REPLAY",
+      "payload_path": null,
+      "payload_sha256": null
+    },
+    {
+      "revision": 1,
+      "event": "add_item",
+      "timestamp_unix": 1790528282.2085161,
+      "solve_timestamp_unix": 1790528290.154469,
+      "item_count": 51,
+      "model_digest": "c9ee7cd10f7305e33bc6f5cc17a0c7ffa61511772e750dfd3b9a56c2e308c700",
+      "solve_status": "success",
+      "satisfiable": true,
+      "payload_status": "DIGEST_AND_EVENT_ONLY_BODY_UNAVAILABLE",
+      "payload_path": null,
+      "payload_sha256": null
+    },
+    {
+      "revision": 2,
+      "event": "replace_item",
+      "timestamp_unix": 1790528990.7395785,
+      "solve_timestamp_unix": 1790528998.93896,
+      "item_count": 51,
+      "changed_index": 50,
+      "model_digest": "627c19ae015d6958c65f23020de28c427f46d52adc09ca68ab1b7dd251deb07c",
+      "solve_status": "success",
+      "satisfiable": true,
+      "payload_status": "FULL_BODY_RECOVERED_FROM_OBSERVED_PRE_REPLACEMENT_ITEM",
+      "payload_path": "solver_replays/revision_0002_item_0050.py",
+      "payload_sha256": "c823297979a400f3179e2089484920224a053aa9c23869da0f8b01d0ee8b4212",
+      "verification": "PYTHON_AST_VALID; historical model digest retained; no live-model mutation performed for replay verification"
+    },
+    {
+      "revision": 3,
+      "event": "replace_item",
+      "timestamp_unix": 1790530324.5331316,
+      "solve_timestamp_unix": 1790530331.9938545,
+      "item_count": 51,
+      "changed_index": 50,
+      "model_digest": "6b0f04fb7317a924816e5a88ef656cfddba010e2d2ee7e4b4469165a112647a9",
+      "solve_status": "success",
+      "satisfiable": true,
+      "payload_status": "FULL_BODY_CAPTURED_FROM_LIVE_ITEM_50",
+      "payload_path": "solver_replays/revision_0003_item_0050.py",
+      "payload_sha256": "b6be8b4fda23cd7d27584c4b7208e97ff7607665021930fd6d1bb872378bc5b1",
+      "verification": "PYTHON_AST_VALID; source live-model digest retained"
+    }
+  ],
+  "process_sessions": [
+    {
+      "bootstrap_timestamp_unix": 1790584431.0513947,
+      "bootstrap_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+      "revision": 1,
+      "event": "add_item_then_solve",
+      "mutation_timestamp_unix": 1790595986.3815267,
+      "solve_timestamp_unix": 1790595996.2785857,
+      "item_count": 51,
+      "changed_index": 50,
+      "model_digest": "d17a8424b3eb81835b4c73f38720b9158ab6524fc2751b782e9bd3ad0576cb3b",
+      "solve_status": "success",
+      "satisfiable": true,
+      "transaction_identity": "pie-tx::9aa20491a8804df5425ec56a",
+      "payload_status": "FULL_BODY_CAPTURED_FROM_LIVE_ITEM_50",
+      "payload_path": "solver_replays/process_1790584431_revision_0001_item_0050.py",
+      "payload_sha256": "8626f0bb7e5f973d57dbfd78018e3f07659382f85bf5cc4e10a4cb4498d5170b",
+      "verification": "PYTHON_AST_VALID; live model solved SAT; exact typed ZS domain projection retained"
+    }
+  ],
+  "coverage": {
+    "observed_processes": 2,
+    "observed_revisions": 5,
+    "item_50_replay_revisions": 4,
+    "full_item_50_payloads_saved": 3,
+    "digest_only_item_50_payloads": 1,
+    "missing_full_payload_revisions": [1],
+    "missing_full_payload_revision_identities": [
+      "bootstrap@1790526439.981998/revision-1"
+    ]
+  },
+  "distinctions": {
+    "live_item": "current mutable solver state",
+    "monitor_history": "bounded event and digest record",
+    "replay_artifact": "complete reapplyable delta body",
+    "full_receipt": "promotion or typed-residue decision lineage",
+    "promoted_bootstrap": "activated persistent parent model"
+  }
+}

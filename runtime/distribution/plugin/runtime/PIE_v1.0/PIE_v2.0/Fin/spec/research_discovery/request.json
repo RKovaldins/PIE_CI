@@ -1,0 +1,78 @@
+{
+  "variables": {
+    "admitted": "Bool",
+    "support": "Bool",
+    "residue": "Bool",
+    "physical": "Bool",
+    "provenance": "Bool"
+  },
+  "scope": "K_phys_coupled_construction",
+  "gauge": "computed_test_faces",
+  "invariant": "Same source-bound construction and retained mismatch.",
+  "field": [],
+  "formal": [],
+  "context": [],
+  "goal": {
+    "op": "implies",
+    "args": [
+      {
+        "var": "admitted"
+      },
+      {
+        "op": "and",
+        "args": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "support"
+              },
+              true
+            ]
+          },
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "residue"
+              },
+              true
+            ]
+          },
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "physical"
+              },
+              true
+            ]
+          },
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "provenance"
+              },
+              true
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "alternative_ids": [
+    "internal_closure_only",
+    "physical_scalars_only",
+    "coupled_K_phys"
+  ],
+  "coverage": {
+    "complete": true,
+    "boundary": "Only these three supplied policy candidates over four explicitly computed groups.",
+    "source": {
+      "path": "./domain.json",
+      "sha256": "3dfc2796a7d549c400d442b15c50c972704ae1ad49824fc71db8755fe2e8027c"
+    }
+  },
+  "unencoded_residue": []
+}

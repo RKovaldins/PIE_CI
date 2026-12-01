@@ -1,0 +1,48 @@
+{
+  "card_coverage_complete": true,
+  "cycle_id": "risk_analysis_cycle_0010",
+  "declared_input_traceability": true,
+  "domain_reads": {
+    "cbrn_hazmat_medical_mission": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "declared_input_count": 9,
+      "first_incomplete_stage": "EXACT_RISK_DERIVATION",
+      "invariant_card_count": 8,
+      "pressure_card_count": 13,
+      "total_seat_count": 145
+    },
+    "earth_observation_small_satellite": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "declared_input_count": 11,
+      "first_incomplete_stage": "EXACT_RISK_DERIVATION",
+      "invariant_card_count": 9,
+      "pressure_card_count": 12,
+      "total_seat_count": 156
+    },
+    "eib_financed_university_campus": {
+      "closure": "ACCEPTED_WITH_RESIDUE",
+      "declared_input_count": 10,
+      "first_incomplete_stage": "EXACT_RISK_DERIVATION",
+      "invariant_card_count": 9,
+      "pressure_card_count": 12,
+      "total_seat_count": 149
+    }
+  },
+  "false_seat_rejected": true,
+  "form_permutation_invariance": true,
+  "generic_rule_deletion_rejected": true,
+  "invariant_deletion_visible": true,
+  "next_routes": [
+    "select_domain_and_requested_analysis_depth",
+    "collect_exact_risk_derivation_answers_first",
+    "validate_authority_provenance_and_version",
+    "compile_answered_form_into_exact_domain_instance"
+  ],
+  "parent_theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "promotion_state": "GENERIC_INVARIANT_DERIVED_INPUT_FORM_SEATED_THREE_DOMAIN_FORMS_READY",
+  "schema": "pie-risk-analysis-cycle-summary-v0.10",
+  "status": "PASS",
+  "theorem_id": "missing_seats_as_derived_input_obligations_of_operational_invariants_v0_1",
+  "three_domain_forms_ready": true,
+  "unproven_answer_rejected": true
+}

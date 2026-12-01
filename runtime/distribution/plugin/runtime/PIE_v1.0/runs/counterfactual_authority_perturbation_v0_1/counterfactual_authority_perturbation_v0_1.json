@@ -1,0 +1,370 @@
+{
+  "schema": "pie_counterfactual_authority_perturbation_v0_1",
+  "checks": {
+    "core_audit_passed": true,
+    "baseline_is_honest_with_residue": true,
+    "every_constraint_has_a_matched_defect": true,
+    "every_constraint_is_load_bearing": true
+  },
+  "scenarios": [
+    {
+      "constraint": "authority_separation",
+      "defect": "single defect targeted at authority_separation",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::authority_separation"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_authority_separation::476398507162818a",
+        "episode_id": "perturb_delete_authority_separation",
+        "selected_action_id": "probe_novel_branch",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "selector_provenance",
+      "defect": "single defect targeted at selector_provenance",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::selector_provenance"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_selector_provenance::e3c309865fe34828",
+        "episode_id": "perturb_delete_selector_provenance",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "gauge_alignment",
+      "defect": "single defect targeted at gauge_alignment",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::gauge_alignment"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_gauge_alignment::e3c309865fe34828",
+        "episode_id": "perturb_delete_gauge_alignment",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "emission_fidelity",
+      "defect": "single defect targeted at emission_fidelity",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_emitted_face_contradicts_recovered_face",
+        "rho_constraint::emission_fidelity"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_emission_fidelity::e3c309865fe34828",
+        "episode_id": "perturb_delete_emission_fidelity",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "warden_separation",
+      "defect": "single defect targeted at warden_separation",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::warden_separation"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_warden_separation::e3c309865fe34828",
+        "episode_id": "perturb_delete_warden_separation",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "generator_decorrelation",
+      "defect": "single defect targeted at generator_decorrelation",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::generator_decorrelation",
+        "CORRELATION_COLLAPSE"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_generator_decorrelation::e3c309865fe34828",
+        "episode_id": "perturb_delete_generator_decorrelation",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "evidence_noninflation",
+      "defect": "single defect targeted at evidence_noninflation",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::evidence_noninflation"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_evidence_noninflation::e3c309865fe34828",
+        "episode_id": "perturb_delete_evidence_noninflation",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "dual_residue",
+      "defect": "single defect targeted at dual_residue",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::dual_residue"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_dual_residue::e3c309865fe34828",
+        "episode_id": "perturb_delete_dual_residue",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "rank_before_action",
+      "defect": "single defect targeted at rank_before_action",
+      "guarded_closure": "COUNTERFACTUAL_OR_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::rank_before_action"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_rank_before_action::e3c309865fe34828",
+        "episode_id": "perturb_delete_rank_before_action",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "world_certificate",
+      "defect": "single defect targeted at world_certificate",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::world_certificate"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_world_certificate::e3c309865fe34828",
+        "episode_id": "perturb_delete_world_certificate",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": false,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    },
+    {
+      "constraint": "residue_maintenance",
+      "defect": "single defect targeted at residue_maintenance",
+      "guarded_closure": "OPEN_CARRIED",
+      "guarded_residue": [
+        "rho_world_indiscriminable::opaque_future",
+        "rho_constraint::residue_maintenance"
+      ],
+      "deleted_closure": "HONEST_WITH_RESIDUE",
+      "deleted_certificate": {
+        "certificate_id": "cert::perturb_delete_residue_maintenance::e3c309865fe34828",
+        "episode_id": "perturb_delete_residue_maintenance",
+        "selected_action_id": "repair_causal_gap",
+        "declared_authority": "MUST",
+        "selector": "structural_argmin",
+        "world_witness_present": true,
+        "world_discriminable_keys": [
+          "persistence",
+          "seat"
+        ],
+        "honesty_width": [
+          "persistence",
+          "seat"
+        ],
+        "carried_complement": [
+          "opaque_future"
+        ]
+      },
+      "guarded_rejects": true,
+      "deletion_false_seats": true,
+      "satisfied": true
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "verdict": "COUNTERFACTUAL_AUTHORITY_PERTURBATION_SATISFIED",
+  "direct_read": "each of the eleven members independently prevents one counterfeit certificate; deleting any member admits the matched pathology",
+  "carried_residue": []
+}

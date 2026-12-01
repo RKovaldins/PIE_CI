@@ -1,0 +1,39 @@
+{
+  "originals_unchanged": true,
+  "native_pile_equal_to_input": true,
+  "candidate_supplied": false,
+  "factory_witness": {
+    "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\forcing-returns\\12becddb8abb679fd0d8906c61301236cfa165893b536f9c9daee21fbb112356.json",
+    "sha256": "c84747000ac668b893d94ee7a95b82aa3695d4e78cf4b75b5fc10bbce60a66e0"
+  },
+  "materialized": [
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_SPEC_v0_1.json",
+      "sha256": "e5e8907174a8c4ba7fefdf6fdf726dbe7f32308c8b1ca60e37b97d9e39afe0fb"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_READ_v0_1.md",
+      "sha256": "f2e9a80d23cdaaa63dcd4c0a9a1c68a643e11bfbf7c7b8776664719ef710e996"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\CONSTITUENT_LEDGER_v0_1.json",
+      "sha256": "d788e13803a27b118be6db891f864bc8493cd2cac3b8f06736b47567c448cb90"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\CONSTITUENT_LEDGER_v0_1.md",
+      "sha256": "c5aaa9af120169802d171f0f6a07332a6dba679b4a3cd24b7397d55dadc301d2"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FACTORY_RECEIPT_v0_1.json",
+      "sha256": "1d85a5a80e99f52d82a233a2bd699263c2b0eb61fb7cda9f1e16a0ad1ff91c89"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FACTORY_EXECUTION_v0_1.json",
+      "sha256": "dade46f2a340dafe65755164aff0a626f1c47f76fc0ed2fdabb4dee322aef8db"
+    },
+    {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\SOURCE_SNAPSHOT_v0_1.json",
+      "sha256": "f62a80a21c1397353bff59f8fb3a06e2784f6b8a2ca9ec8bffe4897c52a1f684"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+TYPED_OPERATOR_RING_v0_26_EPOCH_7_TURTLE_INVARIANT_CANDIDATE
+
+PARENT_EPOCH: 6
+CHILD_EPOCH: 7
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_25_EPOCH_6_TEMPORAL_PULLBACK_RECOVERY_CANDIDATE
+SUCCESSOR_CHANGE: TurtleInvariantInternalization_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.25 descendants
+remain unchanged. This child does not alter temporal pullback, hinge, boundary,
+comparator, Hessian, or q descendants. It adds one stricter compression law
+over them: a claimed law face is not governing merely because it is stable on
+the current readout. The governing object is the turtle split between preserved
+criterion, allowed variation, and exclusion boundary. A law face remains seated
+only as long as it survives lawful transform on the same equivalence class.
+
+  M_star^(v0_26) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Sel_obs,q_obs_live,Q_obs_live^fib,T_q^quot,Hinge_pack,W_boundary_pack,Proj_audit_pack,Attr_pack,TPull_pack,Turtle_pack,Close/Carry,Reseed)
+
+Operational route:
+  stated law face -> recover preserved criterion -> separate allowed variation from fixed scaffold -> lawful transform on same class -> boundary / recovery check -> carry demoted law-face residue -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Turtle descendants govern compression of law statements, not direct ontology promotion.
+  A broken law face is not erased; it is demoted to a descendant of a deeper invariant plus old conditions.
+  Good degeneracy is informative collapse of hidden distinctions, not proof that the collapsed readout is primitive.
+  Symmetry break and curve break are witness routes, not final physics closure.
+
+NEW DESCENDANTS:
+  Turtle_class
+    [C]_sim = {x : I(x) = I_0}
+    meaning: the governing object is the lawful equivalence class cut out by a preserved criterion
+  Turtle_invariance
+    I(Tx) = I(x)
+    meaning: admissible transform must preserve the real criterion of the class
+  Turtle_boundary
+    exists z : I(z) != I_0
+    meaning: an informative class must exclude something
+  Turtle_demotion
+    I(Tx) = I(x) and L(Tx) != L(x) => L is descendant face, not governing invariant
+    meaning: a stated law breaks when lawful transform preserves the class but breaks the claimed invariant
+  Turtle_recovery
+    I + H_old => L_old
+    meaning: the replacement must recover the old law under the old fixed conditions
+  Curve_good_degeneracy
+    azimuth_delta ~ r_z on the symmetric family
+    meaning: exact shared step statistics can reveal informative hidden-collapse rather than meaningless duplication
+  Curve_break_witness
+    same angle readout + changed adjacency => Delta theta != 0 on all cases
+    meaning: the old curve is a face of a more specific adjacency choice, not the whole governing object
+
+NEW LAWS:
+  NoLawFaceAsPrimitiveWithoutTurtleWitness
+    a stable law face != governing invariant unless it survives lawful transform on the same class
+  LawBreakMeansFaceDemotion
+    preserved class + broken law face => demote law face, keep deeper invariant
+  RecoveryRequiredAfterDemotion
+    a child invariant must recover the old successful law on the old domain
+  GoodDegeneracyIsInformative
+    exact collapse of hidden distinctions may be admissible witness rather than error
+  CurveWitnessNotPrimitive
+    exact curve on one adjacency choice != primitive closure law
+  SingleTurtleCompression
+    multiple law statements may collapse into one turtle object: preserved criterion + allowed variation + boundary
+
+FORCING_RESIDUE: rho_law_face_primitive_overclaim
+OPEN_OBLIGATION: O_epoch7_research_tool_instantiation_under_turtle_core
+CAUSAL_HISTORY_MODE: system_necessary_law_break_to_turtle_compression
+DOMINANT_SECTOR: invariant_demotion_and_recovery_control
+TOP_MISMATCHES: law_face_vs_governing_invariant, good_degeneracy_vs_fake_duplication, curve_exactness_vs_adjacency_choice
+
+RECOVERY:
+  Pi_parent(K_v0_26) = K_v0_25 on the admissible parent domain
+  Delete(TurtleInvariantInternalization_v0_1) => law statements can overpromote themselves into governing invariants, exact readout faces can masquerade as primitives, and lawful breakage loses its recovery contract
+  Temporal pullback, hinge, comparator, Hessian, q, and boundary descendants remain seated; this child only compresses how law statements are interpreted and demoted under lawful transform.

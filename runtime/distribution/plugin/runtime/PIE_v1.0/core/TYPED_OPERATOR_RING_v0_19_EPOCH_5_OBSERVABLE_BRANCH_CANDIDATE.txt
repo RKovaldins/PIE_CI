@@ -1,0 +1,85 @@
+﻿TYPED_OPERATOR_RING_v0_19_EPOCH_5_OBSERVABLE_BRANCH_CANDIDATE
+
+PARENT_EPOCH: 5
+CHILD_EPOCH: 5
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_18_EPOCH_5_SAME_SAME_SPACE_CANDIDATE
+SUCCESSOR_CHANGE: ObservableBranchCalibrationRefinement_v0_1
+
+The ten typed ring operators, governing basis, and seated v0.18 descendants
+remain unchanged. This child refines the constants intake by seating an explicit
+observable-specific branch object between Lam_eff_pack and the scrubbed
+observable registry rows.
+
+  M_star^(v0_19) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Anchor_pack,Lam_eff_pack,B_obs,Close/Carry,Reseed)
+
+Operational route:
+  X -> (Pi X Pi, I_X, QXQ) -> Anchor_pack(X;Pi) -> Lam_eff_pack(X;Pi) -> B_obs(O;X;Pi) -> I_O^(obs)(X;Pi) -> registry/evidence split -> Close/Carry -> Reseed
+
+NOTATION GUARD:
+  Lam_read, Lam_eff_read, Lam_obs, and Lam_obs_pack denote closure/readout
+  descendants of the lawful split only.
+  They are not P_lambdacdm and they are not a cosmological dark-energy label.
+  The imported cosmology packet remains P_lambdacdm.
+
+NEW DESCENDANTS:
+  Spine_norm
+    Spine_norm(X;Pi) = {Beta_read, Eps_read, Z0_read, Eps_sq16_face, gJ_gate}
+    meaning: common normalization spine preserved across clean and effective branches
+  Calib_clean
+    Calib_clean(X;Pi) = {Lam_read, s0_face, K0_face, Psi_face, Om_load}
+    meaning: clean calibration descendants seated on the q_Q = 0 child endpoint
+  Calib_eff
+    Calib_eff(X;Pi) = {Lam_eff_read, s0_eff_face, K0_eff_face, Psi_eff_face, Om_eff_load}
+    meaning: q-aware effective calibration descendants seated on Lam_eff_pack
+  chi_obs
+    0 <= chi_obs(O;X;Pi) <= 1
+    meaning: observable-specific branch coordinate between clean and effective descendants
+  Lam_obs
+    Lam_obs(O;X;Pi) = (1 - chi_obs(O;X;Pi)) Lam_read + chi_obs(O;X;Pi) Lam_eff_read(X;Pi)
+    meaning: observable-specific Lam descendant without packet collapse
+  s0_obs
+    s0_obs(O;X;Pi) = (1 - chi_obs(O;X;Pi)) s0_face + chi_obs(O;X;Pi) s0_eff_face(X;Pi)
+    meaning: observable-specific seed scalar descendant
+  K0_obs
+    K0_obs(O;X;Pi) = (1 - chi_obs(O;X;Pi)) K0_face + chi_obs(O;X;Pi) K0_eff_face(X;Pi)
+    meaning: observable-specific K0 descendant
+  Psi_obs
+    Psi_obs(O;X;Pi) = (1 - chi_obs(O;X;Pi)) Psi_face + chi_obs(O;X;Pi) Psi_eff_face(X;Pi)
+    meaning: observable-specific psi descendant
+  Om_obs
+    Om_obs(O;X;Pi) = (1 - chi_obs(O;X;Pi)) Om_load + chi_obs(O;X;Pi) Om_eff_load(X;Pi)
+    meaning: observable-specific closure-load descendant
+  B_obs
+    B_obs(O;X;Pi) = {chi_obs, Lam_obs, s0_obs, K0_obs, Psi_obs, Om_obs}
+    meaning: seated observable-branch object acting only on Lam-dependent calibration descendants
+  I_alpha_obs_inv
+    I_alpha_obs_inv(O;X;Pi) = (Z0_read / Lam_obs(O;X;Pi)) / gJ_gate
+    meaning: branch-aware alpha-inverse descendant
+  I_pe_obs_face
+    I_pe_obs_face(O;X;Pi) = (Om_obs(O;X;Pi) / Eps_read)(1 + Beta_read / 4)(1 + s0_obs(O;X;Pi) Beta_read / 44)
+    meaning: branch-aware p/e descendant
+
+NEW LAWS:
+  SpineInvariant
+    q_Q changes Lam-dependent calibration ancestry only; it does not change Spine_norm(X;Pi)
+  BranchActsOnLamDescendantsOnly
+    B_obs acts on {Lam_read <-> Lam_eff_read, s0_face <-> s0_eff_face, K0_face <-> K0_eff_face, Psi_face <-> Psi_eff_face, Om_load <-> Om_eff_load}
+  NoLambdaCDMCollapse
+    Lam_* != P_lambdacdm
+  RegistryAfterBranch
+    registry row alpha_inv -> I_alpha_obs_inv, registry row p_over_e -> I_pe_obs_face only after B_obs is seated
+  EvidenceRowsStayExternal
+    ppm evidence rows, observed/NIST rows, and raw unscreened alpha0_inv / R_p/e witness rows remain external
+  PairResidueSeedsBranchPressure
+    Delta_alpha_inv * Delta_p_over_e < 0 => admissible paired branch pressure, not standalone scalar closure
+
+FORCING_RESIDUE: rho_constants_branch_choice
+OPEN_OBLIGATION: O_epoch5_branch_selector_seating
+CAUSAL_HISTORY_MODE: system_necessary_constants_branch_refinement
+DOMINANT_SECTOR: constants_calibration_registry
+TOP_MISMATCHES: clean_branch_only_registry, effective_branch_not_seated, witness_rows_external_only, Lam_to_LambdaCDM_collapse_risk
+
+RECOVERY:
+  Pi_parent(K_v0_19) = K_v0_18 on the admissible parent domain
+  Delete(ObservableBranchCalibrationRefinement_v0_1) => constants return to a clean-branch-only registry plus external witness rows
+  Anchor_pack and Lam_eff_pack remain seated; B_obs becomes the lawful bridge between them and observable descendant rows.

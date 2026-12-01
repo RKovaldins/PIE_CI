@@ -1,0 +1,21 @@
+{
+  "schema": "pie-current-distribution-v0.1",
+  "date": "2026-11-28",
+  "version": "0.1.0+release.20261128.2",
+  "archive": "PIE_plugin_20261128_02.zip",
+  "license": "MIT",
+  "dependencies": "DEPENDENCIES.json",
+  "installed_parent_content_set_sha256": "d30c6ffcfdcfbb640dd5bba0a5603064160f67cc9cd1a63a7a99e724e1fe4750",
+  "release_bundle_content_set_sha256": "a5bfaf218934dea83e178fbc1c75e5dbb980139b7d879d84395ac294744ee896",
+  "parent_version": "0.1.0+release.20261128.1",
+  "parent_archive": "PIE_plugin_20261128_01.zip",
+  "parent_archive_sha256": "140c035cab26e185f9ede7082e068f83a50a212a81ff6804387235da259fba1a",
+  "bindings": "RECEIVER_SETUP_REQUIRED; extraction, workspace, data and Python are receiver-selected",
+  "agent_policy": "EXPLICIT_USER_REQUEST_REQUIRED",
+  "sender_credentials_and_sessions_copied": false,
+  "frozen_publication_experiment_replaced": false,
+  "change_scope": "All shipped tool scripts expose source-derived rebinding; full cross-lane stage requirements retained; native tools and five workflow skills updated.",
+  "verification": "REBINDING_WITNESS.json; RELOCATION_WITNESS_v0_2.json",
+  "payload_members": 1494,
+  "whole_workflow_recertified": false
+}

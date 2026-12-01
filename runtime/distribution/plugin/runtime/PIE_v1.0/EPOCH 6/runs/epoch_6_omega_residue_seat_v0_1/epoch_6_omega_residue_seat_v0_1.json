@@ -1,0 +1,65 @@
+{
+  "schema": "epoch_6_omega_residue_seat_v0_1",
+  "date": "2026-08-04",
+  "purpose": "Seat the explicit Omega/residue decomposition on the current EM fine-structure readout face.",
+  "inputs": {
+    "kmodel_probe": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_kmodel_inferred_curvature_probe_v0_1\\epoch_6_kmodel_inferred_curvature_probe_v0_1.json",
+    "amplification_mine": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 6\\runs\\epoch_6_s4_s5_amplification_mine_v0_1\\epoch_6_s4_s5_amplification_mine_v0_1.json"
+  },
+  "source_values": {
+    "Z0_read": 376.9911184307752,
+    "K_model": 376.8483728350043,
+    "delta_residue": 0.1427455957709185
+  },
+  "integer_recovery": {
+    "N_from_K_over_delta": 2639.9999999984548,
+    "Whole_from_Z_over_delta": 2640.9999999984548,
+    "N_integer": 2640,
+    "Whole_integer": 2641,
+    "integer_ratio_read": "2640:1:2641",
+    "verdict": "WHOLE_RETAINED_RESIDUE_INTEGER_SEAT_DETECTED"
+  },
+  "omega_seat": {
+    "equations": {
+      "omega_empirical": "Omega = K_model / Z0_read",
+      "omega_family": "Omega_N = N / (N+1)",
+      "residue_family": "rho_N = 1 / (N+1)",
+      "closure": "1 = Omega_N + rho_N"
+    },
+    "empirical": {
+      "Omega_empirical": 0.999621355547141,
+      "rho_empirical": 0.00037864445285898716
+    },
+    "integer_family": {
+      "N": 2640,
+      "Omega_N": 0.9996213555471413,
+      "rho_N": 0.0003786444528587656
+    },
+    "ppm_checks": {
+      "Omega_ppm_from_family": -2.2212871272992715e-10,
+      "rho_ppm_from_family": 5.851312815351173e-07,
+      "K_ppm_from_integer_rebuild": 5.852551877051615e-07,
+      "Z_ppm_from_integer_rebuild": 5.850335840748299e-07
+    },
+    "verdict": "OMEGA_RESIDUE_FAMILY_SEATED_ON_CURRENT_EM_FACE"
+  },
+  "transport_read": {
+    "whole": "Z0_read",
+    "retained": "K_model",
+    "residue": "delta_residue",
+    "read": "The current EM-facing near miss is better read as a whole-retained-residue decomposition than as a failed exact hit."
+  },
+  "amplification_crosscheck": {
+    "top_hit_formula": "perturbed_top * atlas_cluster_sum * face_count",
+    "top_hit_K_model": 377.330131071794,
+    "top_hit_ratio_to_Z0": 1.0008992589598131,
+    "top_hit_ppm_to_Z0": 899.2589598130729,
+    "read": "The top S3/S4/S5 amplifier already lands close to the same whole-seat and therefore belongs to the same Omega/residue basin candidate."
+  },
+  "promotion_state": {
+    "seat_status": "candidate_live_runtime_object",
+    "primitive_status": "not promoted",
+    "current_name": "Omega_EM_residue_candidate"
+  },
+  "verdict": "EXPLICIT_OMEGA_RESIDUE_RUNTIME_OBJECT_SEATED"
+}

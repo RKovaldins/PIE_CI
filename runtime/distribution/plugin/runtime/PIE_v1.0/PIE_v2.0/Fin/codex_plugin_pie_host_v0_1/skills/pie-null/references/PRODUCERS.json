@@ -1,0 +1,138 @@
+{
+  "schema": "pie-null-discovery-observation-v0.1",
+  "extraction": {
+    "parent_manifest_sha256": "e296fa06366305a9a821fc83e73e142821b661fda972c1d21244c964dcc847e2",
+    "witness_sha256": "5c9f7889da727120634223f3a31e31d6b3d5e1775cda2e673f9fdbb753aa1eab",
+    "pointer": "/actual_results/2/producers",
+    "operation": "RecoverResponseGeometry"
+  },
+  "derived_chart": {
+    "axes": [
+      "g00",
+      "g11",
+      "g22",
+      "det_R"
+    ],
+    "meaning": "Metric diagonal plus signed source determinant, computed from actual response matrices. This is not a determinant recovered from the metric.",
+    "recovery_scope": "The supplied signature and two clean diagonal producers; not arbitrary response matrices or a preferred physical orientation."
+  },
+  "producers": [
+    {
+      "id": "producer_0",
+      "response": [
+        [
+          {
+            "mul": [
+              "-11/8",
+              {
+                "sqrt": 2
+              }
+            ]
+          },
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          {
+            "mul": [
+              "-11/8",
+              {
+                "sqrt": 2
+              }
+            ]
+          },
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "-11/4"
+        ]
+      ],
+      "metric": [
+        [
+          "121/32",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "121/32",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "121/16"
+        ]
+      ],
+      "signed_determinant": "-1331/128",
+      "signature": [
+        "121/32",
+        "121/32",
+        "121/16",
+        "-1331/128"
+      ]
+    },
+    {
+      "id": "producer_1",
+      "response": [
+        [
+          {
+            "mul": [
+              "11/8",
+              {
+                "sqrt": 2
+              }
+            ]
+          },
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          {
+            "mul": [
+              "11/8",
+              {
+                "sqrt": 2
+              }
+            ]
+          },
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "11/4"
+        ]
+      ],
+      "metric": [
+        [
+          "121/32",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "121/32",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "121/16"
+        ]
+      ],
+      "signed_determinant": "1331/128",
+      "signature": [
+        "121/32",
+        "121/32",
+        "121/16",
+        "1331/128"
+      ]
+    }
+  ],
+  "source_interpretation": "A numerical source-bound algebraic carrier; no new physical observer is asserted."
+}

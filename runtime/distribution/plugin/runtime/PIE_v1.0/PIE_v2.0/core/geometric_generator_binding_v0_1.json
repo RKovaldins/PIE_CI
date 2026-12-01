@@ -1,0 +1,91 @@
+{
+  "canonical_equation": "P_self-projection=[Phi_ID/G/D o tau_split o W_(Lambda,beta,zeta)]_(~I)",
+  "closure": {
+    "contraction": "d(FX,FY)<=k d(X,Y), 0<=k<1",
+    "finite_residue": "closure does not require rho=0",
+    "floor": "Sigma_tail=A Sigma_tail A^T+Sigma_trace",
+    "return": "generate->split->select->recover->close->carry->return"
+  },
+  "descendant_families": [
+    "ranked simulations",
+    "operator ring",
+    "theorems 1-11",
+    "natural constants",
+    "correction angle",
+    "nested/interface visual",
+    "recoverable sweep/transport carrier and non-unique domain readouts"
+  ],
+  "generator_id": "P_self_projection",
+  "geometry": {
+    "conjugate_maxima": "k=5<->6; INT=60",
+    "interface": "I_X=Pi X Q+Q X Pi=[Pi,[Pi,X]]",
+    "moving_cut": "Pi_(t+1)=U_t Pi_t U_t^-1",
+    "rank_faces": "SEL=k^2; INT=2k(11-k); RES=(11-k)^2",
+    "split": "X=Pi X Pi+I_X+Q X Q"
+  },
+  "observer_orbit": {
+    "conjugate_orbit": [
+      5,
+      6
+    ],
+    "even": [
+      "I",
+      "D",
+      "beta",
+      "I_thetaW"
+    ],
+    "integer_fixed_points": [],
+    "involution": "J(k)=n-k",
+    "neutral_read": "J-invariant quotient/readout",
+    "odd": [
+      "F",
+      "tau",
+      "Lambda_odd"
+    ],
+    "representative_read": "lane-relative",
+    "rule": "empty point fixed set does not imply empty invariant algebra"
+  },
+  "parity_refinement": {
+    "Lambda": "99/40-tau*11/40",
+    "interface_coupling": "11/2400",
+    "odd_face": "11/40",
+    "runtime_status": "ALGEBRA_SEATED_MORPHISM_OPEN",
+    "tau": "sgn(SEL-RES)"
+  },
+  "primitive_parent": "P_local_cut",
+  "reduced_block": {
+    "C": "S+I+R=n^2=121",
+    "D": "S+R=61",
+    "F": "S-R",
+    "identity": "F^2+I^2=D^2",
+    "warning": "D is not C"
+  },
+  "schema": "pie_v2_geometric_generator_binding_v0_1",
+  "seat_debt_path": {
+    "10": "carry or compare discarded context",
+    "11": "re-enter after carry",
+    "4": "select and create recovery debt",
+    "6": "emit conjugate branches",
+    "7": "recover continuous parent"
+  },
+  "stank_certification_split": {
+    "certification": "witness and comparison",
+    "event": "observer-dependent registration",
+    "rule": "absence of witness does not imply absence of difference",
+    "source": "difference may exist without observer"
+  },
+  "state_transition": "(X_t,Pi_t,rho_t)->(X_(t+1),Pi_(t+1),rho_(t+1))",
+  "status": "SEATED_IN_V1_REFERENCED_BY_V2",
+  "symbol_scrub": {
+    "M": 2640,
+    "Theta": 2641,
+    "n": 11
+  },
+  "typed_dynamics": {
+    "anti_hermitian_generator": "B=[Pi,X]",
+    "cut": "delta_Pi(X)=[Pi,X]",
+    "guard": "projector spectral invariants reduce to rank and cannot encode natural constants",
+    "interface": "I_Pi(X)=delta_Pi^2(X)",
+    "projector_flow": "dot(Pi)=[B,Pi]=-[Pi,[Pi,X]]"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "manual_matched_incidence_hessian_compare_v0_1",
+  "symbol": "D_ab^(2)",
+  "parent_comparator_sha256": "703e11ead0448546008b3e88421ead978e6678edb204236096ce1aad46b6ba38",
+  "parent_debt_sha256": "8fdfb83162935698f3294abcf9bac428d63e8818438fd9817610b8ca8f1d45d9",
+  "definition": "CompareRecoverably(nabla^2 S_refined_plan,nabla^2 S_initial_pile; common resident-incidence chart)",
+  "basis": [
+    "K_history",
+    "K_zoo",
+    "K_lineage",
+    "K_cache",
+    "K_hessian",
+    "K_comparison",
+    "K_forcing"
+  ],
+  "labels": {
+    "K_history": "history",
+    "K_zoo": "zoo",
+    "K_lineage": "lineage",
+    "K_cache": "cache",
+    "K_hessian": "hessian",
+    "K_comparison": "comparison",
+    "K_forcing": "forcing"
+  },
+  "normalization_scales": [
+    16.0,
+    4.0,
+    23.0,
+    25.0,
+    4.0,
+    11.0,
+    34.0
+  ],
+  "vector_a_normalized": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.75,
+    1.0,
+    1.0
+  ],
+  "vector_b_normalized": [
+    0.5,
+    1.0,
+    0.21739130434782608,
+    0.2,
+    1.0,
+    0.2727272727272727,
+    0.058823529411764705
+  ],
+  "sector_indices": {
+    "E_grid": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "E_curvature": [
+      1,
+      4,
+      5
+    ],
+    "E_reuse": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "E_pressure": [
+      0,
+      3
+    ],
+    "E_force": [
+      6,
+      2,
+      3,
+      5
+    ],
+    "E_composition": [
+      6,
+      2,
+      0
+    ]
+  },
+  "sector_weights_a": {
+    "E_grid": 2.0,
+    "E_curvature": 1.9166666666666665,
+    "E_reuse": 2.0,
+    "E_pressure": 2.0,
+    "E_force": 2.0,
+    "E_composition": 2.0
+  },
+  "sector_weights_b": {
+    "E_grid": 1.4975296442687747,
+    "E_curvature": 1.7575757575757573,
+    "E_reuse": 1.1872355266217158,
+    "E_pressure": 1.35,
+    "E_force": 1.1872355266217158,
+    "E_composition": 1.2587382779198637
+  },
+  "step": 0.05,
+  "H_refined_plan": [
+    [
+      8.0,
+      2.0,
+      3.9999999999999987,
+      2.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    [
+      2.0,
+      5.916666666666666,
+      1.9999999999999996,
+      0.0,
+      1.9166666666666659,
+      3.916666666666667,
+      0.0
+    ],
+    [
+      3.9999999999999987,
+      1.9999999999999996,
+      10.0,
+      3.9999999999999987,
+      0.0,
+      6.0,
+      6.0
+    ],
+    [
+      2.0,
+      0.0,
+      3.9999999999999987,
+      8.0,
+      0.0,
+      4.0,
+      4.000000000000001
+    ],
+    [
+      0.0,
+      1.9166666666666659,
+      0.0,
+      0.0,
+      3.666666666666666,
+      1.9166666666666659,
+      0.0
+    ],
+    [
+      2.0,
+      3.916666666666667,
+      6.0,
+      4.0,
+      1.9166666666666659,
+      9.916666666666666,
+      4.000000000000002
+    ],
+    [
+      2.0,
+      0.0,
+      6.0,
+      4.000000000000001,
+      0.0,
+      4.000000000000002,
+      8.0
+    ]
+  ],
+  "H_initial_pile": [
+    [
+      5.606267922188637,
+      1.4975296442687744,
+      2.756267922188638,
+      1.3499999999999999,
+      0.0,
+      1.4975296442687744,
+      1.2587382779198641
+    ],
+    [
+      1.4975296442687744,
+      5.255105401844532,
+      1.4975296442687744,
+      0.0,
+      1.7575757575757567,
+      3.255105401844532,
+      0.0
+    ],
+    [
+      2.756267922188638,
+      1.4975296442687744,
+      6.3481302797798955,
+      2.3744710532434317,
+      0.0,
+      3.872000697512206,
+      3.633209331163295
+    ],
+    [
+      1.3499999999999999,
+      0.0,
+      2.3744710532434317,
+      4.924471053243431,
+      0.0,
+      2.3744710532434326,
+      2.374471053243432
+    ],
+    [
+      0.0,
+      1.7575757575757567,
+      0.0,
+      0.0,
+      3.7575757575757573,
+      1.7575757575757571,
+      0.0
+    ],
+    [
+      1.4975296442687744,
+      3.255105401844532,
+      3.872000697512206,
+      2.3744710532434326,
+      1.7575757575757571,
+      6.9023037278152355,
+      2.374471053243431
+    ],
+    [
+      1.2587382779198641,
+      0.0,
+      3.633209331163295,
+      2.374471053243432,
+      0.0,
+      2.374471053243431,
+      4.692032860575059
+    ]
+  ],
+  "Delta_H": [
+    [
+      2.3937320778113627,
+      0.5024703557312256,
+      1.2437320778113605,
+      0.6500000000000001,
+      0.0,
+      0.5024703557312256,
+      0.7412617220801359
+    ],
+    [
+      0.5024703557312256,
+      0.6615612648221338,
+      0.5024703557312251,
+      0.0,
+      0.15909090909090917,
+      0.6615612648221352,
+      0.0
+    ],
+    [
+      1.2437320778113605,
+      0.5024703557312251,
+      3.6518697202201045,
+      1.625528946756567,
+      0.0,
+      2.127999302487794,
+      2.366790668836705
+    ],
+    [
+      0.6500000000000001,
+      0.0,
+      1.625528946756567,
+      3.0755289467565694,
+      0.0,
+      1.6255289467565674,
+      1.6255289467565688
+    ],
+    [
+      0.0,
+      0.15909090909090917,
+      0.0,
+      0.0,
+      -0.09090909090909127,
+      0.15909090909090873,
+      0.0
+    ],
+    [
+      0.5024703557312256,
+      0.6615612648221352,
+      2.127999302487794,
+      1.6255289467565674,
+      0.15909090909090873,
+      3.0143629388514306,
+      1.6255289467565706
+    ],
+    [
+      0.7412617220801359,
+      0.0,
+      2.366790668836705,
+      1.6255289467565688,
+      0.0,
+      1.6255289467565706,
+      3.3079671394249406
+    ]
+  ],
+  "frobenius_delta_h": 9.895855558949238,
+  "top_delta_h_rows": [
+    {
+      "feature": "K_lineage",
+      "row_norm": 5.282794890155271
+    },
+    {
+      "feature": "K_forcing",
+      "row_norm": 4.730592174317712
+    },
+    {
+      "feature": "K_comparison",
+      "row_norm": 4.428871566759835
+    },
+    {
+      "feature": "K_cache",
+      "row_norm": 4.220001347460463
+    },
+    {
+      "feature": "K_history",
+      "row_norm": 2.958672776621065
+    },
+    {
+      "feature": "K_zoo",
+      "row_norm": 1.1855755768228464
+    },
+    {
+      "feature": "K_hessian",
+      "row_norm": 0.24266086936434794
+    }
+  ],
+  "analytic_replay_max_abs_error": 1.7763568394002505e-15,
+  "scope": {
+    "chart": "source_linked_contract_incidence_over_initial_pile_residents_v0_1",
+    "axes": "Exact initial-pile resident IDs, labels and meanings; no new word embedding or global metric.",
+    "pile_value": "For each resident, count unique constituent IDs explicitly mapped to it in the frozen initial pile.",
+    "plan_value": "For each resident, count distinct manual constructive-face/interface IDs explicitly bound to it in this artifact.",
+    "value_unit": "source-linked contract-bearing structural unit incidence; not evidentiary rank, truth, completeness, progress or implementation quality",
+    "manual_relations": "All plan-to-resident bindings are visible semantic interpretation witnesses from this manual pass, not automatic entailment or pre-existing measured facts.",
+    "coupling_sectors": "Initial-pile hyperedge memberships induce the resident-axis sectors; preserve their exact IDs and member lists.",
+    "normalization": "Existing cross-lane normalize_vectors: max(1,abs(a),abs(b)) per axis.",
+    "action": "Existing cross-lane local_action and sector_weights with zero extra historical user/no_user residue bias in both lanes.",
+    "noncomparability": [
+      "Program execution and world consequences are not observed by this specification-incidence comparison.",
+      "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+      "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+    ]
+  },
+  "historical_asymmetric_residue_bias": "not imported into this declaration-incidence chart"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "pie_v1_0_update_law_self_audit_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "candidate_name": "causal_residue_update_action_candidate",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\update_law_candidate_v0_1\\update_law_candidate_v0_1.json",
+  "tests": {
+    "constitutive_bookkeeping_support": true,
+    "carried_residue_support": true,
+    "causal_face_recovery_support": true,
+    "causal_multitraversal_support": true,
+    "causal_multitraversal_count": 113400,
+    "project_update_shape_support": true,
+    "cross_domain_partial_support": true,
+    "independent_action_correspondence_forced": false,
+    "remaining_cross_domain_pressures": 4,
+    "operator_relative_witness_demo": {
+      "lawful_identity": true,
+      "residue": "identity promotion compatible with separating witness"
+    }
+  },
+  "verdict": "accept-internal",
+  "reason": "the candidate matches project-side update behavior, but cross-domain forcing is still incomplete",
+  "next_pressure": [
+    "test S8_transverse_screen_compare under the same update-law candidate",
+    "test baryon_column_compare under the same update-law candidate",
+    "test constants_crosslane_projection under the same update-law candidate",
+    "compute a real cross-domain defect lane instead of relying on H0-only support"
+  ],
+  "pun_monitor": {
+    "detected": false,
+    "witnesses": []
+  }
+}

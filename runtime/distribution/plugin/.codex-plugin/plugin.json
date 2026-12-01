@@ -1,0 +1,49 @@
+{
+  "name": "pie-host-runtime",
+  "version": "0.1.0+release.20261128.2",
+  "description": "Discover installed modular research tools and complete contracts with pie_tools; compose through PIE, bind/dispatch existing OpenCode agents, author plans and carry witnessed ENGINE work. CalibrateReadout exposes source-bound calibration and premise recovery. ResearchDiscovery exposes owner recovery, inverse requirements and law-breaking with a packaged K_phys construction. ObserverMechanismExamples, ReadoutTransport and ResponseGeometry execute exact source-bound transport, recoverable kernels and producer-to-metric readouts. PrepareConstruction compiles filled native forms into source-bound templates for the resident ProposeConstruction path. ConstructResponseProducer and ConstructResponseGeometry build the archived response matrix from parameters and execute its readout; resident reference decisions use compact choices with explicit withholding and expansion provenance. ResponseSelectionExamples, RecoverResponseProducer and RecoverResponseGeometry recover source polynomial roots, discriminate actual producer responses and construct every surviving variant while preserving missing distinctions. Use pie-null to turn null/unreadable results into supported next research routes, with native erased-versus-retained carrier examples. ManuscriptExamples, PrepareManuscript and CompileManuscript realize source-bound research as an authored and locally compiled manuscript inside PIE; see pie-paper. RecoverableUnderstanding and NavigationRecover retain task-relative source distinctions and use the byte-pinned navigation parent; see pie-understanding and present-arms. SemanticPacketProposal uses the authorized resident Qwen worker and retains its actual receipt.",
+  "author": {
+    "name": "PIE / Lane B"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pie",
+    "bounded-development",
+    "context-control",
+    "factorio",
+    "derivation-atlas"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PIE Host Runtime",
+    "shortDescription": "Modular tools, agent coordination, source-derived planning and ENGINE",
+    "longDescription": "Use pie_tools to discover the installed source-bound tool registry and full input/port/interface contracts. Use pie-tools and pie-agents skills for actual construction pipelines and owned existing-chat dispatch. AuthorPlan creates source-derived planning drafts; ENGINE carries actual executor returns, not execution by stage name. The bundle includes tool source closure, agent protocol, exchange/seal helper and receiver workspace contracts. Codex and OpenCode keep separate runtime state and one shared guarded HTTP Serena. CalibrationExamples and CalibrateReadout provide source-bound finite/null calibration, common-chart transport, and explicit premise-dependence comparisons; see pie-calibrate. ResearchDiscoveryExamples and ResearchDiscovery provide source-bound abstraction, inverse sufficient requirements, declared law trials and a next-construction receipt. The bundled EM-gravity/K_phys producer is reexecuted; processed results are not scientific certification. ObserverMechanismExamples, ReadoutTransport and ResponseGeometry execute exact source-bound transport, recoverable kernels and producer-to-metric readouts. PrepareConstruction compiles filled native forms into source-bound templates for the resident ProposeConstruction path. ConstructResponseProducer and ConstructResponseGeometry build the archived response matrix from parameters and execute its readout; resident reference decisions use compact choices with explicit withholding and expansion provenance. ResponseSelectionExamples, RecoverResponseProducer and RecoverResponseGeometry recover source polynomial roots, discriminate actual producer responses and construct every surviving variant while preserving missing distinctions. Use pie-null to turn null/unreadable results into supported next research routes, with native erased-versus-retained carrier examples. ManuscriptExamples, PrepareManuscript and CompileManuscript realize source-bound research as an authored and locally compiled manuscript inside PIE; see pie-paper. RecoverableUnderstanding and NavigationRecover retain task-relative source distinctions and use the byte-pinned navigation parent; see pie-understanding and present-arms. SemanticPacketProposal uses the authorized resident Qwen worker and retains its actual receipt.",
+    "developerName": "PIE / Lane B",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use pie-understanding to recover task-relative packet meaning, sources, receiver distinctions and remaining residue.",
+      "Use present-arms to recover the existing navigation handles for my current question.",
+      "Use pie-paper to prepare source-bound research inputs, author the manuscript inside PIE and return an actual compiled PDF with its evidence and build receipts.",
+      "Use pie-null and the installed null operator to recover a productive next research route when the current readout cannot distinguish the object.",
+      "Recover the response producer family from the archived source constraints and show the surviving alternatives and missing distinctions.",
+      "Construct and read the archived response producer from its parameter-only example using the native constructor and resident Qwen path.",
+      "Use PrepareConstruction and ProposeConstruction to prepare, generate and execute an installed composition.",
+      "Use ObserverMechanismExamples, ReadoutTransport and ResponseGeometry to execute a source-bound observer-map construction and recover what its readouts preserve or lose.",
+      "Use ResearchDiscoveryExamples and ResearchDiscovery to recover and discriminate construction requirements, then carry the result into the next construction.",
+      "Use CalibrationExamples and CalibrateReadout to understand a PIE readout or examine its dependence on a descriptive premise.",
+      "Show the installed PIE tool registry and recover an exact tool's complete contract with pie_tools.",
+      "Bind this existing OpenCode chat and dispatch a bounded assignment using pie_agent_bind and pie_agent_dispatch.",
+      "Use AuthorPlan to derive a planning draft from my demand and source artifacts.",
+      "Route this task through PIE before touching the repository.",
+      "Compile a conjugate plan from this request and its recovered lineage before starting ENGINE.",
+      "Start a staged PIE ENGINE update for this core, operator, plugin, solver, or continuity change.",
+      "Check whether the PIE backend is running."
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "schema": "fin-dual-qwen-training-manifest-v0.1",
+  "guard_role": "Q_dom",
+  "training_kind": "CAUSAL_DOMAIN_ADAPTATION_THEN_TYPED_FACE_SFT",
+  "source_policy": "role-disjoint source paths; immutable shared runtime grammar is not evidence",
+  "source_count": 50,
+  "sources": [
+    {
+      "path": "PIE_v2.0/Fin/spec/FACTORIO_CARRIER_ARCHITECTURE_v0_1.md",
+      "sha256": "9f3592311768d0f9990d6686dcf0ccda1be4204e3b5d3adfacf09f8f782476db",
+      "bytes": 5608,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_CURVATURE_METABOLISM_v0_1.md",
+      "sha256": "fc5fff8e1879879c489c891d55d511abbcf1919b56ff811bc4379d90a72d10a4",
+      "bytes": 13452,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_FACTORIO_CALIBRATION_v0_1.md",
+      "sha256": "3912886593b4ca0eabb23478f6f7024d51cdf4dd5654c5fdc90845d0510b1b7f",
+      "bytes": 11757,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_FACTORIO_CAUSAL_PLAY_MODEL_v0_1.md",
+      "sha256": "512cc7e33d21449af72a3f61702ff64ac09834b2ea26800cef6437319bb3531c",
+      "bytes": 16702,
+      "sampling": "FULL",
+      "records": 8
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_FACTORIO_PLAYS_ITSELF_v0_1.md",
+      "sha256": "2dc6da5958839acc9e26ddfd5061cc683385b878e38d55d8721e4132e690e84c",
+      "bytes": 7999,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_RESIDENT_DEVELOPMENT_RECOVERY_MODEL_v0_1.md",
+      "sha256": "e86e548f06d9818e0943b943dcc4763eb6599273de64d3e0a51a86c01883e170",
+      "bytes": 11963,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/FIN_STATIONARY_SELF_ACTION_v0_1.md",
+      "sha256": "5e2c7a2d06c53e75d026da0e14ff880356a157252e166b58fb89e784affa130f",
+      "bytes": 12160,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/Fin/spec/fin_factorio_protocol_v0_1.schema.json",
+      "sha256": "4123b8dbba26b889003d11de721054010b896ea9837a4084d009d2aeab9d5faf",
+      "bytes": 1940,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/__init__.py",
+      "sha256": "4d98719b31e3e677f09c9aa7e506d2d7e38315be02382ddf4bd9a6ca1f5c6fcd",
+      "bytes": 289,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/causal.py",
+      "sha256": "de158b22c15b42b1a216eb7d5453eaf6ef6a58e55a0f88602d133381fa2e0050",
+      "bytes": 14390,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/curvature_energy.py",
+      "sha256": "ce97f5633f1fd1732fa1142f4097795874c7e00860a4c2729f5e43ed1acf4257",
+      "bytes": 14151,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/factorio_cortex.py",
+      "sha256": "257bf76a649a200462ce3d43b5af1375cbef6761a2d382e16778f47c4c7f8260",
+      "bytes": 53780,
+      "sampling": "FULL",
+      "records": 25
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/factory.py",
+      "sha256": "86cc8da01400475d1331aae8278523ff2094e4d2aac9bce2db3ab74ee0fa565d",
+      "bytes": 102565,
+      "sampling": "FULL",
+      "records": 48
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/growth.py",
+      "sha256": "b23b3223ac13e2fd3d8cb0389f4cf05bf910d011173a96bb20c04ee3be1f5f96",
+      "bytes": 21566,
+      "sampling": "FULL",
+      "records": 10
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/reasoning.py",
+      "sha256": "9f2de78718a88341103c936d445318cf1f72d4a04a5c57e804fc5d232f0cee6e",
+      "bytes": 7696,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/recipe_flow.py",
+      "sha256": "96cf567e8903eddfd77354b70c17a5e4101cd9effd2f935a3a4fd8f51dc1b5d0",
+      "bytes": 25452,
+      "sampling": "FULL",
+      "records": 12
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/recoverable_proposer.py",
+      "sha256": "a1579e96a2df6aa09677705e5bcfcaeb5771767fdd832e1d573cfebb93b303dc",
+      "bytes": 13979,
+      "sampling": "FULL",
+      "records": 7
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/recovery.py",
+      "sha256": "745ea29ddc801dacdd9242e35773e2d7dd3f12796638137877cbe141155260ff",
+      "bytes": 6745,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/run_factory.py",
+      "sha256": "857f34f14202ace1cf76f31106240251380cf88395587f3ff56e2b28d7520fea",
+      "bytes": 2716,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/train_factorio_cortex.py",
+      "sha256": "ae8076e87833031b4c73d7dd9efc6f59e6de85917cdae7d0d2555f171031884c",
+      "bytes": 11451,
+      "sampling": "FULL",
+      "records": 6
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_factory/train_recoverable_continuation.py",
+      "sha256": "4a92c38ba569f16cf5755cad6b8c36bbef7db1d52a0bb30291949e4aea38c1d3",
+      "bytes": 8750,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/fin_factorio/__init__.py",
+      "sha256": "1e81e226e8db1e8762906ddfa280bb0def3caaf132493b701391a33965255421",
+      "bytes": 221,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/fin_factorio/client.py",
+      "sha256": "20509f38e147efb42cc2abc2bfe25670c31541da4d103b0b03d5457eac93b92e",
+      "bytes": 3938,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/fin_factorio/policy.py",
+      "sha256": "d22627fe9d71d0fe09e492cee1324769f36d54ba2cfa269d6df03c075ca24f25",
+      "bytes": 3217,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/fin_factorio/rcon.py",
+      "sha256": "c599b442c6c9d20c52092b1169c676afd8b0ff920608fa3ad1caee4d7a38b75a",
+      "bytes": 3341,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/README.md",
+      "sha256": "2d97f162897469e3a8375d0a19759fb4edefa06f022e0b264ed4a9374d029794",
+      "bytes": 1595,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/run_bridge.py",
+      "sha256": "a76db4da976b68f3a2637fdb048856e7398ae4c225b3e433bf8b83a21d2ec25f",
+      "bytes": 4238,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/factorio_bridge/train_action_scorer.py",
+      "sha256": "0819254b0cde4c1b23ea5fa2185f97693e507ee2ebf537ae5e9774724752d5a0",
+      "bytes": 3641,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_condensation.py",
+      "sha256": "32df911666f04dbc6b201698ab63f0b2abb3f7f3a92ab032322d30ca1d2ae320",
+      "bytes": 3212,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_curvature_metabolism.py",
+      "sha256": "bc731255b2fcbc9e5781dbda67b38aae397071bac0fd703692cf94a249c37947",
+      "bytes": 15811,
+      "sampling": "FULL",
+      "records": 8
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_ecology.py",
+      "sha256": "b2182bcf89bd32458829620f59fa778e477d09c0d76121430ce54d0e5f37bf5f",
+      "bytes": 4131,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_bridge.py",
+      "sha256": "442919986c086f6c21aca7fc6516455a331ef9e9615eb35a72cf27bd6050ddc1",
+      "bytes": 5218,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_causal.py",
+      "sha256": "25ea5d9ad03fbc4abfb22f863253ff287c45ae13b542b3d62cb0e317731bac0c",
+      "bytes": 4413,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_cortex.py",
+      "sha256": "426679eaa4911603674dc77d1d98e701ae0e2b8ba682d509f6707fd6924d86fb",
+      "bytes": 3387,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_factory.py",
+      "sha256": "6e846046a0367c7263bc620d257197e16ae7dcd68ab933a30363a97ae55af0aa",
+      "bytes": 24924,
+      "sampling": "FULL",
+      "records": 12
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_qec_canary.py",
+      "sha256": "f27283dc11db06df11a3f18c52fe9040d9668b926ab0818e3d077863b1c3921a",
+      "bytes": 2269,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_reasoning.py",
+      "sha256": "216ca78c94f8571596c0017c529db4270708a2c6cfdff57326cc15a795d80a67",
+      "bytes": 3119,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_factorio_recovery.py",
+      "sha256": "5567ab6a5a9030742ffcafce788208b2f272eeec62bbfde27b436e1a605b61c6",
+      "bytes": 3048,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_package_factorio_mod.py",
+      "sha256": "6cc2c1b8bc48be4bcc31036689a6433601617709794e5e978aae7b8d46455375",
+      "bytes": 1903,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_recipe_flow.py",
+      "sha256": "95f05ac8126e46a5b312d66887dc26a0da14678fa3fc2f4c4484c530e385eebc",
+      "bytes": 7387,
+      "sampling": "FULL",
+      "records": 4
+    },
+    {
+      "path": "PIE_v2.0/Fin/tests/test_recoverable_factorio_proposer.py",
+      "sha256": "229c155a0786861a3c9a7ce059d5a2064eccd9522e7b8953f9f9951bd0113e45",
+      "bytes": 4191,
+      "sampling": "FULL",
+      "records": 2
+    },
+    {
+      "path": "PIE_v2.0/Fin/intake/factorio_play_v0_1/demand.txt",
+      "sha256": "125bac5b2ec4de47fc9b078b2b8f8e8204373b9ab2f9d3a5bff6a88441f268a1",
+      "bytes": 708,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/intake/factorio_play_v0_1/source_register.json",
+      "sha256": "6d1448aa69785a85d1a5b0c52ecea5968386fe6d076a8ef4b04f91271b5b5aed",
+      "bytes": 5825,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_pie_v1_domain_cycle_v0_1/FIN_FACTORIO_INTAKE_AUDIT_v0_1.json",
+      "sha256": "7e3543cb0afb7ee4ea8db14adda790af681a38849258edae49d4d22ed61e4f90",
+      "bytes": 271,
+      "sampling": "FULL",
+      "records": 1
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_pie_v1_domain_cycle_v0_1/FIN_FACTORIO_MECHANISM_SURFACE_v0_1.json",
+      "sha256": "04a8d7595efdeaa1050a57edf046c684a9c8f71ab9b9c67bb100684a828f16ba",
+      "bytes": 6026,
+      "sampling": "FULL",
+      "records": 3
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_pie_v1_domain_cycle_v0_1/FIN_FACTORIO_PIE_V1_DOMAIN_CYCLE_v0_1.json",
+      "sha256": "3543f68009e54f419ef6735b512fe9c0bf2875e8cfa8488334525c3ca63456ac",
+      "bytes": 186388,
+      "sampling": "FULL",
+      "records": 80
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_factory_v0_1/factorio-cortex-trajectories.jsonl",
+      "sha256": "427e82051250b6da69d81739e92b6e5e03f522af5f3956a7c7a1ebb29c1dcd1d",
+      "bytes": 1658654,
+      "sampling": "FULL",
+      "records": 802
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_factory_v0_1/factorio-cortex-online-trajectories.jsonl",
+      "sha256": "8a3d3a548d0106a8b3c96351dd6731439172ddefc9e0364767662315dc0f21be",
+      "bytes": 1605891,
+      "sampling": "FULL",
+      "records": 729
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_factory_v0_1/player-blueprint-demonstrations.json",
+      "sha256": "cd934bab6b4601fac7a010caae40a5f6c1f45c247b1ccf59a436d2e2e580e837",
+      "bytes": 952800,
+      "sampling": "FULL",
+      "records": 416
+    },
+    {
+      "path": "PIE_v2.0/Fin/runs/factorio_factory_v0_1/blueprint-ancestry.jsonl",
+      "sha256": "a7e7c8f94d07de68b10839dc0a603f7da6d3efe2124115f2fb0fe908525b112d",
+      "bytes": 8781928,
+      "sampling": "HASH_STRATIFIED_JSONL",
+      "records": 1025
+    }
+  ],
+  "records": {
+    "train": 3153,
+    "eval": 139
+  },
+  "train_sha256": "8eb4012d40fe9cffe7b4fbc8e1afe96ae8d70c4fe66eb018eb75374d4033f7e0",
+  "eval_sha256": "4b47d89989ae5c5ac45e682eb16c63743f320b7f9e9f93e5ee643a618dbd0b84",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "adapter": "separate LoRA checkpoint",
+  "world_authority": "none of these chunks supplies a Factorio world witness at inference"
+}

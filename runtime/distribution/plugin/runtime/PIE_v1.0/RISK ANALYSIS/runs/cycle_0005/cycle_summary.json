@@ -1,0 +1,25 @@
+{
+  "clean_closure": "ACCEPTED_WITH_RESIDUE",
+  "conflict_member_permutation_invariance": true,
+  "cycle_id": "risk_analysis_cycle_0005",
+  "evidence_identity_conserved": true,
+  "independent_adjudication_resolved": true,
+  "likelihood_identity_conserved": true,
+  "member_as_adjudicator_rejected": true,
+  "next_routes": [
+    "expand_set_valued_and_multi_label_invariant_predicates",
+    "seat_common_cause_feedback_and_control_routes",
+    "expand_conflict_routes_beyond_independent_adjudication",
+    "replay_likelihood_and_conflict_across_independent_domains"
+  ],
+  "one_sided_members_rejected": true,
+  "parent_theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+  "promotion_state": "CONFLICT_RECONCILIATION_SEATED_RAW_DISAGREEMENT_PRESERVED",
+  "raw_conflict_preserved": true,
+  "risk_identity_conserved": true,
+  "schema": "pie-risk-analysis-cycle-summary-v0.5",
+  "status": "PASS",
+  "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+  "unknown_resolution_route_rejected": true,
+  "unresolved_without_route": true
+}

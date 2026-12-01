@@ -1,0 +1,36 @@
+{
+  "schema": "pie-operation-registry-v0.1",
+  "registries": ["PIE_v2.0/Fin/spec/tool_operations_v0_1.json"],
+  "operations": [{
+    "identity": "Abstract_Y",
+    "aliases": ["abstraction", "Abstract_Y"],
+    "ancestry": [
+      {"path": "docs/architecture/PIE_OPERATOR_CLUSTER_CLOSURE_v0_1.md", "sha256": "53587392ca6f6619bc7b35e12642c989408620320aeb13d81e0ba95a0807428d"},
+      {"path": "tools/run_main_abstraction_tool_v0_1.py", "sha256": "19b671da29adddec9c47d39e19a1d4d43834c22290e92d579ba81fc174a86ff5"}
+    ],
+    "intake": {
+      "schema": "pie-obligation-intake-schema-v0.1", "identity": "pie.intake.abstract_y",
+      "description": "Recover source-encoded owner classes from descendants relevant to Y: D_Y -> Sort_2 -> Recover_Y.",
+      "domain": "source_bound_descendant_field", "gauge": "exact_source_binding",
+      "invariant": "retained descendant/owner ancestry and unresolved OR",
+      "fields": {
+        "history_source": {"type": "object", "source_bound": true, "required": ["path", "sha256"], "description": "Current pie-abstraction-history-v0.1 JSON source; optional JSON pointer.", "source_schema": {"schema": "pie-abstraction-history-v0.1", "targets": {"Y": "source-encoded typed request"}, "descendants": [{"targets": ["Y"], "contract_source": {"path": "owner contract JSON", "sha256": "current SHA256", "pointer": "optional"}}]}},
+        "target": {"type": "string", "description": "Exact Y coordinate declared in that history's targets."}
+      },
+      "variables": {"inputs": "Int", "descendants_exported": "Bool", "sorted": "Bool", "owner_checked": "Bool"},
+      "formal": [{"op": "eq", "args": [{"var": "inputs"}, 1]}],
+      "goal": {"op": "eq", "args": [{"var": "owner_checked"}, true]}
+    },
+    "host_scope_transport": "same declaration, input source, gauge, invariant and variables; host scope alone may be rebound",
+    "components": [
+      {"identity": "D_Y", "description": "Export the declared target's finite descendant field with current owner ancestry.", "implementation": "PIE_v2.0/Fin/pie_runtime/modular_operations.py", "symbol": "export_descendants", "input_port": "HistoryTarget", "output_port": "DescendantField", "precondition": {"op": "ge", "args": [{"var": "inputs"}, 1]}, "transition": {"op": "eq", "args": [{"var": "descendants_exported"}, true]}, "consequence": {"op": "eq", "args": [{"var": "descendants_exported"}, true]}},
+      {"identity": "Sort_2", "description": "Recover the applicable owner contracts and their source-witnessed equal-force classes; retain distinct OR.", "implementation": "PIE_v2.0/Fin/pie_runtime/modular_operations.py", "symbol": "sort_descendants", "input_port": "DescendantField", "output_port": "SortedDescendantField", "precondition": {"op": "eq", "args": [{"var": "descendants_exported"}, true]}, "transition": {"op": "eq", "args": [{"var": "sorted"}, true]}, "consequence": {"op": "eq", "args": [{"var": "sorted"}, true]}},
+      {"identity": "Recover_Y", "description": "Return the sorted source-backed owner class, forcing scope and residue.", "implementation": "PIE_v2.0/Fin/pie_runtime/modular_operations.py", "symbol": "recover_owner", "input_port": "SortedDescendantField", "output_port": "RecoveredOwnerClass", "precondition": {"op": "eq", "args": [{"var": "sorted"}, true]}, "transition": {"op": "eq", "args": [{"var": "owner_checked"}, true]}, "consequence": {"op": "eq", "args": [{"var": "owner_checked"}, true]}}
+    ],
+    "interfaces": [
+      {"output_port": "DescendantField", "input_port": "DescendantField", "relation": true, "runtime_binding": {"pointer": "", "target": "input"}},
+      {"output_port": "SortedDescendantField", "input_port": "SortedDescendantField", "relation": true, "runtime_binding": {"pointer": "", "target": "input"}}
+    ],
+    "readout": {"owner_checked": {"pointer": "/actual_results/2/owner_checked"}, "sorted": {"pointer": "/actual_results/1/sorted"}, "descendants_exported": {"pointer": "/actual_results/0/descendants_exported"}}
+  }]
+}

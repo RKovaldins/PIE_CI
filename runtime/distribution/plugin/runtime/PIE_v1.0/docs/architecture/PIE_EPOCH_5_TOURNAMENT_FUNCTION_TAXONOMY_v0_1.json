@@ -1,0 +1,151 @@
+{
+  "schema": "pie_epoch_5_tournament_function_taxonomy_v0_1",
+  "status": "SOURCE_GUIDED_IMPORT_FUNCTION_TYPING",
+  "governing_law": "FunctionTypedImports",
+  "groups": [
+    {
+      "group": "baseline_anchors",
+      "tournament_function": "starting collision / declared baseline readout and microphysics faces",
+      "members": [
+        {
+          "name": "LambdaCDM",
+          "kind": "ontology_packet",
+          "role": "macroscopic evolution/readout anchor",
+          "equation": "H^2(a)=H_0^2(Omega_r a^-4 + Omega_m a^-3 + Omega_k a^-2 + Omega_Lambda)"
+        },
+        {
+          "name": "Standard Model",
+          "kind": "ontology_packet",
+          "role": "microscopic interaction anchor",
+          "equation": "L_SM = -(1/4)F^2 + psibar i gamma^mu D_mu psi + (D_mu H)^dagger D^mu H - V(H) - L_Yukawa"
+        }
+      ]
+    },
+    {
+      "group": "exact_equivalence_controls",
+      "tournament_function": "positive-control same-same edges",
+      "members": [
+        {
+          "name": "Seiberg duality",
+          "kind": "equivalence_control",
+          "role": "strong/weak IR same-physics control"
+        },
+        {
+          "name": "T-duality",
+          "kind": "equivalence_control",
+          "role": "geometry-replacement same-spectrum control"
+        },
+        {
+          "name": "Minimal realizations",
+          "kind": "equivalence_control",
+          "role": "coordinate-transport same-behavior control"
+        }
+      ]
+    },
+    {
+      "group": "partial_reconciliation_candidates",
+      "tournament_function": "edge operators that transform a pair debt rather than compete as baseline packets",
+      "members": [
+        {
+          "name": "Warped brane / SMS effective equation",
+          "kind": "edge_operator",
+          "role": "projection plus unrecovered residue"
+        },
+        {
+          "name": "EFT of inflation",
+          "kind": "edge_operator",
+          "role": "declared-scope common fluctuation grammar"
+        },
+        {
+          "name": "RG flow / relative entropy",
+          "kind": "edge_operator",
+          "role": "equivalence as scale tube"
+        },
+        {
+          "name": "Petz / approximate recoverability",
+          "kind": "edge_operator",
+          "role": "projection judged by recoverability"
+        },
+        {
+          "name": "Behavioral systems theory",
+          "kind": "edge_operator",
+          "role": "manifest behavior with latent completion"
+        }
+      ]
+    },
+    {
+      "group": "hessian_hinge",
+      "tournament_function": "bridge showing second-order information geometry is already physics-facing",
+      "members": [
+        {
+          "name": "Quantum Fisher / canonical energy",
+          "kind": "metric_bridge",
+          "role": "information Hessian to gravitational canonical energy"
+        },
+        {
+          "name": "Ryu-Takayanagi",
+          "kind": "metric_bridge",
+          "role": "entanglement readout surface"
+        },
+        {
+          "name": "Jacobson thermodynamic GR",
+          "kind": "metric_bridge",
+          "role": "entropy variation to Einstein equation"
+        }
+      ]
+    },
+    {
+      "group": "primitive_challengers",
+      "tournament_function": "packets that pressure what counts as primitive substrate",
+      "members": [
+        {
+          "name": "Loop quantum gravity",
+          "kind": "ontology_packet",
+          "role": "discrete area / non-primitive continuum test"
+        },
+        {
+          "name": "Causal sets",
+          "kind": "ontology_packet",
+          "role": "order-plus-counting substrate test"
+        },
+        {
+          "name": "String theory / holography",
+          "kind": "ontology_packet",
+          "role": "different-dimensional shared generating functional test"
+        }
+      ]
+    },
+    {
+      "group": "ancestry_guardians",
+      "tournament_function": "veto layer against fake same-same promotion",
+      "members": [
+        {
+          "name": "'t Hooft anomaly matching",
+          "kind": "ancestry_guard",
+          "role": "UV/IR ancestry conservation"
+        },
+        {
+          "name": "Generalized global symmetries",
+          "kind": "ancestry_guard",
+          "role": "charged extended-operator ancestry"
+        },
+        {
+          "name": "Topology / invariant matching",
+          "kind": "ancestry_guard",
+          "role": "nonlocal heritage veto"
+        }
+      ]
+    }
+  ],
+  "current_mechanism_read": {
+    "compare_object": "same_same_space",
+    "descendant_face": "second_order_hessian",
+    "classification_output": "equivalence_set_not_single_score",
+    "current_pair_pressure": [
+      "projection_bridge",
+      "quotient_label_control",
+      "boundary_preservation",
+      "constraint_admissibility"
+    ]
+  }
+}

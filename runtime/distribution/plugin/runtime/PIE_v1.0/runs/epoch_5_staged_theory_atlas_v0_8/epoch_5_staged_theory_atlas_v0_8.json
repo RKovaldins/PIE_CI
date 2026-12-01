@@ -1,0 +1,234 @@
+{
+  "schema": "epoch_5_staged_theory_atlas_v0_2",
+  "status": "EXECUTED",
+  "candidate_count": 22,
+  "gr_admitted_count": 19,
+  "lcdm_admitted_count": 19,
+  "lcdm_eligible_count": 11,
+  "top_compound": {
+    "theory_id": "P_reconciler_stress_family",
+    "label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+    "role": "reconciler_stress_test",
+    "population_mode": "fibered_family_packet",
+    "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_reconciler_stress_family_v0_2.json",
+    "gr_stage": {
+      "support_vector": {
+        "projection_bridge": 0.9917721518987341,
+        "constraint_admissibility": 0.9950414241276295,
+        "readout_surface": 1.0,
+        "carry_residue": 0.9660337552742616,
+        "quotient_label_control": 0.8773291447226584,
+        "boundary_preservation": 0.9785864978902955,
+        "exact_recovery_bridge": 0.9619198312236286,
+        "ancestry_preservation": 0.9345991561181435
+      },
+      "same_same_score": 0.9631602451569189,
+      "critical_score": 0.981829976285072,
+      "band": "strong",
+      "delta_vector": {
+        "projection_bridge": -0.008227848101265867,
+        "constraint_admissibility": 0.00495857587237053,
+        "readout_surface": 0.0,
+        "carry_residue": 0.03396624472573839,
+        "quotient_label_control": 0.12267085527734156,
+        "boundary_preservation": -0.021413502109704496,
+        "exact_recovery_bridge": -0.03808016877637138,
+        "ancestry_preservation": -0.06540084388185652
+      },
+      "top_residue": [
+        {
+          "coordinate": "quotient_label_control",
+          "delta": 0.12267085527734156,
+          "abs_delta": 0.12267085527734156
+        },
+        {
+          "coordinate": "ancestry_preservation",
+          "delta": -0.06540084388185652,
+          "abs_delta": 0.06540084388185652
+        },
+        {
+          "coordinate": "exact_recovery_bridge",
+          "delta": -0.03808016877637138,
+          "abs_delta": 0.03808016877637138
+        },
+        {
+          "coordinate": "carry_residue",
+          "delta": 0.03396624472573839,
+          "abs_delta": 0.03396624472573839
+        }
+      ],
+      "hessian_gap": 0.14610423083042082,
+      "top_delta_h_rows": [
+        {
+          "coordinate": "quotient_label_control",
+          "delta_row_norm": 0.12360329686119535
+        },
+        {
+          "coordinate": "ancestry_preservation",
+          "delta_row_norm": 0.06451783970596696
+        },
+        {
+          "coordinate": "exact_recovery_bridge",
+          "delta_row_norm": 0.03722101621661765
+        },
+        {
+          "coordinate": "boundary_preservation",
+          "delta_row_norm": 0.020599979468280547
+        }
+      ],
+      "admitted": true,
+      "anchor_id": "P_general_relativity",
+      "anchor_label": "General Relativity",
+      "candidate_id": "P_reconciler_stress_family",
+      "candidate_label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+      "compare_mode": "flat_fiber",
+      "selected_fiber_left": null,
+      "selected_fiber_right": "P_teves_mond",
+      "selection_coords": [
+        "projection_bridge",
+        "readout_surface",
+        "carry_residue",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    "lcdm_stage": {
+      "support_vector": {
+        "projection_bridge": 0.865819209039548,
+        "constraint_admissibility": 0.9216380056909563,
+        "readout_surface": 1.0,
+        "boundary_preservation": 0.8676553672316383
+      },
+      "reduction_same_same_score": 0.9137781454905356,
+      "compound_bridge_score": 0.9384691953237272,
+      "band": "strong",
+      "Delta_red": {
+        "projection_bridge": -0.134180790960452,
+        "constraint_admissibility": 0.07836199430904367,
+        "readout_surface": 0.0,
+        "boundary_preservation": 0.13234463276836173
+      },
+      "top_reduction_residue": [
+        {
+          "coordinate": "projection_bridge",
+          "delta": -0.134180790960452,
+          "abs_delta": 0.134180790960452
+        },
+        {
+          "coordinate": "boundary_preservation",
+          "delta": 0.13234463276836173,
+          "abs_delta": 0.13234463276836173
+        },
+        {
+          "coordinate": "constraint_admissibility",
+          "delta": 0.07836199430904367,
+          "abs_delta": 0.07836199430904367
+        },
+        {
+          "coordinate": "readout_surface",
+          "delta": 0.0,
+          "abs_delta": 0.0
+        }
+      ],
+      "top_guard_residue": [
+        {
+          "coordinate": "quotient_label_control",
+          "delta": 0.35496721514289253,
+          "abs_delta": 0.35496721514289253
+        },
+        {
+          "coordinate": "carry_residue",
+          "delta": 0.15847457627118644,
+          "abs_delta": 0.15847457627118644
+        },
+        {
+          "coordinate": "ancestry_preservation",
+          "delta": -0.11016949152542377,
+          "abs_delta": 0.11016949152542377
+        },
+        {
+          "coordinate": "exact_recovery_bridge",
+          "delta": -0.017655367231638464,
+          "abs_delta": 0.017655367231638464
+        }
+      ],
+      "hessian_gap_reduction": 0.23867892096035506,
+      "top_delta_h_rows_reduction": [
+        {
+          "coordinate": "projection_bridge",
+          "delta_row_norm": 0.19816952762079643
+        },
+        {
+          "coordinate": "boundary_preservation",
+          "delta_row_norm": 0.10864321244643169
+        },
+        {
+          "coordinate": "constraint_admissibility",
+          "delta_row_norm": 0.07676664655089038
+        },
+        {
+          "coordinate": "readout_surface",
+          "delta_row_norm": 0.0
+        }
+      ],
+      "admitted": true,
+      "eligible": true,
+      "anchor_id": "P_lambdacdm",
+      "anchor_label": "LambdaCDM",
+      "candidate_id": "P_reconciler_stress_family",
+      "candidate_label": "Reconciler Stress Family (fibered f(R) / TeVeS)",
+      "compare_mode": "flat_fiber",
+      "selected_fiber_left": null,
+      "selected_fiber_right": "P_teves_mond",
+      "selection_coords": [
+        "projection_bridge",
+        "readout_surface",
+        "carry_residue",
+        "boundary_preservation",
+        "exact_recovery_bridge",
+        "ancestry_preservation"
+      ]
+    },
+    "gr_pair_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\pair_receipts\\P_reconciler_stress_family__P_general_relativity_staged_pair_v0_2.json",
+    "lcdm_pair_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\pair_receipts\\P_reconciler_stress_family__P_lambdacdm_staged_pair_v0_2.json"
+  },
+  "residue_pressure": {
+    "gr_top_residue_frequency": [
+      [
+        "quotient_label_control",
+        19
+      ],
+      [
+        "boundary_preservation",
+        3
+      ]
+    ],
+    "lcdm_top_reduction_residue_frequency": [
+      [
+        "boundary_preservation",
+        18
+      ],
+      [
+        "constraint_admissibility",
+        3
+      ],
+      [
+        "projection_bridge",
+        1
+      ]
+    ],
+    "lcdm_top_guard_residue_frequency": [
+      [
+        "quotient_label_control",
+        19
+      ],
+      [
+        "carry_residue",
+        3
+      ]
+    ]
+  },
+  "next_pressure": "Broaden imports where repeated residue coordinates keep dominating; fibered packets now compare by selected fiber plus shared base, so remaining pressure is less collapse-prone and more route-specific.",
+  "atlas_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_staged_theory_atlas_v0_8\\staged_theory_atlas_v0_8.json"
+}

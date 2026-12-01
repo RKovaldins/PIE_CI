@@ -1,0 +1,69 @@
+{
+  "carried_residue_codes": [
+    "category_auto_derived",
+    "likelihood_unseated",
+    "parent_invariant_missing",
+    "pressure_coverage_not_claimed_complete"
+  ],
+  "catalog_id": "risk_catalog__monthly_payment_viability_v0_1",
+  "closure_status": "REJECTED",
+  "control_name": "missing_parent_negative_control",
+  "fatal_residue": [
+    {
+      "code": "parent_invariant_missing",
+      "risk_id": "risk__monthly_income_floor__income_reduction"
+    }
+  ],
+  "recovered_parent_count": 1,
+  "risk_count": 2,
+  "runtime_cycle": {
+    "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+    "compile": {
+      "admitted_tools": [],
+      "executable_state": "UNSEATED",
+      "next_routes": [
+        "repair_ancestry_or_predicate_before_reseat"
+      ],
+      "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+    },
+    "generate": {
+      "descendants": [
+        "risk__monthly_income_floor__income_reduction",
+        "risk__liquid_reserve_floor__unplanned_liquid_expense"
+      ],
+      "lawful_route": "operational_invariant_to_risk_projection",
+      "state_signature": "monthly_payment_viability_v0_1",
+      "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+    },
+    "recover": {
+      "primitive_fiber_active": false,
+      "recovered_class": "UNRESOLVED",
+      "recovery_kind": "exact_parent_invariant_recovery_from_risk_receipts",
+      "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+    },
+    "sort": {
+      "ancestry_edges": [
+        "liquid_reserve_floor->risk__liquid_reserve_floor__unplanned_liquid_expense"
+      ],
+      "carried_residue": [
+        "category_auto_derived",
+        "likelihood_unseated",
+        "parent_invariant_missing",
+        "pressure_coverage_not_claimed_complete"
+      ],
+      "real_separators": [
+        "recovery_capacity_loss",
+        "required_payment_failure"
+      ],
+      "same_operation_classes": [
+        "household_cashflow__required_payment_failure",
+        "household_resilience__recovery_capacity_loss"
+      ],
+      "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+    },
+    "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+  },
+  "schema": "pie-risk-theorem-validation-receipt-v0.1",
+  "source_pack_id": "monthly_payment_viability_v0_1",
+  "theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1"
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "pie_universal_translation_constituent_v0_1",
+  "contract_id": "PIE.UNIVERSAL_TRANSLATION.v0_1",
+  "parent": {
+    "artifact_count": 4,
+    "aggregate_sha256": "71196386257a60c4aed4cc636fc6f2c0bb65bc9a1a18eb73f4b0529e22e7f741",
+    "result": "shared count invariant N with language-specific I_X residue"
+  },
+  "successor": {
+    "aggregate_algorithm": "sha256(utf8(join(explicit_manifest_order(path + NUL + lowercase_file_sha256), LF)))",
+    "aggregate_sha256": "9acc7f33baa85dbcf65693a7e30a97e3d0da99c5777effa82297cf8a6352b5c5",
+    "payload_artifact_count": 10,
+    "operation_entry_count": 39,
+    "domain_family_count": 4,
+    "artifacts": [
+      {"path":"piles/serena_nl_translation_v0_1/DAG_SPEC_serena_nl_from_number_primitives_v0_1.md","sha256":"edc526e0b5e55c49ede75532efa4103f2233cba09dfdc24c90065916cc47584b"},
+      {"path":"piles/serena_nl_translation_v0_1/TOY_number_grammar_1_100_v0_1.py","sha256":"91642ce38d440357cb92549362778ef86897bba79821ce31158d621be25223bc"},
+      {"path":"piles/serena_nl_translation_v0_1/TOY_number_grammar_1_100_RESULT_v0_1.md","sha256":"fbf13ada63edbb22a2a15936e00bcf6415304797ec97bea2e95f79e9b0b5d546"},
+      {"path":"piles/serena_nl_translation_v0_1/TOY_number_grammar_1_100_multilang_RESULT_v0_2.md","sha256":"68f2a917375213ab4ed46eb08ed16d56c31f3ae80401625a6ce6282c2cf3627f"},
+      {"path":"piles/serena_nl_translation_v0_1/OPERATION_GLOSSARY_TYPED_v0_1.json","sha256":"c37371ff9b9d3a8dddfb4b226936022389e6d937dd4a1cf94816d1948a56bb68"},
+      {"path":"piles/serena_nl_translation_v0_1/MCP_SOLVER_DELTA_UNIVERSAL_TRANSLATION_v0_1.py","sha256":"9c5b835871222042ecb9064e09dded90e2a8f52da8c0bd876da26066047af6d1"},
+      {"path":"piles/serena_nl_translation_v0_1/PIE_SOLVER_REBUILD_PRIMER_v0_1.md","sha256":"ddb3cd5fea197c4d45b5c90398951a74ca3b1ee44d63802ecccb9e48430e2230"},
+      {"path":"core/TYPED_OPERATOR_RING_UNIVERSAL_TRANSLATION_v0_1_CANDIDATE.md","sha256":"46b4e9d482389055ffd56abcdd89145a0a1f8197f9e0e75c4b895cd30c69c166"},
+      {"path":"tools/run_pie_universal_translation_v0_1.py","sha256":"469d13f455bbb52867fba51c7e462562ffacf48a300faad672ec0a38060d5e0e"},
+      {"path":"tests/test_pie_universal_translation_v0_1.py","sha256":"e73533b531906432a3e9911ad80f0eef04928fd72406a1d8ae12e37571da3949"}
+    ]
+  },
+  "solver_receipt": {
+    "live_revision": 6,
+    "model_digest": "bfb65a3a2c9eb79a4670e1f1ec73830256f3158ce58dee237a46b82e599d1d54",
+    "satisfiable": true,
+    "local_realization": true,
+    "full_plugin_binding": false
+  },
+  "test_receipt": {
+    "tests_passed": 11,
+    "tests_total": 11,
+    "punctuation_source_or_preserved": true,
+    "bare_prose_punctuation_not_promoted": true,
+    "logic_programming_round_trip_H_preserved": true,
+    "structural_neighbour_not_promoted_to_translation": true,
+    "epoch8_9_positive_and_negative_recovery_tested": true,
+    "epoch10_token_lattice_lossless": true,
+    "epoch10_unbound_tokens_carried_as_residue": true,
+    "solver_rebuild_primer_specified": true
+  },
+  "open_residue": [
+    "Epoch 10 tokenization is implemented; arbitrary-document invariant and exterior remain unresolved",
+    "tool has no PIE tool-registry entry yet",
+    "BRAIN binding is not implemented",
+    "orchestration binding is not implemented"
+  ]
+}

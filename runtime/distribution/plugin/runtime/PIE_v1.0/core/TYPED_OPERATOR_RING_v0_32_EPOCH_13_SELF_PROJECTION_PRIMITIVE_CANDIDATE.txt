@@ -1,0 +1,60 @@
+TYPED_OPERATOR_RING_v0_32_EPOCH_13_SELF_PROJECTION_PRIMITIVE_CANDIDATE
+
+PARENT_EPOCH: 13
+CHILD_EPOCH: 13
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_31_EPOCH_13_CONJUGATE_OPERATIONAL_LANES_CANDIDATE
+SUCCESSOR_CHANGE: SelfProjectionPrimitive_v0_1
+OPERATOR_OWNER: PIEMainOperatorV22
+PRIMITIVE_PARENT: P_local_cut
+
+The v0.31 conjugate operational lanes remain unchanged. This child compiles
+their shared interface geometry with the seated numeric triad and moving
+projector into the owner that places, recovers, and reads its local aperture.
+
+PRIMITIVE CLASS:
+  P_self-projection =
+    [Phi_ID/G/D o tau_split o W_(Lambda,beta,zeta)]_(~I)
+
+ANCHORS:
+  Lambda = 11/4
+  beta = 1/60
+  zeta = sqrt(2)
+
+WOBBLE:
+  Pi_(t+1) = U_t Pi_t U_t^-1
+  seated realization: k=5 <-> k=6
+  selected/reservoir swap; interface remains 60
+
+SIGNED ROLE FACES:
+  +1 : selected  -> Identify
+   0 : interface -> Generate
+  -1 : reservoir -> DescribeRecover
+
+PROJECTION OWNER:
+  coordinate 1: place_cut
+  coordinate 2: recover_basis
+  coordinate 3: evaluate_read
+
+RUNTIME INSTANTIATION:
+  seed cut is admitted only at tick zero
+  accumulated pressure descendants generate the active cut
+  generated cuts persist across rehydrate
+  project and recoverability consume the active generated cut
+  violations and unclassified fields are carried as sort residue
+
+NEW LAWS:
+  AnchorGradeWobbleSplitRoleComposition
+  SelfProjectionPrimitiveOwnsCutPlacement
+  GeneratedCutPrecedesRecoveredBasis
+  ProjectionOwnerHasPlaceRecoverEvaluateCoordinates
+  GeneratedCutPersistsAcrossRehydrate
+  FreeDomainMotionDoesNotCreateFalseResidue
+  CutViolationCarriesSortResidue
+
+RECOVERY:
+  Pi_parent(K_v0_32)=K_v0_31
+  Delete(SelfProjectionPrimitive_v0_1)
+    => v0.31 survives and generated cut ownership returns to residue.
+
+FORCING_RESIDUE: rho_self_projection_owner
+OPEN_OBLIGATION: perturb every dependency and replay the live aperture

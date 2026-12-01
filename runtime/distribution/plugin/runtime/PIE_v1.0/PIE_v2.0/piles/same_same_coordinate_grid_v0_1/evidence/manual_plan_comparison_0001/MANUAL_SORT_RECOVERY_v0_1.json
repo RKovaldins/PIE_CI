@@ -1,0 +1,686 @@
+{
+  "authority": "MANUAL_APPLICATION_OF_EXISTING_SORT_2_AND_RECOVERY_CONTRACT_NOT_NATIVE_ATLAS_UPDATE",
+  "same_operation_classes": [
+    {
+      "id": "K_history",
+      "label": "history",
+      "plan_members": [
+        "F_A9",
+        "F_P2",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_generation",
+        "F_lifecycle",
+        "F_provenance",
+        "F_stop",
+        "F_target",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule"
+      ],
+      "pile_members": [
+        "C_field_atlas",
+        "C_inventory",
+        "C_physics_atlas",
+        "C_rank_atlas",
+        "C_request",
+        "C_sector_atlas",
+        "C_staged_atlas",
+        "C_staged_receipt"
+      ]
+    },
+    {
+      "id": "K_zoo",
+      "label": "zoo",
+      "plan_members": [
+        "F_P5",
+        "F_provenance",
+        "I_chart_curvature",
+        "I_request_field"
+      ],
+      "pile_members": [
+        "C_zoo_index",
+        "C_zoo_ledger",
+        "C_zoo_packet",
+        "C_zoo_pile"
+      ]
+    },
+    {
+      "id": "K_lineage",
+      "label": "lineage",
+      "plan_members": [
+        "F_A2",
+        "F_A4",
+        "F_A6",
+        "F_A8",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_deployment",
+        "F_provenance",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue"
+      ],
+      "pile_members": [
+        "C_atlas_cli",
+        "C_ratio",
+        "C_runtime_atlas",
+        "C_sort2",
+        "C_sort_exact"
+      ]
+    },
+    {
+      "id": "K_cache",
+      "label": "cache",
+      "plan_members": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_deployment",
+        "F_generation",
+        "F_lifecycle",
+        "F_static",
+        "F_stop",
+        "F_target",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_return_schedule"
+      ],
+      "pile_members": [
+        "C_assistant",
+        "C_cache",
+        "C_cache_readme",
+        "C_cache_tests",
+        "C_runtime_status"
+      ]
+    },
+    {
+      "id": "K_hessian",
+      "label": "hessian",
+      "plan_members": [
+        "F_A7",
+        "F_P5",
+        "I_chart_curvature"
+      ],
+      "pile_members": [
+        "C_cross_receipt",
+        "C_cross_tool",
+        "C_lane_arity",
+        "C_response_tool"
+      ]
+    },
+    {
+      "id": "K_comparison",
+      "label": "comparison",
+      "plan_members": [
+        "F_A3",
+        "F_A7",
+        "F_P2",
+        "F_P3",
+        "F_P5",
+        "F_P7",
+        "F_models",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_system_domain"
+      ],
+      "pile_members": [
+        "C_cross_comparator",
+        "C_gauge",
+        "C_zoo_comparator"
+      ]
+    },
+    {
+      "id": "K_forcing",
+      "label": "forcing",
+      "plan_members": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A3",
+        "F_A4",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P5",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_generation",
+        "F_lifecycle",
+        "F_models",
+        "F_static",
+        "F_stop",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule",
+        "I_system_domain"
+      ],
+      "pile_members": [
+        "C_forcing_request",
+        "C_forcing_spec"
+      ]
+    }
+  ],
+  "real_separators": [
+    "source statement vs manual constructive interpretation",
+    "declaration vs executable implementation",
+    "chart projection vs full multi-faceted object",
+    "generation domain vs tool-recovery domain"
+  ],
+  "ancestry_edges": [
+    {
+      "child": "F_target",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/target",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "The requested PIE runtime relationships and source-derived operator authority; coordinate proximity is a locator, not a forcing witness."
+    },
+    {
+      "child": "F_working_set",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/phase_working_set",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Exact source admission, explicit producer effects and the existing host working budget."
+    },
+    {
+      "child": "F_lifecycle",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/lifecycle",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Authorization and recoverable completed layers."
+    },
+    {
+      "child": "F_models",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/model_ownership",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Distinct system/domain authorities and a recoverable frozen transaction reference."
+    },
+    {
+      "child": "F_static",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/static_vs_dynamic",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Versioned structural recovery and the discrete cut's authority."
+    },
+    {
+      "child": "F_provenance",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/provenance",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Ancestry and source attribution survive transport."
+    },
+    {
+      "child": "F_cache_scope",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/cache_compatibility",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Certificate scope and witness identity."
+    },
+    {
+      "child": "F_surfaces",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/tools",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Existing tool ancestry and explicit interface changes."
+    },
+    {
+      "child": "F_generation",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/generation",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Generation addresses the located gap and does not grant itself authority."
+    },
+    {
+      "child": "F_deployment",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/deployment",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Recoverable deployment identity and user-controlled app restart."
+    },
+    {
+      "child": "F_stop",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/implementation_rules/stop",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Residue survives valid closure without becoming continuation authority."
+    },
+    {
+      "child": "F_P0",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/0",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "The six-source aperture and actual producer effects stay distinguishable; closure is not revoked by exterior residue."
+    },
+    {
+      "child": "F_P1",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/1",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Executable admission requires a source-linked checked trace; missing structure is a located construction demand."
+    },
+    {
+      "child": "F_P2",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/2",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Ancestry, coordinate conventions and witnessed equivalence determine admission; retrieval alone does not choose a tool."
+    },
+    {
+      "child": "F_P3",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/3",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Actual predicates and witnessed transport replace asserted readiness; necessity remains aperture-relative and nonvacuous."
+    },
+    {
+      "child": "F_P4",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/4",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "A cache certificate and a new execution result are separate claims; the current implementation scope does not include Qwen retraining."
+    },
+    {
+      "child": "F_P5",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/5",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Chart identities and source meanings survive a witnessed transition; arity-two comparison is not replaced by within-lane variance."
+    },
+    {
+      "child": "F_P6",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/6",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Incremental changes preserve unaffected history and continuity; child residue remains separate from authorized current-plan progress."
+    },
+    {
+      "child": "F_P7",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/phases/7",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Verification observes the installed requested system; unavailable counters are not fabricated and unrelated Factorio execution is outside this task."
+    },
+    {
+      "child": "F_A0",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/0",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Wording is not sufficient forcing authority."
+    },
+    {
+      "child": "F_A1",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/1",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Current applicability, not label equality, authorizes reuse."
+    },
+    {
+      "child": "F_A2",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/2",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "A current dependency witness is required for reuse."
+    },
+    {
+      "child": "F_A3",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/3",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Plurality is resolved only by an admitted separator or explicit choice."
+    },
+    {
+      "child": "F_A4",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/4",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Known primitive identity is preserved while the missing glue is constructed."
+    },
+    {
+      "child": "F_A5",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/5",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Every claim retains its own certification scope."
+    },
+    {
+      "child": "F_A6",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/6",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Declared effects and source-edit authority are different roles."
+    },
+    {
+      "child": "F_A7",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/7",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Second-order comparison preserves its comparison parent and matched perturbations."
+    },
+    {
+      "child": "F_A8",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/8",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "Recovery is anchored in stored identity, not assumed live memory."
+    },
+    {
+      "child": "F_A9",
+      "parent": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json#/acceptance_cases/9",
+      "parent_sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4",
+      "retained_invariant": "A valid close and a surviving child can coexist."
+    }
+  ],
+  "source_linked_chart_bindings": {
+    "plan": {
+      "K_history": [
+        "F_A9",
+        "F_P2",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_generation",
+        "F_lifecycle",
+        "F_provenance",
+        "F_stop",
+        "F_target",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule"
+      ],
+      "K_zoo": [
+        "F_P5",
+        "F_provenance",
+        "I_chart_curvature",
+        "I_request_field"
+      ],
+      "K_lineage": [
+        "F_A2",
+        "F_A4",
+        "F_A6",
+        "F_A8",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_deployment",
+        "F_provenance",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue"
+      ],
+      "K_cache": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_deployment",
+        "F_generation",
+        "F_lifecycle",
+        "F_static",
+        "F_stop",
+        "F_target",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_return_schedule"
+      ],
+      "K_hessian": [
+        "F_A7",
+        "F_P5",
+        "I_chart_curvature"
+      ],
+      "K_comparison": [
+        "F_A3",
+        "F_A7",
+        "F_P2",
+        "F_P3",
+        "F_P5",
+        "F_P7",
+        "F_models",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_system_domain"
+      ],
+      "K_forcing": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A3",
+        "F_A4",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P5",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_generation",
+        "F_lifecycle",
+        "F_models",
+        "F_static",
+        "F_stop",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule",
+        "I_system_domain"
+      ]
+    },
+    "pile": {
+      "K_history": [
+        "C_field_atlas",
+        "C_inventory",
+        "C_physics_atlas",
+        "C_rank_atlas",
+        "C_request",
+        "C_sector_atlas",
+        "C_staged_atlas",
+        "C_staged_receipt"
+      ],
+      "K_zoo": [
+        "C_zoo_index",
+        "C_zoo_ledger",
+        "C_zoo_packet",
+        "C_zoo_pile"
+      ],
+      "K_lineage": [
+        "C_atlas_cli",
+        "C_ratio",
+        "C_runtime_atlas",
+        "C_sort2",
+        "C_sort_exact"
+      ],
+      "K_cache": [
+        "C_assistant",
+        "C_cache",
+        "C_cache_readme",
+        "C_cache_tests",
+        "C_runtime_status"
+      ],
+      "K_hessian": [
+        "C_cross_receipt",
+        "C_cross_tool",
+        "C_lane_arity",
+        "C_response_tool"
+      ],
+      "K_comparison": [
+        "C_cross_comparator",
+        "C_gauge",
+        "C_zoo_comparator"
+      ],
+      "K_forcing": [
+        "C_forcing_request",
+        "C_forcing_spec"
+      ]
+    }
+  },
+  "interface_phase_bindings": {
+    "I_request_field": [
+      "P3",
+      "P4"
+    ],
+    "I_admission_effect": [
+      "P0",
+      "P4",
+      "P6"
+    ],
+    "I_coordinate_trace": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "I_part_glue": [
+      "P1",
+      "P3"
+    ],
+    "I_system_domain": [
+      "P3"
+    ],
+    "I_gap_generation": [
+      "P3",
+      "P4"
+    ],
+    "I_chart_curvature": [
+      "P2",
+      "P5"
+    ],
+    "I_return_schedule": [
+      "P0",
+      "P4",
+      "P6"
+    ],
+    "I_change_restart": [
+      "P1",
+      "P2",
+      "P6",
+      "P7"
+    ],
+    "I_install_witness": [
+      "P6",
+      "P7"
+    ]
+  },
+  "generation_ancestry": {
+    "schema": "source_recovered_generation_side_v0_1",
+    "status": "EXISTING_GENERATION_PILE_AND_CONSTRUCTION_CONTRACT_LOCATED",
+    "generation_pile": {
+      "path": "piles/epoch_5_theory_zoo_generative_structure_v0_1/PILE_SPEC_v0_1.json",
+      "readouts": [
+        "/candidate_question",
+        "/candidate_contract",
+        "/construction_triad",
+        "/execution_order"
+      ],
+      "meaning": "The existing cross-domain G construction pile, not a newly invented generic toolage pile. Its physics residents and their obligations remain intact."
+    },
+    "generation_construction_plan": {
+      "grammar": "architecture/RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "grammar_sections": [
+        "13: Ratio Construendi developmental recursion",
+        "18: ordered workspace construction",
+        "21: intake/compiler faces",
+        "22: forced G architecture and open realization"
+      ],
+      "machine_contract": "architecture/ratio_construendi_workspace_contract_v0_1.json",
+      "execution_order_pointer": "/execution_order",
+      "instantiation": "The same eleven-step construction order is present in the existing generation pile's /execution_order. This is a plan object; no separate filename containing PLAN was located for it."
+    },
+    "existing_executables": [
+      {
+        "path": "tools/construct_forced_generator_g_v0_1.py",
+        "relation": "Explicit PILE_SPEC_PATH binds the generation pile; load_ratio_operator binds its compilation to Ratio Construendi."
+      },
+      {
+        "path": "tools/run_constraint_pile_factory_v0_1.py",
+        "relation": "Processes the typed construction specification and produces pile receipts."
+      },
+      {
+        "path": "tools/build_constraint_pile_workspace_v0_1.py",
+        "relation": "Builds the source/constraint workspace used by the factory."
+      },
+      {
+        "path": "piles/same_same_coordinate_grid_v0_1/build_pile.py",
+        "relation": "This pile's recorded genesis: source rows -> residents/hyperedges -> Ratio Construendi receipt -> registered generation."
+      }
+    ],
+    "sort_side": {
+      "pile": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "plan": "piles/same_same_coordinate_grid_v0_1/IMPLEMENTATION_PLAN_v0_1.json",
+      "relationship": "The plan assumes its input pile already exists. Generation of that parent happened before P0; runtime recovery is normal reuse, while a located missing construction returns to the upstream generation face."
+    },
+    "generation_to_sort_seam": {
+      "output": "Source-linked typed constituents, residents, joint obligations, candidate contract, ordered construction ancestry and residue.",
+      "input": "An admitted construction object whose conditions, interfaces and generating ancestry can be sorted/recovered into a current method/composition contract.",
+      "required_transport": "Recover the active demand's admissible face of the upstream construction; preserve source identity, scope, gauge, ports, independence and residue.",
+      "remaining_work": "Bind the G pile's construction capability to this plugin/toolage demand at those ports. The physics G, the pile factory and the plugin's tool-recovery map are not declared identical just because all involve generation."
+    },
+    "holonomy_and_gauge": {
+      "source": "Fin/spec/FIN_MULTI_FACETED_HOLONOMY_v0_1.md",
+      "gauge_source": "architecture/GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "rule": "Recover each account through the same declared chart and R. The multi-part interface product, provenance, omissions and alternative accounts survive beside any scalar projection.",
+      "direction": "Action and information/recovery are opposite directions; witnessing byte recovery or incidence curvature does not certify forward runtime behavior.",
+      "manual_comparison_gauge": "A relation-fixed source-declaration chart, not a claim to have measured the world-fixed Fin holonomy or a seat-free global metric."
+    },
+    "authority": "SOURCE_RECOVERY_AND_MANUAL_INTERFACE_SPECIFICATION; no new generation pile, plugin implementation, historical G rerun or promotion"
+  },
+  "carried_residue": [
+    "Program execution and world consequences are not observed by this specification-incidence comparison.",
+    "Unbound native eight-axis zoo, seven-axis packet and sixteen-axis historical lane meanings are not identified with this seven-resident chart.",
+    "The generation pile and Ratio Construendi plan are source-located; their full construction object remains outside the present pair comparison until the toolage-domain seam is bound."
+  ]
+}

@@ -1,0 +1,2767 @@
+{
+  "carried_residue": [
+    {
+      "code": "domain_inputs_unseated",
+      "count": 11
+    },
+    {
+      "code": "live_evidence_unseated"
+    },
+    {
+      "code": "likelihood_and_global_ranking_withheld"
+    },
+    {
+      "code": "control_effectiveness_unseated"
+    },
+    {
+      "code": "pressure_and_causal_completeness_relative_to_declared_pack"
+    }
+  ],
+  "catalog_id": "risk_catalog__earth_observation_small_satellite_v0_1",
+  "common_cause_bundles": [
+    {
+      "cause_id": "configuration_and_verification_breakdown",
+      "descendant_pressure_ids": [
+        "end_of_life_disposal_or_passivation_failure",
+        "flight_software_fault_or_invalid_command",
+        "launch_interface_or_environment_exceedance",
+        "supplier_critical_item_or_configuration_escape"
+      ],
+      "descendant_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure",
+        "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure",
+        "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure",
+        "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape",
+        "risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance",
+        "risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape",
+        "risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance",
+        "risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape",
+        "risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure",
+        "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+        "risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    },
+    {
+      "cause_id": "loss_of_attitude_control",
+      "descendant_pressure_ids": [
+        "attitude_determination_or_control_loss",
+        "communications_or_ground_segment_outage",
+        "end_of_life_disposal_or_passivation_failure",
+        "power_negative_energy_cycle",
+        "thermal_hot_or_cold_excursion"
+      ],
+      "descendant_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__attitude_determination_or_control_loss",
+        "risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure",
+        "risk__command_telemetry_and_payload_data_chain_available__attitude_determination_or_control_loss",
+        "risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage",
+        "risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure",
+        "risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle",
+        "risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage",
+        "risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion",
+        "risk__power_energy_balance_and_battery_safety_maintained__attitude_determination_or_control_loss",
+        "risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure",
+        "risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle",
+        "risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion",
+        "risk__thermal_limits_maintained__attitude_determination_or_control_loss",
+        "risk__thermal_limits_maintained__thermal_hot_or_cold_excursion"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    },
+    {
+      "cause_id": "radiation_or_space_weather_event",
+      "descendant_pressure_ids": [
+        "communications_or_ground_segment_outage",
+        "flight_software_fault_or_invalid_command",
+        "power_negative_energy_cycle",
+        "radiation_degradation_or_single_event_effect"
+      ],
+      "descendant_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage",
+        "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle",
+        "risk__command_telemetry_and_payload_data_chain_available__radiation_degradation_or_single_event_effect",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle",
+        "risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage",
+        "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "risk__flight_software_and_command_authority_integrity_preserved__radiation_degradation_or_single_event_effect",
+        "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+        "risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle",
+        "risk__power_energy_balance_and_battery_safety_maintained__radiation_degradation_or_single_event_effect",
+        "risk__radiation_and_parts_dependability_basis_preserved__radiation_degradation_or_single_event_effect"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    }
+  ],
+  "control_assessments": [
+    {
+      "control_id": "disposal_reserve_and_compliance_verification",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "end_of_life_disposal_or_passivation_failure",
+        "orbital_collision_or_conjunction_response_failure"
+      ],
+      "target_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure",
+        "risk__attitude_navigation_and_safe_recovery_available__orbital_collision_or_conjunction_response_failure",
+        "risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure",
+        "risk__command_telemetry_and_payload_data_chain_available__orbital_collision_or_conjunction_response_failure",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__orbital_collision_or_conjunction_response_failure",
+        "risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure"
+      ]
+    },
+    {
+      "control_id": "fault_detection_isolation_and_safe_mode",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "attitude_determination_or_control_loss",
+        "flight_software_fault_or_invalid_command",
+        "radiation_degradation_or_single_event_effect"
+      ],
+      "target_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__attitude_determination_or_control_loss",
+        "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__attitude_determination_or_control_loss",
+        "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__radiation_degradation_or_single_event_effect",
+        "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "risk__flight_software_and_command_authority_integrity_preserved__radiation_degradation_or_single_event_effect",
+        "risk__power_energy_balance_and_battery_safety_maintained__attitude_determination_or_control_loss",
+        "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+        "risk__power_energy_balance_and_battery_safety_maintained__radiation_degradation_or_single_event_effect",
+        "risk__radiation_and_parts_dependability_basis_preserved__radiation_degradation_or_single_event_effect",
+        "risk__thermal_limits_maintained__attitude_determination_or_control_loss"
+      ]
+    },
+    {
+      "control_id": "ground_segment_redundancy_and_command_security",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "communications_or_ground_segment_outage",
+        "flight_software_fault_or_invalid_command"
+      ],
+      "target_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage",
+        "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage",
+        "risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage",
+        "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command"
+      ]
+    },
+    {
+      "control_id": "independent_verification_and_environmental_test",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "launch_interface_or_environment_exceedance",
+        "supplier_critical_item_or_configuration_escape",
+        "thermal_hot_or_cold_excursion"
+      ],
+      "target_risk_ids": [
+        "risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape",
+        "risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance",
+        "risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape",
+        "risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance",
+        "risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape",
+        "risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion",
+        "risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion",
+        "risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape",
+        "risk__thermal_limits_maintained__thermal_hot_or_cold_excursion"
+      ]
+    },
+    {
+      "control_id": "requirements_configuration_and_review_chain",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "flight_software_fault_or_invalid_command",
+        "supplier_critical_item_or_configuration_escape"
+      ],
+      "target_risk_ids": [
+        "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape",
+        "risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape",
+        "risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape",
+        "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+        "risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape"
+      ]
+    },
+    {
+      "control_id": "system_budget_and_margin_control",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "launch_interface_or_environment_exceedance",
+        "power_negative_energy_cycle",
+        "thermal_hot_or_cold_excursion"
+      ],
+      "target_risk_ids": [
+        "risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle",
+        "risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle",
+        "risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance",
+        "risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance",
+        "risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion",
+        "risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle",
+        "risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion",
+        "risk__thermal_limits_maintained__thermal_hot_or_cold_excursion"
+      ]
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "earth_observation_small_satellite",
+    "domain_label": "Earth-observation small-satellite development, launch, operations, and disposal mission",
+    "mission_type": "irreversible launch-gated system with coupled mass, power, thermal, radiation, communications, data, and orbital-sustainability constraints"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_SMALL_SATELLITE_MISSION_HAZARDS_ONLY",
+    "engineering_boundary": "no numerical design or launch decision is authorized until all REQUIRED_UNSEATED budgets and evidence are supplied",
+    "standards_boundary": "ECSS and ESA sources establish reference structure; the mission's tailored standards, launcher, licensing authority, and contracts govern",
+    "use_gate": "formal mission reviews must seat project-specific requirements, models, tests, waivers, and residual-risk acceptance"
+  },
+  "evidence_policy": {
+    "required_channels": [
+      "requirements and verification matrix",
+      "mass power thermal and data budgets",
+      "radiation and dependability analyses",
+      "environmental test records",
+      "software test and configuration records",
+      "telemetry and trend limits",
+      "ground contact and command logs",
+      "conjunction and disposal compliance records"
+    ],
+    "rule": "flight evidence may update states but cannot replace missing qualification or create risk identity",
+    "state": "DESIGN_TIME_NO_MISSION_SPECIFIC_EVIDENCE"
+  },
+  "fatal_residue": [
+    {
+      "code": "domain_input_falsely_seated",
+      "object_id": "mission_objectives_and_success_criteria",
+      "read": "a domain-specific input cannot be seated without value, authority, and provenance"
+    }
+  ],
+  "invariant_count": 9,
+  "likelihood_policy": {
+    "global_ranking": "WITHHELD",
+    "rule": "reliability, radiation, collision, launch, supplier, and disposal likelihoods require mission-specific models and evidence",
+    "state": "UNSEATED_UNTIL_MISSION_MODELS_AND_DATA"
+  },
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "owner_theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "pressure_count": 12,
+  "required_input_count": 11,
+  "risks": [
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__attitude_determination_or_control_loss",
+        "pressure::attitude_determination_or_control_loss->risk::risk__attitude_navigation_and_safe_recovery_available__attitude_determination_or_control_loss"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "lost antenna pointing",
+        "lost payload pointing",
+        "lost sun pointing",
+        "momentum saturation",
+        "tumbling"
+      ],
+      "health_or_mission_effects": [
+        "disposal failure",
+        "energy depletion",
+        "loss of contact",
+        "thermal excursion",
+        "unusable observations"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "attitude_determination_or_control_loss",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__attitude_determination_or_control_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure",
+        "pressure::end_of_life_disposal_or_passivation_failure->risk::risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed deorbit manoeuvre",
+        "insufficient reserve",
+        "loss of command",
+        "noncompliant natural decay",
+        "unpassivated stored energy"
+      ],
+      "health_or_mission_effects": [
+        "break-up risk",
+        "hazard to other missions or re-entry population",
+        "noncompliance",
+        "persistent derelict"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "end_of_life_disposal_or_passivation_failure",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__end_of_life_disposal_or_passivation_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+        "pressure::flight_software_fault_or_invalid_command->risk::risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bad parameter",
+        "deadlock",
+        "failed update",
+        "mode loop",
+        "unauthorized command",
+        "unsafe sequence"
+      ],
+      "health_or_mission_effects": [
+        "corrupted payload data",
+        "loss of contact",
+        "mission loss",
+        "resource depletion",
+        "unsafe state"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "flight_software_fault_or_invalid_command",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__flight_software_fault_or_invalid_command",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__orbital_collision_or_conjunction_response_failure",
+        "pressure::orbital_collision_or_conjunction_response_failure->risk::risk__attitude_navigation_and_safe_recovery_available__orbital_collision_or_conjunction_response_failure"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "conjunction",
+        "failed command",
+        "insufficient manoeuvre reserve",
+        "late warning",
+        "new conjunction after manoeuvre"
+      ],
+      "health_or_mission_effects": [
+        "collision",
+        "debris generation",
+        "mission interruption",
+        "spacecraft loss"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "orbital_collision_or_conjunction_response_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__orbital_collision_or_conjunction_response_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__payload_or_data_product_failure",
+        "pressure::payload_or_data_product_failure->risk::risk__attitude_navigation_and_safe_recovery_available__payload_or_data_product_failure"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "calibration drift",
+        "latency exceedance",
+        "pipeline corruption",
+        "pointing error",
+        "sensor failure",
+        "storage overflow"
+      ],
+      "health_or_mission_effects": [
+        "coverage loss",
+        "failure of mission success criteria",
+        "invalid observations",
+        "late products"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "payload_or_data_product_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__payload_or_data_product_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::attitude_navigation_and_safe_recovery_available->risk::risk__attitude_navigation_and_safe_recovery_available__separation_or_deployment_failure",
+        "pressure::separation_or_deployment_failure->risk::risk__attitude_navigation_and_safe_recovery_available__separation_or_deployment_failure"
+      ],
+      "consequence": {
+        "description": "power, thermal, communications, imaging, or disposal capability is lost through shared attitude dependence",
+        "end_state_id": "uncontrolled_attitude_or_unrecoverable_safe_mode"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blocked array or antenna",
+        "incomplete release",
+        "mechanism jam",
+        "unexpected tip-off rate"
+      ],
+      "health_or_mission_effects": [
+        "no communications",
+        "power-negative state",
+        "total mission loss",
+        "uncontrolled attitude"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a2dce3852a4f68ceb127743c707c543f57f9228de9a3d7f298b3ea71aa3d2e04",
+      "parent_invariant_id": "attitude_navigation_and_safe_recovery_available",
+      "pressure_id": "separation_or_deployment_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__attitude_navigation_and_safe_recovery_available__separation_or_deployment_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "antenna_pointing",
+          "detumble",
+          "fault_recovery",
+          "payload_pointing",
+          "safe_attitude",
+          "state_estimation"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__attitude_determination_or_control_loss",
+        "pressure::attitude_determination_or_control_loss->risk::risk__command_telemetry_and_payload_data_chain_available__attitude_determination_or_control_loss"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "lost antenna pointing",
+        "lost payload pointing",
+        "lost sun pointing",
+        "momentum saturation",
+        "tumbling"
+      ],
+      "health_or_mission_effects": [
+        "disposal failure",
+        "energy depletion",
+        "loss of contact",
+        "thermal excursion",
+        "unusable observations"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "attitude_determination_or_control_loss",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__attitude_determination_or_control_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage",
+        "pressure::communications_or_ground_segment_outage->risk::risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ground outage",
+        "key or credential loss",
+        "link margin loss",
+        "missed passes",
+        "spectrum interference",
+        "wrong orbit data"
+      ],
+      "health_or_mission_effects": [
+        "loss of command",
+        "missed conjunction or disposal action",
+        "payload data loss",
+        "telemetry blindness"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "communications_or_ground_segment_outage",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__communications_or_ground_segment_outage",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure",
+        "pressure::end_of_life_disposal_or_passivation_failure->risk::risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed deorbit manoeuvre",
+        "insufficient reserve",
+        "loss of command",
+        "noncompliant natural decay",
+        "unpassivated stored energy"
+      ],
+      "health_or_mission_effects": [
+        "break-up risk",
+        "hazard to other missions or re-entry population",
+        "noncompliance",
+        "persistent derelict"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "end_of_life_disposal_or_passivation_failure",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__end_of_life_disposal_or_passivation_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+        "pressure::flight_software_fault_or_invalid_command->risk::risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bad parameter",
+        "deadlock",
+        "failed update",
+        "mode loop",
+        "unauthorized command",
+        "unsafe sequence"
+      ],
+      "health_or_mission_effects": [
+        "corrupted payload data",
+        "loss of contact",
+        "mission loss",
+        "resource depletion",
+        "unsafe state"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "flight_software_fault_or_invalid_command",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__flight_software_fault_or_invalid_command",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__orbital_collision_or_conjunction_response_failure",
+        "pressure::orbital_collision_or_conjunction_response_failure->risk::risk__command_telemetry_and_payload_data_chain_available__orbital_collision_or_conjunction_response_failure"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "conjunction",
+        "failed command",
+        "insufficient manoeuvre reserve",
+        "late warning",
+        "new conjunction after manoeuvre"
+      ],
+      "health_or_mission_effects": [
+        "collision",
+        "debris generation",
+        "mission interruption",
+        "spacecraft loss"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "orbital_collision_or_conjunction_response_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__orbital_collision_or_conjunction_response_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__payload_or_data_product_failure",
+        "pressure::payload_or_data_product_failure->risk::risk__command_telemetry_and_payload_data_chain_available__payload_or_data_product_failure"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "calibration drift",
+        "latency exceedance",
+        "pipeline corruption",
+        "pointing error",
+        "sensor failure",
+        "storage overflow"
+      ],
+      "health_or_mission_effects": [
+        "coverage loss",
+        "failure of mission success criteria",
+        "invalid observations",
+        "late products"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "payload_or_data_product_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__payload_or_data_product_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle",
+        "pressure::power_negative_energy_cycle->risk::risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "array underperformance",
+        "battery degradation",
+        "long eclipse",
+        "loss of sun pointing",
+        "unexpected load"
+      ],
+      "health_or_mission_effects": [
+        "battery damage",
+        "brownout",
+        "loss of payload and disposal capability",
+        "safe-mode loop"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "power_negative_energy_cycle",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__power_negative_energy_cycle",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__radiation_degradation_or_single_event_effect",
+        "pressure::radiation_degradation_or_single_event_effect->risk::risk__command_telemetry_and_payload_data_chain_available__radiation_degradation_or_single_event_effect"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bit upset",
+        "functional interrupt",
+        "latch-up",
+        "memory corruption",
+        "sensor degradation",
+        "solar array degradation"
+      ],
+      "health_or_mission_effects": [
+        "corrupted command or data",
+        "permanent electronics failure",
+        "progressive mission degradation",
+        "reset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "radiation_degradation_or_single_event_effect",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__radiation_degradation_or_single_event_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::command_telemetry_and_payload_data_chain_available->risk::risk__command_telemetry_and_payload_data_chain_available__separation_or_deployment_failure",
+        "pressure::separation_or_deployment_failure->risk::risk__command_telemetry_and_payload_data_chain_available__separation_or_deployment_failure"
+      ],
+      "consequence": {
+        "description": "operators cannot control the spacecraft, diagnose it, respond to conjunctions, or deliver the mission product",
+        "end_state_id": "loss_of_command_health_knowledge_or_mission_data"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blocked array or antenna",
+        "incomplete release",
+        "mechanism jam",
+        "unexpected tip-off rate"
+      ],
+      "health_or_mission_effects": [
+        "no communications",
+        "power-negative state",
+        "total mission loss",
+        "uncontrolled attitude"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f8fdf140d93a5ffad75d7a10e21f74a840004fb223146b059d696a895f71eca2",
+      "parent_invariant_id": "command_telemetry_and_payload_data_chain_available",
+      "pressure_id": "separation_or_deployment_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__command_telemetry_and_payload_data_chain_available__separation_or_deployment_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "authenticated_command",
+          "ground_contact",
+          "health_telemetry",
+          "payload_delivery",
+          "time_and_orbit"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::debris_mitigation_disposal_and_passivation_capability_preserved->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage",
+        "pressure::communications_or_ground_segment_outage->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage"
+      ],
+      "consequence": {
+        "description": "the spacecraft cannot vacate the protected orbit, passivate stored energy, or satisfy re-entry and debris obligations",
+        "end_state_id": "noncompliant_derelict_or_breakup_risk"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ground outage",
+        "key or credential loss",
+        "link margin loss",
+        "missed passes",
+        "spectrum interference",
+        "wrong orbit data"
+      ],
+      "health_or_mission_effects": [
+        "loss of command",
+        "missed conjunction or disposal action",
+        "payload data loss",
+        "telemetry blindness"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f523ef771daa42b90da8a943dc8ff77aadf0a5e8fc1a5fa39dcc31ffe3501f58",
+      "parent_invariant_id": "debris_mitigation_disposal_and_passivation_capability_preserved",
+      "pressure_id": "communications_or_ground_segment_outage",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "debris_disposal_and_passivation_plan",
+        "orbit_launch_and_regulatory_baseline",
+        "power_energy_and_battery_budget"
+      ],
+      "risk_id": "risk__debris_mitigation_disposal_and_passivation_capability_preserved__communications_or_ground_segment_outage",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_project_management",
+        "ecss_risk_management",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::debris_mitigation_disposal_and_passivation_capability_preserved->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure",
+        "pressure::end_of_life_disposal_or_passivation_failure->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure"
+      ],
+      "consequence": {
+        "description": "the spacecraft cannot vacate the protected orbit, passivate stored energy, or satisfy re-entry and debris obligations",
+        "end_state_id": "noncompliant_derelict_or_breakup_risk"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed deorbit manoeuvre",
+        "insufficient reserve",
+        "loss of command",
+        "noncompliant natural decay",
+        "unpassivated stored energy"
+      ],
+      "health_or_mission_effects": [
+        "break-up risk",
+        "hazard to other missions or re-entry population",
+        "noncompliance",
+        "persistent derelict"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f523ef771daa42b90da8a943dc8ff77aadf0a5e8fc1a5fa39dcc31ffe3501f58",
+      "parent_invariant_id": "debris_mitigation_disposal_and_passivation_capability_preserved",
+      "pressure_id": "end_of_life_disposal_or_passivation_failure",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "debris_disposal_and_passivation_plan",
+        "orbit_launch_and_regulatory_baseline",
+        "power_energy_and_battery_budget"
+      ],
+      "risk_id": "risk__debris_mitigation_disposal_and_passivation_capability_preserved__end_of_life_disposal_or_passivation_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::debris_mitigation_disposal_and_passivation_capability_preserved->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__orbital_collision_or_conjunction_response_failure",
+        "pressure::orbital_collision_or_conjunction_response_failure->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__orbital_collision_or_conjunction_response_failure"
+      ],
+      "consequence": {
+        "description": "the spacecraft cannot vacate the protected orbit, passivate stored energy, or satisfy re-entry and debris obligations",
+        "end_state_id": "noncompliant_derelict_or_breakup_risk"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "conjunction",
+        "failed command",
+        "insufficient manoeuvre reserve",
+        "late warning",
+        "new conjunction after manoeuvre"
+      ],
+      "health_or_mission_effects": [
+        "collision",
+        "debris generation",
+        "mission interruption",
+        "spacecraft loss"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f523ef771daa42b90da8a943dc8ff77aadf0a5e8fc1a5fa39dcc31ffe3501f58",
+      "parent_invariant_id": "debris_mitigation_disposal_and_passivation_capability_preserved",
+      "pressure_id": "orbital_collision_or_conjunction_response_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "debris_disposal_and_passivation_plan",
+        "orbit_launch_and_regulatory_baseline",
+        "power_energy_and_battery_budget"
+      ],
+      "risk_id": "risk__debris_mitigation_disposal_and_passivation_capability_preserved__orbital_collision_or_conjunction_response_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::debris_mitigation_disposal_and_passivation_capability_preserved->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle",
+        "pressure::power_negative_energy_cycle->risk::risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle"
+      ],
+      "consequence": {
+        "description": "the spacecraft cannot vacate the protected orbit, passivate stored energy, or satisfy re-entry and debris obligations",
+        "end_state_id": "noncompliant_derelict_or_breakup_risk"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "array underperformance",
+        "battery degradation",
+        "long eclipse",
+        "loss of sun pointing",
+        "unexpected load"
+      ],
+      "health_or_mission_effects": [
+        "battery damage",
+        "brownout",
+        "loss of payload and disposal capability",
+        "safe-mode loop"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f523ef771daa42b90da8a943dc8ff77aadf0a5e8fc1a5fa39dcc31ffe3501f58",
+      "parent_invariant_id": "debris_mitigation_disposal_and_passivation_capability_preserved",
+      "pressure_id": "power_negative_energy_cycle",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "debris_disposal_and_passivation_plan",
+        "orbit_launch_and_regulatory_baseline",
+        "power_energy_and_battery_budget"
+      ],
+      "risk_id": "risk__debris_mitigation_disposal_and_passivation_capability_preserved__power_negative_energy_cycle",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "mission_specific_debris_compliance_set",
+        "target_input_id": "debris_disposal_and_passivation_plan",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::flight_software_and_command_authority_integrity_preserved->risk::risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage",
+        "pressure::communications_or_ground_segment_outage->risk::risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage"
+      ],
+      "consequence": {
+        "description": "software or command error causes unsafe mode, corrupted data, resource depletion, collision exposure, or mission loss",
+        "end_state_id": "unauthorized_or_invalid_spacecraft_state"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "ground outage",
+        "key or credential loss",
+        "link margin loss",
+        "missed passes",
+        "spectrum interference",
+        "wrong orbit data"
+      ],
+      "health_or_mission_effects": [
+        "loss of command",
+        "missed conjunction or disposal action",
+        "payload data loss",
+        "telemetry blindness"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "9a311d6e7c7d333a0dd7115cd38cf10be400bb01aad139865616632ab03a1285",
+      "parent_invariant_id": "flight_software_and_command_authority_integrity_preserved",
+      "pressure_id": "communications_or_ground_segment_outage",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__flight_software_and_command_authority_integrity_preserved__communications_or_ground_segment_outage",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::flight_software_and_command_authority_integrity_preserved->risk::risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+        "pressure::flight_software_fault_or_invalid_command->risk::risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command"
+      ],
+      "consequence": {
+        "description": "software or command error causes unsafe mode, corrupted data, resource depletion, collision exposure, or mission loss",
+        "end_state_id": "unauthorized_or_invalid_spacecraft_state"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bad parameter",
+        "deadlock",
+        "failed update",
+        "mode loop",
+        "unauthorized command",
+        "unsafe sequence"
+      ],
+      "health_or_mission_effects": [
+        "corrupted payload data",
+        "loss of contact",
+        "mission loss",
+        "resource depletion",
+        "unsafe state"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "9a311d6e7c7d333a0dd7115cd38cf10be400bb01aad139865616632ab03a1285",
+      "parent_invariant_id": "flight_software_and_command_authority_integrity_preserved",
+      "pressure_id": "flight_software_fault_or_invalid_command",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__flight_software_and_command_authority_integrity_preserved__flight_software_fault_or_invalid_command",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::flight_software_and_command_authority_integrity_preserved->risk::risk__flight_software_and_command_authority_integrity_preserved__radiation_degradation_or_single_event_effect",
+        "pressure::radiation_degradation_or_single_event_effect->risk::risk__flight_software_and_command_authority_integrity_preserved__radiation_degradation_or_single_event_effect"
+      ],
+      "consequence": {
+        "description": "software or command error causes unsafe mode, corrupted data, resource depletion, collision exposure, or mission loss",
+        "end_state_id": "unauthorized_or_invalid_spacecraft_state"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bit upset",
+        "functional interrupt",
+        "latch-up",
+        "memory corruption",
+        "sensor degradation",
+        "solar array degradation"
+      ],
+      "health_or_mission_effects": [
+        "corrupted command or data",
+        "permanent electronics failure",
+        "progressive mission degradation",
+        "reset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "9a311d6e7c7d333a0dd7115cd38cf10be400bb01aad139865616632ab03a1285",
+      "parent_invariant_id": "flight_software_and_command_authority_integrity_preserved",
+      "pressure_id": "radiation_degradation_or_single_event_effect",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__flight_software_and_command_authority_integrity_preserved__radiation_degradation_or_single_event_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::flight_software_and_command_authority_integrity_preserved->risk::risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape",
+        "pressure::supplier_critical_item_or_configuration_escape->risk::risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape"
+      ],
+      "consequence": {
+        "description": "software or command error causes unsafe mode, corrupted data, resource depletion, collision exposure, or mission loss",
+        "end_state_id": "unauthorized_or_invalid_spacecraft_state"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "insufficient test",
+        "latent defect",
+        "supplier discontinuity",
+        "unclosed nonconformance",
+        "wrong part or version"
+      ],
+      "health_or_mission_effects": [
+        "early failure",
+        "launch delay",
+        "loss of recovery capability",
+        "unquantified residual risk"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "9a311d6e7c7d333a0dd7115cd38cf10be400bb01aad139865616632ab03a1285",
+      "parent_invariant_id": "flight_software_and_command_authority_integrity_preserved",
+      "pressure_id": "supplier_critical_item_or_configuration_escape",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "communications_and_ground_segment_budget",
+        "software_configuration_and_verification_baseline"
+      ],
+      "risk_id": "risk__flight_software_and_command_authority_integrity_preserved__supplier_critical_item_or_configuration_escape",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "software_configuration_and_verification_baseline",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::launch_interface_and_structural_limits_met->risk::risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance",
+        "pressure::launch_interface_or_environment_exceedance->risk::risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance"
+      ],
+      "consequence": {
+        "description": "the spacecraft is rejected, damaged, fails to deploy, or destabilizes after separation",
+        "end_state_id": "launch_rejection_or_mechanical_mission_loss"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "connector or harness failure",
+        "latent workmanship defect",
+        "launch rejection",
+        "structural damage"
+      ],
+      "health_or_mission_effects": [
+        "deployment failure",
+        "early mission loss",
+        "failure at launch",
+        "schedule loss"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "50af7d730a30eab97413bf472b23be207124a1e304ffa2119ca1465c3e4ad616",
+      "parent_invariant_id": "launch_interface_and_structural_limits_met",
+      "pressure_id": "launch_interface_or_environment_exceedance",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "mass_volume_and_mechanical_budgets",
+        "orbit_launch_and_regulatory_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__launch_interface_and_structural_limits_met__launch_interface_or_environment_exceedance",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::launch_interface_and_structural_limits_met->risk::risk__launch_interface_and_structural_limits_met__separation_or_deployment_failure",
+        "pressure::separation_or_deployment_failure->risk::risk__launch_interface_and_structural_limits_met__separation_or_deployment_failure"
+      ],
+      "consequence": {
+        "description": "the spacecraft is rejected, damaged, fails to deploy, or destabilizes after separation",
+        "end_state_id": "launch_rejection_or_mechanical_mission_loss"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blocked array or antenna",
+        "incomplete release",
+        "mechanism jam",
+        "unexpected tip-off rate"
+      ],
+      "health_or_mission_effects": [
+        "no communications",
+        "power-negative state",
+        "total mission loss",
+        "uncontrolled attitude"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "50af7d730a30eab97413bf472b23be207124a1e304ffa2119ca1465c3e4ad616",
+      "parent_invariant_id": "launch_interface_and_structural_limits_met",
+      "pressure_id": "separation_or_deployment_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "mass_volume_and_mechanical_budgets",
+        "orbit_launch_and_regulatory_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__launch_interface_and_structural_limits_met__separation_or_deployment_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::launch_interface_and_structural_limits_met->risk::risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape",
+        "pressure::supplier_critical_item_or_configuration_escape->risk::risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape"
+      ],
+      "consequence": {
+        "description": "the spacecraft is rejected, damaged, fails to deploy, or destabilizes after separation",
+        "end_state_id": "launch_rejection_or_mechanical_mission_loss"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "insufficient test",
+        "latent defect",
+        "supplier discontinuity",
+        "unclosed nonconformance",
+        "wrong part or version"
+      ],
+      "health_or_mission_effects": [
+        "early failure",
+        "launch delay",
+        "loss of recovery capability",
+        "unquantified residual risk"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "50af7d730a30eab97413bf472b23be207124a1e304ffa2119ca1465c3e4ad616",
+      "parent_invariant_id": "launch_interface_and_structural_limits_met",
+      "pressure_id": "supplier_critical_item_or_configuration_escape",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "mass_volume_and_mechanical_budgets",
+        "orbit_launch_and_regulatory_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__launch_interface_and_structural_limits_met__supplier_critical_item_or_configuration_escape",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "accepted_launch_interface_envelope",
+        "target_input_id": "mass_volume_and_mechanical_budgets",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::mission_requirements_and_configuration_recoverable->risk::risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance",
+        "pressure::launch_interface_or_environment_exceedance->risk::risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance"
+      ],
+      "consequence": {
+        "description": "launch or operations proceed without knowing which requirements and evidence govern the spacecraft",
+        "end_state_id": "unverified_or_unrecoverable_flight_configuration"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "connector or harness failure",
+        "latent workmanship defect",
+        "launch rejection",
+        "structural damage"
+      ],
+      "health_or_mission_effects": [
+        "deployment failure",
+        "early mission loss",
+        "failure at launch",
+        "schedule loss"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "09bf2d4147268087f31c5b6735f5be9c8d2de8a572de9860f035734b9f6f399c",
+      "parent_invariant_id": "mission_requirements_and_configuration_recoverable",
+      "pressure_id": "launch_interface_or_environment_exceedance",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__mission_requirements_and_configuration_recoverable__launch_interface_or_environment_exceedance",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::mission_requirements_and_configuration_recoverable->risk::risk__mission_requirements_and_configuration_recoverable__payload_or_data_product_failure",
+        "pressure::payload_or_data_product_failure->risk::risk__mission_requirements_and_configuration_recoverable__payload_or_data_product_failure"
+      ],
+      "consequence": {
+        "description": "launch or operations proceed without knowing which requirements and evidence govern the spacecraft",
+        "end_state_id": "unverified_or_unrecoverable_flight_configuration"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "calibration drift",
+        "latency exceedance",
+        "pipeline corruption",
+        "pointing error",
+        "sensor failure",
+        "storage overflow"
+      ],
+      "health_or_mission_effects": [
+        "coverage loss",
+        "failure of mission success criteria",
+        "invalid observations",
+        "late products"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "09bf2d4147268087f31c5b6735f5be9c8d2de8a572de9860f035734b9f6f399c",
+      "parent_invariant_id": "mission_requirements_and_configuration_recoverable",
+      "pressure_id": "payload_or_data_product_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__mission_requirements_and_configuration_recoverable__payload_or_data_product_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::mission_requirements_and_configuration_recoverable->risk::risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape",
+        "pressure::supplier_critical_item_or_configuration_escape->risk::risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape"
+      ],
+      "consequence": {
+        "description": "launch or operations proceed without knowing which requirements and evidence govern the spacecraft",
+        "end_state_id": "unverified_or_unrecoverable_flight_configuration"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "insufficient test",
+        "latent defect",
+        "supplier discontinuity",
+        "unclosed nonconformance",
+        "wrong part or version"
+      ],
+      "health_or_mission_effects": [
+        "early failure",
+        "launch delay",
+        "loss of recovery capability",
+        "unquantified residual risk"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "09bf2d4147268087f31c5b6735f5be9c8d2de8a572de9860f035734b9f6f399c",
+      "parent_invariant_id": "mission_requirements_and_configuration_recoverable",
+      "pressure_id": "supplier_critical_item_or_configuration_escape",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__mission_requirements_and_configuration_recoverable__supplier_critical_item_or_configuration_escape",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::mission_requirements_and_configuration_recoverable->risk::risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion",
+        "pressure::thermal_hot_or_cold_excursion->risk::risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion"
+      ],
+      "consequence": {
+        "description": "launch or operations proceed without knowing which requirements and evidence govern the spacecraft",
+        "end_state_id": "unverified_or_unrecoverable_flight_configuration"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "heater energy depletion",
+        "model-test mismatch",
+        "overcooling",
+        "overheating",
+        "thermal cycling"
+      ],
+      "health_or_mission_effects": [
+        "battery hazard",
+        "component failure",
+        "payload calibration loss",
+        "sensor drift",
+        "structural distortion"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "09bf2d4147268087f31c5b6735f5be9c8d2de8a572de9860f035734b9f6f399c",
+      "parent_invariant_id": "mission_requirements_and_configuration_recoverable",
+      "pressure_id": "thermal_hot_or_cold_excursion",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "mission_objectives_and_success_criteria",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__mission_requirements_and_configuration_recoverable__thermal_hot_or_cold_excursion",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "as_flown_configuration",
+          "interfaces",
+          "requirements",
+          "verification",
+          "waivers"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__attitude_determination_or_control_loss",
+        "pressure::attitude_determination_or_control_loss->risk::risk__power_energy_balance_and_battery_safety_maintained__attitude_determination_or_control_loss"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "lost antenna pointing",
+        "lost payload pointing",
+        "lost sun pointing",
+        "momentum saturation",
+        "tumbling"
+      ],
+      "health_or_mission_effects": [
+        "disposal failure",
+        "energy depletion",
+        "loss of contact",
+        "thermal excursion",
+        "unusable observations"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "attitude_determination_or_control_loss",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__attitude_determination_or_control_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure",
+        "pressure::end_of_life_disposal_or_passivation_failure->risk::risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed deorbit manoeuvre",
+        "insufficient reserve",
+        "loss of command",
+        "noncompliant natural decay",
+        "unpassivated stored energy"
+      ],
+      "health_or_mission_effects": [
+        "break-up risk",
+        "hazard to other missions or re-entry population",
+        "noncompliance",
+        "persistent derelict"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "end_of_life_disposal_or_passivation_failure",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__end_of_life_disposal_or_passivation_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "esa_debris_requirements",
+        "esa_space_environment_2025"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+        "pressure::flight_software_fault_or_invalid_command->risk::risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bad parameter",
+        "deadlock",
+        "failed update",
+        "mode loop",
+        "unauthorized command",
+        "unsafe sequence"
+      ],
+      "health_or_mission_effects": [
+        "corrupted payload data",
+        "loss of contact",
+        "mission loss",
+        "resource depletion",
+        "unsafe state"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "flight_software_fault_or_invalid_command",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__flight_software_fault_or_invalid_command",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle",
+        "pressure::power_negative_energy_cycle->risk::risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "array underperformance",
+        "battery degradation",
+        "long eclipse",
+        "loss of sun pointing",
+        "unexpected load"
+      ],
+      "health_or_mission_effects": [
+        "battery damage",
+        "brownout",
+        "loss of payload and disposal capability",
+        "safe-mode loop"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "power_negative_energy_cycle",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__power_negative_energy_cycle",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__radiation_degradation_or_single_event_effect",
+        "pressure::radiation_degradation_or_single_event_effect->risk::risk__power_energy_balance_and_battery_safety_maintained__radiation_degradation_or_single_event_effect"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bit upset",
+        "functional interrupt",
+        "latch-up",
+        "memory corruption",
+        "sensor degradation",
+        "solar array degradation"
+      ],
+      "health_or_mission_effects": [
+        "corrupted command or data",
+        "permanent electronics failure",
+        "progressive mission degradation",
+        "reset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "radiation_degradation_or_single_event_effect",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__radiation_degradation_or_single_event_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__separation_or_deployment_failure",
+        "pressure::separation_or_deployment_failure->risk::risk__power_energy_balance_and_battery_safety_maintained__separation_or_deployment_failure"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "blocked array or antenna",
+        "incomplete release",
+        "mechanism jam",
+        "unexpected tip-off rate"
+      ],
+      "health_or_mission_effects": [
+        "no communications",
+        "power-negative state",
+        "total mission loss",
+        "uncontrolled attitude"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "separation_or_deployment_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__separation_or_deployment_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::power_energy_balance_and_battery_safety_maintained->risk::risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion",
+        "pressure::thermal_hot_or_cold_excursion->risk::risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion"
+      ],
+      "consequence": {
+        "description": "the spacecraft enters unrecoverable undervoltage, battery damage, thermal event, or loss of command and disposal capability",
+        "end_state_id": "energy_depletion_or_battery_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "heater energy depletion",
+        "model-test mismatch",
+        "overcooling",
+        "overheating",
+        "thermal cycling"
+      ],
+      "health_or_mission_effects": [
+        "battery hazard",
+        "component failure",
+        "payload calibration loss",
+        "sensor drift",
+        "structural distortion"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0d5c92f62821cafc96cdbee65072af6bf52dbbdbf4ef035afa099e42895e8da9",
+      "parent_invariant_id": "power_energy_balance_and_battery_safety_maintained",
+      "pressure_id": "thermal_hot_or_cold_excursion",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__power_energy_balance_and_battery_safety_maintained__thermal_hot_or_cold_excursion",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "mission_power_and_battery_envelope",
+        "target_input_id": "power_energy_and_battery_budget",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::radiation_and_parts_dependability_basis_preserved->risk::risk__radiation_and_parts_dependability_basis_preserved__radiation_degradation_or_single_event_effect",
+        "pressure::radiation_degradation_or_single_event_effect->risk::risk__radiation_and_parts_dependability_basis_preserved__radiation_degradation_or_single_event_effect"
+      ],
+      "consequence": {
+        "description": "electronics degrade, upset, latch, corrupt state, or fail beyond the recovery design",
+        "end_state_id": "radiation_induced_degradation_or_single_event_loss"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "bit upset",
+        "functional interrupt",
+        "latch-up",
+        "memory corruption",
+        "sensor degradation",
+        "solar array degradation"
+      ],
+      "health_or_mission_effects": [
+        "corrupted command or data",
+        "permanent electronics failure",
+        "progressive mission degradation",
+        "reset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f4214bd3b02a9444dc2d720c57724c4acc14c737f2c539d505d91150e6bd7af9",
+      "parent_invariant_id": "radiation_and_parts_dependability_basis_preserved",
+      "pressure_id": "radiation_degradation_or_single_event_effect",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "radiation_environment_and_parts_assurance",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "radiation_environment_and_parts_assurance",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__radiation_and_parts_dependability_basis_preserved__radiation_degradation_or_single_event_effect",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "radiation_environment_and_parts_assurance",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::radiation_and_parts_dependability_basis_preserved->risk::risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape",
+        "pressure::supplier_critical_item_or_configuration_escape->risk::risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape"
+      ],
+      "consequence": {
+        "description": "electronics degrade, upset, latch, corrupt state, or fail beyond the recovery design",
+        "end_state_id": "radiation_induced_degradation_or_single_event_loss"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "insufficient test",
+        "latent defect",
+        "supplier discontinuity",
+        "unclosed nonconformance",
+        "wrong part or version"
+      ],
+      "health_or_mission_effects": [
+        "early failure",
+        "launch delay",
+        "loss of recovery capability",
+        "unquantified residual risk"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "f4214bd3b02a9444dc2d720c57724c4acc14c737f2c539d505d91150e6bd7af9",
+      "parent_invariant_id": "radiation_and_parts_dependability_basis_preserved",
+      "pressure_id": "supplier_critical_item_or_configuration_escape",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "radiation_environment_and_parts_assurance",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "radiation_environment_and_parts_assurance",
+        "software_configuration_and_verification_baseline",
+        "supplier_test_and_acceptance_evidence"
+      ],
+      "risk_id": "risk__radiation_and_parts_dependability_basis_preserved__supplier_critical_item_or_configuration_escape",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_project_management"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "radiation_environment_and_parts_assurance",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::thermal_limits_maintained->risk::risk__thermal_limits_maintained__attitude_determination_or_control_loss",
+        "pressure::attitude_determination_or_control_loss->risk::risk__thermal_limits_maintained__attitude_determination_or_control_loss"
+      ],
+      "consequence": {
+        "description": "components fail, age rapidly, lose calibration, or create a battery or structural hazard",
+        "end_state_id": "thermal_degradation_or_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "lost antenna pointing",
+        "lost payload pointing",
+        "lost sun pointing",
+        "momentum saturation",
+        "tumbling"
+      ],
+      "health_or_mission_effects": [
+        "disposal failure",
+        "energy depletion",
+        "loss of contact",
+        "thermal excursion",
+        "unusable observations"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "03d6d127cb38a211974c1cadb74844bd21b8290c37252d6f0af707dce6998e03",
+      "parent_invariant_id": "thermal_limits_maintained",
+      "pressure_id": "attitude_determination_or_control_loss",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__thermal_limits_maintained__attitude_determination_or_control_loss",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::thermal_limits_maintained->risk::risk__thermal_limits_maintained__payload_or_data_product_failure",
+        "pressure::payload_or_data_product_failure->risk::risk__thermal_limits_maintained__payload_or_data_product_failure"
+      ],
+      "consequence": {
+        "description": "components fail, age rapidly, lose calibration, or create a battery or structural hazard",
+        "end_state_id": "thermal_degradation_or_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "calibration drift",
+        "latency exceedance",
+        "pipeline corruption",
+        "pointing error",
+        "sensor failure",
+        "storage overflow"
+      ],
+      "health_or_mission_effects": [
+        "coverage loss",
+        "failure of mission success criteria",
+        "invalid observations",
+        "late products"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "03d6d127cb38a211974c1cadb74844bd21b8290c37252d6f0af707dce6998e03",
+      "parent_invariant_id": "thermal_limits_maintained",
+      "pressure_id": "payload_or_data_product_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__thermal_limits_maintained__payload_or_data_product_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance",
+        "ecss_risk_management"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::thermal_limits_maintained->risk::risk__thermal_limits_maintained__thermal_hot_or_cold_excursion",
+        "pressure::thermal_hot_or_cold_excursion->risk::risk__thermal_limits_maintained__thermal_hot_or_cold_excursion"
+      ],
+      "consequence": {
+        "description": "components fail, age rapidly, lose calibration, or create a battery or structural hazard",
+        "end_state_id": "thermal_degradation_or_failure"
+      },
+      "domain_id": "earth_observation_small_satellite",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "heater energy depletion",
+        "model-test mismatch",
+        "overcooling",
+        "overheating",
+        "thermal cycling"
+      ],
+      "health_or_mission_effects": [
+        "battery hazard",
+        "component failure",
+        "payload calibration loss",
+        "sensor drift",
+        "structural distortion"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "03d6d127cb38a211974c1cadb74844bd21b8290c37252d6f0af707dce6998e03",
+      "parent_invariant_id": "thermal_limits_maintained",
+      "pressure_id": "thermal_hot_or_cold_excursion",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "adcs_navigation_and_safe_mode_design",
+        "power_energy_and_battery_budget",
+        "thermal_environment_model_and_limits"
+      ],
+      "risk_id": "risk__thermal_limits_maintained__thermal_hot_or_cold_excursion",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "ecss_product_assurance"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "qualified_component_thermal_envelopes",
+        "target_input_id": "thermal_environment_model_and_limits",
+        "value_type": "number_or_vector"
+      }
+    }
+  ],
+  "route_inventory": {
+    "common_cause_descendant": 4,
+    "compound": 2,
+    "dependency": 2,
+    "direct": 4
+  },
+  "runtime_operator": {
+    "law_ids": [
+      "common_cause_non_erasure",
+      "disagreement_non_erasure",
+      "domain_binding_interface_commutation",
+      "evidence_non_creation",
+      "operational_invariant_primacy",
+      "predicate_family_extensibility",
+      "recoverable_risk_ancestry",
+      "residue_driven_next_route",
+      "typed_measure_noncollapse",
+      "unlicensed_closure_obstruction"
+    ],
+    "operator_identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phase_ids": [
+      "COMPILE",
+      "GENERATE",
+      "RECOVER",
+      "SORT"
+    ],
+    "runtime_factorization": "C_o_R_o_S_o_G",
+    "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+    "universality_boundaries": {
+      "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+      "causal_completeness": false,
+      "complete_risk_enumeration": false,
+      "guaranteed_finite_termination": false,
+      "unique_best_method": false,
+      "universal_probability_model": false,
+      "universal_risk_ranking": false
+    },
+    "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+  },
+  "schema": "pie-domain-instantiated-risk-catalog-v0.9",
+  "source_count": 5,
+  "source_pack_digest": "fa3f9254017182fd6a902074a0018ce315b3a45679ab2c852c68a466b628a2a2",
+  "source_pack_id": "earth_observation_small_satellite_v0_1",
+  "theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "uncovered_invariant_ids": []
+}

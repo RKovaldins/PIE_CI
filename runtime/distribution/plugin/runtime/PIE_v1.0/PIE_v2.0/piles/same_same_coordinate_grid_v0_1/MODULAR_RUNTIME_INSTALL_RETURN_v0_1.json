@@ -1,0 +1,28 @@
+{
+  "schema": "pie-modular-runtime-install-return-v0.1",
+  "parent_plan": "pie-plan::31d2c8ee3a2a83c0cd4bbf8f",
+  "engine_identity": "pie-engine::9d88942cc2cef72d553f9999",
+  "installed_root": "C:/Users/Administrator/.codex/plugins/cache/personal/pie-host-runtime/0.1.0+codex.20260928180854",
+  "bundle_sha256": "18d448668319283f2bdaf991731949487cb5a87cd1bb48968e0b5ee0fcbb308d",
+  "bundle_verification": {"verdict": "PASS", "checked": 931, "failures": []},
+  "backup_root": "C:/Users/Administrator/.codex/plugins/data/pie-host-runtime-personal/backups/modular-runtime-connection-repair/20261010T114015151677Z",
+  "backend": {"state": "READY", "pid": 8380, "host": "127.0.0.1", "port": 27631},
+  "fresh_installed_client": {
+    "cwd": "unrelated temporary directory",
+    "manual_obligation": false,
+    "request": "Use the abstraction tool",
+    "status": "NEEDS_BINDINGS",
+    "schema_id": "pie.intake.abstract_y",
+    "required": ["context.intake.values.history_source", "context.intake.values.target"],
+    "next_tool": "pie_prepare_request"
+  },
+  "process_pilot": "MODULAR_RUNTIME_PROCESS_PILOT_v0_1.json",
+  "targeted_tests_passed": 115,
+  "core_promoted": false,
+  "serena_restarted": false,
+  "residue": [
+    "Existing Codex MCP connections need app/session reload for changed tool descriptions and hook code.",
+    "Unsupported domains still require current source-bound operation/schema declarations; no arbitrary-prose entailment was claimed.",
+    "The real-process pilot used finite source-encoded fixtures, not a different human/LLM's unrestricted research task."
+  ]
+}

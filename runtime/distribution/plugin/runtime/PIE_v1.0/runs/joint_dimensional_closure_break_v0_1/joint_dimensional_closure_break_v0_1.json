@@ -1,0 +1,126 @@
+{
+  "schema": "joint_dimensional_closure_break_v0_1",
+  "generated_at": "2026-08-07T16:53:15.186907+00:00",
+  "tool_name": "JointDimensionalClosureBreak",
+  "core_object": {
+    "S": "(D,C,L)",
+    "D": "spatial dimensionality",
+    "C": "closure rule",
+    "L": "full seated law family under D and C"
+  },
+  "core_object_read": "S=(D,C,L) with D = dimensionality, C = closure, and L = the full seated law family.",
+  "global_break_rule": {
+    "operator": "B_DC:(D,C)->(D_prime,C_prime)",
+    "required": [
+      "D_prime != D",
+      "C_prime != C"
+    ],
+    "effect": "B_DC(L_old)=bottom"
+  },
+  "global_break_read": "A global law break requires simultaneous dimensional and closure change; one-axis change is ordinary only.",
+  "guards": [
+    "GlobalBreakRequiresBothAxes",
+    "SingleAxisChangeIsOrdinaryPerturbation",
+    "ParentMustBeSingleNotRenamedPair",
+    "ParentDeletionMustReopenBothAxes",
+    "RecoveryMustRestoreWholeLawFamily"
+  ],
+  "required_tests": [
+    "Joint break: changing D and C together breaks the whole old law family.",
+    "Double forbiddance: one J must independently forbid dimensional change and closure change.",
+    "Parent deletion: deleting J must reopen both axes.",
+    "Whole-family recovery: J plus old history must recover D_old, C_old, and L_old.",
+    "Boundary: violating J must permit at least one genuine joint break."
+  ],
+  "canonical_examples": [
+    {
+      "id": "single_axis_dimensional_shift",
+      "D_old": "D",
+      "C_old": "C",
+      "D_new": "D_prime",
+      "C_new": "C",
+      "dim_changed": true,
+      "closure_changed": false,
+      "verdict": "ORDINARY_PERTURBATION",
+      "note": "Changing only dimensionality is an ordinary perturbation under this tool.",
+      "source": null
+    },
+    {
+      "id": "single_axis_closure_shift",
+      "D_old": "D",
+      "C_old": "C",
+      "D_new": "D",
+      "C_new": "C_prime",
+      "dim_changed": false,
+      "closure_changed": true,
+      "verdict": "ORDINARY_PERTURBATION",
+      "note": "Changing only closure is an ordinary perturbation under this tool.",
+      "source": null
+    },
+    {
+      "id": "joint_dimensional_closure_break",
+      "D_old": "D",
+      "C_old": "C",
+      "D_new": "D_prime",
+      "C_new": "C_prime",
+      "dim_changed": true,
+      "closure_changed": true,
+      "verdict": "GLOBAL_LAW_BREAK",
+      "note": "Only simultaneous D and C change is admitted as a global law break.",
+      "source": null
+    }
+  ],
+  "ordinary_perturbation_reclassifications": [
+    {
+      "id": "epoch8_label_permutation_face",
+      "D_old": "folding_dimension_fixed",
+      "C_old": "observable_packet_fixed",
+      "D_new": "folding_dimension_fixed",
+      "C_new": "observable_packet_fixed",
+      "dim_changed": false,
+      "closure_changed": false,
+      "verdict": "NO_GLOBAL_BREAK",
+      "note": "Label permutation changes a stated law face but does not reopen dimensionality or closure.",
+      "source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\runs\\cycle_0006\\epoch_8_folding_cycle_0006_v0_1.json",
+      "audit_class": "ORDINARY_PERTURBATION_AUDIT"
+    },
+    {
+      "id": "epoch8_ph_transform_face",
+      "D_old": "same_protein_same_admissible_Q",
+      "C_old": "folding_kinetic_closure_family",
+      "D_new": "same_protein_same_admissible_Q",
+      "C_new": "folding_kinetic_closure_family",
+      "dim_changed": false,
+      "closure_changed": false,
+      "verdict": "NO_GLOBAL_BREAK",
+      "note": "The pH transform is a strong perturbation audit but not a joint dimensional-closure break execution.",
+      "source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\runs\\cycle_0006\\epoch_8_folding_cycle_0006_v0_1.json",
+      "audit_class": "ORDINARY_PERTURBATION_AUDIT"
+    }
+  ],
+  "ordinary_reclassification_read": "The Epoch 8 label and pH experiments seat as perturbation audits here, not as global law-breaking executions.",
+  "parent_search": {
+    "status": "OPEN",
+    "target": "Seek one invariant J that forbids both dimensional change and closure change without merely renaming the pair.",
+    "deletion_rule": "Delete(J) => there exists T with D_prime != D and C_prime != C",
+    "recovery_rule": "J + H_old => (D_old, C_old, L_old)"
+  },
+  "parent_search_read": "The real unresolved job is now one-parent search: find one J that forbids both axes at once.",
+  "self_test": {
+    "global_break_requires_both_axes": true,
+    "single_axis_is_ordinary": true,
+    "epoch8_reclassification_imported": true
+  },
+  "verdict": "JOINT_DIMENSIONAL_CLOSURE_BREAK_TOOL_SEATED_PARENT_SEARCH_OPEN",
+  "resolved_statement": "The top-level law-break tool now exists. It compresses global break to a two-axis event and demotes the imported pH and label experiments to perturbation audits.",
+  "next_pressure": [
+    "seat one actual parent candidate J instead of only the tool scaffold",
+    "run parent deletion against one concrete dimensional-closure family",
+    "recover one whole old law family from J plus history"
+  ],
+  "limits": [
+    "No actual parent J is seated yet; only the audit tool and guards are seated.",
+    "The imported Epoch 8 examples justify ordinary-perturbation classification, not the dimensional-closure parent itself.",
+    "This tool classifies break type; it does not yet derive which universe-family J actually governs."
+  ]
+}

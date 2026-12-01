@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pie-risk-common-cause-registry-v0.1",
+  "title": "PIE Risk Common-Cause and Shared-Control Registry",
+  "type": "object",
+  "required": [
+    "schema", "registry_id", "domain_id", "completeness_claim",
+    "shared_dependencies", "controls", "control_independence_claims", "causes"
+  ],
+  "properties": {
+    "schema": {"const": "pie-risk-common-cause-registry-v0.1"},
+    "registry_id": {"type": "string", "minLength": 1},
+    "domain_id": {"type": "string", "minLength": 1},
+    "completeness_claim": {"const": "DECLARED_COMMON_CAUSES_ONLY"},
+    "shared_dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["dependency_id", "kind", "description", "provenance"]
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "control_id", "description", "target_pressure_ids",
+          "dependency_ids", "effectiveness_state", "provenance"
+        ]
+      }
+    },
+    "control_independence_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "control_ids", "declared_state", "provenance"],
+        "properties": {
+          "declared_state": {"enum": ["INDEPENDENT", "NOT_INDEPENDENT"]}
+        }
+      }
+    },
+    "causes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "cause_id", "description", "activation_rule", "descendant_pressure_ids",
+          "affected_control_ids", "affected_evidence_source_ids",
+          "shared_dependency_ids", "provenance"
+        ],
+        "properties": {
+          "cause_id": {"type": "string", "minLength": 1},
+          "descendant_pressure_ids": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": {"type": "string"}
+          },
+          "affected_control_ids": {"type": "array", "items": {"type": "string"}},
+          "affected_evidence_source_ids": {"type": "array", "items": {"type": "string"}},
+          "shared_dependency_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

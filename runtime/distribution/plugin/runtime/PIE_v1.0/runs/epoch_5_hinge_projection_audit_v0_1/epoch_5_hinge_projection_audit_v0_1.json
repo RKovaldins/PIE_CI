@@ -1,0 +1,44 @@
+{
+  "schema": "epoch_5_hinge_projection_audit_v0_1",
+  "status": "HINGE_BOUNDARY_PROJECTION_LAYER_INTEGRATED",
+  "seeded_from": {
+    "runner_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_12\\P_runner_v0_1.json",
+    "theory_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_theory_label_reality_audit_v0_1\\epoch_5_theory_label_reality_audit_v0_1.json",
+    "root_self_check_v0_9_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_9\\root_self_check_runtime_v0_9.json",
+    "hessian_hinge_population_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_hessian_hinge_population_v0_1\\epoch_5_hessian_hinge_population_v0_1.json"
+  },
+  "laws": {
+    "NoLocalEventAsGlobalBoundary": "\\operatorname{PermittedWithin}(e,a)\\land\\operatorname{ObjectiveLive}(G(a))\\Rightarrow\\bigl(e\\not\\Rightarrow\\operatorname{Terminate}(a)\\bigr)",
+    "HingeType": "\\operatorname{Hinge}(A,B)=\\operatorname{PreservedCoupling}(A,B)+\\operatorname{RestrictedTransformation}(A,B)+\\operatorname{RecoverableRelation}(A,B)",
+    "ProjectionMismatchNotObjectContradiction": "\\pi_d(X)\\neq\\pi_{d+1}(X)\\not\\Rightarrow X\\text{ contradictory}",
+    "ConstraintAttractor": "\\text{meta-constraints}\\to\\text{admissible forms}\\to\\text{candidate attractors}",
+    "CatProjectionWitness": "\\text{the cat is not paradoxical; the audit interface is under-dimensioned}"
+  },
+  "runtime_checks": {
+    "NoLocalEventAsGlobalBoundaryOK": true,
+    "HingeTypeSeatedOK": true,
+    "ProjectionMismatchAuditOK": true,
+    "ConstraintAttractorAuditOK": true,
+    "CatProjectionWitnessOK": true
+  },
+  "typed_read": {
+    "regulated_event_not_termination_witness": true,
+    "local_success_not_global_closure": true,
+    "observation_not_identity_promotion": true,
+    "admission_not_type_promotion": true,
+    "labels_require_nonquotient_witness_for_promotion": true
+  },
+  "bridge_to_existing_runtime": {
+    "TheoryLabelAuditOK": true,
+    "RealityAuditOK": true,
+    "RoundTripSeatOK": true,
+    "AncestralIdentifiabilityOK": true,
+    "SingularRouteDiscoveryOK": true
+  },
+  "residue": {
+    "carried_question": "which local events are lawful hinge motions and which have a typed boundary witness strong enough for global promotion?",
+    "wrong_face_risk": "treating projection mismatch as object contradiction",
+    "promotion_risk": "treating story labels or local events as global closure without witness"
+  },
+  "verdict": "EPOCH_5_RUNTIME_NOW_DISTINGUISHES_HINGE_EVENT_VERSUS_BOUNDARY_WITNESS_AND_PROJECTION_MISMATCH_VERSUS_OBJECT_CONTRADICTION"
+}

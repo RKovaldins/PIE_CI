@@ -1,0 +1,34 @@
+{
+  "schema": "pie_glueball_theory_zoo_intake_obstruction_v0_1",
+  "child_id": "glueball_x2370_0mp_intake",
+  "scope": "theory_zoo_intake",
+  "active_obstruction": "under_specified",
+  "routed_surface": "CoreMechanismPullUp",
+  "action_class": "operator_refinement",
+  "operator": "CoreMechanismPullUp",
+  "route_transaction_id": "route_60acb4a2bb23ed7b293f",
+  "translation": {
+    "tool": "run_pie_universal_translation_v0_1",
+    "operator": "U = R_gt . J_H . Sort_2 . P_gs",
+    "verdict": "TOKENIZED_WITH_OR",
+    "lossless": true,
+    "typed_faces": 67,
+    "or_faces": 687,
+    "unbound_residue_tokens": 4949,
+    "text_sha256": "e52614679b007e7e709fb5d2bb051f989cc2008cd070e70508b512a7f68c82cb",
+    "receipt_sha256": "93ec3a079b4e7d3ed86d654ac99a7f7febab87dfe52ccf3fa2b267264426a6e1",
+    "lattice_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\serena_nl_translation_v0_1\\GLUEBALL_INTAKE_TRANSLATION_LATTICE_v0_1.json"
+  },
+  "candidate": {
+    "id": "glueball_0mp_X2370",
+    "source_paper": "Lightest 0^-+ Glueball as Dominant Constituent of X(2370) (BESIII, arXiv:2607.20366v1)",
+    "forced_claim": "X(2370) is the lightest 0^-+ pseudoscalar glueball (pure-gluon SU(3) bound state); flavor-singlet is FORCED by suppression of X(2370) -> K*(892)0 Kbar0 under generalized G-parity",
+    "mass_MeV": "2376.3 +- 8.7 +3.2/-4.3",
+    "width_MeV": "83 +- 17 +44/-6",
+    "B_KstarKbar_mode": "< 2.7e-6 at 90% CL",
+    "LQCD_0mp_glueball_GeV": "2.3-3.0",
+    "disfavored_interpretations": ["qqbar", "multiquark", "hybrid", "Sigma-Sigmabar"],
+    "recorded_not_graded": "relation to seated em_gravity_scaling_coupling QCD constituent (beta0 = 11 asymptotic-freedom coefficient; 8-gluon / SU(3) adjoint reading)"
+  },
+  "carried_residue": ["operator_refinement_awaiting_CoreMechanismPullUp_run"]
+}

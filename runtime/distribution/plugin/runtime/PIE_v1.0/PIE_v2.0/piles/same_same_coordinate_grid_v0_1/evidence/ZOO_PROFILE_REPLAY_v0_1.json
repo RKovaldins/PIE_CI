@@ -1,0 +1,235 @@
+{
+  "packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_6\\P_lambdacdm_v0_4.json",
+  "packet_sha256": "805a7b9b304c88372cfcd93579181bb72f576159bb419c1a5b7f1618c085a8d3",
+  "profile": {
+    "schema": "epoch_5_theory_zoo_profile_v0_1",
+    "theory_id": "P_lambdacdm",
+    "label": "LambdaCDM",
+    "shared_coordinate_basis": [
+      "projection_bridge",
+      "constraint_admissibility",
+      "readout_surface",
+      "carry_residue",
+      "quotient_label_control",
+      "boundary_preservation",
+      "exact_recovery_bridge",
+      "ancestry_preservation"
+    ],
+    "raw_response_vector": [
+      13.3,
+      11.9,
+      29.5,
+      14.5,
+      10.2,
+      16.5,
+      10.6,
+      18.0
+    ],
+    "normalized_response_vector": [
+      0.45084745762711864,
+      0.4033898305084746,
+      1.0,
+      0.4915254237288136,
+      0.34576271186440677,
+      0.559322033898305,
+      0.3593220338983051,
+      0.6101694915254238
+    ],
+    "probes": [
+      {
+        "coordinate": "projection_bridge",
+        "paths": [
+          "Pi_k.projection_route",
+          "Pi_k.measurement_route"
+        ],
+        "items": [
+          "full GR matter-geometry reconciliation -> FLRW reduction plus inventory -> background expansion / structure observables",
+          "full cosmological state -> CMB power spectra / large-scale-structure observables",
+          "full cosmological state -> low-?/high-? TT, TE, EE power-spectrum subsets -> parameter constraints",
+          "full cosmological state -> lensing reconstruction likelihood -> parameter constraints",
+          "Planck sky measurements -> likelihood products -> parameter constraints",
+          "Commander low-? temperature lane on 30-857 GHz sky maps",
+          "QML polarization estimator on 100 and 143 GHz maps",
+          "cosmological matter inventory and sky structure -> GR-reduced FLRW readout"
+        ],
+        "clause_count": 8.0,
+        "route_depth": 2.0,
+        "unique_token_count": 43.0,
+        "raw_response": 13.3
+      },
+      {
+        "coordinate": "constraint_admissibility",
+        "paths": [
+          "C_k.closure_rule",
+          "C_k.admissibility_rule",
+          "C_k.selection_rule"
+        ],
+        "items": [
+          "fit cosmological parameters against CMB and related data products",
+          "compose likelihood subsets across temperature, polarization, and lensing packages",
+          "parameter choices are admitted through likelihood-constrained comparison with observed sky structure",
+          "admissible states are scored through executable likelihood-package structure rather than raw narrative fit claims",
+          "best fits and posterior support select viable cosmological states",
+          "baseline and extended package comparisons select viable cosmological states"
+        ],
+        "clause_count": 6.0,
+        "route_depth": 3.0,
+        "unique_token_count": 44.0,
+        "raw_response": 11.9
+      },
+      {
+        "coordinate": "readout_surface",
+        "paths": [
+          "Pi_k.readout_route",
+          "O_k.structural_observables",
+          "O_k.empirical_observables",
+          "O_k.surrogate_observables"
+        ],
+        "items": [
+          "parameter posteriors, best fits, power spectra, and derived structure expectations",
+          "parameter chains, best fits, calibration terms, and likelihood-composed spectra",
+          "CMB TT/TE/EE spectra",
+          "structure growth pattern",
+          "background expansion history",
+          "TT low/high-? split",
+          "TE/EE polarization split",
+          "lensing reconstruction",
+          "likelihood package structure",
+          "GR-reduced FLRW background",
+          "H0",
+          "S8",
+          "BAO",
+          "CMB",
+          "baryon accounting",
+          "CMB lensing",
+          "temperature/polarization subset consistency",
+          "calibration-constrained best-fit spectra",
+          "parameter chains",
+          "best-fit tables",
+          "power-spectrum products",
+          "likelihood code/data package inventory",
+          "calPlanck**2 calibration reference"
+        ],
+        "clause_count": 23.0,
+        "route_depth": 4.0,
+        "unique_token_count": 45.0,
+        "raw_response": 29.5
+      },
+      {
+        "coordinate": "carry_residue",
+        "paths": [
+          "rho_k.residue_rule",
+          "rho_k.mismatch_rule",
+          "rho_k.unresolved_structure_rule",
+          "I_k.import_residue"
+        ],
+        "items": [
+          "typed cosmological residuals remain when local and homogeneous readouts do not fully reconcile",
+          "H0, S8, and baryon-accounting tensions remain active comparison residues",
+          "dark-sector interpretation remains effective rather than fully constructive at this stage",
+          "foreground/nuisance microstructure is not yet fully packetized locally",
+          "depends on GR reduction and declared cosmic inventory; dark-sector ontology remains additional residue",
+          "dark-sector primitive status not yet constructively resolved",
+          "microphysical completion not imported",
+          "full nuisance/foreground parameter family not yet locally packetized"
+        ],
+        "clause_count": 8.0,
+        "route_depth": 4.0,
+        "unique_token_count": 45.0,
+        "raw_response": 14.5
+      },
+      {
+        "coordinate": "quotient_label_control",
+        "paths": [
+          "G_k.symmetries",
+          "G_k.quotient_structure",
+          "lambda_k.scope_label",
+          "lambda_k.story_label"
+        ],
+        "items": [
+          "large-scale homogeneity",
+          "large-scale isotropy",
+          "different ontology labels do not alter the observational parameter-inference mechanism by themselves",
+          "LambdaCDM is a quotient/readout face of GR after homogeneity, isotropy, and declared inventory closure",
+          "cosmological_readout_product",
+          "source_grounded_with_gr_reduction"
+        ],
+        "clause_count": 6.0,
+        "route_depth": 4.0,
+        "unique_token_count": 22.0,
+        "raw_response": 10.2
+      },
+      {
+        "coordinate": "boundary_preservation",
+        "paths": [
+          "B_k.validity_domain",
+          "B_k.limits",
+          "B_k.boundary_conditions",
+          "B_k.low_energy_recovery"
+        ],
+        "items": [
+          "late-time and recombination-era cosmology under the standard large-scale model",
+          "model is an effective cosmological closure, not a full microphysical completion",
+          "depends on GR as the underlying matter-geometry reconciler",
+          "requires explicit observational data products and likelihood assumptions",
+          "baseline and extended Planck data-package composition must remain explicit",
+          "foreground and calibration treatment remain part of the admitted readout lane",
+          "GR reduction path must remain explicit when comparing LambdaCDM to noncosmological packets",
+          "structure and expansion observables recover from parameterized background + perturbation sectors",
+          "recovered as a GR-reduced cosmological face, not as a standalone primitive reconciler"
+        ],
+        "clause_count": 9.0,
+        "route_depth": 4.0,
+        "unique_token_count": 55.0,
+        "raw_response": 16.5
+      },
+      {
+        "coordinate": "exact_recovery_bridge",
+        "paths": [
+          "I_k.recovery_map",
+          "W_k.agreement_witnesses"
+        ],
+        "items": [
+          "recover scoped LambdaCDM packet from common-space image plus typed residue and source receipts",
+          "W_projection_bridge",
+          "W_sky_structure_compare",
+          "W_constraint_admissibility",
+          "W_low_high_ell_split",
+          "W_lensing_package",
+          "W_likelihood_code_package",
+          "W_gr_reduction"
+        ],
+        "clause_count": 8.0,
+        "route_depth": 2.0,
+        "unique_token_count": 16.0,
+        "raw_response": 10.6
+      },
+      {
+        "coordinate": "ancestry_preservation",
+        "paths": [
+          "Prov_k.ancestry_notes",
+          "W_k.scope_witnesses",
+          "W_k.agreement_witnesses"
+        ],
+        "items": [
+          "Epoch 5 near-observable source grounding from ESA Planck materials.",
+          "Epoch 5 deepening adds low/high-?, lensing, package, and calibration structure from the archived Planck PR3 raw source.",
+          "Epoch 5 GR reclassification demotes LambdaCDM from primitive reconciler status and seats it as a GR-reduced cosmological readout product.",
+          "cosmology-only scope; does not directly answer particle microdynamics",
+          "LambdaCDM is a cosmological reduction/readout model rather than a content-agnostic reconciler",
+          "W_projection_bridge",
+          "W_sky_structure_compare",
+          "W_constraint_admissibility",
+          "W_low_high_ell_split",
+          "W_lensing_package",
+          "W_likelihood_code_package",
+          "W_gr_reduction"
+        ],
+        "clause_count": 12.0,
+        "route_depth": 3.0,
+        "unique_token_count": 45.0,
+        "raw_response": 18.0
+      }
+    ]
+  }
+}

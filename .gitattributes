@@ -1,0 +1,2 @@
+# Preserve bytes used by source-bound manifests on Windows and Linux.
+* -text

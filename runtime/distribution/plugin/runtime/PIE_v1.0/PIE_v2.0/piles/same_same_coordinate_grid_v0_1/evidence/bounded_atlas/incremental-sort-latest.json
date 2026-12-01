@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-10-05T14:22:59.993532+00:00",
+  "input_paths": [
+    "PIE_v2.0/Fin/pie_runtime/derivation_atlas.py",
+    "PIE_v2.0/Fin/pie_runtime/development_assistant.py",
+    "PIE_v2.0/Fin/pie_runtime/lemma_cache.py",
+    "PIE_v2.0/Fin/tools/run_derivation_atlas_v0_1.py"
+  ],
+  "rejected_scaffolding": [
+    "filename-derived real distinctions",
+    "version-name ancestry families"
+  ],
+  "schema": "pie-atlas-incremental-sort-2-v0.1",
+  "sort_2": {
+    "ancestry_edges": [],
+    "real_distinctions": [],
+    "same_operation_classes": []
+  },
+  "status": "SORT_2_APPLIED"
+}

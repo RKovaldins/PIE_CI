@@ -1,0 +1,427 @@
+{
+  "schema": "pie_translation_correction_ledger_v0_1",
+  "prose_source": "instructions/TRANSLATION_CORRECTION_LEDGER_v0_1.md",
+  "read_by": "Vertere",
+  "equation": "T(w) = ( rho(w), tau(w) )",
+  "tau_block": {
+    "1": "Pi X Pi",
+    "0": "I_X",
+    "-1": "Q X Q"
+  },
+  "enforcement_contract": "An entry is enforced when a site-keyed map in executable code carries its face. enforcement names that file and symbol. null means the split is prose only and the token still quotients its faces at every occurrence.",
+  "entries": [
+    {
+      "token": "forced",
+      "root": "valere",
+      "faces": {
+        "1": "cogens",
+        "0": "necesse",
+        "-1": "coactum"
+      },
+      "pie": "tau(Pi X Pi)=+1, tau(I_X)=0, tau(Q X Q)=-1",
+      "enforcement": null
+    },
+    {
+      "token": "equal",
+      "root": "aequivalentia",
+      "faces": {
+        "1": "aequivalens",
+        "0": "idem",
+        "-1": "aequum"
+      },
+      "pie": "Eq_alpha AND NOT Sep_alpha => NOT Promote_id",
+      "enforcement": null
+    },
+    {
+      "token": "is",
+      "root": "esse",
+      "faces": {
+        "1": "ens",
+        "0": "est",
+        "-1": null
+      },
+      "pie": "N(e)=0 =/=> e=0",
+      "enforcement": null,
+      "open": "null face at tau=-1, carried unwritten"
+    },
+    {
+      "token": "class",
+      "root": "classis",
+      "faces": {
+        "1": "genus",
+        "0": "species",
+        "-1": "res"
+      },
+      "pie": "S: D -> D/~ ; ACTION_CLASS[primary] ; PrimitiveIsRoleNotObjectClass",
+      "enforcement": "orchestrator/run_pie_actuation_bridge_v0_1.py::SURFACE_INTERNAL_FACES"
+    },
+    {
+      "token": "promote",
+      "root": "provehere",
+      "faces": {
+        "1": "provehere",
+        "0": "gradus",
+        "-1": "aequare"
+      },
+      "pie": "BLOCKED < OBSERVE_ONLY < PROPOSAL_ONLY < SHADOW_COMPARE < RECEIPTED_CANDIDATE ; NOT Promote_id",
+      "enforcement": "tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES"
+    },
+    {
+      "token": "state",
+      "root": "status",
+      "faces": {
+        "1": "status",
+        "0": "situs",
+        "-1": "constitutio"
+      },
+      "pie": "State(m_k) in {SEATED, CARRIED_UNSEATED_DESCENDANT} ; tau in {+1,0,-1}",
+      "enforcement": null
+    },
+    {
+      "token": "face",
+      "root": "facies",
+      "faces": {
+        "1": "frons",
+        "0": "facies",
+        "-1": "latus"
+      },
+      "pie": "N_parent_face(F) = 4 - tau(F)",
+      "enforcement": null
+    },
+    {
+      "token": "read",
+      "root": "legere",
+      "faces": {
+        "1": "legere",
+        "0": "lectio",
+        "-1": "lectum"
+      },
+      "pie": "Read_Y(E) = Pi_Y(E)/~_Y",
+      "enforcement": null
+    },
+    {
+      "token": "close",
+      "root": "claudere",
+      "faces": {
+        "1": "claudere",
+        "0": "clausura",
+        "-1": "clausula"
+      },
+      "pie": "Close_one ; RuntimeClosure(O_ring; I) ; closure field",
+      "enforcement": null
+    },
+    {
+      "token": "carry",
+      "root": "ferre",
+      "faces": {
+        "1": "ferre",
+        "0": "portare",
+        "-1": "debere"
+      },
+      "pie": "Carry_iter(r)=1 iff r changes the next legal operation ; Transport_nonerase",
+      "enforcement": null
+    },
+    {
+      "token": "recover",
+      "root": "recuperare",
+      "faces": {
+        "1": "restituere",
+        "0": "recolligere",
+        "-1": "recuperare"
+      },
+      "pie": "R: D/~ -> [A] ; SufficientRecovery(D(G)) ; Delta Recov >= 0",
+      "enforcement": null
+    },
+    {
+      "token": "force",
+      "root": "vis",
+      "faces": {
+        "1": "cogere",
+        "0": "valere",
+        "-1": "vis"
+      },
+      "pie": "force: float on a proposition vs valere the relation",
+      "enforcement": null
+    },
+    {
+      "token": "open",
+      "root": "aperire",
+      "faces": {
+        "1": "aperire",
+        "0": "patens",
+        "-1": "apertus"
+      },
+      "pie": "OPEN_CARRIED ; rho_open ; NullAperture_A",
+      "enforcement": null,
+      "note": "aperture is already this word"
+    },
+    {
+      "token": "seat",
+      "root": "sedere",
+      "faces": {
+        "1": "collocare",
+        "0": "sedes",
+        "-1": "sedere"
+      },
+      "pie": "SEATED ; seat the exact missing role before continuing the route",
+      "enforcement": "tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES"
+    },
+    {
+      "token": "route",
+      "root": "via",
+      "faces": {
+        "1": "ratio",
+        "0": "via",
+        "-1": "iter"
+      },
+      "pie": "PrimitiveRecoveryPath ; ACTION_CLASS_SURFACE_ROUTE",
+      "enforcement": null
+    },
+    {
+      "token": "witness",
+      "root": "testis",
+      "faces": {
+        "1": "testari",
+        "0": "testimonium",
+        "-1": "testis"
+      },
+      "pie": "WITNESS_PROBES ; SeatableResult_Y(E)=1 iff Indep(E)=1 and Recurs_Y(E)=1",
+      "enforcement": null
+    },
+    {
+      "token": "owner",
+      "root": "dominus",
+      "faces": {
+        "1": "auctor",
+        "0": "dominus",
+        "-1": "possessor"
+      },
+      "pie": "operator_owner ; O in A_adm, or it is an orphan",
+      "enforcement": null
+    },
+    {
+      "token": "parent",
+      "root": "parens",
+      "faces": {
+        "1": "auctor",
+        "0": "parens",
+        "-1": "origo"
+      },
+      "pie": "Parent(m_k)=F ; frozen_parent ; N_parent_face(I_X)=4",
+      "enforcement": null
+    },
+    {
+      "token": "key",
+      "root": "clavis",
+      "faces": {
+        "1": "clavis",
+        "0": "index",
+        "-1": "summa"
+      },
+      "pie": "K* = argmin{|K| : rho(K)=0} ; dispatch key ; key_size",
+      "enforcement": null
+    },
+    {
+      "token": "cut",
+      "root": "secare",
+      "faces": {
+        "1": "secare",
+        "0": "sectio",
+        "-1": "caesura"
+      },
+      "pie": "P_local_cut ; StrongerCutDemotesWeakerPrimitive",
+      "enforcement": null
+    },
+    {
+      "token": "derive",
+      "root": "derivare",
+      "faces": {
+        "1": "derivans",
+        "0": "derivatio",
+        "-1": "derivatum"
+      },
+      "pie": "Derive(P|_{Y=separator})",
+      "enforcement": null,
+      "note": "distinct from generare; presupposes the parent"
+    },
+    {
+      "token": "generate",
+      "root": "generare",
+      "faces": {
+        "1": "generans",
+        "0": "generatio",
+        "-1": "genitum"
+      },
+      "pie": "GeneratePrimitiveFamilyForRole(Y)",
+      "enforcement": null,
+      "note": "distinct from derivare; brings the child into being"
+    },
+    {
+      "token": "primitive",
+      "root": "primus",
+      "faces": {
+        "1": "principium",
+        "0": "primitivus",
+        "-1": "primus"
+      },
+      "pie": "P = R|_primitive ; P_Y in Im(P) subseteq Im(R)",
+      "enforcement": null
+    },
+    {
+      "token": "pressure",
+      "root": "premere",
+      "faces": {
+        "1": "vis",
+        "0": "necessitas",
+        "-1": "onus"
+      },
+      "pie": "I = legality pressure ; next_legality_pressure ; external_pressure",
+      "enforcement": null
+    },
+    {
+      "token": "residue",
+      "root": "residuum",
+      "faces": {
+        "1": "debitum",
+        "0": "residuum",
+        "-1": "reliquum"
+      },
+      "pie": "rho != 0 => carry, never refuse",
+      "enforcement": "tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES"
+    },
+    {
+      "token": "failure",
+      "root": "deficere",
+      "faces": {
+        "1": "indicium",
+        "0": "defectus",
+        "-1": "deficere"
+      },
+      "pie": "FailureReintegrate(rho) = typed obstruction -> next lawful pressure",
+      "enforcement": "tools/run_translation_scrub_gate_v0_1.py::VALUE_FACES",
+      "note": "indicium, not culpa"
+    },
+    {
+      "token": "ancestor",
+      "root": "auctor",
+      "faces": {
+        "1": "auctor",
+        "0": "stirps",
+        "-1": "maior"
+      },
+      "pie": "ancestry_parent ; m_k < F",
+      "enforcement": null
+    },
+    {
+      "token": "what",
+      "root": "quid",
+      "faces": {
+        "1": "quid",
+        "0": "quod",
+        "-1": "aliquid"
+      },
+      "pie": "the non-linear frame question vs the thing named",
+      "enforcement": null
+    },
+    {
+      "token": "identity",
+      "root": "idem",
+      "faces": {
+        "1": "ipse",
+        "0": "idem",
+        "-1": "aequum"
+      },
+      "pie": "initial_misunderstanding = illegal identity promotion from comparator equivalence",
+      "enforcement": null
+    },
+    {
+      "token": "operation",
+      "root": "operari",
+      "faces": {
+        "1": "operari",
+        "0": "operatio",
+        "-1": "opus"
+      },
+      "pie": "separation is an act, not an object ; Z/2 graded by return-arity",
+      "enforcement": "orchestrator/run_pie_actuation_bridge_v0_1.py::SURFACE_INTERNAL_SEPARATORS"
+    },
+    {
+      "token": "run",
+      "root": "currere",
+      "faces": {
+        "1": "currere",
+        "0": "cursus",
+        "-1": "series"
+      },
+      "pie": "runs/ ; obstruction_run",
+      "enforcement": null
+    },
+    {
+      "token": "law",
+      "root": "lex",
+      "faces": {
+        "1": "lex",
+        "0": "norma",
+        "-1": "ius"
+      },
+      "pie": "package_rules ; Pi_n K_{n+1} = K_n",
+      "enforcement": null
+    },
+    {
+      "token": "axiom",
+      "root": "axioma",
+      "faces": {
+        "1": "postulatum",
+        "0": "axioma",
+        "-1": "principium"
+      },
+      "pie": "standing axiom (procedural) vs seated axiom (structural)",
+      "enforcement": null
+    },
+    {
+      "token": "constraint",
+      "root": "constringere",
+      "faces": {
+        "1": "constringere",
+        "0": "vinculum",
+        "-1": "terminus"
+      },
+      "pie": "constraints carried into the change",
+      "enforcement": null
+    },
+    {
+      "token": "invariant",
+      "root": "manens",
+      "faces": {
+        "1": "constans",
+        "0": "manens",
+        "-1": "immutabile"
+      },
+      "pie": "invariant_pack ; I = invariants selecting admissible routes",
+      "enforcement": null
+    },
+    {
+      "token": "field",
+      "root": "campus",
+      "faces": {
+        "1": "ager",
+        "0": "campus",
+        "-1": "locus"
+      },
+      "pie": "domain_fields[].state ; curvature field E = v^T H v",
+      "enforcement": null,
+      "note": "four-way in the repo, three faces available"
+    },
+    {
+      "token": "receipt",
+      "root": "apocha",
+      "faces": {
+        "1": "agendum",
+        "0": "apocha",
+        "-1": "actum"
+      },
+      "pie": "candidates/ holds agenda ; runs/ holds acta",
+      "enforcement": "tools/run_translation_scrub_gate_v0_1.py::aspect_violations"
+    }
+  ]
+}

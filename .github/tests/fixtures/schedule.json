@@ -1,0 +1,8 @@
+{
+  "repository": {
+    "id": 12345,
+    "full_name": "owner/pie-dev",
+    "default_branch": "main"
+  },
+  "schedule": "17 2 * * *"
+}

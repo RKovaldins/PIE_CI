@@ -1,0 +1,53 @@
+{
+  "schema": "pie-risk-instance-form-rule-pack-v0.1",
+  "rule_pack_id": "generic_risk_instance_form_rules_v0_1",
+  "analysis_stages": [
+    {"stage_id": "EXACT_RISK_DERIVATION", "order": 1, "depends_on": []},
+    {"stage_id": "CURRENT_STATE_OBSERVATION", "order": 2, "depends_on": ["EXACT_RISK_DERIVATION"]},
+    {"stage_id": "LIKELIHOOD_CALIBRATION", "order": 3, "depends_on": ["EXACT_RISK_DERIVATION", "CURRENT_STATE_OBSERVATION"]},
+    {"stage_id": "CONTROL_EFFECTIVENESS", "order": 4, "depends_on": ["EXACT_RISK_DERIVATION", "CURRENT_STATE_OBSERVATION"]},
+    {"stage_id": "CONSEQUENCE_AND_PRIORITY", "order": 5, "depends_on": ["EXACT_RISK_DERIVATION", "LIKELIHOOD_CALIBRATION"]},
+    {"stage_id": "DECISION_AUTHORIZATION", "order": 6, "depends_on": ["CONSEQUENCE_AND_PRIORITY", "CONTROL_EFFECTIVENESS"]},
+    {"stage_id": "MONITORING_AND_UPDATE", "order": 7, "depends_on": ["CURRENT_STATE_OBSERVATION", "DECISION_AUTHORIZATION"]}
+  ],
+  "domain_field_rules": [
+    {"field_id": "exact_domain_boundary", "required_by_stage": "EXACT_RISK_DERIVATION", "question": "What exact operation, assets, people, places, phases, and exclusions define this instance?", "response_type": "structured_text"},
+    {"field_id": "competent_authority", "required_by_stage": "EXACT_RISK_DERIVATION", "question": "Which accountable organization and competent authorities approve the domain binding and invariant family?", "response_type": "authority_record"},
+    {"field_id": "live_evidence_contract", "required_by_stage": "CURRENT_STATE_OBSERVATION", "question": "Which live records are admitted, with source, method, unit, scope, timestamp, freshness, and transformation chain?", "response_type": "evidence_contract"},
+    {"field_id": "likelihood_measure_model", "required_by_stage": "LIKELIHOOD_CALIBRATION", "question": "Which likelihood kind, conditioning, horizon, data, assumptions, uncertainty, and validity domain are authorized?", "response_type": "likelihood_adapter"},
+    {"field_id": "consequence_comparison_scale", "required_by_stage": "CONSEQUENCE_AND_PRIORITY", "question": "Which impact dimensions, scales, comparisons, and aggregation rules are authorized?", "response_type": "comparison_contract"},
+    {"field_id": "decision_and_acceptance_rule", "required_by_stage": "DECISION_AUTHORIZATION", "question": "Who may accept, reject, escalate, or defer risk, under what appetite and review rule?", "response_type": "decision_contract"},
+    {"field_id": "monitoring_and_reanalysis_rule", "required_by_stage": "MONITORING_AND_UPDATE", "question": "What cadence, trigger, evidence-expiry, change-control, and reanalysis rules keep the instance current?", "response_type": "monitor_contract"}
+  ],
+  "invariant_field_rules": [
+    {"field_id": "scope_boundary", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, what exact assets, people, process, location, state, and phase are protected or excluded?", "response_type": "scope_record"},
+    {"field_id": "predicate_target", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, what exact threshold, target value, allowed set, or required state must hold?", "response_type": "typed_target"},
+    {"field_id": "measurement_semantics", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, what value type, unit, computation, tolerance, and boundary convention determine hold versus breach?", "response_type": "measurement_contract"},
+    {"field_id": "temporal_boundary", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, over what instant, duration, averaging time, deadline, phase, or validity window must it hold?", "response_type": "temporal_contract"},
+    {"field_id": "consequence_definition", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, what exact operational end state and affected parties follow from boundary crossing?", "response_type": "consequence_contract"},
+    {"field_id": "observation_contract", "required_by_stage": "CURRENT_STATE_OBSERVATION", "question_template": "For {invariant_id}, which observations establish hold or breach, with what source, unit, scope, freshness, and provenance?", "response_type": "evidence_contract"},
+    {"field_id": "governing_authority", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {invariant_id}, who owns and approves the invariant, and which source, contract, standard, or decision authorizes it?", "response_type": "authority_record"}
+  ],
+  "pressure_field_rules": [
+    {"field_id": "activation_conditions", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {pressure_id}, what event, state, threshold, or combination activates the pressure?", "response_type": "activation_rule"},
+    {"field_id": "route_parameters", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {pressure_id}, through what route does it travel and which parameters determine its reach and magnitude?", "response_type": "route_record"},
+    {"field_id": "target_compatibility", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {pressure_id}, why can this route cross each named invariant boundary?", "response_type": "compatibility_witness"},
+    {"field_id": "detection_evidence", "required_by_stage": "CURRENT_STATE_OBSERVATION", "question_template": "For {pressure_id}, what evidence detects activation, progression, or termination?", "response_type": "evidence_contract"}
+  ],
+  "control_field_rules": [
+    {"field_id": "implementation_and_availability", "required_by_stage": "CONTROL_EFFECTIVENESS", "question_template": "For {control_id}, is the control implemented, available, correctly configured, and timely for each target pressure?", "response_type": "control_state_record"},
+    {"field_id": "dependency_and_common_cause", "required_by_stage": "CONTROL_EFFECTIVENESS", "question_template": "For {control_id}, which dependencies or common causes can disable or degrade it?", "response_type": "dependency_record"},
+    {"field_id": "effectiveness_measure", "required_by_stage": "CONTROL_EFFECTIVENESS", "question_template": "For {control_id}, what measure and evidence establish effectiveness against each target pressure?", "response_type": "effectiveness_adapter"}
+  ],
+  "common_cause_field_rules": [
+    {"field_id": "activation_and_descendant_reach", "required_by_stage": "EXACT_RISK_DERIVATION", "question_template": "For {cause_id}, what activates the cause and how does it reach every declared descendant pressure?", "response_type": "causal_ancestry_record"},
+    {"field_id": "shared_dependency_and_blindness", "required_by_stage": "CONTROL_EFFECTIVENESS", "question_template": "For {cause_id}, which controls, evidence sources, or resources are jointly exposed?", "response_type": "shared_dependency_record"},
+    {"field_id": "joint_likelihood_model", "required_by_stage": "LIKELIHOOD_CALIBRATION", "question_template": "For {cause_id}, what joint or conditional model, if any, authorizes aggregation across descendants?", "response_type": "joint_likelihood_adapter"}
+  ],
+  "completion_rule": {
+    "seated_requires": ["response", "accountable_authority", "provenance", "effective_date_or_version"],
+    "unanswered_states": ["REQUIRED_UNSEATED", "PARTIAL_REQUIRES_CONFIRMATION"],
+    "rule": "structural prefill is context only; it does not answer or authorize the exact instance"
+  }
+}
+

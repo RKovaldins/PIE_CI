@@ -1,0 +1,143 @@
+{
+  "schema": "actual_collision_preparation_meta_return_v0_1",
+  "execution_carrier": {
+    "plan_identity": "pie-plan::bbfb05b29cfd4ad2b3226a40",
+    "transaction_identity": "pie-tx::31b44c7c9580f2c449b4ec9f",
+    "engine_identity": "pie-engine::74d7599cd74f8543414a9bed",
+    "producer": "piles/same_same_coordinate_grid_v0_1/run_pile_collision_pass_v0_1.py",
+    "producer_sha256": "9c653d54d55d2b8dcd3f96dfbc214ade175adf871b7f20cd1680887570021df8",
+    "mechanical_port_repairs": ["provide existing comparator package_paths JSON-pointer references", "provide existing comparator current_carrier"],
+    "source_roles": "Semantic bindings were authored manually; the existing comparison functions executed the source-bound structural projections.",
+    "integration_status": "PREPARATION_ARTIFACTS_READY_FOR_COORDINATED_PLUGIN_UPDATE; integration not executed"
+  },
+  "source_anchors": {
+    "K_S": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+    },
+    "P_S": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4"
+    },
+    "K_G": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "b1c9ece03b2fa209f930ddfea0c381cb26a734ed1ac19df871847f9e988f7432"
+    },
+    "P_G": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "30c9853ebb6325558d8ef0912c5dd66732eb25300819d08e80f6b787dbdc991a"
+    },
+    "S_inversion": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+      "sha256": "665bbfef4dba420bac6f4361e918b844b30d91a45b31caa1291a4eca7a1afea5"
+    },
+    "G_inversion": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+      "sha256": "b1c58df00dd1758431bbc54695e9cb3b8970beb98871b7dea67914fa65db7215"
+    },
+    "S_trace": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+      "sha256": "8df558cff91596965782e2cf16db78d777d32dc22afe989e5c328a90f45a7947"
+    },
+    "J": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+      "sha256": "66486c451fd8b50621cc9b1282dfab2954a63bc8ca8162bd425a29a7cda89949"
+    },
+    "Ratio": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+      "sha256": "815acd017cd20c598961f2f0d327652a65ad2e3422d44563f8ed7458a7f3f537"
+    },
+    "meta_parent": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+      "sha256": "ab2a7d1112064d3af476327ef2c2200d0e361f1f10b5ca5ecd470d62f39c5e38"
+    },
+    "reasoning": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+      "sha256": "90432020c16e56c1ed065263fba86120553961d1691a5146ba724e821f42ce7c"
+    },
+    "core": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+      "sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+    },
+    "freeze": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+      "sha256": "1001d891ea17e1ecde60f501d3e157a511075a09b07a5872784670b834b4d35c"
+    },
+    "transfer": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+      "sha256": "79260f7d3f11d20fabfd487a684b652448b4fdecf00be3e08153650effd79206"
+    },
+    "compare": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+      "sha256": "a47921599641e802f83fede6103702fdc0b2da760c01c82da01a780fdd6ceb88"
+    },
+    "hessian": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+    }
+  },
+  "executed": [
+    "typed Sort_2 composition trace",
+    "29-face Sort-plan constructive inversion replay",
+    "Gen_2 realization plan construction",
+    "5-face Gen-plan constructive inversion replay",
+    "two native source-bound pair comparisons",
+    "shared Ratio-stage comparison and matched Hessians",
+    "presentation involution and invariant checks",
+    "exact parent-byte recovery"
+  ],
+  "not_executed": [
+    "plugin implementation",
+    "operational Gen_2/Sort_2 round-trip",
+    "literature expansion",
+    "repeated refinement cycle",
+    "core promotion",
+    "complete semantic entailment proof"
+  ],
+  "process_candidates": [
+    {
+      "id": "E_gap_constructor",
+      "from": "S_gap",
+      "to": "G0",
+      "required": "typed gap kind, retained parents and constructor constraints"
+    },
+    {
+      "id": "E_generated_trace",
+      "from": "G3/G4",
+      "to": "S_recover/S_reuse",
+      "required": "executed mechanism, applicability/consequence contract and forcing ancestry"
+    },
+    {
+      "id": "E_parts_glue",
+      "from": "G2",
+      "to": "S_compose",
+      "required": "intermediate obligation/port transport witness"
+    },
+    {
+      "id": "E_constructor_field",
+      "from": "G4",
+      "to": "S_sort",
+      "required": "typed new artifact/interface delta and incremental ancestry update"
+    },
+    {
+      "id": "E_meta_return",
+      "from": "actual process return",
+      "to": "CoreUpdatePath",
+      "required": "a governing-process candidate distinct from ordinary construction results"
+    }
+  ],
+  "meta_candidate": {
+    "route": "CoreUpdatePath",
+    "status": "REFINEMENT_DATA_FOR_EXISTING_CORE_DESCRIPTION",
+    "equation": "Refine(R_0,Xi_collision,I_collision) -> process candidates + meta candidates",
+    "finding": "Use located obligation/contract gaps to activate construction/recovery interfaces. A shared fixed stage list does not make all stages mandatory in every runtime demand."
+  },
+  "candidate_routes": {
+    "PROCESS": [
+      "Sort_2",
+      "Gen_2"
+    ],
+    "META": "CoreUpdatePath"
+  },
+  "user_stop_boundary": "Show the finished preparation before implementing the coordinated plugin update."
+}

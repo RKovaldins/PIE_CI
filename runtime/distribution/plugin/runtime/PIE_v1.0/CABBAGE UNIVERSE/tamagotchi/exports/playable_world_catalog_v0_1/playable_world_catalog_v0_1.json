@@ -1,0 +1,199 @@
+{
+  "direct_read": "Primitive-family winners now bind into admitted world packs, and admitted world packs now bind into executable playable worlds without inventing a new generator.",
+  "entries": [
+    {
+      "binding_read": "carried_orientation_ring_v0_1 needs a local-cut recovery seat and a carried-owner seat because orientation sign is carried as an admitted unresolved equivalence.",
+      "clean_closure": "ACCEPTED_WITH_RESIDUE",
+      "closure_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\carried_orientation_ring_v0_1\\clean\\closure_receipt.json",
+      "example_name": "carried_orientation_ring",
+      "invariant_pack_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\examples\\carried_orientation_ring\\invariant_pack.json",
+      "lane_a_playable": false,
+      "next_executable_state": "carried_orientation_ring_v0_1__d2f1ac9c61f0",
+      "pack_id": "carried_orientation_ring_v0_1",
+      "partition_translation_exact": null,
+      "recovered_class": "periodic_shift(|1|)",
+      "required_families": [
+        "P_local_cut",
+        "P_owner_vocabulary"
+      ],
+      "run_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\carried_orientation_ring_v0_1",
+      "summary_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\carried_orientation_ring_v0_1\\vertical_slice_summary.json",
+      "winning_paths": {
+        "P_local_cut": "P_local_cut__canonical",
+        "P_owner_vocabulary": "P_owner_vocabulary__canonical"
+      },
+      "world_descriptor": {
+        "generated_class": "periodic_shift(+1)",
+        "law_id": "carried_orientation_ring_v0_1__d2f1ac9c61f0",
+        "pack_id": "carried_orientation_ring_v0_1",
+        "partition_schema": null,
+        "partition_translation_edges": [],
+        "partition_translation_exact": null,
+        "recovered_class": "periodic_shift(|1|)",
+        "schema": "cabbage-universe-world-descriptor-v0.1",
+        "shared_support": {
+          "kind": "binary_lattice",
+          "size": 32,
+          "topology": "periodic_1d_ring"
+        }
+      },
+      "world_descriptor_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\carried_orientation_ring_v0_1\\world_descriptor.json"
+    },
+    {
+      "binding_read": "exact_transport_ring_v0_1 needs the local-cut recovery seat to remain a lawful playable world.",
+      "clean_closure": "ACCEPTED",
+      "closure_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1\\clean\\closure_receipt.json",
+      "example_name": "exact_transport_ring",
+      "invariant_pack_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\examples\\exact_transport_ring\\invariant_pack.json",
+      "lane_a_playable": false,
+      "next_executable_state": "exact_transport_ring_v0_1__6b31003c4d68",
+      "pack_id": "exact_transport_ring_v0_1",
+      "partition_translation_exact": null,
+      "recovered_class": "periodic_shift(+1)",
+      "required_families": [
+        "P_local_cut"
+      ],
+      "run_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1",
+      "summary_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1\\vertical_slice_summary.json",
+      "winning_paths": {
+        "P_local_cut": "P_local_cut__canonical"
+      },
+      "world_descriptor": {
+        "generated_class": "periodic_shift(+1)",
+        "law_id": "exact_transport_ring_v0_1__6b31003c4d68",
+        "pack_id": "exact_transport_ring_v0_1",
+        "partition_schema": null,
+        "partition_translation_edges": [],
+        "partition_translation_exact": null,
+        "recovered_class": "periodic_shift(+1)",
+        "schema": "cabbage-universe-world-descriptor-v0.1",
+        "shared_support": {
+          "kind": "binary_lattice",
+          "size": 32,
+          "topology": "periodic_1d_ring"
+        }
+      },
+      "world_descriptor_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\exact_transport_ring_v0_1\\world_descriptor.json"
+    },
+    {
+      "binding_read": "two_partition_translation_ring_v0_1 needs a local-cut recovery seat and a compare seat because it exports one shared world through multiple local frames.",
+      "clean_closure": "ACCEPTED",
+      "closure_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\two_partition_translation_ring_v0_1\\clean\\closure_receipt.json",
+      "example_name": "two_partition_translation_ring",
+      "invariant_pack_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\examples\\two_partition_translation_ring\\invariant_pack.json",
+      "lane_a_playable": true,
+      "next_executable_state": "two_partition_translation_ring_v0_1__d846d173bb40",
+      "pack_id": "two_partition_translation_ring_v0_1",
+      "partition_translation_exact": true,
+      "recovered_class": "periodic_shift(+1)",
+      "required_families": [
+        "P_local_cut",
+        "P_compare"
+      ],
+      "run_root": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\two_partition_translation_ring_v0_1",
+      "summary_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\two_partition_translation_ring_v0_1\\vertical_slice_summary.json",
+      "winning_paths": {
+        "P_compare": "P_compare__canonical",
+        "P_local_cut": "P_local_cut__canonical"
+      },
+      "world_descriptor": {
+        "generated_class": "periodic_shift(+1)",
+        "law_id": "two_partition_translation_ring_v0_1__d846d173bb40",
+        "pack_id": "two_partition_translation_ring_v0_1",
+        "partition_schema": {
+          "partitions": [
+            {
+              "anchor": 0,
+              "id": "A",
+              "local_view": "full_ring",
+              "orientation": 1,
+              "readout_kind": "binary_index_frame"
+            },
+            {
+              "anchor": 8,
+              "id": "B",
+              "local_view": "full_ring",
+              "orientation": -1,
+              "readout_kind": "binary_index_frame"
+            }
+          ],
+          "shared_support": "same_periodic_ring",
+          "state_size": 32,
+          "trace_budget_kind": "global_full_state_per_tick",
+          "translation_family": "affine_mod_n"
+        },
+        "partition_translation_edges": [
+          {
+            "family": "affine_mod_n",
+            "from_partition": "A",
+            "shift": 8,
+            "sign": -1,
+            "to_partition": "B"
+          },
+          {
+            "family": "affine_mod_n",
+            "from_partition": "B",
+            "shift": 8,
+            "sign": -1,
+            "to_partition": "A"
+          }
+        ],
+        "partition_translation_exact": true,
+        "recovered_class": "periodic_shift(+1)",
+        "schema": "cabbage-universe-world-descriptor-v0.1",
+        "shared_support": {
+          "kind": "binary_lattice",
+          "size": 32,
+          "topology": "periodic_1d_ring"
+        }
+      },
+      "world_descriptor_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\CABBAGE UNIVERSE\\runs\\two_partition_translation_ring_v0_1\\world_descriptor.json"
+    }
+  ],
+  "family_count": 6,
+  "lane_a_playable_worlds": [
+    "two_partition_translation_ring"
+  ],
+  "path_count": 31,
+  "primitive_family_winners": {
+    "P_compare": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_compare__canonical"
+    },
+    "P_control_shell": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_control_shell__canonical"
+    },
+    "P_external_witness": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_external_witness__canonical"
+    },
+    "P_higher_order": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_higher_order__canonical"
+    },
+    "P_local_cut": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_local_cut__canonical"
+    },
+    "P_owner_vocabulary": {
+      "composite": 1.0,
+      "derived_read": "path remains a lawful primitive-family recovery route",
+      "path_admissible": true,
+      "winner": "P_owner_vocabulary__canonical"
+    }
+  },
+  "primitive_receipt_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_primitive_generator_evaluator_v0_4\\epoch_10_primitive_generator_evaluator_v0_4.json",
+  "runtime_operator": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+  "schema": "cabbage-universe-playable-world-catalog-v0.1"
+}

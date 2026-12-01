@@ -1,0 +1,747 @@
+{
+  "schema": "epoch_10_missing_ancestor_search_v0_1",
+  "date": "2026-08-08",
+  "status": "accept-internal-tool",
+  "sources": {
+    "primitive_evaluator": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_primitive_generator_evaluator_v0_2\\epoch_10_primitive_generator_evaluator_v0_2.json",
+    "identifiable_absence_seed": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_identifiable_absence_seed_v0_1\\epoch_10_identifiable_absence_seed_v0_1.json",
+    "theory_zoo_parent_hessian": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_theory_zoo_parent_hessian_v0_1\\epoch_10_theory_zoo_parent_hessian_v0_1.json",
+    "second_pressure_note": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\notes\\EPOCH_10_TO_EPOCH_11_SECOND_PRESSURE_READOUT_CLOSURE_SUPPRESSION_v0_1.md"
+  },
+  "boundary_read": "EPOCH_10_PRESSURE_FOR_EPOCH_11_SAVED_NOT_YET_OPENED",
+  "zoo_read": {
+    "what_is_now_bound": "The theory zoo can be reread in one higher-order space: each packet is profiled by how it types scope, admissibility, closure, recovery, residue, projection, transfer, and unresolved completion.",
+    "what_survives": "A large fraction of the zoo overlaps on the parent-obstruction face even when their ontology stories differ wildly.",
+    "what_is_demoted": "This is a first zoo-wide parent-Hessian pass over typed derived objects, not a full dynamic field-manifold compare.",
+    "deduction": "The zoo is not just same-same because of outputs. Many packets cluster because they are trying to solve the same owner/generator problem under different quotient faces and regime constraints."
+  },
+  "shared_hole_geometry": {
+    "readable_coordinates": [
+      "joint_break_tool",
+      "single_axis_ordinary",
+      "parent_condition_required",
+      "future_distinction_rule",
+      "whole_family_recovery",
+      "scoped_parent_nonuniversal",
+      "external_witness_discipline",
+      "generator_unresolved"
+    ],
+    "discriminative_walls": [
+      "whole_family_recovery",
+      "future_distinction_rule",
+      "parent_condition_required",
+      "external_witness_discipline"
+    ],
+    "shared_structural_walls": [
+      "generator_unresolved",
+      "joint_break_tool",
+      "scoped_parent_nonuniversal",
+      "single_axis_ordinary"
+    ],
+    "wall_strengths": [
+      {
+        "coordinate": "whole_family_recovery",
+        "delta_abs": 0.8,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "future_distinction_rule",
+        "delta_abs": 0.4,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "parent_condition_required",
+        "delta_abs": 0.19999999999999996,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "external_witness_discipline",
+        "delta_abs": 0.09999999999999998,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "generator_unresolved",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "joint_break_tool",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "scoped_parent_nonuniversal",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "single_axis_ordinary",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      }
+    ],
+    "first_high_information_walls": [
+      "whole_family_recovery",
+      "future_distinction_rule"
+    ]
+  },
+  "candidate_families": {
+    "P_control_shell": {
+      "winner": "P_control_shell__canonical",
+      "target_role": "route system pressure lawfully",
+      "preserved_criterion": "Gamma_8 plus {A_in,A_out,A_up} stays informative while operator inventory grows",
+      "descendants": [
+        "trigger shell",
+        "positive dispatch",
+        "A_in",
+        "A_out",
+        "A_up"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "joint_break_tool",
+        "positive_dispatch_from_pressure",
+        "single_axis_ordinary"
+      ]
+    },
+    "P_compare": {
+      "winner": "P_compare__canonical",
+      "target_role": "read unlike states together lawfully",
+      "preserved_criterion": "embed, transport, readable face, then subtract",
+      "descendants": [
+        "comparator apparatus",
+        "same-same chart",
+        "typed debt D_ab",
+        "transport audit"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "carried_noncomparability",
+        "readable_shared_face",
+        "transported_compare"
+      ]
+    },
+    "P_higher_order": {
+      "winner": "P_higher_order__canonical",
+      "target_role": "read local susceptibility after lawful admission",
+      "preserved_criterion": "second variation only on an admitted readable chart",
+      "descendants": [
+        "Delta H",
+        "mode susceptibility",
+        "branch tracking",
+        "same-same Hessian compare"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "future_sensitive_curvature",
+        "hole_wall_extraction"
+      ]
+    },
+    "P_external_witness": {
+      "winner": "P_external_witness__canonical",
+      "target_role": "use outside pressure without granting constructive authority",
+      "preserved_criterion": "witness may expose mismatch; mechanism promotes only if it survives witness deletion",
+      "descendants": [
+        "A_out",
+        "Fermi gate",
+        "sky pressure",
+        "externalization gate"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "external_witness_discipline",
+        "readout_closure_suppression_awareness"
+      ]
+    },
+    "P_owner_vocabulary": {
+      "winner": "P_owner_vocabulary__canonical",
+      "target_role": "type one owner over several jointly earned descendants",
+      "preserved_criterion": "common-parent pressure compresses several seated descendants into one lawful owner request",
+      "descendants": [
+        "owner vocabulary lift",
+        "owner description test",
+        "common ancestor request"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "parent_condition_required"
+      ]
+    },
+    "P_local_cut": {
+      "winner": "P_local_cut__canonical",
+      "target_role": "construct primitive families themselves",
+      "preserved_criterion": "local sufficiency plus recoverability plus turtle stability plus boundary plus minimality",
+      "descendants": [
+        "PrimitiveRoleNotObject",
+        "PrimitiveFamily",
+        "PrimitiveRecoverability",
+        "PrimitiveDemotion"
+      ],
+      "derived_read": "candidate remains a lawful primitive family cut",
+      "coverage": [
+        "future_distinction_rule",
+        "parent_condition_required",
+        "scoped_parent_nonuniversal",
+        "whole_family_recovery"
+      ]
+    }
+  },
+  "apparatus_requirements": {
+    "positive_dispatch_from_pressure": 1.0,
+    "readable_shared_face": 1.0,
+    "hole_wall_extraction": 1.0
+  },
+  "filler_requirements": {
+    "parent_condition_required": 0.2,
+    "future_distinction_rule": 0.4,
+    "whole_family_recovery": 0.8,
+    "scoped_parent_nonuniversal": 0.2,
+    "generator_unresolved": 0.2,
+    "external_witness_discipline": 0.1,
+    "generator_recovery_orientation": 0.5,
+    "readout_closure_suppression_awareness": 0.5
+  },
+  "best_apparatus_combo": {
+    "combo": [
+      "P_control_shell",
+      "P_compare",
+      "P_higher_order"
+    ],
+    "covered": [
+      "carried_noncomparability",
+      "future_sensitive_curvature",
+      "hole_wall_extraction",
+      "joint_break_tool",
+      "positive_dispatch_from_pressure",
+      "readable_shared_face",
+      "single_axis_ordinary",
+      "transported_compare"
+    ],
+    "missed": [],
+    "weight_hit": 3.0,
+    "weight_total": 3.0,
+    "fraction": 1.0,
+    "size": 3,
+    "perfect": true
+  },
+  "best_filler_combo": {
+    "combo": [
+      "P_external_witness",
+      "P_owner_vocabulary",
+      "P_local_cut"
+    ],
+    "covered": [
+      "external_witness_discipline",
+      "future_distinction_rule",
+      "generator_recovery_orientation",
+      "generator_unresolved",
+      "parent_condition_required",
+      "readout_closure_suppression_awareness",
+      "scoped_parent_nonuniversal",
+      "whole_family_recovery"
+    ],
+    "missed": [],
+    "weight_hit": 2.9,
+    "weight_total": 2.9,
+    "fraction": 1.0,
+    "size": 3,
+    "perfect": true
+  },
+  "perfect_apparatus_combos": [
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "future_sensitive_curvature",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "single_axis_ordinary",
+        "transported_compare"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 3,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_sensitive_curvature",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "single_axis_ordinary",
+        "transported_compare"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_owner_vocabulary"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "single_axis_ordinary",
+        "transported_compare"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "single_axis_ordinary",
+        "transported_compare"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 3.0,
+      "weight_total": 3.0,
+      "fraction": 1.0,
+      "size": 6,
+      "perfect": true
+    }
+  ],
+  "perfect_filler_combos": [
+    {
+      "combo": [
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "parent_condition_required",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 3,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_compare",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "parent_condition_required",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "parent_condition_required",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 4,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "parent_condition_required",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 5,
+      "perfect": true
+    },
+    {
+      "combo": [
+        "P_control_shell",
+        "P_compare",
+        "P_higher_order",
+        "P_external_witness",
+        "P_owner_vocabulary",
+        "P_local_cut"
+      ],
+      "covered": [
+        "carried_noncomparability",
+        "external_witness_discipline",
+        "future_distinction_rule",
+        "future_sensitive_curvature",
+        "generator_recovery_orientation",
+        "generator_unresolved",
+        "hole_wall_extraction",
+        "joint_break_tool",
+        "parent_condition_required",
+        "positive_dispatch_from_pressure",
+        "readable_shared_face",
+        "readout_closure_suppression_awareness",
+        "scoped_parent_nonuniversal",
+        "single_axis_ordinary",
+        "transported_compare",
+        "whole_family_recovery"
+      ],
+      "missed": [],
+      "weight_hit": 2.9,
+      "weight_total": 2.9,
+      "fraction": 1.0,
+      "size": 6,
+      "perfect": true
+    }
+  ],
+  "ancestor_candidate_read": {
+    "apparatus_minimum": [
+      "P_control_shell",
+      "P_compare",
+      "P_higher_order"
+    ],
+    "filler_minimum": [
+      "P_external_witness",
+      "P_owner_vocabulary",
+      "P_local_cut"
+    ],
+    "full_interface_union": [
+      "P_compare",
+      "P_control_shell",
+      "P_external_witness",
+      "P_higher_order",
+      "P_local_cut",
+      "P_owner_vocabulary"
+    ],
+    "strict_read": "The missing ancestor is not best read as a single previously seated primitive family. The strongest Epoch 10 read is a compound: owner-vocabulary plus local-cut plus external-witness as the filler-facing core, extracted through control-shell plus compare plus higher-order as the search apparatus.",
+    "filler_descriptor": "a scoped non-universal parent condition requested by jointly earned descendants, constrained by future-relevant distinctions, required to recover the whole declared family, and prevented from collapsing into visible-face closure by external witness discipline",
+    "why_not_single_family": [
+      "P_owner_vocabulary can request an owner but cannot recover the whole family alone",
+      "P_local_cut can type a lawful scoped parent but does not by itself encode readout-closure suppression",
+      "P_external_witness disciplines visible-face success but does not supply the owner request or recovery contract"
+    ],
+    "why_not_absolute_bottom": "The winning read remains target-indexed and turtle-stable. It does not reinstate an absolute primitive throne."
+  },
+  "next_pressure": [
+    "deletion-stress the three-family filler core against the shared hole walls",
+    "ask whether LambdaCDM lacks exactly this filler-core balance by over-weighting visible-face closure",
+    "test whether zoo clusters separate more cleanly under filler-core versus apparatus coordinates"
+  ]
+}

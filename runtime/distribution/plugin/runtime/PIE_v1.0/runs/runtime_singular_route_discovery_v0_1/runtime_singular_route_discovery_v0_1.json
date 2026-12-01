@@ -1,0 +1,43 @@
+{
+  "schema": "runtime_singular_route_discovery_v0_1",
+  "input_root_self_check_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_6\\root_self_check_runtime_v0_6.json",
+  "input_runtime_summary_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_6\\epoch_5_second_phase_runtime_update_v0_6.json",
+  "input_runtime_turn": "same_source_turn -> theoretical_cabbage -> dynamic descendants -> broad replay -> backward parent recovery -> causal necessity stress -> root self-check",
+  "open_gates": [
+    "NoPrivateCheatingOK",
+    "SelfAuditRecoveryOK"
+  ],
+  "route_candidates": [
+    {
+      "gate": "NoPrivateCheatingOK",
+      "leakage_axis": "\\beta_k",
+      "common_parent": "ancestral_identifiability",
+      "question": "\\text{Where is the information producing the apparent parent recovery actually located?}"
+    },
+    {
+      "gate": "SelfAuditRecoveryOK",
+      "leakage_axis": "\\operatorname{RecoverParent}\\text{/receipts}",
+      "common_parent": "ancestral_identifiability",
+      "question": "\\text{Where is the information producing the apparent parent recovery actually located?}"
+    }
+  ],
+  "singular_route_found": true,
+  "selected_route": {
+    "common_parent": "ancestral_identifiability",
+    "question": "\\text{Where is the information producing the apparent parent recovery actually located?}",
+    "gates": [
+      "NoPrivateCheatingOK",
+      "SelfAuditRecoveryOK"
+    ],
+    "leakage_axes": [
+      "\\beta_k",
+      "\\operatorname{RecoverParent}\\text{/receipts}"
+    ],
+    "recommended_audit": "\\operatorname{AncestralIdentifiabilityOK}=([\\widehat C_A]=[\\widehat C_B])\\land \\operatorname{HeldOutReplayOK}\\land \\operatorname{BranchBudgetOK}\\land \\operatorname{ActualDeleteControlOK}"
+  },
+  "route_equation": "\\text{anti-ad-hoc proof}-\\text{self-audit independence}=\\text{blinded parent-information localization}",
+  "verdict": "SINGULAR_ROUTE_DISCOVERED",
+  "next_pressure": [
+    "run the recommended blinded identifiability audit on the discovered route"
+  ]
+}

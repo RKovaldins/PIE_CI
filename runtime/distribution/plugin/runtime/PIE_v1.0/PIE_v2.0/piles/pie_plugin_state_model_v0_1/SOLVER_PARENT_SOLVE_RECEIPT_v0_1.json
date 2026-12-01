@@ -1,0 +1,41 @@
+{
+  "schema": "pie-solver-parent-solve-receipt-v0.1",
+  "captured_at": null,
+  "capture_time_state": "SOURCE_TOOL_DID_NOT_EMIT_A_TIMESTAMP",
+  "source_tool": "pie-solver.get_monitoring_snapshot after pie-solver.solve_model(timeout=30)",
+  "boundary": {
+    "monitor_role": "instrumentation_and_guidance",
+    "feeds_constraints_automatically": false,
+    "promotion_rule": "a monitor output affects PIE only when a named output is explicitly reintroduced as route pressure or a solver constraint"
+  },
+  "live_model": {
+    "revision": 0,
+    "last_solved_revision": 0,
+    "solved_current_revision": true,
+    "item_count": 50,
+    "total_chars": 540216,
+    "max_item_chars": 54240,
+    "bootstrap_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+    "current_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+    "bootstrap_unchanged": true,
+    "changed_indices": [],
+    "solve_status": "success",
+    "solve_time_seconds": 0.10802435874938965,
+    "satisfiable": true
+  },
+  "pie_readout": {
+    "RealityOK": true,
+    "Close_I": true,
+    "rho_I": false,
+    "round_trip_accounted": true,
+    "direct_equation_count": 26,
+    "runtime_owned_route_contract_count": 8,
+    "solver_residue_count": 0,
+    "silent_loss": []
+  },
+  "authority": {
+    "meaning": "certified immutable parent for receiver-local Claude Zdomain fork",
+    "core_promotion": "NONE",
+    "domain_mutation": "NONE"
+  }
+}

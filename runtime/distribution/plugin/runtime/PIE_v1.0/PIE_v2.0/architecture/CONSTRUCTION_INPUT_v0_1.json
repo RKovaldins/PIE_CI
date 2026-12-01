@@ -1,0 +1,936 @@
+{
+  "specification": {
+    "pile_id": "pie_v2_0_architecture_specification_v0_1",
+    "unknown": "What interacting specification relations must PIE v2.0 realize, and which source-bound joins must its update plan construct without conflating declaration, execution, return and certification?",
+    "historical_parent_epoch": {
+      "epoch": 13,
+      "role": "current research/plugin carrier parent; earlier theory and diagram ancestry retained, not redated"
+    },
+    "construction_triad": {
+      "actor": "existing architecture constituents and user designation",
+      "actionable_surface": "PIE_v2.0/architecture in place, under its typed-pile grammar",
+      "action": "ConstructPile: compile attributed interacting constraints; no implementation candidate trial"
+    },
+    "residents": [
+      {
+        "id": "R_generator",
+        "relation": "Local cut -> self projection -> typed split; shared ancestry licenses comparison, not identity.",
+        "scope": "PIE v2 generator ancestry and descendants",
+        "independence_family": "geometric_generator",
+        "source_ids": [
+          "S04",
+          "S06",
+          "S10"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "local_cut",
+            "projector",
+            "scope"
+          ],
+          "outputs": [
+            "typed_interface",
+            "candidate_family"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Keep PiXPi, Ix and QXQ distinct; carry the declared observer and domain readout.",
+          "Do not replace a constrained architecture's open realization with another ungrounded parent."
+        ]
+      },
+      {
+        "id": "R_roles",
+        "relation": "Declare gauge, operational floor, role and transport before comparing or invoking.",
+        "scope": "Comparison, interpretation and source/operation discrimination",
+        "independence_family": "gauge_and_role",
+        "source_ids": [
+          "S03",
+          "S05",
+          "S10",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "typed_reference",
+            "gauge",
+            "authority"
+          ],
+          "outputs": [
+            "admitted_comparison_face",
+            "located_obligation"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "A name, reference or historical instruction is not present execution authority.",
+          "Retain gauge changes and unresolved correspondence instead of guessing from labels."
+        ]
+      },
+      {
+        "id": "R_pile",
+        "relation": "Intake constituents -> admitted residents -> joint hyperedges -> candidate trial, perturbation and carry.",
+        "scope": "Active specification and inquiry construction",
+        "independence_family": "ratio_construendi",
+        "source_ids": [
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S16"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "sources",
+            "demand",
+            "unknown"
+          ],
+          "outputs": [
+            "typed_pile",
+            "construction_pressure",
+            "residue"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Retain construction triad, unknown, historical parent, source attribution, independence and open candidate fiber.",
+          "A folder, formula, hash or compiled pressure is not a witnessed realization.",
+          "User designation seats architecture in place without relocating original sources."
+        ]
+      },
+      {
+        "id": "R_attribution",
+        "relation": "Source contribution, user cross-connection and PIE inference remain separately attributable.",
+        "scope": "Normative, explanatory, historical and illustrative constituents",
+        "independence_family": "attribution_boundary",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S07",
+          "S10",
+          "S11",
+          "S14",
+          "S16"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "constituent",
+            "provenance",
+            "source_role"
+          ],
+          "outputs": [
+            "attributed_constraint",
+            "unresolved_reference"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Do not count dependent copies as independent constraints.",
+          "Do not promote physics-facing explanations, diagram labels or numeric illustrations to domain proof.",
+          "Keep unreviewed cited material referenced, not asserted as reviewed source closure."
+        ]
+      },
+      {
+        "id": "R_continuity",
+        "relation": "Actual action and observer returns retain non-erased ancestry across generations.",
+        "scope": "ENGINE work recovery, receipts and successor instantiation",
+        "independence_family": "return_and_nonerasure",
+        "source_ids": [
+          "S05",
+          "S06",
+          "S08",
+          "S10",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "parent",
+            "actual_consequence",
+            "residue"
+          ],
+          "outputs": [
+            "recoverable_successor",
+            "scoped_close"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Keep proposal, action, consequence, witness and carry distinct.",
+          "Retain exact product and parent identities; unknown reachability does not establish deletion.",
+          "Return into the next admitted field without silently restarting all work."
+        ]
+      },
+      {
+        "id": "R_library",
+        "relation": "Recovered knowledge locates applicable contracts or construction obligations; it grants no execution authority by itself.",
+        "scope": "Task 1 library and current-contract recovery",
+        "independence_family": "recovery_library",
+        "source_ids": [
+          "S05",
+          "S08",
+          "S09",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "demand",
+            "recovered_relations"
+          ],
+          "outputs": [
+            "applicable_contract",
+            "construction_obligation"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Retain current source bindings, historic parents and route/contract/recovery distinctions.",
+          "Demonstrate cold retrieval of applicable knowledge without treating recorded coverage as exhaustive certification."
+        ]
+      },
+      {
+        "id": "R_adapter",
+        "relation": "Derive candidate correspondences under source/target contracts; preserve authority, invariants, explicit loss and supported recovery.",
+        "scope": "Task 2 generic adaptation and concrete applications",
+        "independence_family": "generic_adaptation",
+        "source_ids": [
+          "S05",
+          "S08",
+          "S09",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "source_contract",
+            "target_contract",
+            "constraints"
+          ],
+          "outputs": [
+            "adapter_candidates",
+            "witnessed_adapter",
+            "loss_residue"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Universal translation is a component, not the whole adapter generator.",
+          "Do not assume universal invertibility or promote SAT feasibility to semantic necessity.",
+          "Derive missing correspondence, execute the admitted realization, and return actual effects."
+        ]
+      },
+      {
+        "id": "R_trial",
+        "relation": "Actual build enters specification authority -> compare -> matched Hessian -> localized updates -> Verify_2 -> scoped certificate plus residue.",
+        "scope": "Task 3 verification and incident re-verification",
+        "independence_family": "comparison_and_certification",
+        "source_ids": [
+          "S06",
+          "S09",
+          "S10",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "authoritative_pile",
+            "actual_build",
+            "readout_maps"
+          ],
+          "outputs": [
+            "hyperedges",
+            "update_demands",
+            "scoped_certificate",
+            "residue"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Normalize to a source-bound common chart before comparison; preserve OR when not discriminated.",
+          "Bind obligations to executable predicates or explicit evidence support and retain their scope.",
+          "A zero measured Hessian difference is not evidence of a discriminating test or universal conformance."
+        ]
+      },
+      {
+        "id": "R_workflow",
+        "relation": "Source-backed planning -> ENGINE-carried work -> bound executor -> accounted actual return; discovery is not a fixed stage sequence.",
+        "scope": "Task 4 integrates the other paths",
+        "independence_family": "research_composition",
+        "source_ids": [
+          "S05",
+          "S08",
+          "S09",
+          "S15"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "pile",
+            "lineage",
+            "work_item",
+            "proposal"
+          ],
+          "outputs": [
+            "plan",
+            "checked_construction",
+            "executor_return"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Planning lineage must be recovered, not invented labels; plan SAT is not execution.",
+          "ENGINE carries work, not a mandatory executor at every abstract stage.",
+          "A Qwen proposal, materialized binding and executed construction are distinct products under one identity.",
+          "Join the complete output boundary and fresh recovery before claiming an end-to-end result."
+        ]
+      },
+      {
+        "id": "R_realizations",
+        "relation": "Paper authoring and Modelica simulation/visualization are separate realizations connected through shared typed research interfaces.",
+        "scope": "Tasks 5 and 6; downstream artifacts do not become plugin core",
+        "independence_family": "parallel_realizations",
+        "source_ids": [
+          "S09",
+          "S15",
+          "S16"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "research_contract",
+            "evidence",
+            "typed_model"
+          ],
+          "outputs": [
+            "manuscript_artifact",
+            "simulation_artifact",
+            "visual_artifact",
+            "witnesses"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Paper claims consume measured run and literature references, with explicit missing evidence.",
+          "Modelica consumes typed inputs and emits versioned outputs with separate compile, simulation, render and scientific witnesses.",
+          "Do not integrate a specific broken or formerly validated vehicle file as plugin authority."
+        ]
+      },
+      {
+        "id": "R_readout",
+        "relation": "Action and observer lanes compare owned prediction and actual world consequence; Boolean validity and numeric/physical valere are different coordinates.",
+        "scope": "Whole-system map and illustrative gate/softmax material",
+        "independence_family": "system_readout",
+        "source_ids": [
+          "S01",
+          "S06",
+          "S07",
+          "S10",
+          "S14"
+        ],
+        "aptitudo": {
+          "inputs": [
+            "prediction",
+            "world_return",
+            "typed_measure"
+          ],
+          "outputs": [
+            "readout",
+            "audit",
+            "retained_alternatives"
+          ]
+        },
+        "valentia": "Admits typed joins to incident residents; no executed candidate is asserted.",
+        "obligations": [
+          "Use the DAG as revisionable synthesis, not a replacement for source operator order.",
+          "A normalized distribution or gate decision does not establish unique mechanism, causal force or scientific truth."
+        ]
+      }
+    ],
+    "hyperedges": [
+      {
+        "id": "E_source_intake",
+        "members": [
+          "R_pile",
+          "R_attribution",
+          "R_roles"
+        ],
+        "joint_obligations": [
+          "Admit sources with type/scope/provenance and role before compiling joint constraints."
+        ]
+      },
+      {
+        "id": "E_generator_compare",
+        "members": [
+          "R_generator",
+          "R_roles",
+          "R_trial",
+          "R_readout"
+        ],
+        "joint_obligations": [
+          "Construct the common chart and declared readout without identifying unrelated operational floors."
+        ]
+      },
+      {
+        "id": "E_recover_adapt",
+        "members": [
+          "R_library",
+          "R_adapter",
+          "R_workflow"
+        ],
+        "joint_obligations": [
+          "Recover an applicable contract or derive the missing correspondence; caching alone does not construct or authorize it."
+        ]
+      },
+      {
+        "id": "E_construct_return",
+        "members": [
+          "R_pile",
+          "R_workflow",
+          "R_continuity"
+        ],
+        "joint_obligations": [
+          "Bind source-backed work, proposal/check, executor, exact output boundary and recoverable actual return under the same construction."
+        ]
+      },
+      {
+        "id": "E_verify_update",
+        "members": [
+          "R_trial",
+          "R_workflow",
+          "R_continuity"
+        ],
+        "joint_obligations": [
+          "Translate supported discrepancies to localized changes and return the successor through affected verification, not rewritten authority."
+        ]
+      },
+      {
+        "id": "E_adapter_applications",
+        "members": [
+          "R_adapter",
+          "R_realizations",
+          "R_workflow"
+        ],
+        "joint_obligations": [
+          "Construct concrete paper and Modelica bindings as separate realizations with explicit executable returns and loss."
+        ]
+      },
+      {
+        "id": "E_realization_witness",
+        "members": [
+          "R_realizations",
+          "R_attribution",
+          "R_trial",
+          "R_continuity"
+        ],
+        "joint_obligations": [
+          "Bind each versioned artifact to its own evidence scope; old validation does not validate changed bytes."
+        ]
+      },
+      {
+        "id": "E_selective_reentry",
+        "members": [
+          "R_library",
+          "R_workflow",
+          "R_trial",
+          "R_continuity"
+        ],
+        "joint_obligations": [
+          "Retain dependency incidence so changed interfaces reopen affected obligations rather than causing a whole-workflow restart."
+        ]
+      },
+      {
+        "id": "E_authority_close",
+        "members": [
+          "R_pile",
+          "R_roles",
+          "R_attribution",
+          "R_continuity"
+        ],
+        "joint_obligations": [
+          "Keep specification authority, construction closure, implementation certification, empirical claims and open residue distinct."
+        ]
+      }
+    ],
+    "constituents": [
+      {
+        "id": "C01",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "Boolean_Gates_Valere.PNG",
+        "reference": "S01",
+        "source_contribution": "Historical gate-versus-value discussion image; not an executable instruction or numeric proof.",
+        "provenance_class": "historical_discussion_image",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_attribution",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C02",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "FIN_PILE_INVARIANT_PROVENANCE_v0_1.md",
+        "reference": "S02",
+        "source_contribution": "Explanatory provenance of translated invariant faces, with its own claimed derivation boundaries.",
+        "provenance_class": "explanatory_provenance",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_attribution",
+          "R_generator"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C03",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+        "reference": "S03",
+        "source_contribution": "Normative gauge/zero-seat declaration and transport distinctions; dedicated generator gauge remains open.",
+        "provenance_class": "normative_scoped_note",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_roles",
+          "R_generator"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C04",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "GEOMETRIC_GENERATOR_SYSTEM_MAP_v0_1.md",
+        "reference": "S04",
+        "source_contribution": "Compact generator ancestry, split, interface and moving-projector map.",
+        "provenance_class": "structural_map",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_generator",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_generator_compare"
+        ]
+      },
+      {
+        "id": "C05",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "OPENCODE_HANDOFF_PATH_INTAKE_AND_ADAPTER_DERIVATION_v0_1.md",
+        "reference": "S05",
+        "source_contribution": "Historical Tasks 1/2 lane instructions and native service/authority contracts; do not re-execute them on mention.",
+        "provenance_class": "historical_handoff",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_library",
+          "R_adapter",
+          "R_workflow",
+          "R_roles",
+          "R_continuity"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_recover_adapt",
+          "E_construct_return",
+          "E_verify_update",
+          "E_adapter_applications",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C06",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json",
+        "reference": "S06",
+        "source_contribution": "Revisionable operational synthesis, action/observer lanes and next-generation return; not timeless completed competence.",
+        "provenance_class": "revisionable_system_synthesis",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_generator",
+          "R_continuity",
+          "R_trial",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_generator_compare",
+          "E_construct_return",
+          "E_verify_update",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C07",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PIE_ENTIRE_SYSTEM_DAG_v0_1.png",
+        "reference": "S07",
+        "source_contribution": "Rendered system DAG as a visualization companion to S06, not independent corroboration.",
+        "provenance_class": "dependent_system_image",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_attribution",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C08",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PIE_RECOVERY_LIBRARY_ADAPTATION_INTEGRATION_v0_1.md",
+        "reference": "S08",
+        "source_contribution": "Recorded recovery-library integration, scoped tests, adapter advisory contract and open accounting relation.",
+        "provenance_class": "historical_implementation_record",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_library",
+          "R_adapter",
+          "R_workflow",
+          "R_continuity"
+        ],
+        "maps_to_hyperedges": [
+          "E_recover_adapt",
+          "E_construct_return",
+          "E_verify_update",
+          "E_adapter_applications",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C09",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PIE_RESEARCH_PATH_TASK_PLAN_v0_1.md",
+        "reference": "S09",
+        "source_contribution": "Original six separately bounded research assignments, not a compulsory serial pipeline.",
+        "provenance_class": "user_task_plan",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_library",
+          "R_adapter",
+          "R_trial",
+          "R_workflow",
+          "R_realizations"
+        ],
+        "maps_to_hyperedges": [
+          "E_generator_compare",
+          "E_recover_adapt",
+          "E_construct_return",
+          "E_verify_update",
+          "E_adapter_applications",
+          "E_realization_witness",
+          "E_selective_reentry"
+        ]
+      },
+      {
+        "id": "C10",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+        "reference": "S10",
+        "source_contribution": "Normative typed-pile grammar, interaction, admission, valere, witness, perturbation and append-only carry.",
+        "provenance_class": "normative_grammar",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_pile",
+          "R_attribution",
+          "R_roles",
+          "R_generator",
+          "R_continuity",
+          "R_trial",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_construct_return",
+          "E_verify_update",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C11",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "RATIO_CONSTRUENDI_LOGICAL_NECESSITY_RECONSTRUCTION_NOTE_v0_1.md",
+        "reference": "S11",
+        "source_contribution": "Reconstruction/provenance of intake and compiler surfaces; cited authors did not formulate PIE.",
+        "provenance_class": "method_reconstruction",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_pile",
+          "R_attribution"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_construct_return",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C12",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "ratio_construendi_workspace_contract_v0_1.json",
+        "reference": "S12",
+        "source_contribution": "Existing normative workspace contract; location convention retained as ancestry and explicitly overridden by user's in-place designation.",
+        "provenance_class": "normative_workspace_contract",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_pile",
+          "R_attribution"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_construct_return",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C13",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "README.md",
+        "reference": "S13",
+        "source_contribution": "Generator-centered workspace roles and active inquiry registration demand.",
+        "provenance_class": "architecture_entry_note",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_pile",
+          "R_generator"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_construct_return",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C14",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "softmaxPNG.PNG",
+        "reference": "S14",
+        "source_contribution": "Softmax numerical illustration; no independent forcing or semantic proof follows from normalized scores.",
+        "provenance_class": "illustrative_image",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_attribution",
+          "R_readout"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_realization_witness",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C15",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PIE_V2_0_UPDATE_PLAN_v0_1.md",
+        "reference": "S15",
+        "source_contribution": "Verbatim preceding assistant answer, designated update plan; status claims attributed to prior receipts, not freshly certified here.",
+        "provenance_class": "user_designated_update_plan",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_library",
+          "R_adapter",
+          "R_trial",
+          "R_workflow",
+          "R_realizations",
+          "R_continuity",
+          "R_roles"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_recover_adapt",
+          "E_construct_return",
+          "E_verify_update",
+          "E_adapter_applications",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      },
+      {
+        "id": "C16",
+        "intake_status": "RECORDED_NOT_COMPILED_DIRECTLY",
+        "label": "PILE_ROLE_v0_1.md",
+        "reference": "S16",
+        "source_contribution": "User's architecture-in-place authority designation, retained source roles and no-execution boundary.",
+        "provenance_class": "authority_and_location_record",
+        "attribution_boundary": "Retain the source's scope/role; citation and current bytes do not certify its claims or admit cited executables.",
+        "pie_inference": "Model-authored typed projection into incident residents; not exhaustive semantic equivalence or a candidate result.",
+        "user_cross_connection": "architecture is the PIE v2.0 specification pile; the preceding response is its update plan.",
+        "maps_to_residents": [
+          "R_pile",
+          "R_attribution",
+          "R_roles",
+          "R_realizations",
+          "R_workflow"
+        ],
+        "maps_to_hyperedges": [
+          "E_source_intake",
+          "E_generator_compare",
+          "E_recover_adapt",
+          "E_construct_return",
+          "E_verify_update",
+          "E_adapter_applications",
+          "E_realization_witness",
+          "E_selective_reentry",
+          "E_authority_close"
+        ]
+      }
+    ],
+    "execution_order": [
+      "intake",
+      "admit",
+      "attach",
+      "intersect",
+      "classify_fiber",
+      "recover_minimal_basis",
+      "compile",
+      "execute",
+      "bind",
+      "perturb",
+      "carry"
+    ],
+    "candidate_contract": {
+      "required_parts": [
+        "construction_procedure",
+        "dynamics",
+        "readout_maps",
+        "residue"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "source_id": "S01",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\Boolean_Gates_Valere.PNG",
+      "sha256": "8f8dbe11b01a9f6d6a8b6079f706eded2c3dce3737bffc4038eeece1dd617eea"
+    },
+    {
+      "source_id": "S02",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\FIN_PILE_INVARIANT_PROVENANCE_v0_1.md",
+      "sha256": "0f591bd7f081158c94f16a6162e3e9ff000de1e8adf2615f332c6870bba78fa9"
+    },
+    {
+      "source_id": "S03",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GAUGE_OF_THE_INVARIANT_SEAT_v0_1.md",
+      "sha256": "30878a74fc0fd10465619535b7d044bc04ab1fe7cefe5ae7a3f75abd831b6d1d"
+    },
+    {
+      "source_id": "S04",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\GEOMETRIC_GENERATOR_SYSTEM_MAP_v0_1.md",
+      "sha256": "f6e9bf053d74fe246cebfb8464eb9dd821efe9b020bc263c3a966a410f6d9995"
+    },
+    {
+      "source_id": "S05",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\OPENCODE_HANDOFF_PATH_INTAKE_AND_ADAPTER_DERIVATION_v0_1.md",
+      "sha256": "ae64e8793b0fbf15bde4cbcd7e9482372b44027718fe4a350fca468cf3966b42"
+    },
+    {
+      "source_id": "S06",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json",
+      "sha256": "75ffbe1576554194866a1d5cf19001bfcf46e82984dcffd573379d9bbbf6b0bf"
+    },
+    {
+      "source_id": "S07",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_ENTIRE_SYSTEM_DAG_v0_1.png",
+      "sha256": "28a0a9f5db69e67533d9ee791cf497cc5ba0823e7d982e3876bc55a0bdb9f5d7"
+    },
+    {
+      "source_id": "S08",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_RECOVERY_LIBRARY_ADAPTATION_INTEGRATION_v0_1.md",
+      "sha256": "c65ddbfb2ab48a48d3419e73970e1c0637c13cfd06ccb2c16bf15bcf47ed8b0e"
+    },
+    {
+      "source_id": "S09",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_RESEARCH_PATH_TASK_PLAN_v0_1.md",
+      "sha256": "54ba67886e8b25317c8181b95b19695eb3f26262e15aae7b5ef9215dc7d7e156"
+    },
+    {
+      "source_id": "S10",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_CONSTRAINT_PILE_GRAMMAR_v0_1.md",
+      "sha256": "513d87d3d6511d7592e60807e09ec0316a4ef75109c43bbe404a35869b000e33"
+    },
+    {
+      "source_id": "S11",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\RATIO_CONSTRUENDI_LOGICAL_NECESSITY_RECONSTRUCTION_NOTE_v0_1.md",
+      "sha256": "b6c19e6b9b8522b27af539c9df25a57932668cd43320f3a6a9dab5b084105b96"
+    },
+    {
+      "source_id": "S12",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+      "sha256": "815acd017cd20c598961f2f0d327652a65ad2e3422d44563f8ed7458a7f3f537"
+    },
+    {
+      "source_id": "S13",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\README.md",
+      "sha256": "0cbffa229b7e3bbffcc570e93d209d7b4482d1b317d31c968cdfcda65d999aa2"
+    },
+    {
+      "source_id": "S14",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\softmaxPNG.PNG",
+      "sha256": "eeca6118eb5cdc77f1e759b5b3e7d022facc9a2b405a936ca95179d3806b4d08"
+    },
+    {
+      "source_id": "S15",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PIE_V2_0_UPDATE_PLAN_v0_1.md",
+      "sha256": "4148e51cebff2f857c06f9c27ffb75c5180ce652807cf06ac214eecd32120b80"
+    },
+    {
+      "source_id": "S16",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\PILE_ROLE_v0_1.md",
+      "sha256": "dc927658f6580c1af7c621e57445f8ca611b69b8c3858eb9dc39e90b210aeb3a"
+    }
+  ]
+}

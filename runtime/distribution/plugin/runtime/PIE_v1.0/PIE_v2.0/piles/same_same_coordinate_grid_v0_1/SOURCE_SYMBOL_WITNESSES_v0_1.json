@@ -1,0 +1,1973 @@
+{
+  "scope": "exact syntactic symbol locations; no semantic equivalence inferred",
+  "symbols": [
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "read_json",
+      "start_line": 70,
+      "end_line": 71
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "write_json",
+      "start_line": 74,
+      "end_line": 76
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "write_text",
+      "start_line": 79,
+      "end_line": 81
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "tokenize",
+      "start_line": 84,
+      "end_line": 91
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "clause_metrics",
+      "start_line": 94,
+      "end_line": 104
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "fetch",
+      "start_line": 107,
+      "end_line": 115
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "packet_template",
+      "start_line": 118,
+      "end_line": 197
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "build_packet",
+      "start_line": 200,
+      "end_line": 271
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "coordinate_paths",
+      "start_line": 274,
+      "end_line": 284
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "build_profile",
+      "start_line": 287,
+      "end_line": 313
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "rank_edge_operators",
+      "start_line": 316,
+      "end_line": 347
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "render_edge_md",
+      "start_line": 350,
+      "end_line": 370
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "render_index_md",
+      "start_line": 373,
+      "end_line": 386
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "render_summary_md",
+      "start_line": 389,
+      "end_line": 417
+    },
+    {
+      "source_id": "coordinate_grid::zoo_packet",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_1.py",
+      "sha256": "2c6b20ab7f52b79854b6079c98d86ec5d65b1f8051822343b501f62ae16ab136",
+      "symbol": "main",
+      "start_line": 420,
+      "end_line": 876
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "read_json",
+      "start_line": 23,
+      "end_line": 24
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "write_json",
+      "start_line": 27,
+      "end_line": 28
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "write_text",
+      "start_line": 31,
+      "end_line": 32
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "build_packet_wave",
+      "start_line": 35,
+      "end_line": 317
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "render_index_md",
+      "start_line": 320,
+      "end_line": 335
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "render_summary_md",
+      "start_line": 338,
+      "end_line": 351
+    },
+    {
+      "source_id": "coordinate_grid::zoo_comparator",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_theory_zoo_expansion_v0_4.py",
+      "sha256": "7dfd4142f2678e5d69073dae32144e74b3677ef93dea099ac30d7308749f4cdc",
+      "symbol": "main",
+      "start_line": 354,
+      "end_line": 443
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "read_json",
+      "start_line": 51,
+      "end_line": 52
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "write_json",
+      "start_line": 55,
+      "end_line": 57
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "write_text",
+      "start_line": 60,
+      "end_line": 62
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "support_vector",
+      "start_line": 65,
+      "end_line": 72
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "hessian_from_profile",
+      "start_line": 75,
+      "end_line": 108
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "matrix_sub",
+      "start_line": 111,
+      "end_line": 112
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "fro_norm",
+      "start_line": 115,
+      "end_line": 116
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "submatrix",
+      "start_line": 119,
+      "end_line": 121
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "row_norms",
+      "start_line": 124,
+      "end_line": 134
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "mean_support",
+      "start_line": 137,
+      "end_line": 138
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "band",
+      "start_line": 141,
+      "end_line": 146
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "top_residue",
+      "start_line": 149,
+      "end_line": 155
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "stage_entry",
+      "start_line": 158,
+      "end_line": 189
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "reduction_entry",
+      "start_line": 192,
+      "end_line": 229
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "render_atlas_md",
+      "start_line": 232,
+      "end_line": 256
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "render_summary_md",
+      "start_line": 259,
+      "end_line": 277
+    },
+    {
+      "source_id": "coordinate_grid::staged_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_staged_theory_atlas_v0_1.py",
+      "sha256": "4215f4eb5c86beebc9b09d6d52e8cb5d078ec755270940eee26ecc281cbcb8d9",
+      "symbol": "main",
+      "start_line": 280,
+      "end_line": 379
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_iso",
+      "start_line": 92,
+      "end_line": 93
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_canonical",
+      "start_line": 96,
+      "end_line": 102
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_sha_bytes",
+      "start_line": 105,
+      "end_line": 106
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_sha_file",
+      "start_line": 109,
+      "end_line": 114
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_atomic_json",
+      "start_line": 117,
+      "end_line": 126
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_normalize_path",
+      "start_line": 129,
+      "end_line": 133
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_coordinate",
+      "start_line": 136,
+      "end_line": 139
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_bounded_read",
+      "start_line": 142,
+      "end_line": 158
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_walk_json",
+      "start_line": 161,
+      "end_line": 169
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_python_symbols",
+      "start_line": 172,
+      "end_line": 191
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_python_import_candidates",
+      "start_line": 194,
+      "end_line": 233
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_equation_lines",
+      "start_line": 236,
+      "end_line": 251
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "AtlasDelta",
+      "start_line": 255,
+      "end_line": 265
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "PIEDerivationAtlas",
+      "start_line": 268,
+      "end_line": 1645
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "DerivationAtlasMonitor",
+      "start_line": 1648,
+      "end_line": 1697
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "changed",
+      "start_line": 264,
+      "end_line": 265
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "__init__",
+      "start_line": 271,
+      "end_line": 306
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_empty",
+      "start_line": 308,
+      "end_line": 321
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_load",
+      "start_line": 323,
+      "end_line": 360
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_record_relative_path",
+      "start_line": 362,
+      "end_line": 364
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_manifest_row",
+      "start_line": 366,
+      "end_line": 385
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_coordinate_sketch",
+      "start_line": 388,
+      "end_line": 401
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_compact_record",
+      "start_line": 404,
+      "end_line": 415
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_ensure_records",
+      "start_line": 417,
+      "end_line": 429
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "ensure_manifest_sketches",
+      "start_line": 431,
+      "end_line": 453
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_save",
+      "start_line": 455,
+      "end_line": 495
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_ignored",
+      "start_line": 497,
+      "end_line": 507
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_declared_targets",
+      "start_line": 509,
+      "end_line": 527
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_filesystem",
+      "start_line": 529,
+      "end_line": 572
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_sort_seed",
+      "start_line": 574,
+      "end_line": 603
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_fingerprint",
+      "start_line": 606,
+      "end_line": 607
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_extract",
+      "start_line": 609,
+      "end_line": 718
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_resolve_references",
+      "start_line": 721,
+      "end_line": 740
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_resolve_reference_strings",
+      "start_line": 743,
+      "end_line": 761
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_load_record",
+      "start_line": 763,
+      "end_line": 775
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_native_sort_2",
+      "start_line": 777,
+      "end_line": 846
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_apply_incremental_sort_2",
+      "start_line": 848,
+      "end_line": 913
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_partial_refresh",
+      "start_line": 915,
+      "end_line": 1003
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "refresh_changed",
+      "start_line": 1005,
+      "end_line": 1057
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_write_delta_and_intake",
+      "start_line": 1059,
+      "end_line": 1102
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_ancestry_maps",
+      "start_line": 1105,
+      "end_line": 1126
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_ancestor_distances",
+      "start_line": 1129,
+      "end_line": 1138
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "refresh",
+      "start_line": 1140,
+      "end_line": 1304
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_inverse",
+      "start_line": 1306,
+      "end_line": 1315
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "neighborhood",
+      "start_line": 1317,
+      "end_line": 1480
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "continuation_payload",
+      "start_line": 1482,
+      "end_line": 1542
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "resolve_continuation",
+      "start_line": 1544,
+      "end_line": 1599
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "status",
+      "start_line": 1601,
+      "end_line": 1645
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "__init__",
+      "start_line": 1651,
+      "end_line": 1662
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "start",
+      "start_line": 1664,
+      "end_line": 1673
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "_run",
+      "start_line": 1675,
+      "end_line": 1685
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "stop",
+      "start_line": 1687,
+      "end_line": 1690
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "status",
+      "start_line": 1692,
+      "end_line": 1697
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "add",
+      "start_line": 642,
+      "end_line": 645
+    },
+    {
+      "source_id": "coordinate_grid::runtime_atlas",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\derivation_atlas.py",
+      "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014",
+      "symbol": "normalize",
+      "start_line": 1555,
+      "end_line": 1559
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "atlas",
+      "start_line": 30,
+      "end_line": 35
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "refresh",
+      "start_line": 38,
+      "end_line": 51
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "status",
+      "start_line": 54,
+      "end_line": 55
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "neighborhood",
+      "start_line": 58,
+      "end_line": 64
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "parser",
+      "start_line": 67,
+      "end_line": 84
+    },
+    {
+      "source_id": "coordinate_grid::atlas_cli",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tools\\run_derivation_atlas_v0_1.py",
+      "sha256": "cb5aef29099d393d466d7d459a7e539a25b693cb0959d44f3d75446fdc2e0333",
+      "symbol": "main",
+      "start_line": 87,
+      "end_line": 89
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "recover_canonical_seat",
+      "start_line": 21,
+      "end_line": 57
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "ancestry_edges",
+      "start_line": 60,
+      "end_line": 86
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "build_receipt",
+      "start_line": 89,
+      "end_line": 165
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "write_outputs",
+      "start_line": 168,
+      "end_line": 185
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "parse_args",
+      "start_line": 188,
+      "end_line": 205
+    },
+    {
+      "source_id": "coordinate_grid::sort2",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "symbol": "main",
+      "start_line": 208,
+      "end_line": 218
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "Seat",
+      "start_line": 18,
+      "end_line": 22
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "stable_json",
+      "start_line": 25,
+      "end_line": 26
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "rel_text",
+      "start_line": 29,
+      "end_line": 30
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "load_json",
+      "start_line": 33,
+      "end_line": 34
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "load_policy",
+      "start_line": 37,
+      "end_line": 48
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "should_ignore",
+      "start_line": 51,
+      "end_line": 52
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "iter_artifacts",
+      "start_line": 55,
+      "end_line": 61
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "declared_seat_for",
+      "start_line": 64,
+      "end_line": 73
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "mirror_paths",
+      "start_line": 76,
+      "end_line": 88
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "expected_epoch_tool_path",
+      "start_line": 91,
+      "end_line": 94
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "recover_canonical_seat",
+      "start_line": 97,
+      "end_line": 173
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "file_digest",
+      "start_line": 176,
+      "end_line": 184
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "content_and_name_classes",
+      "start_line": 187,
+      "end_line": 220
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "ancestry_edges",
+      "start_line": 223,
+      "end_line": 247
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "seat_inventory",
+      "start_line": 250,
+      "end_line": 277
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "render_intent_surface",
+      "start_line": 280,
+      "end_line": 316
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "build_receipt",
+      "start_line": 319,
+      "end_line": 390
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "write_outputs",
+      "start_line": 393,
+      "end_line": 403
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "parse_args",
+      "start_line": 406,
+      "end_line": 417
+    },
+    {
+      "source_id": "coordinate_grid::sort_exact",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\provenance\\pie_repository_sort_lineage_v0_1\\run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "symbol": "main",
+      "start_line": 420,
+      "end_line": 430
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "canonical_bytes",
+      "start_line": 33,
+      "end_line": 39
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "sha256_bytes",
+      "start_line": 42,
+      "end_line": 43
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "file_sha256",
+      "start_line": 46,
+      "end_line": 51
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_iso",
+      "start_line": 54,
+      "end_line": 55
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_atomic_write",
+      "start_line": 58,
+      "end_line": 62
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "obstruction_signature",
+      "start_line": 65,
+      "end_line": 90
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "signature_id",
+      "start_line": 93,
+      "end_line": 94
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "dependency_rows",
+      "start_line": 97,
+      "end_line": 108
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "route_admission",
+      "start_line": 111,
+      "end_line": 136
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "compact_certified_route",
+      "start_line": 139,
+      "end_line": 168
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "LemmaHit",
+      "start_line": 172,
+      "end_line": 177
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "HexDecLemmaCache",
+      "start_line": 180,
+      "end_line": 324
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "__init__",
+      "start_line": 183,
+      "end_line": 188
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_empty_index",
+      "start_line": 191,
+      "end_line": 196
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_read_index",
+      "start_line": 198,
+      "end_line": 207
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_write_index",
+      "start_line": 209,
+      "end_line": 215
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "_dependencies_current",
+      "start_line": 218,
+      "end_line": 224
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "lookup",
+      "start_line": 226,
+      "end_line": 265
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "admit",
+      "start_line": 267,
+      "end_line": 314
+    },
+    {
+      "source_id": "coordinate_grid::cache",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\lemma_cache.py",
+      "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de",
+      "symbol": "status",
+      "start_line": 316,
+      "end_line": 324
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_load_module",
+      "start_line": 61,
+      "end_line": 68
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_canonical",
+      "start_line": 71,
+      "end_line": 72
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_sha",
+      "start_line": 75,
+      "end_line": 76
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_iso",
+      "start_line": 79,
+      "end_line": 80
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_atomic_json",
+      "start_line": 83,
+      "end_line": 90
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_qwen_route_view",
+      "start_line": 93,
+      "end_line": 150
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_bounded",
+      "start_line": 153,
+      "end_line": 169
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_validate_request",
+      "start_line": 172,
+      "end_line": 178
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "PIEV1QuestionRouter",
+      "start_line": 181,
+      "end_line": 355
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "DualQwenCPUSlot",
+      "start_line": 358,
+      "end_line": 461
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "PIEDevelopmentAssistant",
+      "start_line": 464,
+      "end_line": 1148
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "__init__",
+      "start_line": 184,
+      "end_line": 202
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_declared_inputs",
+      "start_line": 205,
+      "end_line": 214
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_active_summary",
+      "start_line": 217,
+      "end_line": 244
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "derive",
+      "start_line": 246,
+      "end_line": 266
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "execute",
+      "start_line": 268,
+      "end_line": 273
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "render",
+      "start_line": 275,
+      "end_line": 322
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "route",
+      "start_line": 324,
+      "end_line": 333
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "dependency_paths",
+      "start_line": 335,
+      "end_line": 355
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "__init__",
+      "start_line": 361,
+      "end_line": 379
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_system_view",
+      "start_line": 382,
+      "end_line": 409
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_domain_view",
+      "start_line": 412,
+      "end_line": 413
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "run",
+      "start_line": 415,
+      "end_line": 461
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "__init__",
+      "start_line": 467,
+      "end_line": 514
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "status",
+      "start_line": 516,
+      "end_line": 547
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "close",
+      "start_line": 549,
+      "end_line": 550
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_declared_task_paths",
+      "start_line": 553,
+      "end_line": 582
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_atlas_neighborhood",
+      "start_line": 584,
+      "end_line": 602
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_cell_boundary",
+      "start_line": 605,
+      "end_line": 666
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_route_only_receipt",
+      "start_line": 668,
+      "end_line": 725
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_result_passed",
+      "start_line": 728,
+      "end_line": 746
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "return_result",
+      "start_line": 748,
+      "end_line": 829
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_continuation_payload",
+      "start_line": 831,
+      "end_line": 846
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "_lemma_hit_receipt",
+      "start_line": 848,
+      "end_line": 921
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "query",
+      "start_line": 923,
+      "end_line": 1101
+    },
+    {
+      "source_id": "coordinate_grid::assistant",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\pie_runtime\\development_assistant.py",
+      "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea",
+      "symbol": "compact_receipt",
+      "start_line": 1104,
+      "end_line": 1148
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "FakeEmitter",
+      "start_line": 24,
+      "end_line": 53
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "CPUFixture",
+      "start_line": 56,
+      "end_line": 65
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "PIEDevelopmentAssistantTests",
+      "start_line": 68,
+      "end_line": 360
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "__init__",
+      "start_line": 25,
+      "end_line": 31
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "emit",
+      "start_line": 33,
+      "end_line": 53
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "__init__",
+      "start_line": 57,
+      "end_line": 65
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "_return_fixture",
+      "start_line": 69,
+      "end_line": 78
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_return_closes_valid_result_despite_prior_route_residue",
+      "start_line": 80,
+      "end_line": 89
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_return_records_child_without_executing_it",
+      "start_line": 91,
+      "end_line": 103
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_return_reopens_on_failed_result_or_boundary_escape",
+      "start_line": 105,
+      "end_line": 114
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "_certifiable_route",
+      "start_line": 117,
+      "end_line": 141
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_hex_dec_lemma_cache_recovers_without_originating_receipt",
+      "start_line": 143,
+      "end_line": 166
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_lemma_cache_invalidates_when_authority_dependency_changes",
+      "start_line": 168,
+      "end_line": 182
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_obstruction_signature_ignores_question_instance",
+      "start_line": 184,
+      "end_line": 191
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_qwen_route_view_keeps_boundary_and_erases_proof_body",
+      "start_line": 193,
+      "end_line": 207
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_explicit_primary_artifact_is_not_selected_by_seed_order",
+      "start_line": 209,
+      "end_line": 224
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_declared_future_artifact_survives_task_boundary",
+      "start_line": 226,
+      "end_line": 231
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_dual_qwen_slot_carries_or_without_world_evidence",
+      "start_line": 233,
+      "end_line": 253
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_derivation_runtime_keeps_exact_sft_chart_for_both_roles",
+      "start_line": 255,
+      "end_line": 285
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_compact_receipt_drops_token_id_payload",
+      "start_line": 287,
+      "end_line": 317
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_compact_receipt_keeps_failure_hash_not_failed_decode",
+      "start_line": 319,
+      "end_line": 342
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "test_importing_qwen_component_does_not_import_legacy_factory",
+      "start_line": 344,
+      "end_line": 360
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "AtlasStub",
+      "start_line": 210,
+      "end_line": 216
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "__init__",
+      "start_line": 211,
+      "end_line": 212
+    },
+    {
+      "source_id": "coordinate_grid::cache_tests",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests\\test_pie_development_assistant.py",
+      "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8",
+      "symbol": "continuation_payload",
+      "start_line": 214,
+      "end_line": 216
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "load_module",
+      "start_line": 34,
+      "end_line": 41
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "read_json",
+      "start_line": 44,
+      "end_line": 45
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "write_json",
+      "start_line": 48,
+      "end_line": 49
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "basis_from_comparator",
+      "start_line": 52,
+      "end_line": 53
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "lane_vector",
+      "start_line": 56,
+      "end_line": 58
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "normalize_vectors",
+      "start_line": 61,
+      "end_line": 68
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "sector_indices",
+      "start_line": 71,
+      "end_line": 72
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "residue_biases",
+      "start_line": 75,
+      "end_line": 89
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "sector_weights",
+      "start_line": 92,
+      "end_line": 97
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "local_action",
+      "start_line": 100,
+      "end_line": 108
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "finite_difference_hessian",
+      "start_line": 111,
+      "end_line": 133
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "matrix_sub",
+      "start_line": 136,
+      "end_line": 137
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "frobenius",
+      "start_line": 140,
+      "end_line": 141
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "row_norms",
+      "start_line": 144,
+      "end_line": 146
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "build_receipt",
+      "start_line": 149,
+      "end_line": 211
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "render_md",
+      "start_line": 214,
+      "end_line": 235
+    },
+    {
+      "source_id": "coordinate_grid::cross_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "symbol": "main",
+      "start_line": 238,
+      "end_line": 253
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "read_json",
+      "start_line": 75,
+      "end_line": 76
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "write_json",
+      "start_line": 79,
+      "end_line": 81
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "write_text",
+      "start_line": 84,
+      "end_line": 86
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "fetch",
+      "start_line": 89,
+      "end_line": 97
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "tokenize",
+      "start_line": 100,
+      "end_line": 107
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "clause_metrics",
+      "start_line": 110,
+      "end_line": 121
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "coordinate_spec",
+      "start_line": 124,
+      "end_line": 143
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_response_profile",
+      "start_line": 146,
+      "end_line": 192
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "identity",
+      "start_line": 195,
+      "end_line": 196
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_pullback",
+      "start_line": 199,
+      "end_line": 209
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_normalization",
+      "start_line": 212,
+      "end_line": 224
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "hessian_from_profile",
+      "start_line": 227,
+      "end_line": 245
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "signature",
+      "start_line": 248,
+      "end_line": 253
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "row_norms",
+      "start_line": 256,
+      "end_line": 257
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "matrix_sub",
+      "start_line": 260,
+      "end_line": 261
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "fro_norm",
+      "start_line": 264,
+      "end_line": 265
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_hessian_receipt",
+      "start_line": 268,
+      "end_line": 295
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_pair_receipt",
+      "start_line": 298,
+      "end_line": 342
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "build_summary",
+      "start_line": 345,
+      "end_line": 374
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "render_md",
+      "start_line": 377,
+      "end_line": 415
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "mirror_outputs",
+      "start_line": 418,
+      "end_line": 421
+    },
+    {
+      "source_id": "coordinate_grid::response_tool",
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\specialized tools\\run_epoch_5_lambdacdm_sm_response_hessian_v0_1.py",
+      "sha256": "efca88fd23aa978566aabaa04ac34fc555d493aaa845783a51066aeead19d95b",
+      "symbol": "main",
+      "start_line": 424,
+      "end_line": 447
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "schema": "pie_version_boundary_policy_v0_1",
+  "retain_v1_0_if": [
+    "primary object remains X = Pi X Pi + I_X + QXQ",
+    "canonical route remains split -> anchors -> descendants -> residue -> update/rerun/reseed",
+    "new machinery is outer-shell formalization or support tooling"
+  ],
+  "promote_to_v1_1_if": [
+    "primary object is no longer the split-core object",
+    "typed-event / selection / reorganization geometry becomes first-class in the main operator",
+    "anchor / descendant route is replaced rather than extended",
+    "continuity naming would become false unless files are renamed"
+  ],
+  "version_question": "Has the system changed so much that it is no longer the same thing?"
+}

@@ -1,0 +1,136 @@
+{
+  "catalog_id": "risk_catalog__controlled_access_service_v0_1",
+  "domain_binding": {
+    "binding_note": "A nonnumeric replay domain for Cycle 0003 evidence admission.",
+    "domain_id": "controlled_access_service_example",
+    "domain_label": "generic controlled-access service"
+  },
+  "residue": [
+    {
+      "code": "category_auto_derived",
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation"
+    },
+    {
+      "code": "likelihood_unseated",
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation"
+    },
+    {
+      "code": "category_auto_derived",
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition"
+    },
+    {
+      "code": "likelihood_unseated",
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "catalog completeness remains relative to admitted pressures"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "authorized_access_enabled->risk__authorized_access_enabled__authorization_route_revocation",
+      "category": {
+        "category_id": "access_control__authorized_route_unavailable",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared controlled-access operation cannot be provided.",
+        "end_state_id": "authorized_route_unavailable",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "authorization_state_signal"
+      ],
+      "parent_invariant_digest": "6a61f8456a0078fa6651a5dd79655628c4cf0970e2c0e553c0e1c410ce5ef261",
+      "parent_invariant_id": "authorized_access_enabled",
+      "pressure_id": "authorization_route_revocation",
+      "pressure_kind": "boolean_state_loss",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__authorized_access_enabled__authorization_route_revocation",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "authorization_enabled",
+        "threshold": true,
+        "unit": "state"
+      }
+    },
+    {
+      "ancestry_edge": "service_mode_supported->risk__service_mode_supported__unsupported_mode_transition",
+      "category": {
+        "category_id": "service_operation__unsupported_operating_state",
+        "derivation_route": "derived_from_scope_and_consequence"
+      },
+      "consequence": {
+        "description": "The declared service operation is outside its supported state.",
+        "end_state_id": "unsupported_operating_state",
+        "severity_ordinal": 3
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "second",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "operating_mode_signal"
+      ],
+      "parent_invariant_digest": "a01251049edb49db4ed76344be1d68f3db248b7f0f254279951c395df21a935d",
+      "parent_invariant_id": "service_mode_supported",
+      "pressure_id": "unsupported_mode_transition",
+      "pressure_kind": "categorical_state_transition",
+      "protected_predicate": {
+        "comparator": "==",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      },
+      "residue": [
+        "category_auto_derived",
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__service_mode_supported__unsupported_mode_transition",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "!=",
+        "metric": "operating_mode",
+        "threshold": "serviceable",
+        "unit": "mode"
+      }
+    }
+  ],
+  "route_inventory": {
+    "compound": 0,
+    "dependency": 0,
+    "direct": 2,
+    "explicit_seed": 0
+  },
+  "schema": "pie-derived-risk-catalog-v0.6",
+  "source_pack_digest": "c7efcc22b1edd892105c2cac442afcda69eef562442bba0b433e64d5aa9051c6",
+  "source_pack_id": "controlled_access_service_v0_1",
+  "theorem_id": "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1"
+}

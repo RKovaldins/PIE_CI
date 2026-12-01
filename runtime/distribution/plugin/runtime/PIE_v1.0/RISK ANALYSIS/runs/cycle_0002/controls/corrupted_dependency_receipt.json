@@ -1,0 +1,102 @@
+{
+  "carried_residue_codes": [
+    "category_auto_derived",
+    "likelihood_unseated",
+    "pressure_coverage_not_claimed_complete",
+    "support_parent_invariant_missing"
+  ],
+  "catalog_id": "risk_catalog__community_water_service_v0_1",
+  "closure_status": "REJECTED",
+  "control_name": "dependency_parent_corruption_control",
+  "fatal_residue": [
+    {
+      "code": "support_parent_invariant_missing",
+      "risk_id": "risk__minimum_delivery_flow__dependency__delivery_depends_on_pump"
+    }
+  ],
+  "multi_parent_ancestry_edges": [
+    "minimum_storage_volume->risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+    "pressure::demand_surge->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+    "pressure::sustained_source_shortfall->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+    "primary_pump_available->risk__minimum_delivery_flow__dependency__delivery_depends_on_pump"
+  ],
+  "recovered_parent_count": 9,
+  "recovered_support_parent_count": 2,
+  "recovered_target_parent_count": 7,
+  "risk_count": 7,
+  "route_inventory": {
+    "compound": 1,
+    "dependency": 2,
+    "direct": 4,
+    "explicit_seed": 0
+  },
+  "runtime_cycle": {
+    "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+    "compile": {
+      "admitted_tools": [],
+      "executable_state": "UNSEATED",
+      "next_routes": [
+        "repair_multi_parent_ancestry_before_reseat"
+      ],
+      "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+    },
+    "generate": {
+      "descendants": [
+        "risk__maximum_contaminant_level__contaminant_inflow",
+        "risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+        "risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+        "risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+        "risk__minimum_storage_volume__demand_surge",
+        "risk__minimum_storage_volume__sustained_source_shortfall",
+        "risk__primary_pump_available__pump_mechanical_failure"
+      ],
+      "lawful_route": "operational_invariant_to_risk_projection",
+      "state_signature": "community_water_service_v0_1",
+      "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+    },
+    "recover": {
+      "primitive_fiber_active": false,
+      "recovered_class": "UNRESOLVED",
+      "recovery_kind": "exact_parent_invariant_recovery_from_risk_receipts",
+      "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+    },
+    "sort": {
+      "ancestry_edges": [
+        "maximum_contaminant_level->risk__maximum_contaminant_level__contaminant_inflow",
+        "minimum_delivery_flow->risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+        "minimum_delivery_flow->risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+        "minimum_storage_volume->risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+        "minimum_storage_volume->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+        "minimum_storage_volume->risk__minimum_storage_volume__demand_surge",
+        "minimum_storage_volume->risk__minimum_storage_volume__sustained_source_shortfall",
+        "pressure::demand_surge->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+        "pressure::sustained_source_shortfall->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+        "primary_pump_available->risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+        "primary_pump_available->risk__primary_pump_available__pump_mechanical_failure"
+      ],
+      "carried_residue": [
+        "category_auto_derived",
+        "likelihood_unseated",
+        "pressure_coverage_not_claimed_complete",
+        "support_parent_invariant_missing"
+      ],
+      "real_separators": [
+        "continuity_window_loss",
+        "delivery_route_loss",
+        "quality_release_block",
+        "service_delivery_failure"
+      ],
+      "same_operation_classes": [
+        "water_continuity__continuity_window_loss",
+        "water_delivery__delivery_route_loss",
+        "water_quality__quality_release_block",
+        "water_service__service_delivery_failure"
+      ],
+      "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+    },
+    "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+  },
+  "schema": "pie-risk-bedrock-validation-receipt-v0.2",
+  "source_pack_id": "community_water_service_v0_1",
+  "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1"
+}

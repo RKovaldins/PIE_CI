@@ -1,0 +1,87 @@
+{
+  "schema": "pie_ten_body_return_core_update_package_v0_1",
+  "candidate_name": "ten_body_dual_chart_with_hidden_return",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE",
+  "operator_surface": "PIEMainOperatorV20",
+  "causal_history_mode": "extrapolate_11_split_pattern_from_seated_ring_and_forces_mapping",
+  "source_cluster": {
+    "ring_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE.txt"
+    ],
+    "closure_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_15.txt"
+    ]
+  },
+  "stages": [
+    {
+      "stage": "RingChart",
+      "equation": "\\Phi_{\\rm ring}(\\mathcal T_{10})=(1,2,3,4,5,6,7,8,9,10)",
+      "meaning": "the seated source chart is the ten-operator ring order itself"
+    },
+    {
+      "stage": "RingAssignments",
+      "equation": "(1,2,3,4,5,6,7,8,9,10)=(\\operatorname{Triad\\_sort},\\operatorname{All\\_split},\\operatorname{Face\\_cat},\\operatorname{Canon\\_select},\\operatorname{Pack\\_face},\\operatorname{Two\\_split},\\operatorname{Fer},\\operatorname{Close\\_one},\\operatorname{Render\\_face},\\operatorname{Transport\\_nonerase})",
+      "meaning": "the numbered operator assignments are source-seated and remain unchanged in the current core"
+    },
+    {
+      "stage": "WorldOctetBody",
+      "equation": "B_8=\\{1,2,3,4,5,6,9,10\\}",
+      "meaning": "the world-body octet is the pre-reconstruct structural sextet plus render and carry"
+    },
+    {
+      "stage": "ReconstructSeat",
+      "equation": "R=7=\\operatorname{Fer}",
+      "meaning": "reconstruction is the recomposition seat"
+    },
+    {
+      "stage": "CloseSeat",
+      "equation": "C=8=\\operatorname{Close\\_one}",
+      "meaning": "closure is the selected-route close seat"
+    },
+    {
+      "stage": "PhysicsChart",
+      "equation": "\\Phi_{\\rm phys}(B_8)=3_{\\rm spatial}+1_{\\rm time}+4_{\\rm force}",
+      "meaning": "space, time, and the four forces are proposed as one chart over the world-body octet rather than as the seated ring order itself"
+    },
+    {
+      "stage": "TenBodyCompression",
+      "equation": "\\mathcal T_{10}=B_8\\oplus R\\oplus C=(3_{\\rm spatial}+1_{\\rm time}+4_{\\rm force})+1_{\\rm reconstruct}+1_{\\rm close}",
+      "meaning": "the ten-body candidate compresses to world-octet plus reconstruct plus close"
+    },
+    {
+      "stage": "ReturnSeat",
+      "equation": "10\\xrightarrow{\\operatorname{Transport\\_nonerase}}11\\xrightarrow{\\operatorname{EpochClose}_{11}\\,/\\,\\operatorname{Instantiate}_1}1",
+      "meaning": "the hidden 11 is the return seat entered after carry and exited by reseed"
+    }
+  ],
+  "package_rules": [
+    {
+      "label": "NoSourceOrderOverwrite",
+      "equation": "\\Phi_{\\rm phys}\\neq \\Phi_{\\rm ring}",
+      "meaning": "the physics chart may not overwrite the source-seated operator order"
+    },
+    {
+      "label": "EightPlusOnePlusOne",
+      "equation": "10=8_{\\rm world}+1_{\\rm reconstruct}+1_{\\rm close}",
+      "meaning": "the extrapolated ten-body candidate is an octet plus reconstruct and close"
+    },
+    {
+      "label": "HiddenReturnNotBodySlot",
+      "equation": "11\\notin\\mathcal T_{10}",
+      "meaning": "the return seat is not an eleventh ordinary body operator"
+    },
+    {
+      "label": "CarryIsFinalBodyAction",
+      "equation": "10=\\operatorname{Transport\\_nonerase}",
+      "meaning": "the last ring action before return is the carry"
+    },
+    {
+      "label": "RenderCarryBelongToBodyOctet",
+      "equation": "\\{9,10\\}\\subset B_8",
+      "meaning": "render and carry are part of the operational world-body chart, not postscript noise after closure"
+    }
+  ],
+  "audit_question": "Can the seated ten-operator ring and the proposed space-time-force compression be read as two lawful charts on one ten-body with hidden return seat 11, where reconstruct=7, close=8, and carry=10 remains the last body action before reseed?"
+}

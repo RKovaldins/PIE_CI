@@ -1,0 +1,31 @@
+{
+  "schema": "pie_curvature_memory_phase_4_causal_proof_v0_1",
+  "generated_at": "2026-08-20T16:03:54.851293+00:00",
+  "turn_id": "phase4_causal_turn",
+  "baseline_route": null,
+  "later_route": "operator_derivation",
+  "ablated_route": null,
+  "restored_route": "operator_derivation",
+  "implicated_memory_id": "memory_unknown_g1_v0_1",
+  "causal_chain": {
+    "write": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_write_v0_1.json",
+    "later_changed_selection": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_later_read_v0_1.json",
+    "ablation": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_ablation_v0_1.json",
+    "restore": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_restore_v0_1.json"
+  },
+  "checks": {
+    "provenance_admitted": true,
+    "changed_selection": true,
+    "ablation_removed": true,
+    "restore_recovered": true
+  },
+  "baseline_read_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_baseline_read_v0_1.json",
+  "later_read_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_later_read_v0_1.json",
+  "ablation_read_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_ablation_read_v0_1.json",
+  "restore_read_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_restore_read_v0_1.json",
+  "source_turn_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\receipts\\phase_4_source_turn_v0_1.json",
+  "proof_state_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\state\\curvature_memory_phase_4_proof_state_v0_1.json",
+  "direct_read": "baseline route none -> later route operator_derivation; ablation drops to none; restore returns operator_derivation",
+  "intuitive_read": "a provenance-admitted write bends the same cue, ablation removes the bend, and restore brings it back",
+  "verdict": "CURVATURE_MEMORY_PHASE_4_CAUSAL_PROOF_PASS"
+}

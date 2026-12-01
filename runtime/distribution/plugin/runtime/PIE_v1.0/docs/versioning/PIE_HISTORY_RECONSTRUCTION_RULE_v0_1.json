@@ -1,0 +1,24 @@
+{
+  "schema": "pie_history_reconstruction_rule_v0_1",
+  "rule_name": "recoverable_causality_over_execution_order",
+  "active_version": "PIE_v1.1",
+  "formal_objects": {
+    "H_runtime": "accidental execution order",
+    "H_lawful": "recoverable dependency order"
+  },
+  "core_rule": "bookkeeping must follow recoverable causality, not accidental execution order",
+  "dependency_law": "A prec B iff B cannot be lawfully recovered without A or residue descended from A",
+  "history_reconstruction": {
+    "ledger_order": "H_lawful",
+    "execution_order": "H_runtime",
+    "divergence_allowed": true,
+    "divergence_condition": "causal reconstruction demands it"
+  },
+  "operational_consequence": [
+    "record raw execution trace",
+    "recover lawful dependency graph",
+    "write cycle and history in recovered causal order"
+  ],
+  "cycle_rule": "cycle advancement is determined by lawful gate verdicts and carried residue, not by raw script order",
+  "reminder": "execution order is evidence; recoverable causality is authority"
+}

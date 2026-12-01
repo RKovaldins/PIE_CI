@@ -1,0 +1,32 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+  "parent_theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+  "status": "CYCLE_0005_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral_conflict_contract_with_domain_bound_adjudication",
+  "allowed_resolution_kinds": ["independent_adjudication"],
+  "claims": [
+    "raw_conflict_conservation",
+    "parent_layer_conservation",
+    "default_conflict_withholding",
+    "independence_obstruction",
+    "disagreement_witness_requirement",
+    "conflict_member_permutation_invariance"
+  ],
+  "nonclaims": [
+    "universal_adjudicator_authority",
+    "causal_truth_from_agreement",
+    "probability_from_source_count",
+    "universal_sensor_independence",
+    "one_best_evidence_fusion_method"
+  ],
+  "required_controls": [
+    "unresolved_conflict_without_route",
+    "independent_adjudication_resolution",
+    "raw_evidence_and_parent_preservation",
+    "member_permutation_invariance",
+    "member_as_adjudicator_rejection",
+    "one_sided_member_rejection",
+    "unknown_resolution_route_rejection"
+  ]
+}

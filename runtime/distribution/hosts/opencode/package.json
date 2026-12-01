@@ -1,0 +1,11 @@
+{
+  "name": "opencode-plugin-pie-host",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode host plugin for the PIE development-assistant runtime: bounded cell routing, hook dispatch and the active-cell boundary gate.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.ts"
+  }
+}

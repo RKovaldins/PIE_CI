@@ -1,0 +1,70 @@
+{
+  "schema": "pie_same_same_space_core_update_package_v0_1",
+  "candidate_name": "same_same_space_null_hessian_compare_object",
+  "status": "SUBMIT_TO_CORE_AUDIT",
+  "prior_core_version": "TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE",
+  "operator_surface": "PIEMainOperatorV11",
+  "causal_history_mode": "system_necessary_compare_space_refinement",
+  "stages": [
+    {
+      "stage": "SameSameAdmission",
+      "equation": "Adm_same(i,j)=1 iff exists X_common,iota_i,iota_j,T_j_to_i,Q_align,N_read such that both partners admit one lawful readable chart",
+      "meaning": "same-same space is the admitted common readable chart, not yet a class verdict"
+    },
+    {
+      "stage": "NullScreenedReadability",
+      "equation": "Z_i = alpha(N_read(Q_align iota_i(T_i))), Z_j = alpha(N_read(Q_align T_j_to_i iota_j(T_j)))",
+      "meaning": "different theories become comparable only after null-screened readable-face selection"
+    },
+    {
+      "stage": "SameSameDebt",
+      "equation": "S_same^(ij) = (X_common,iota_i,iota_j,T_j_to_i,Q_align,N_read,Z_i,Z_j,Delta_ij,rho_ij,nu_ij,W_ij)",
+      "meaning": "the real compare object is the same-same space carrying readable overlap, unresolved residue, and non-comparability"
+    },
+    {
+      "stage": "SecondOrderFace",
+      "equation": "DeltaH_same^(ij) = CompareRecoverably(nabla^2 S_i, nabla^2 S_j ; S_same^(ij))",
+      "meaning": "second-order Hessian comparison is lawful only as a descendant face of the same-same object"
+    },
+    {
+      "stage": "ClassDecision",
+      "equation": "T_i sim_F T_j only after (epsilon_rec <= epsilon_R) and (I_i|F = I_j|F) and (||DeltaH_same^(ij)|| <= tau_H) and (nu_ij carried explicitly)",
+      "meaning": "class promotion descends after same-same admission, null screening, recoverability, ancestry, and Hessian audit"
+    }
+  ],
+  "package_rules": [
+    {
+      "label": "SameSameBeforeClass",
+      "equation": "Class_ij descends only after S_same^(ij) is admitted",
+      "meaning": "pair classification is illegal before the same-same space exists"
+    },
+    {
+      "label": "NullBeforeHessian",
+      "equation": "DeltaH_same^(ij) descends only on the null-screened readable face",
+      "meaning": "raw theory coordinates are not comparable; readability null selects the lawful compare face"
+    },
+    {
+      "label": "PartialReconcilersAreEdges",
+      "equation": "B : R_ij => R'_ij, not B in competitor_nodes",
+      "meaning": "braneworlds, EFT, Petz, RG, behavioral systems act as debt-transforming edge operators rather than baseline ontology packets"
+    },
+    {
+      "label": "AncestryVeto",
+      "equation": "AncestryViolation_ij = 1 => FakeClassLeap_ij = 1",
+      "meaning": "anomaly/symmetry/topology mismatch vetoes class promotion even when readable response looks similar"
+    },
+    {
+      "label": "FunctionTypedImports",
+      "equation": "ImportRole_k in {baseline_anchor, exact_equivalence_control, partial_reconciler, hessian_hinge, primitive_challenger, ancestry_guardian}",
+      "meaning": "imports are classified by tournament function rather than academic discipline"
+    }
+  ],
+  "new_parent_candidate": "M_star^(v0_18) = (Adm,R_proj,N_read,Split,C_ab,S_same^(ab),D_ab,D_ab^(2),Close/Carry,Reseed)",
+  "audit_question": "Can the cross-domain parent object lawfully refine comparator debt into a same-same compare space whose null-screened readable face is the only admissible seat for second-order Hessian equivalence?",
+  "mechanism_claim": {
+    "compare_object": "S_same^(ij)",
+    "null_role": "select lawful readable overlap and preserve unreadable remainder as residue rather than erasure",
+    "hessian_role": "measure second-order curvature discord only after same-same admission",
+    "classification_role": "descendant verdict, never primitive starting object"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "schema": "pie-risk-operational-invariant-pack-v0.3",
+  "pack_id": "controlled_access_service_v0_1",
+  "domain_binding": {
+    "domain_id": "controlled_access_service_example",
+    "domain_label": "generic controlled-access service",
+    "binding_note": "A nonnumeric replay domain for Cycle 0003 evidence admission."
+  },
+  "operational_invariants": [
+    {
+      "invariant_id": "authorized_access_enabled",
+      "statement": "The admitted authorization route must remain enabled while controlled access is offered.",
+      "scope": "access_control",
+      "metric": "authorization_enabled",
+      "comparator": "==",
+      "threshold": true,
+      "unit": "state",
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "second"},
+      "consequence": {
+        "end_state_id": "authorized_route_unavailable",
+        "description": "The declared controlled-access operation cannot be provided.",
+        "severity_ordinal": 4
+      },
+      "observables": ["authorization_state_signal"]
+    },
+    {
+      "invariant_id": "service_mode_supported",
+      "statement": "The active operating mode must remain serviceable.",
+      "scope": "service_operation",
+      "metric": "operating_mode",
+      "comparator": "==",
+      "threshold": "serviceable",
+      "unit": "mode",
+      "horizon": {"kind": "instantaneous", "value": 0, "unit": "second"},
+      "consequence": {
+        "end_state_id": "unsupported_operating_state",
+        "description": "The declared service operation is outside its supported state.",
+        "severity_ordinal": 3
+      },
+      "observables": ["operating_mode_signal"]
+    }
+  ],
+  "admitted_pressures": [
+    {
+      "pressure_id": "authorization_route_revocation",
+      "kind": "boolean_state_loss",
+      "target_metric": "authorization_enabled",
+      "affected_invariants": ["authorized_access_enabled"],
+      "description": "The admitted authorization route changes from enabled to disabled."
+    },
+    {
+      "pressure_id": "unsupported_mode_transition",
+      "kind": "categorical_state_transition",
+      "target_metric": "operating_mode",
+      "affected_invariants": ["service_mode_supported"],
+      "description": "The service enters a mode outside the declared serviceable state."
+    }
+  ],
+  "dependency_links": [],
+  "compound_pressures": [],
+  "risk_categories": [],
+  "likelihood_models": [],
+  "evidence_contract": {
+    "assessment_time": "2026-08-11T12:05:00+03:00",
+    "default_max_age_seconds": 900
+  },
+  "evidence_records": [
+    {
+      "evidence_id": "fresh_authorization_hold",
+      "invariant_id": "authorized_access_enabled",
+      "observable_id": "authorization_state_signal",
+      "observed_at": "2026-08-11T12:04:00+03:00",
+      "value": true,
+      "unit": "state",
+      "observation_scope": "access_control",
+      "source": {
+        "source_id": "access_monitor_a",
+        "original_record_id": "access-a-120400",
+        "capture_method": "direct_state_read",
+        "transformation_chain": ["decode_boolean_state"]
+      }
+    },
+    {
+      "evidence_id": "stale_authorization_breach",
+      "invariant_id": "authorized_access_enabled",
+      "observable_id": "authorization_state_signal",
+      "observed_at": "2026-08-11T10:00:00+03:00",
+      "value": false,
+      "unit": "state",
+      "observation_scope": "access_control",
+      "source": {
+        "source_id": "access_monitor_a",
+        "original_record_id": "access-a-100000",
+        "capture_method": "direct_state_read",
+        "transformation_chain": ["decode_boolean_state"]
+      }
+    },
+    {
+      "evidence_id": "fresh_mode_breach",
+      "invariant_id": "service_mode_supported",
+      "observable_id": "operating_mode_signal",
+      "observed_at": "2026-08-11T12:03:00+03:00",
+      "value": "degraded",
+      "unit": "mode",
+      "observation_scope": "service_operation",
+      "source": {
+        "source_id": "mode_monitor_b",
+        "original_record_id": "mode-b-120300",
+        "capture_method": "declared_mode_read",
+        "transformation_chain": ["normalize_mode_label"]
+      }
+    }
+  ]
+}

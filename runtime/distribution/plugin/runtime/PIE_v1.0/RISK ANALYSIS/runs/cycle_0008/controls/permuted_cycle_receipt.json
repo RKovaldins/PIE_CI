@@ -1,0 +1,91 @@
+{
+  "admitted_ancestor_count": 7,
+  "admitted_law_count": 10,
+  "admitted_phase_count": 4,
+  "carried_residue_codes": [
+    "causal_completeness_withheld",
+    "control_effectiveness_and_joint_likelihood_domain_bound",
+    "finite_termination_not_claimed",
+    "risk_enumeration_relative_to_admitted_routes",
+    "universal_probability_and_ranking_withheld"
+  ],
+  "combined_closure_status": "ACCEPTED_WITH_RESIDUE",
+  "compiled_replay_fixed_point": true,
+  "control_name": "cycle_order_permutation_control",
+  "cross_domain_witness_admitted": true,
+  "fatal_residue_codes": [],
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "runtime_cycle": {
+    "closure_signature": "F = RuntimeClosure(O_ring; I) ~= C o R o S o G",
+    "compile": {
+      "admitted_tools": [
+        "risk_analysis_self_description_v0_1"
+      ],
+      "executable_state": "risk_analysis_runtime_closure_self_description_v0_1",
+      "next_routes": [
+        "instantiate_feedback_cycle_graphs",
+        "seat_control_effectiveness_and_recovery_adapters",
+        "seat_common_cause_joint_likelihood_adapters",
+        "replay_self_description_against_new_domains_and_future_cycles"
+      ],
+      "typed_read": "realize the recovered structure as executable state and expose the next admissible routes"
+    },
+    "generate": {
+      "descendants": [
+        "risk_analysis_cycle_0001",
+        "risk_analysis_cycle_0002",
+        "risk_analysis_cycle_0003",
+        "risk_analysis_cycle_0004",
+        "risk_analysis_cycle_0005",
+        "risk_analysis_cycle_0006",
+        "risk_analysis_cycle_0007"
+      ],
+      "lawful_route": "risk_analysis_descendant_ledger_to_runtime_closure_self_description",
+      "state_signature": "risk_analysis_runtime_closure_self_description_v0_1",
+      "typed_read": "run the already-seated operator body under current invariants to produce lawful descendants"
+    },
+    "recover": {
+      "primitive_fiber_active": false,
+      "recovered_class": "risk_analysis_runtime_closure(551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446)",
+      "recovery_kind": "self_description_from_non_erasing_cycle_descendants",
+      "typed_read": "recover an upstream equivalence class from the sorted descendant field; if the primitive fiber is active, primitive-family machinery sits here as restricted recovery path"
+    },
+    "sort": {
+      "ancestry_edges": [
+        "theorem::evidence_as_non_creative_risk_readout_v0_1->theorem::likelihood_as_typed_non_erasing_calibration_family_v0_1",
+        "theorem::finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1->theorem::common_cause_ancestry_and_obstruction_to_default_factorization_v0_1",
+        "theorem::likelihood_as_typed_non_erasing_calibration_family_v0_1->theorem::recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+        "theorem::minimum_bedrock_for_universal_operational_risk_v0_1->theorem::evidence_as_non_creative_risk_readout_v0_1",
+        "theorem::recoverable_reconciliation_of_conflicting_operational_evidence_v0_1->theorem::finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+        "theorem::risk_as_recoverable_operational_invariant_violation_v0_1->theorem::minimum_bedrock_for_universal_operational_risk_v0_1"
+      ],
+      "carried_residue": [
+        "causal_completeness_withheld",
+        "control_effectiveness_and_joint_likelihood_domain_bound",
+        "finite_termination_not_claimed",
+        "risk_enumeration_relative_to_admitted_routes",
+        "universal_probability_and_ranking_withheld"
+      ],
+      "real_separators": [
+        "risk_as_recoverable_operational_invariant_violation_v0_1",
+        "minimum_bedrock_for_universal_operational_risk_v0_1",
+        "evidence_as_non_creative_risk_readout_v0_1",
+        "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+        "recoverable_reconciliation_of_conflicting_operational_evidence_v0_1",
+        "finite_set_operational_invariants_and_witnessed_risk_boundaries_v0_1",
+        "common_cause_ancestry_and_obstruction_to_default_factorization_v0_1"
+      ],
+      "same_operation_classes": [
+        "COMPILE",
+        "GENERATE",
+        "RECOVER",
+        "SORT"
+      ],
+      "typed_read": "identify same-operation classes while preserving real separators, ancestry edges, and carried residue"
+    },
+    "typed_read": "the floor is an explicit operator-owned runtime closure cycle over the existing ring"
+  },
+  "schema": "pie-risk-analysis-self-description-validation-receipt-v0.1",
+  "self_description_fixed_point": true,
+  "typed_reorganization_witness_admitted": true
+}

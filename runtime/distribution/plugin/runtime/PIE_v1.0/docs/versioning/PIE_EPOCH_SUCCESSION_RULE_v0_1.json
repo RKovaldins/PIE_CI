@@ -1,0 +1,15 @@
+{
+  "schema": "pie_epoch_succession_rule_v0_1",
+  "rule_name": "epoch_boundary_as_typed_successor_event",
+  "epoch_transition_law": "E_n -> E_(n+1) iff SuccOK(K_n, K_(n+1), R_n) = 1",
+  "receipt_object": "R_n = (K_n, rho_n, W_n, O_n, DeltaK_n)",
+  "child_construction": "K_(n+1) = Lift(K_n) oplus DeltaK_n",
+  "recoverability_condition": "Pi_n K_(n+1) = K_n on the prior admissible domain",
+  "minimum_requirements": [
+    "frozen parent core",
+    "pressure receipt",
+    "audited child core",
+    "recoverable promotion verdict"
+  ],
+  "non_equivalence": "epoch transition != mere file mutation"
+}

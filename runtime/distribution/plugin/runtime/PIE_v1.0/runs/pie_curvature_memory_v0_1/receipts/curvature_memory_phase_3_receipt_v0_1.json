@@ -1,0 +1,37 @@
+{
+  "schema": "pie_curvature_memory_phase_3_receipt_v0_1",
+  "generated_at": "2026-08-19T16:07:27.339116+00:00",
+  "mode": "SHADOW_WRITE",
+  "phase": "SHADOW_WRITE",
+  "chart_id": "epoch_13_curvature_memory_chart_v0_3",
+  "memory_ids": [
+    "memory_shadow_authority_resolution_v0_1",
+    "memory_shadow_consequence_scale_v0_1",
+    "memory_shadow_consequence_scale_shadow_pending_v0_1"
+  ],
+  "state_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\state\\curvature_memory_state_v0_1.json",
+  "live_state_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 13\\exports\\EPOCH_13_CURVATURE_MEMORY_LIVE_STATE_v0_1.json",
+  "shape_control": {
+    "same_rank_pairs": [
+      "memory_shadow_authority_resolution_v0_1::memory_shadow_consequence_scale_v0_1"
+    ],
+    "interface_separated_pairs": [
+      "memory_shadow_authority_resolution_v0_1::memory_shadow_consequence_scale_v0_1"
+    ],
+    "verdict": "EQUAL_RANK_INTERFACE_PASS"
+  },
+  "limits": {
+    "mode_bound": "SHADOW_WRITE",
+    "max_memory_count": 64,
+    "max_per_write_norm": 0.08,
+    "max_total_curvature_norm": 0.24,
+    "max_selection_influence": 0.2,
+    "ablation_supported": true
+  },
+  "frozen_parent": {
+    "state_hash": "35272b866911fa474dd8a62a7f06f27ec56f2c3f93a05b2f53b69fef77e7a520",
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\pie_curvature_memory_v0_1\\state\\curvature_memory_state_v0_1.json",
+    "reason": "phase_2_to_phase_3_bootstrap"
+  },
+  "verdict": "CURVATURE_MEMORY_PHASE_3_SHADOW_WRITE_SEATED"
+}

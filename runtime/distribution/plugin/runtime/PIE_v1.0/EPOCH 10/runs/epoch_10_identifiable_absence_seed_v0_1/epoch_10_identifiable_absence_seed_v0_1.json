@@ -1,0 +1,165 @@
+{
+  "schema": "epoch_10_identifiable_absence_seed_v0_1",
+  "date": "2026-08-07",
+  "status": "accept-internal-tool",
+  "candidate_epoch": 11,
+  "source_family": "identifiable_absence_from_epoch_10_pressure",
+  "sources": {
+    "pressure_note": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\notes\\EPOCH_10_TO_EPOCH_11_IDENTIFIABLE_ABSENCE_PRESSURE_v0_1.md",
+    "joint_collision": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_joint_parent_hessian_collision_v0_1\\epoch_10_joint_parent_hessian_collision_v0_1.json",
+    "theory_zoo_parent_hessian": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 10\\runs\\epoch_10_theory_zoo_parent_hessian_v0_1\\epoch_10_theory_zoo_parent_hessian_v0_1.json"
+  },
+  "epoch_boundary_read": {
+    "epoch_10_job": "seat shared hole geometry and preserve local null burdens",
+    "epoch_11_job": "collapse admissible filler class only when the hole becomes uniquely informative",
+    "verdict": "EPOCH_10_PRESSURE_FOR_EPOCH_11_SAVED_NOT_YET_OPENED"
+  },
+  "governing_operator": {
+    "name": "FillHole",
+    "signature": "FillHole({F_k,H_k,rho,K_zoo}) -> [R*_I] only when |A/~_I| = 1; otherwise Carry(A)",
+    "current_state": "not yet admitted as active epoch operator"
+  },
+  "shared_hole_geometry": {
+    "readable_coordinates": [
+      "joint_break_tool",
+      "single_axis_ordinary",
+      "parent_condition_required",
+      "future_distinction_rule",
+      "whole_family_recovery",
+      "scoped_parent_nonuniversal",
+      "external_witness_discipline",
+      "generator_unresolved"
+    ],
+    "discriminative_walls": [
+      "whole_family_recovery",
+      "future_distinction_rule",
+      "parent_condition_required",
+      "external_witness_discipline"
+    ],
+    "shared_structural_walls": [
+      "generator_unresolved",
+      "joint_break_tool",
+      "scoped_parent_nonuniversal",
+      "single_axis_ordinary"
+    ],
+    "wall_strengths": [
+      {
+        "coordinate": "whole_family_recovery",
+        "delta_abs": 0.8,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "future_distinction_rule",
+        "delta_abs": 0.4,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "parent_condition_required",
+        "delta_abs": 0.19999999999999996,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "external_witness_discipline",
+        "delta_abs": 0.09999999999999998,
+        "role": "discriminative"
+      },
+      {
+        "coordinate": "generator_unresolved",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "joint_break_tool",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "scoped_parent_nonuniversal",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      },
+      {
+        "coordinate": "single_axis_ordinary",
+        "delta_abs": 0.0,
+        "role": "shared-structural"
+      }
+    ],
+    "first_high_information_walls": [
+      "whole_family_recovery",
+      "future_distinction_rule"
+    ]
+  },
+  "local_null_walls": {
+    "shell": [
+      "owner_vocabulary_span",
+      "cross_sector_residue_required",
+      "civilization_transfer_route",
+      "absolute_kernel_owned"
+    ],
+    "folding": [
+      "trajectory_equivalence"
+    ]
+  },
+  "current_lane_read": {
+    "shell": {
+      "status": "OWNER_DESCRIPTION_EXTENDED_FERMI_TYPED_OWNER_STILL_OPEN",
+      "missing_local_filler_faces": [
+        "owner_vocabulary_span",
+        "cross_sector_residue_required",
+        "civilization_transfer_route",
+        "absolute_kernel_owned"
+      ]
+    },
+    "folding": {
+      "status": "MINIMAL_FUTURE_FAITHFULNESS_PARENT_J_SEATED_FOR_DECLARED_FOLDING_FAMILY",
+      "missing_local_filler_faces": [
+        "trajectory_equivalence"
+      ]
+    }
+  },
+  "zoo_context": {
+    "cluster_count": 2,
+    "strongest_mean_coords": [
+      {
+        "coordinate": "scope_locality",
+        "mean": 0.9770833333333333
+      },
+      {
+        "coordinate": "admissibility_gate",
+        "mean": 0.8402777777777778
+      },
+      {
+        "coordinate": "closure_gate",
+        "mean": 0.8395833333333332
+      },
+      {
+        "coordinate": "readout_face",
+        "mean": 0.6722222222222223
+      },
+      {
+        "coordinate": "boundary_condition",
+        "mean": 0.5868055555555556
+      },
+      {
+        "coordinate": "residue_carry",
+        "mean": 0.5416666666666666
+      }
+    ],
+    "singleton_cluster_read": "P_lambdacdm separated as readout-heavy effective closure while most of the zoo clustered on the parent-obstruction face"
+  },
+  "admissible_filler_read": {
+    "definition": "candidate fillers must reproduce earned walls, preserve lane-specific criterion, and preserve carried null residue",
+    "current_shell_state": "underdetermined by shared walls alone",
+    "current_folding_state": "scoped parent-form seated but not promoted beyond declared family",
+    "why_not_closed": [
+      "shared walls alone do not own shell-local civilization-transfer residue",
+      "BAO/kernel ownership remains a local shell burden",
+      "no candidate filler class has yet been deletion-stressed into uniqueness"
+    ]
+  },
+  "next_pressure": [
+    "build a boundary-information map by deleting one shared wall at a time and measuring admissible-class reopening",
+    "apply the same deletion map to shell-local null walls to see which local walls are actually load-bearing",
+    "test whether any candidate local owner survives round-trip regeneration of the hole that identified it"
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema": "epoch_8_folding_research_cycle_v0_1",
+  "epoch": 8,
+  "cycle": 6,
+  "generated_at": "2026-08-07T16:32:22.042125+00:00",
+  "subject": {
+    "id": "spontaneous_protein_folding",
+    "label": "Chemistry-statistics proposal for spontaneous protein folding"
+  },
+  "core_version": "TYPED_OPERATOR_RING_v0_26_EPOCH_7_TURTLE_INVARIANT_CANDIDATE",
+  "write_scope": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8",
+  "intake_status": "INGESTED",
+  "source_receipt": {
+    "attachment_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\intake\\RAW_INTAKE_v0_1.txt",
+    "attachment_sha256": "35975edfd4ea41abefd3212c6840d224324119fb08e884c6cc0bd4c42825a9a8",
+    "raw_copy": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\intake\\RAW_INTAKE_v0_1.txt",
+    "raw_copy_sha256": "35975edfd4ea41abefd3212c6840d224324119fb08e884c6cc0bd4c42825a9a8",
+    "proposal_copy": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\intake\\SOURCE_PROPOSAL_v0_1.md",
+    "proposal_copy_sha256": "96902b5f6404ecfbd72c93c0dbc8feabba43e77fa12f9d93695beda34214df9b",
+    "exact_attachment_recoverable": true
+  },
+  "packet": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\intake\\SPONTANEOUS_PROTEIN_FOLDING_THEORY_PACKET_v0_1.json",
+  "turtle_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\intake\\SPONTANEOUS_PROTEIN_FOLDING_TURTLE_AUDIT_v0_1.json",
+  "turtle_audit": {
+    "schema": "epoch_8_folding_turtle_audit_v0_1",
+    "Turtle_pack": {
+      "I_preserved": "the conditional future-trajectory distribution P(Gamma_F|X) at declared resolution",
+      "V_allowed": "transformations T proposed to preserve K and therefore preserve P(Gamma_F|X)",
+      "B_exclusion": "states or transforms producing a detectably different future-trajectory distribution",
+      "D_lawface": [
+        "sequence -> one structure",
+        "protein coordinates alone close the folding state",
+        "endpoint correlation establishes transition mechanism",
+        "H_SP is governing before invariance and deletion witnesses"
+      ],
+      "R_oldface": "successful endpoint or restricted-domain predictions remain recoverable as descendant faces under their original conditions"
+    },
+    "candidate_law_face": "H_SP: P(Gamma_F|X) approximately equals P(Gamma_F|N,P_int(X))",
+    "candidate_status": "ACTIVE_TEST_CANDIDATE_NOT_GOVERNING_INVARIANT",
+    "lawful_transform_test": "K(Tx)=K(x) implies P(Gamma_F|Tx)=P(Gamma_F|x)",
+    "deletion_test": "deleting an essential component of K must restore predictive residue",
+    "recovery_test": "a deeper descriptor must recover any old successful law on its old domain",
+    "execution_status": "TYPED_NOT_EXECUTED_NO_TRAJECTORY_WITNESS"
+  },
+  "operator_use": {
+    "source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+    "typed_incident": {
+      "source_condition": "user supplied an Epoch 8 research proposal",
+      "payload_exact": "stochastic chemistry-statistics hypothesis for spontaneous protein folding",
+      "transport_route": "raw intake -> recoverable theory packet -> turtle audit -> witness gate",
+      "witness": "35975edfd4ea41abefd3212c6840d224324119fb08e884c6cc0bd4c42825a9a8",
+      "residue": "typed empirical trajectory witness not yet supplied"
+    },
+    "selection": {
+      "host_signature": {
+        "resident_tokens": [
+          "turtle_core",
+          "research_tool",
+          "protein_folding",
+          "committor"
+        ],
+        "cached_routes": [
+          "theory_intake",
+          "carry_residue",
+          "monitor",
+          "constraint_yield"
+        ],
+        "blocked_guarantees": [
+          "endpoint_correlation_is_mechanism",
+          "coordinates_alone_close_system"
+        ]
+      },
+      "selection_key": [
+        "user supplied an Epoch 8 research proposal",
+        "raw intake -> recoverable theory packet -> turtle audit -> witness gate",
+        "stochastic chemistry-statistics hypothesis for spontaneous protein folding"
+      ],
+      "teleology_free": true
+    },
+    "no_teleology": true,
+    "faithful_transport": true,
+    "domain_gate": {
+      "status": "EXTERNAL_RESIDUE",
+      "reason": "claim is compatible but not yet uniquely operational"
+    }
+  },
+  "evidence": {
+    "provided": false,
+    "typed_witness": false,
+    "missing_fields": [
+      "admissible_transformations",
+      "committor_target_available",
+      "descriptor_implementations",
+      "holdout_protocol",
+      "source_receipts",
+      "state_fields",
+      "trajectory_data_available"
+    ],
+    "evidence_copy": null
+  },
+  "comparison_gate": {
+    "status": "TURTLE_LAW_BREAK_PLAYGROUND_EXECUTED",
+    "label_transform_executed": true,
+    "physical_transform_bound": true,
+    "demotion_executed": true,
+    "recovery_executed": true,
+    "core_update_authored": false,
+    "theory_tournament_executed": false
+  },
+  "diagnostic": {
+    "source_tool": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_5_constraint_yield_diagnostic_v0_1.py",
+    "historical_inherited_execution": {
+      "executed": true,
+      "schema": "constraint_yield_diagnostic_v0_1",
+      "definitions": {
+        "machinery_proxy": "M_t=\\#\\{\\text{canonical seated objects}\\}",
+        "weighted_open_proxy": "A_t=\\sum_i w_i\\mathbf{1}_{O_i\\text{ open}}",
+        "constraint_yield": "Y_{a\\to b}=-\\frac{\\log(A_b/A_a)}{M_b-M_a}",
+        "branching_beta_raw": "\\beta_{\\rm raw}=\\frac{\\#\\{\\text{new open obligations}\\}}{\\#\\{\\text{resolved open obligations}\\}}",
+        "branching_beta_weighted": "\\beta_{\\rm wt}=\\frac{\\sum w(\\text{new open})}{\\sum w(\\text{resolved open})}"
+      },
+      "diagnosis": {
+        "gravity_regime": "machinery_growth_without_new_constraint",
+        "last_constraint_yield": -0.0,
+        "last_raw_beta": 1.5,
+        "last_weighted_beta": 1.0,
+        "read": "the gravity branch is no longer exploding into uncontrolled generic wounds; it is refining into smaller typed wounds. But the last step mostly reorganized the remaining freedom rather than shrinking it.",
+        "best_next_move": "execute a survey-side gravity readout on the S8 observed branch; more symbolic splitting is unlikely to reduce freedom further"
+      },
+      "source_tool": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_epoch_5_constraint_yield_diagnostic_v0_1.py"
+    },
+    "local": {
+      "definitions": {
+        "machinery_proxy": "M_t=count of distinct executed research-tool operations",
+        "weighted_open_proxy": "A_t=count of open typed obligations; all initial weights equal one",
+        "constraint_yield": "Y=-log(A_b/A_a)/(M_b-M_a)",
+        "branching_beta": "beta=new open obligations/resolved open obligations"
+      },
+      "machinery_count": 51,
+      "machinery_objects": [
+        "promoted_core_verified",
+        "inherited_tool_inventory_built",
+        "raw_intake_preserved",
+        "theory_packet_generated",
+        "turtle_audit_generated",
+        "typed_incident_selected",
+        "faithful_transport_checked",
+        "residue_partitioned",
+        "constraint_yield_diagnostic_executed",
+        "basin_monitor_executed",
+        "primary_literature_grounded",
+        "commitment_vs_full_trajectory_split_typed",
+        "dynamic_state_gap_typed",
+        "mechanism_lanes_formed",
+        "trajectory_witnesses_identified",
+        "H_SP_law_face_split",
+        "verified_trajectory_bound",
+        "rmsd_basin_cores_fixed_before_fit",
+        "next_core_outcome_proxy_typed",
+        "transition_episode_holdout_active",
+        "spatial_polarity_field_operationalized",
+        "contact_topology_field_operationalized",
+        "history_lift_operationalized",
+        "paired_episode_bootstrap_active",
+        "turtle_deletion_witness_executed",
+        "explicit_solvent_ensemble_bound",
+        "independent_trajectory_holdout_active",
+        "physical_frame_cadence_recovered",
+        "destination_and_timing_targets_split",
+        "hydration_shell_state_operationalized",
+        "hydration_persistence_operationalized",
+        "protein_history_operationalized_100_to_1000_ps",
+        "solvent_and_history_deletions_executed",
+        "trajectory_cluster_bootstrap_executed",
+        "friction_kernel_identifiability_gate_applied",
+        "author_processed_kernel_bound",
+        "author_md_msd_bound",
+        "author_gle_msd_bound",
+        "hierarchy_exponent_recomputed",
+        "markovian_memory_deletion_executed",
+        "hierarchy_recovery_executed",
+        "component_time_window_deletions_executed",
+        "subresolution_face_typed_inferred",
+        "turtle_class_explicitly_instantiated",
+        "six_label_permutations_executed",
+        "observable_preservation_checked",
+        "component_deletion_boundary_carried",
+        "same_protein_ph_transform_bound",
+        "sequence_only_law_demoted",
+        "conditioned_memory_law_recovered",
+        "landscape_friction_shorthand_corrected"
+      ],
+      "live_obligation_count": 6,
+      "weighted_open_proxy": 6,
+      "live_obligations": [
+        "4.9 ns component structural origin unresolved",
+        "63 ns component structural origin unresolved",
+        "slow component salt-bridge attribution not exclusive",
+        "matched raw alpha3D trajectories unavailable",
+        "single-interaction selective perturbation not executed",
+        "cross-protein recovery not executed"
+      ],
+      "delta_machinery": 8,
+      "resolved_obligations": 6,
+      "new_obligations": 6,
+      "constraint_yield": -0.0,
+      "branching_beta": 1.0,
+      "regime": "TRANSITION_MEASURED"
+    }
+  },
+  "monitor": {
+    "source_tool": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cycle_11_basin_monitor_v0_1.py",
+    "inherited_functions_used": [
+      "ratio_count",
+      "phase_totals"
+    ],
+    "phases": {
+      "evidence_binding": {
+        "count": 3,
+        "total": 3,
+        "score": 1.0,
+        "flags": {
+          "paper_hash": true,
+          "cycle5_bound": true,
+          "turtle_core_bound": true
+        }
+      },
+      "label_law_break": {
+        "count": 5,
+        "total": 5,
+        "score": 1.0,
+        "flags": {
+          "all_permutations": true,
+          "all_preserve_observables": true,
+          "five_break_mapping": true,
+          "boundary_nonzero": true,
+          "demoted": true
+        }
+      },
+      "physical_law_break_recovery": {
+        "count": 6,
+        "total": 6,
+        "score": 1.0,
+        "flags": {
+          "same_sequence": true,
+          "coordinate_quality_preserved": true,
+          "memory_break": true,
+          "friction_break": true,
+          "demotion": true,
+          "recovery": true
+        }
+      },
+      "closure": {
+        "count": 2,
+        "total": 4,
+        "score": 0.5,
+        "flags": {
+          "limits_carried": true,
+          "no_core_update": true,
+          "internal_open_empty": false,
+          "epoch_close": false
+        }
+      }
+    },
+    "combined": {
+      "count": 16,
+      "total": 18,
+      "score": 0.8888888888888888
+    },
+    "monitor_state": "KEEP_ITERATING",
+    "reason": "internal-open residue still blocks closure"
+  },
+  "closure": {
+    "epoch_close": false,
+    "reason": "internal-open residue still blocks closure",
+    "partition": {
+      "internal_open": [
+        "4.9 ns component structural origin unresolved",
+        "63 ns component structural origin unresolved",
+        "slow component salt-bridge attribution not exclusive",
+        "matched raw alpha3D trajectories unavailable",
+        "single-interaction selective perturbation not executed",
+        "cross-protein recovery not executed"
+      ],
+      "external_pressure": [
+        "matched selective residue or interaction perturbations with re-extracted component kernels"
+      ],
+      "next_seed": [
+        "build a perturbation matrix that assigns structural observables to individual friction components"
+      ]
+    }
+  },
+  "next_pressure": [
+    "build a perturbation matrix that assigns structural observables to individual friction components"
+  ],
+  "no_system_update_authored": true,
+  "cycle_6_research": {
+    "packet": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 8\\lanes\\spontaneous_protein_folding_v0_1\\research\\cycle_0006\\epoch_8_folding_cycle_6_turtle_law_break_playground_v0_1.json",
+    "direct_result": {
+      "label_break": "All 6 structural-label permutations preserve the Cycle 5 observables exactly, while 5 change the claimed mapping; the mapping is demoted.",
+      "physical_break": "At fixed alpha3D sequence and admissible Q, pH 7 to 2 shortens memory from 3.40 to 0.07 us and lowers total friction about 23x.",
+      "recovery": "The neutral hierarchy recovers only after neutral protonation and the salt-bridge-rich interaction network are restored as conditions.",
+      "corrected_law": "The landscape sets equilibrium weights; the landscape and interaction-conditioned friction kernel jointly determine kinetics."
+    },
+    "intuitive_result": {
+      "read": "The law-breaker strips nouns off an explanation until only distinctions that alter an observable remain. 'Local', 'intermediate', and 'collective' were removable nouns.",
+      "discipline": "A structural name earns a seat only when a selective physical perturbation changes its claimed kinetic component and the old behavior returns when the old condition returns."
+    },
+    "law_break_catalog": [
+      {
+        "law_face": "clock-to-structure mapping",
+        "verdict": "DEMOTED_UNRECOVERED_EXCEPT_PARTIAL_SLOW_FACE",
+        "recovery_required": "selective perturbations and structural observables that separately identify all three Cycle 5 components"
+      },
+      {
+        "law_face": "sequence fixes memory hierarchy",
+        "verdict": "DEMOTED_AND_RECOVERED_AS_CONDITIONED_FACE",
+        "recovered_as": "the projected friction kernel is conditioned by sequence, reaction coordinate, thermodynamic environment, protonation, and the internal interaction network"
+      },
+      {
+        "law_face": "landscape where / friction how strict split",
+        "verdict": "STRICT_FACE_DEMOTED_CONDITIONAL_FACE_RECOVERED",
+        "recovered_as": "the landscape sets equilibrium weights; landscape and friction jointly determine folding kinetics"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "same_same_grid_forcing_map_refinement_return_v0_1",
+  "pile_id": "same_same_coordinate_grid_v0_1",
+  "completed_layer": "EXISTING_PILE_SPECIFICATION_REFINEMENT",
+  "parent_archive": "evidence/refinement_0001/PARENT_ARTIFACTS_v0_1.json",
+  "changes": {
+    "preserved_original_residents": 6,
+    "preserved_original_hyperedges": 4,
+    "resident_added": "K_forcing",
+    "hyperedges_added": [
+      "E_force",
+      "E_composition"
+    ],
+    "hyperedge_extended": "E_reuse",
+    "sources": 31,
+    "residents": 7,
+    "hyperedges": 6,
+    "forcing_specification": "FORCING_MAP_SPEC_v0_1.md",
+    "origin_vs_runtime": "G_min -> tool/composition -> cache; current obligation -> recover cached conditions/forcing trace -> known realization.",
+    "grid_role": "Locate comparable conditions/traces/composition interfaces through witnessed coordinates and ancestry; retrieval is not the forcing decision.",
+    "missing_branch": "Locate missing trace, composition interface or realization before using construction machinery."
+  },
+  "verification": {
+    "ratio_generation": 5,
+    "ratio_specification": "VALID",
+    "source_integrity": "VALID",
+    "source_hash_failures": 0,
+    "parent_archive_hash_failures": 0,
+    "parent_artifacts": 10,
+    "solver": {
+      "role": "DOMAIN_PIE_SOLVER",
+      "item_index": 50,
+      "revision": 1,
+      "check_count": 22,
+      "satisfiable": true,
+      "parent_digest": "037f5de07dabaaf976853de90c5b12708d0d162c5807807c0a171d6d6a1cdac0",
+      "current_digest": "c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+      "replay": "SOLVER_REPLAY_v0_1.py",
+      "replay_sha256": "acd8e3fbacd223ce08c538d4ecead9da586b09bc20ff4b9ce6c58bbf22afc306",
+      "result": "evidence/refinement_0001/SOLVER_RESULT_v0_1.json",
+      "scope": "TRANSLATED_SPECIFICATION_AND_FINITE_ARITY_DIAGNOSTIC_NOT_RUNTIME_CERTIFICATION"
+    },
+    "historical_inventory_and_runtime_diagnostics": "RETAINED_NOT_REEXECUTED",
+    "registry_change": "Only this pile's entry/source IDs regenerated; no other pile executed."
+  },
+  "route_residue": "PIEHost admitted six requested files but retained under_specified/ACTUATION_REFUSED; the existing Ratio Construendi compiler and exact solver API carried the bounded refinement. No dispatch success invented.",
+  "residue": [
+    "Forcing-map runtime and populated necessity traces not implemented.",
+    "Global grid/metric and cross-chart transports remain unconstructed.",
+    "The known minimal tool basis remains the user-admitted premise, not a newly exhaustive enumeration.",
+    "Fresh incremental atlas module-import ancestry gap remains as previously witnessed."
+  ],
+  "no_plugin_runtime_or_core_promotion": true,
+  "host_return": {
+    "verdict": "REOPEN_CURRENT",
+    "receipt": "PIE_RETURN_v0_1.json",
+    "reason": "The compact tool return supplied no explanation; no reason is inferred here.",
+    "boundary": "Specification/compiler/check results above are retained, but a PIEHost close was not obtained. No child, reroute, promotion or plugin repair was executed after this return."
+  },
+  "stopping_boundary": "Pile refined. Record implementation pressure; do not execute the child."
+}

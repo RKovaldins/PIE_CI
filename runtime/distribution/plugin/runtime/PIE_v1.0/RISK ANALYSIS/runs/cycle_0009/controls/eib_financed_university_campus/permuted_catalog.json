@@ -1,0 +1,2012 @@
+{
+  "carried_residue": [
+    {
+      "code": "domain_inputs_unseated",
+      "count": 10
+    },
+    {
+      "code": "live_evidence_unseated"
+    },
+    {
+      "code": "likelihood_and_global_ranking_withheld"
+    },
+    {
+      "code": "control_effectiveness_unseated"
+    },
+    {
+      "code": "pressure_and_causal_completeness_relative_to_declared_pack"
+    }
+  ],
+  "catalog_id": "risk_catalog__eib_financed_university_campus_v0_1",
+  "common_cause_bundles": [
+    {
+      "cause_id": "promoter_capacity_and_governance_shortfall",
+      "descendant_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "governance_reporting_or_capacity_failure",
+        "procurement_noncompliance_or_challenge",
+        "stakeholder_opposition_or_rights_harm"
+      ],
+      "descendant_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error",
+        "risk__campus_operations_and_affected_people_protected__stakeholder_opposition_or_rights_harm",
+        "risk__conditions_for_signature_and_disbursement_satisfied__governance_reporting_or_capacity_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__governance_reporting_or_capacity_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__procurement_noncompliance_or_challenge",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__stakeholder_opposition_or_rights_harm",
+        "risk__environmental_social_and_permit_gates_satisfied__stakeholder_opposition_or_rights_harm",
+        "risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error",
+        "risk__procurement_remains_lawful_competitive_and_project_eligible__governance_reporting_or_capacity_failure",
+        "risk__procurement_remains_lawful_competitive_and_project_eligible__procurement_noncompliance_or_challenge",
+        "risk__project_remains_eib_eligible_and_contract_aligned__governance_reporting_or_capacity_failure"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    },
+    {
+      "cause_id": "weak_front_end_definition_and_due_diligence",
+      "descendant_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "design_coordination_or_change_failure",
+        "finance_contract_condition_failure",
+        "incomplete_site_due_diligence",
+        "permit_or_eia_gate_delay"
+      ],
+      "descendant_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error",
+        "risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure",
+        "risk__campus_function_safety_accessibility_and_quality_met__incomplete_site_due_diligence",
+        "risk__conditions_for_signature_and_disbursement_satisfied__finance_contract_condition_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__incomplete_site_due_diligence",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__permit_or_eia_gate_delay",
+        "risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure",
+        "risk__environmental_social_and_permit_gates_satisfied__incomplete_site_due_diligence",
+        "risk__environmental_social_and_permit_gates_satisfied__permit_or_eia_gate_delay",
+        "risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error",
+        "risk__funding_and_liquidity_cover_authorized_project__finance_contract_condition_failure",
+        "risk__funding_and_liquidity_cover_authorized_project__incomplete_site_due_diligence",
+        "risk__project_remains_eib_eligible_and_contract_aligned__finance_contract_condition_failure"
+      ],
+      "factorization_state": "WITHHELD_SHARED_ANCESTOR",
+      "joint_likelihood_state": "UNSEATED_COMMON_CAUSE_JOINT_MODEL_REQUIRED"
+    }
+  ],
+  "control_assessments": [
+    {
+      "control_id": "eib_compliant_procurement_assurance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "contractor_or_supplier_failure",
+        "procurement_noncompliance_or_challenge"
+      ],
+      "target_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__contractor_or_supplier_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__contractor_or_supplier_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__procurement_noncompliance_or_challenge",
+        "risk__funding_and_liquidity_cover_authorized_project__contractor_or_supplier_failure",
+        "risk__procurement_remains_lawful_competitive_and_project_eligible__procurement_noncompliance_or_challenge"
+      ]
+    },
+    {
+      "control_id": "independent_design_review_and_commissioning",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "design_coordination_or_change_failure",
+        "energy_or_climate_design_noncompliance"
+      ],
+      "target_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure",
+        "risk__campus_function_safety_accessibility_and_quality_met__energy_or_climate_design_noncompliance",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure",
+        "risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure",
+        "risk__energy_climate_and_indoor_environment_requirements_met__energy_or_climate_design_noncompliance"
+      ]
+    },
+    {
+      "control_id": "integrated_cost_schedule_risk_and_change_control",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "cost_inflation_scope_growth_or_estimate_error",
+        "design_coordination_or_change_failure"
+      ],
+      "target_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error",
+        "risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure",
+        "risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure",
+        "risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error"
+      ]
+    },
+    {
+      "control_id": "project_management_unit_and_governance",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "finance_contract_condition_failure",
+        "governance_reporting_or_capacity_failure"
+      ],
+      "target_risk_ids": [
+        "risk__conditions_for_signature_and_disbursement_satisfied__finance_contract_condition_failure",
+        "risk__conditions_for_signature_and_disbursement_satisfied__governance_reporting_or_capacity_failure",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__governance_reporting_or_capacity_failure",
+        "risk__funding_and_liquidity_cover_authorized_project__finance_contract_condition_failure",
+        "risk__procurement_remains_lawful_competitive_and_project_eligible__governance_reporting_or_capacity_failure",
+        "risk__project_remains_eib_eligible_and_contract_aligned__finance_contract_condition_failure",
+        "risk__project_remains_eib_eligible_and_contract_aligned__governance_reporting_or_capacity_failure"
+      ]
+    },
+    {
+      "control_id": "site_es_and_permit_due_diligence",
+      "effectiveness_state": "UNSEATED",
+      "target_pressure_ids": [
+        "incomplete_site_due_diligence",
+        "permit_or_eia_gate_delay",
+        "stakeholder_opposition_or_rights_harm"
+      ],
+      "target_risk_ids": [
+        "risk__campus_function_safety_accessibility_and_quality_met__incomplete_site_due_diligence",
+        "risk__campus_operations_and_affected_people_protected__stakeholder_opposition_or_rights_harm",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__incomplete_site_due_diligence",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__permit_or_eia_gate_delay",
+        "risk__cost_schedule_scope_and_change_control_remain_coherent__stakeholder_opposition_or_rights_harm",
+        "risk__environmental_social_and_permit_gates_satisfied__incomplete_site_due_diligence",
+        "risk__environmental_social_and_permit_gates_satisfied__permit_or_eia_gate_delay",
+        "risk__environmental_social_and_permit_gates_satisfied__stakeholder_opposition_or_rights_harm",
+        "risk__funding_and_liquidity_cover_authorized_project__incomplete_site_due_diligence"
+      ]
+    }
+  ],
+  "domain_binding": {
+    "domain_id": "eib_financed_university_campus",
+    "domain_label": "construction of a university campus using European Investment Bank financing",
+    "mission_type": "multi-year public infrastructure financing, design, procurement, construction, commissioning, and repayment"
+  },
+  "domain_boundary": {
+    "completeness": "DECLARED_PROJECT_LIFECYCLE_HAZARDS_ONLY",
+    "finance_boundary": "the executed EIB finance contract and appraisal conditions govern; public EIB material cannot predict project-specific terms",
+    "legal_boundary": "EU directives require national implementation and project-specific screening; competent legal, procurement, technical, and environmental advice remains required",
+    "use_gate": "all REQUIRED_UNSEATED inputs must be resolved before investment or procurement decisions"
+  },
+  "evidence_policy": {
+    "required_channels": [
+      "finance contract condition register",
+      "cost and schedule baseline",
+      "procurement plan and audit trail",
+      "permit and EIA register",
+      "environmental and social action plan",
+      "design review and commissioning records",
+      "risk and change register",
+      "stakeholder and grievance log"
+    ],
+    "rule": "actual appraisal, contract, national law, surveys, and project records must replace the unseated inputs",
+    "state": "DESIGN_TIME_NO_PROJECT_SPECIFIC_EVIDENCE"
+  },
+  "fatal_residue": [],
+  "invariant_count": 9,
+  "likelihood_policy": {
+    "global_ranking": "WITHHELD",
+    "rule": "cost and schedule probability, contractor default, and control effectiveness require declared models and project data",
+    "state": "UNSEATED_UNTIL_PROJECT_BASELINE_AND_REFERENCE_DATA"
+  },
+  "owner_class_digest": "551a946d73018c0792c61b0d3c0063b72c223e33f0b3b89ae8da26c4871ee446",
+  "owner_theorem_id": "universal_risk_analysis_as_recoverable_runtime_closure_v0_1",
+  "pressure_count": 12,
+  "required_input_count": 10,
+  "risks": [
+    {
+      "ancestry_edges": [
+        "invariant::campus_function_safety_accessibility_and_quality_met->risk::risk__campus_function_safety_accessibility_and_quality_met__contractor_or_supplier_failure",
+        "pressure::contractor_or_supplier_failure->risk::risk__campus_function_safety_accessibility_and_quality_met__contractor_or_supplier_failure"
+      ],
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "capacity shortage",
+        "critical equipment delay",
+        "insolvency",
+        "quality failure",
+        "replacement procurement"
+      ],
+      "health_or_mission_effects": [
+        "cost escalation",
+        "defects",
+        "delay",
+        "incomplete commissioning",
+        "work stoppage"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b2b1a6176ae7d4765ccf4c8800da520de56e2e1f3d01ed96657b1dd2559abf6a",
+      "parent_invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "pressure_id": "contractor_or_supplier_failure",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__campus_function_safety_accessibility_and_quality_met__contractor_or_supplier_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_function_safety_accessibility_and_quality_met->risk::risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error",
+        "pressure::cost_inflation_scope_growth_or_estimate_error->risk::risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error"
+      ],
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contingency depletion",
+        "tender prices exceed budget",
+        "value engineering removes required function",
+        "variation accumulation"
+      ],
+      "health_or_mission_effects": [
+        "additional borrowing",
+        "delayed completion",
+        "funding gap",
+        "unsafe or underperforming scope"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b2b1a6176ae7d4765ccf4c8800da520de56e2e1f3d01ed96657b1dd2559abf6a",
+      "parent_invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "pressure_id": "cost_inflation_scope_growth_or_estimate_error",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__campus_function_safety_accessibility_and_quality_met__cost_inflation_scope_growth_or_estimate_error",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_function_safety_accessibility_and_quality_met->risk::risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure",
+        "pressure::design_coordination_or_change_failure->risk::risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure"
+      ],
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "clash",
+        "late redesign",
+        "noncompliant detail",
+        "omitted interface",
+        "unapproved substitution"
+      ],
+      "health_or_mission_effects": [
+        "delay",
+        "energy noncompliance",
+        "operational dysfunction",
+        "rework",
+        "unsafe asset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b2b1a6176ae7d4765ccf4c8800da520de56e2e1f3d01ed96657b1dd2559abf6a",
+      "parent_invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "pressure_id": "design_coordination_or_change_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__campus_function_safety_accessibility_and_quality_met__design_coordination_or_change_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_project_cycle",
+        "eu_epbd_2024"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_function_safety_accessibility_and_quality_met->risk::risk__campus_function_safety_accessibility_and_quality_met__energy_or_climate_design_noncompliance",
+        "pressure::energy_or_climate_design_noncompliance->risk::risk__campus_function_safety_accessibility_and_quality_met__energy_or_climate_design_noncompliance"
+      ],
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed commissioning",
+        "failed compliance calculation",
+        "transposition change",
+        "unmodeled physical climate risk"
+      ],
+      "health_or_mission_effects": [
+        "high operating cost",
+        "permit or certification failure",
+        "poor indoor environment",
+        "stranded or prematurely obsolete asset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b2b1a6176ae7d4765ccf4c8800da520de56e2e1f3d01ed96657b1dd2559abf6a",
+      "parent_invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "pressure_id": "energy_or_climate_design_noncompliance",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__campus_function_safety_accessibility_and_quality_met__energy_or_climate_design_noncompliance",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eib_project_cycle",
+        "eu_epbd_2024"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_function_safety_accessibility_and_quality_met->risk::risk__campus_function_safety_accessibility_and_quality_met__incomplete_site_due_diligence",
+        "pressure::incomplete_site_due_diligence->risk::risk__campus_function_safety_accessibility_and_quality_met__incomplete_site_due_diligence"
+      ],
+      "consequence": {
+        "description": "the asset cannot lawfully or effectively support its intended users and activities",
+        "end_state_id": "campus_unfit_unsafe_or_uncommissionable"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "land dispute",
+        "permit change",
+        "redesign",
+        "remediation",
+        "unforeseen ground condition",
+        "utility relocation"
+      ],
+      "health_or_mission_effects": [
+        "cost overrun",
+        "environmental liability",
+        "multi-contract delay",
+        "scope reduction"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "b2b1a6176ae7d4765ccf4c8800da520de56e2e1f3d01ed96657b1dd2559abf6a",
+      "parent_invariant_id": "campus_function_safety_accessibility_and_quality_met",
+      "pressure_id": "incomplete_site_due_diligence",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__campus_function_safety_accessibility_and_quality_met__incomplete_site_due_diligence",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "approved_technical_acceptance_criteria",
+        "target_input_id": "technical_brief_and_performance_requirements",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_operations_and_affected_people_protected->risk::risk__campus_operations_and_affected_people_protected__construction_safety_or_labour_failure",
+        "pressure::construction_safety_or_labour_failure->risk::risk__campus_operations_and_affected_people_protected__construction_safety_or_labour_failure"
+      ],
+      "consequence": {
+        "description": "workers or affected people are harmed and project continuity or legitimacy fails",
+        "end_state_id": "injury_disruption_rights_harm_or_social_opposition"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "labour-rights breach",
+        "public interface",
+        "stop-work order",
+        "unsafe excavation or lifting",
+        "worker injury"
+      ],
+      "health_or_mission_effects": [
+        "injury or fatality",
+        "legal enforcement",
+        "schedule and reputation loss",
+        "social harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "618670994cde7b7b1ad01fa055fa2fd84d08e7aeba99e20e224b663186b4e40c",
+      "parent_invariant_id": "campus_operations_and_affected_people_protected",
+      "pressure_id": "construction_safety_or_labour_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "environmental_social_and_eia_determination",
+        "stakeholder_and_campus_continuity_plan"
+      ],
+      "risk_id": "risk__campus_operations_and_affected_people_protected__construction_safety_or_labour_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_operations_and_affected_people_protected->risk::risk__campus_operations_and_affected_people_protected__existing_campus_operations_disruption",
+        "pressure::existing_campus_operations_disruption->risk::risk__campus_operations_and_affected_people_protected__existing_campus_operations_disruption"
+      ],
+      "consequence": {
+        "description": "workers or affected people are harmed and project continuity or legitimacy fails",
+        "end_state_id": "injury_disruption_rights_harm_or_social_opposition"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "laboratory interruption",
+        "noise or vibration",
+        "semester conflict",
+        "unsafe access",
+        "utility outage"
+      ],
+      "health_or_mission_effects": [
+        "lost teaching or research",
+        "programme delay",
+        "relocation cost",
+        "safety event"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "618670994cde7b7b1ad01fa055fa2fd84d08e7aeba99e20e224b663186b4e40c",
+      "parent_invariant_id": "campus_operations_and_affected_people_protected",
+      "pressure_id": "existing_campus_operations_disruption",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "environmental_social_and_eia_determination",
+        "stakeholder_and_campus_continuity_plan"
+      ],
+      "risk_id": "risk__campus_operations_and_affected_people_protected__existing_campus_operations_disruption",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::campus_operations_and_affected_people_protected->risk::risk__campus_operations_and_affected_people_protected__stakeholder_opposition_or_rights_harm",
+        "pressure::stakeholder_opposition_or_rights_harm->risk::risk__campus_operations_and_affected_people_protected__stakeholder_opposition_or_rights_harm"
+      ],
+      "consequence": {
+        "description": "workers or affected people are harmed and project continuity or legitimacy fails",
+        "end_state_id": "injury_disruption_rights_harm_or_social_opposition"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "access or livelihood impact",
+        "complaint",
+        "discrimination or exclusion",
+        "legal challenge",
+        "protest"
+      ],
+      "health_or_mission_effects": [
+        "authorization delay",
+        "loss of social licence",
+        "redesign",
+        "rights harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "618670994cde7b7b1ad01fa055fa2fd84d08e7aeba99e20e224b663186b4e40c",
+      "parent_invariant_id": "campus_operations_and_affected_people_protected",
+      "pressure_id": "stakeholder_opposition_or_rights_harm",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "within",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      },
+      "required_input_ids": [
+        "environmental_social_and_eia_determination",
+        "stakeholder_and_campus_continuity_plan"
+      ],
+      "risk_id": "risk__campus_operations_and_affected_people_protected__stakeholder_opposition_or_rights_harm",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards"
+      ],
+      "violation_predicate": {
+        "operator": "outside",
+        "target": "approved_es_management_and_continuity_envelope",
+        "target_input_id": "stakeholder_and_campus_continuity_plan",
+        "value_type": "state_gate"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::conditions_for_signature_and_disbursement_satisfied->risk::risk__conditions_for_signature_and_disbursement_satisfied__finance_contract_condition_failure",
+        "pressure::finance_contract_condition_failure->risk::risk__conditions_for_signature_and_disbursement_satisfied__finance_contract_condition_failure"
+      ],
+      "consequence": {
+        "description": "required financing is unavailable when the project needs it",
+        "end_state_id": "signature_or_disbursement_blocked"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contractual remedy",
+        "drawdown refusal or delay",
+        "ineligible expenditure",
+        "signature delay"
+      ],
+      "health_or_mission_effects": [
+        "cashflow interruption",
+        "refinancing pressure",
+        "scope loss",
+        "works delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "4678ec8a87373ec9d53fcab0f5a10615d586eb57d07e1d142c87b2d40a2b6792",
+      "parent_invariant_id": "conditions_for_signature_and_disbursement_satisfied",
+      "pressure_id": "finance_contract_condition_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "contract_specific_conditions",
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__conditions_for_signature_and_disbursement_satisfied__finance_contract_condition_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "contract_specific_conditions",
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::conditions_for_signature_and_disbursement_satisfied->risk::risk__conditions_for_signature_and_disbursement_satisfied__governance_reporting_or_capacity_failure",
+        "pressure::governance_reporting_or_capacity_failure->risk::risk__conditions_for_signature_and_disbursement_satisfied__governance_reporting_or_capacity_failure"
+      ],
+      "consequence": {
+        "description": "required financing is unavailable when the project needs it",
+        "end_state_id": "signature_or_disbursement_blocked"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "audit failure",
+        "late approval",
+        "missing evidence",
+        "unreported variance",
+        "weak contract administration"
+      ],
+      "health_or_mission_effects": [
+        "financing block",
+        "procurement error",
+        "systemic delay",
+        "uncontrolled change"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "4678ec8a87373ec9d53fcab0f5a10615d586eb57d07e1d142c87b2d40a2b6792",
+      "parent_invariant_id": "conditions_for_signature_and_disbursement_satisfied",
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "contract_specific_conditions",
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__conditions_for_signature_and_disbursement_satisfied__governance_reporting_or_capacity_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "contract_specific_conditions",
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__contractor_or_supplier_failure",
+        "pressure::contractor_or_supplier_failure->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__contractor_or_supplier_failure"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "capacity shortage",
+        "critical equipment delay",
+        "insolvency",
+        "quality failure",
+        "replacement procurement"
+      ],
+      "health_or_mission_effects": [
+        "cost escalation",
+        "defects",
+        "delay",
+        "incomplete commissioning",
+        "work stoppage"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "contractor_or_supplier_failure",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__contractor_or_supplier_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error",
+        "pressure::cost_inflation_scope_growth_or_estimate_error->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contingency depletion",
+        "tender prices exceed budget",
+        "value engineering removes required function",
+        "variation accumulation"
+      ],
+      "health_or_mission_effects": [
+        "additional borrowing",
+        "delayed completion",
+        "funding gap",
+        "unsafe or underperforming scope"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "cost_inflation_scope_growth_or_estimate_error",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__cost_inflation_scope_growth_or_estimate_error",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure",
+        "pressure::design_coordination_or_change_failure->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "clash",
+        "late redesign",
+        "noncompliant detail",
+        "omitted interface",
+        "unapproved substitution"
+      ],
+      "health_or_mission_effects": [
+        "delay",
+        "energy noncompliance",
+        "operational dysfunction",
+        "rework",
+        "unsafe asset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "design_coordination_or_change_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__design_coordination_or_change_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle",
+        "eu_epbd_2024"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__existing_campus_operations_disruption",
+        "pressure::existing_campus_operations_disruption->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__existing_campus_operations_disruption"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "laboratory interruption",
+        "noise or vibration",
+        "semester conflict",
+        "unsafe access",
+        "utility outage"
+      ],
+      "health_or_mission_effects": [
+        "lost teaching or research",
+        "programme delay",
+        "relocation cost",
+        "safety event"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "existing_campus_operations_disruption",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__existing_campus_operations_disruption",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__governance_reporting_or_capacity_failure",
+        "pressure::governance_reporting_or_capacity_failure->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__governance_reporting_or_capacity_failure"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "audit failure",
+        "late approval",
+        "missing evidence",
+        "unreported variance",
+        "weak contract administration"
+      ],
+      "health_or_mission_effects": [
+        "financing block",
+        "procurement error",
+        "systemic delay",
+        "uncontrolled change"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__governance_reporting_or_capacity_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__incomplete_site_due_diligence",
+        "pressure::incomplete_site_due_diligence->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__incomplete_site_due_diligence"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "land dispute",
+        "permit change",
+        "redesign",
+        "remediation",
+        "unforeseen ground condition",
+        "utility relocation"
+      ],
+      "health_or_mission_effects": [
+        "cost overrun",
+        "environmental liability",
+        "multi-contract delay",
+        "scope reduction"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "incomplete_site_due_diligence",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__incomplete_site_due_diligence",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__permit_or_eia_gate_delay",
+        "pressure::permit_or_eia_gate_delay->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__permit_or_eia_gate_delay"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "additional mitigation",
+        "authorization delay",
+        "construction injunction",
+        "design revision"
+      ],
+      "health_or_mission_effects": [
+        "cost increase",
+        "critical-path delay",
+        "environmental harm if bypassed",
+        "unusable design"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "permit_or_eia_gate_delay",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__permit_or_eia_gate_delay",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_environmental_social_standards",
+        "eib_project_cycle",
+        "eu_eia_directive"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__procurement_noncompliance_or_challenge",
+        "pressure::procurement_noncompliance_or_challenge->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__procurement_noncompliance_or_challenge"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "award cancellation",
+        "bid challenge",
+        "contract ineligibility",
+        "excluded supplier or prohibited conduct",
+        "standstill delay"
+      ],
+      "health_or_mission_effects": [
+        "cost escalation",
+        "loss of financing eligibility",
+        "reputational damage",
+        "schedule delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "procurement_noncompliance_or_challenge",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__procurement_noncompliance_or_challenge",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::cost_schedule_scope_and_change_control_remain_coherent->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__stakeholder_opposition_or_rights_harm",
+        "pressure::stakeholder_opposition_or_rights_harm->risk::risk__cost_schedule_scope_and_change_control_remain_coherent__stakeholder_opposition_or_rights_harm"
+      ],
+      "consequence": {
+        "description": "hidden variance becomes a financing, contract, schedule, quality, or completion failure",
+        "end_state_id": "uncontrolled_project_divergence"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "access or livelihood impact",
+        "complaint",
+        "discrimination or exclusion",
+        "legal challenge",
+        "protest"
+      ],
+      "health_or_mission_effects": [
+        "authorization delay",
+        "loss of social licence",
+        "redesign",
+        "rights harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "e87f2c60d3f882ece8be7b4093ec0b9730ad5fe2b963fe407ff2d46c75a6287a",
+      "parent_invariant_id": "cost_schedule_scope_and_change_control_remain_coherent",
+      "pressure_id": "stakeholder_opposition_or_rights_harm",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency",
+        "promoter_borrower_and_governance"
+      ],
+      "risk_id": "risk__cost_schedule_scope_and_change_control_remain_coherent__stakeholder_opposition_or_rights_harm",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "project_scope_cost_schedule_and_contingency",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::energy_climate_and_indoor_environment_requirements_met->risk::risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure",
+        "pressure::design_coordination_or_change_failure->risk::risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure"
+      ],
+      "consequence": {
+        "description": "approval, financing acceptability, operating cost, indoor quality, or climate objectives fail",
+        "end_state_id": "energy_or_climate_noncompliant_asset"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "clash",
+        "late redesign",
+        "noncompliant detail",
+        "omitted interface",
+        "unapproved substitution"
+      ],
+      "health_or_mission_effects": [
+        "delay",
+        "energy noncompliance",
+        "operational dysfunction",
+        "rework",
+        "unsafe asset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "20d1eec99214a24922e7c8d7339f5b53fd00c3ca431eb1172b3c65cef3fbebd6",
+      "parent_invariant_id": "energy_climate_and_indoor_environment_requirements_met",
+      "pressure_id": "design_coordination_or_change_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "location_and_project_specific_energy_requirements",
+        "target_input_id": "campus_location_and_applicable_law",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__energy_climate_and_indoor_environment_requirements_met__design_coordination_or_change_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_project_cycle",
+        "eu_epbd_2024"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "location_and_project_specific_energy_requirements",
+        "target_input_id": "campus_location_and_applicable_law",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::energy_climate_and_indoor_environment_requirements_met->risk::risk__energy_climate_and_indoor_environment_requirements_met__energy_or_climate_design_noncompliance",
+        "pressure::energy_or_climate_design_noncompliance->risk::risk__energy_climate_and_indoor_environment_requirements_met__energy_or_climate_design_noncompliance"
+      ],
+      "consequence": {
+        "description": "approval, financing acceptability, operating cost, indoor quality, or climate objectives fail",
+        "end_state_id": "energy_or_climate_noncompliant_asset"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "failed commissioning",
+        "failed compliance calculation",
+        "transposition change",
+        "unmodeled physical climate risk"
+      ],
+      "health_or_mission_effects": [
+        "high operating cost",
+        "permit or certification failure",
+        "poor indoor environment",
+        "stranded or prematurely obsolete asset"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "20d1eec99214a24922e7c8d7339f5b53fd00c3ca431eb1172b3c65cef3fbebd6",
+      "parent_invariant_id": "energy_climate_and_indoor_environment_requirements_met",
+      "pressure_id": "energy_or_climate_design_noncompliance",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "location_and_project_specific_energy_requirements",
+        "target_input_id": "campus_location_and_applicable_law",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "technical_brief_and_performance_requirements"
+      ],
+      "risk_id": "risk__energy_climate_and_indoor_environment_requirements_met__energy_or_climate_design_noncompliance",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eu_epbd_2024"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "location_and_project_specific_energy_requirements",
+        "target_input_id": "campus_location_and_applicable_law",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::environmental_social_and_permit_gates_satisfied->risk::risk__environmental_social_and_permit_gates_satisfied__construction_safety_or_labour_failure",
+        "pressure::construction_safety_or_labour_failure->risk::risk__environmental_social_and_permit_gates_satisfied__construction_safety_or_labour_failure"
+      ],
+      "consequence": {
+        "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+        "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "labour-rights breach",
+        "public interface",
+        "stop-work order",
+        "unsafe excavation or lifting",
+        "worker injury"
+      ],
+      "health_or_mission_effects": [
+        "injury or fatality",
+        "legal enforcement",
+        "schedule and reputation loss",
+        "social harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0feeb3ea71571f7ab8166cb5d1e41bb892be8ca81face53906397738b5f998eb",
+      "parent_invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "pressure_id": "construction_safety_or_labour_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "site_title_surveys_and_existing_conditions"
+      ],
+      "risk_id": "risk__environmental_social_and_permit_gates_satisfied__construction_safety_or_labour_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eu_eia_directive"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::environmental_social_and_permit_gates_satisfied->risk::risk__environmental_social_and_permit_gates_satisfied__incomplete_site_due_diligence",
+        "pressure::incomplete_site_due_diligence->risk::risk__environmental_social_and_permit_gates_satisfied__incomplete_site_due_diligence"
+      ],
+      "consequence": {
+        "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+        "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "land dispute",
+        "permit change",
+        "redesign",
+        "remediation",
+        "unforeseen ground condition",
+        "utility relocation"
+      ],
+      "health_or_mission_effects": [
+        "cost overrun",
+        "environmental liability",
+        "multi-contract delay",
+        "scope reduction"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0feeb3ea71571f7ab8166cb5d1e41bb892be8ca81face53906397738b5f998eb",
+      "parent_invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "pressure_id": "incomplete_site_due_diligence",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "site_title_surveys_and_existing_conditions"
+      ],
+      "risk_id": "risk__environmental_social_and_permit_gates_satisfied__incomplete_site_due_diligence",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eib_project_cycle",
+        "eu_eia_directive"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::environmental_social_and_permit_gates_satisfied->risk::risk__environmental_social_and_permit_gates_satisfied__permit_or_eia_gate_delay",
+        "pressure::permit_or_eia_gate_delay->risk::risk__environmental_social_and_permit_gates_satisfied__permit_or_eia_gate_delay"
+      ],
+      "consequence": {
+        "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+        "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "additional mitigation",
+        "authorization delay",
+        "construction injunction",
+        "design revision"
+      ],
+      "health_or_mission_effects": [
+        "cost increase",
+        "critical-path delay",
+        "environmental harm if bypassed",
+        "unusable design"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0feeb3ea71571f7ab8166cb5d1e41bb892be8ca81face53906397738b5f998eb",
+      "parent_invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "pressure_id": "permit_or_eia_gate_delay",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "site_title_surveys_and_existing_conditions"
+      ],
+      "risk_id": "risk__environmental_social_and_permit_gates_satisfied__permit_or_eia_gate_delay",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eu_eia_directive"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::environmental_social_and_permit_gates_satisfied->risk::risk__environmental_social_and_permit_gates_satisfied__stakeholder_opposition_or_rights_harm",
+        "pressure::stakeholder_opposition_or_rights_harm->risk::risk__environmental_social_and_permit_gates_satisfied__stakeholder_opposition_or_rights_harm"
+      ],
+      "consequence": {
+        "description": "the project is delayed, enjoined, contractually blocked, or causes unmitigated environmental or social harm",
+        "end_state_id": "unauthorized_or_es_unacceptable_project_activity"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "access or livelihood impact",
+        "complaint",
+        "discrimination or exclusion",
+        "legal challenge",
+        "protest"
+      ],
+      "health_or_mission_effects": [
+        "authorization delay",
+        "loss of social licence",
+        "redesign",
+        "rights harm"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "0feeb3ea71571f7ab8166cb5d1e41bb892be8ca81face53906397738b5f998eb",
+      "parent_invariant_id": "environmental_social_and_permit_gates_satisfied",
+      "pressure_id": "stakeholder_opposition_or_rights_harm",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "environmental_social_and_eia_determination",
+        "site_title_surveys_and_existing_conditions"
+      ],
+      "risk_id": "risk__environmental_social_and_permit_gates_satisfied__stakeholder_opposition_or_rights_harm",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_environmental_social_standards",
+        "eu_eia_directive"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": "project_specific_es_and_permit_gates",
+        "target_input_id": "environmental_social_and_eia_determination",
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::funding_and_liquidity_cover_authorized_project->risk::risk__funding_and_liquidity_cover_authorized_project__contractor_or_supplier_failure",
+        "pressure::contractor_or_supplier_failure->risk::risk__funding_and_liquidity_cover_authorized_project__contractor_or_supplier_failure"
+      ],
+      "consequence": {
+        "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+        "end_state_id": "funding_gap_or_debt_service_failure"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "capacity shortage",
+        "critical equipment delay",
+        "insolvency",
+        "quality failure",
+        "replacement procurement"
+      ],
+      "health_or_mission_effects": [
+        "cost escalation",
+        "defects",
+        "delay",
+        "incomplete commissioning",
+        "work stoppage"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "d955d1e171fe2f903cc60f3fef56f85fb53a76c7a8a2faa22aa525fa995d99e3",
+      "parent_invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "pressure_id": "contractor_or_supplier_failure",
+      "pressure_kind": "dependency",
+      "protected_predicate": {
+        "operator": ">=",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__funding_and_liquidity_cover_authorized_project__contractor_or_supplier_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "<",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::funding_and_liquidity_cover_authorized_project->risk::risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error",
+        "pressure::cost_inflation_scope_growth_or_estimate_error->risk::risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error"
+      ],
+      "consequence": {
+        "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+        "end_state_id": "funding_gap_or_debt_service_failure"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contingency depletion",
+        "tender prices exceed budget",
+        "value engineering removes required function",
+        "variation accumulation"
+      ],
+      "health_or_mission_effects": [
+        "additional borrowing",
+        "delayed completion",
+        "funding gap",
+        "unsafe or underperforming scope"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "d955d1e171fe2f903cc60f3fef56f85fb53a76c7a8a2faa22aa525fa995d99e3",
+      "parent_invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "pressure_id": "cost_inflation_scope_growth_or_estimate_error",
+      "pressure_kind": "compound",
+      "protected_predicate": {
+        "operator": ">=",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__funding_and_liquidity_cover_authorized_project__cost_inflation_scope_growth_or_estimate_error",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "<",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::funding_and_liquidity_cover_authorized_project->risk::risk__funding_and_liquidity_cover_authorized_project__finance_contract_condition_failure",
+        "pressure::finance_contract_condition_failure->risk::risk__funding_and_liquidity_cover_authorized_project__finance_contract_condition_failure"
+      ],
+      "consequence": {
+        "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+        "end_state_id": "funding_gap_or_debt_service_failure"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contractual remedy",
+        "drawdown refusal or delay",
+        "ineligible expenditure",
+        "signature delay"
+      ],
+      "health_or_mission_effects": [
+        "cashflow interruption",
+        "refinancing pressure",
+        "scope loss",
+        "works delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "d955d1e171fe2f903cc60f3fef56f85fb53a76c7a8a2faa22aa525fa995d99e3",
+      "parent_invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "pressure_id": "finance_contract_condition_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": ">=",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__funding_and_liquidity_cover_authorized_project__finance_contract_condition_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "<",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::funding_and_liquidity_cover_authorized_project->risk::risk__funding_and_liquidity_cover_authorized_project__incomplete_site_due_diligence",
+        "pressure::incomplete_site_due_diligence->risk::risk__funding_and_liquidity_cover_authorized_project__incomplete_site_due_diligence"
+      ],
+      "consequence": {
+        "description": "works stop, scope is cut unlawfully, emergency financing is required, or repayment fails",
+        "end_state_id": "funding_gap_or_debt_service_failure"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "land dispute",
+        "permit change",
+        "redesign",
+        "remediation",
+        "unforeseen ground condition",
+        "utility relocation"
+      ],
+      "health_or_mission_effects": [
+        "cost overrun",
+        "environmental liability",
+        "multi-contract delay",
+        "scope reduction"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "d955d1e171fe2f903cc60f3fef56f85fb53a76c7a8a2faa22aa525fa995d99e3",
+      "parent_invariant_id": "funding_and_liquidity_cover_authorized_project",
+      "pressure_id": "incomplete_site_due_diligence",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": ">=",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      },
+      "required_input_ids": [
+        "cofinancing_and_cashflow_plan",
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__funding_and_liquidity_cover_authorized_project__incomplete_site_due_diligence",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_due_diligence_2025",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "<",
+        "target": "authorized_project_cash_requirements",
+        "target_input_id": "cofinancing_and_cashflow_plan",
+        "value_type": "number_or_vector"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::procurement_remains_lawful_competitive_and_project_eligible->risk::risk__procurement_remains_lawful_competitive_and_project_eligible__governance_reporting_or_capacity_failure",
+        "pressure::governance_reporting_or_capacity_failure->risk::risk__procurement_remains_lawful_competitive_and_project_eligible__governance_reporting_or_capacity_failure"
+      ],
+      "consequence": {
+        "description": "award is delayed, annulled, challenged, excluded from financing, or exposed to prohibited-conduct remedies",
+        "end_state_id": "procurement_challenge_or_ineligible_contract"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "audit failure",
+        "late approval",
+        "missing evidence",
+        "unreported variance",
+        "weak contract administration"
+      ],
+      "health_or_mission_effects": [
+        "financing block",
+        "procurement error",
+        "systemic delay",
+        "uncontrolled change"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a0b133e6acbeca0d3803a44a719ce67f4f7b47e3ca67935699de33d38c407809",
+      "parent_invariant_id": "procurement_remains_lawful_competitive_and_project_eligible",
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "audit_record",
+          "competition",
+          "complaint_route",
+          "equal_treatment",
+          "integrity",
+          "lawful_procedure",
+          "transparency"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "procurement_strategy_and_plan"
+      ],
+      "risk_id": "risk__procurement_remains_lawful_competitive_and_project_eligible__governance_reporting_or_capacity_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_procurement_guide_2024",
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "audit_record",
+          "competition",
+          "complaint_route",
+          "equal_treatment",
+          "integrity",
+          "lawful_procedure",
+          "transparency"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::procurement_remains_lawful_competitive_and_project_eligible->risk::risk__procurement_remains_lawful_competitive_and_project_eligible__procurement_noncompliance_or_challenge",
+        "pressure::procurement_noncompliance_or_challenge->risk::risk__procurement_remains_lawful_competitive_and_project_eligible__procurement_noncompliance_or_challenge"
+      ],
+      "consequence": {
+        "description": "award is delayed, annulled, challenged, excluded from financing, or exposed to prohibited-conduct remedies",
+        "end_state_id": "procurement_challenge_or_ineligible_contract"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "award cancellation",
+        "bid challenge",
+        "contract ineligibility",
+        "excluded supplier or prohibited conduct",
+        "standstill delay"
+      ],
+      "health_or_mission_effects": [
+        "cost escalation",
+        "loss of financing eligibility",
+        "reputational damage",
+        "schedule delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "a0b133e6acbeca0d3803a44a719ce67f4f7b47e3ca67935699de33d38c407809",
+      "parent_invariant_id": "procurement_remains_lawful_competitive_and_project_eligible",
+      "pressure_id": "procurement_noncompliance_or_challenge",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "contains_all",
+        "target": [
+          "audit_record",
+          "competition",
+          "complaint_route",
+          "equal_treatment",
+          "integrity",
+          "lawful_procedure",
+          "transparency"
+        ],
+        "value_type": "set[string]"
+      },
+      "required_input_ids": [
+        "campus_location_and_applicable_law",
+        "procurement_strategy_and_plan"
+      ],
+      "risk_id": "risk__procurement_remains_lawful_competitive_and_project_eligible__procurement_noncompliance_or_challenge",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_procurement_guide_2024"
+      ],
+      "violation_predicate": {
+        "operator": "missing_any",
+        "target": [
+          "audit_record",
+          "competition",
+          "complaint_route",
+          "equal_treatment",
+          "integrity",
+          "lawful_procedure",
+          "transparency"
+        ],
+        "value_type": "set[string]"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::project_remains_eib_eligible_and_contract_aligned->risk::risk__project_remains_eib_eligible_and_contract_aligned__finance_contract_condition_failure",
+        "pressure::finance_contract_condition_failure->risk::risk__project_remains_eib_eligible_and_contract_aligned__finance_contract_condition_failure"
+      ],
+      "consequence": {
+        "description": "costs become ineligible, disbursement is blocked, or contractual remedies become available",
+        "end_state_id": "financing_ineligible_or_contract_breached"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "contractual remedy",
+        "drawdown refusal or delay",
+        "ineligible expenditure",
+        "signature delay"
+      ],
+      "health_or_mission_effects": [
+        "cashflow interruption",
+        "refinancing pressure",
+        "scope loss",
+        "works delay"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "fecd89be6d4be1c7243faeabb16398f16d6157ee84de8687934f452ab607f685",
+      "parent_invariant_id": "project_remains_eib_eligible_and_contract_aligned",
+      "pressure_id": "finance_contract_condition_failure",
+      "pressure_kind": "direct",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__project_remains_eib_eligible_and_contract_aligned__finance_contract_condition_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "boolean"
+      }
+    },
+    {
+      "ancestry_edges": [
+        "invariant::project_remains_eib_eligible_and_contract_aligned->risk::risk__project_remains_eib_eligible_and_contract_aligned__governance_reporting_or_capacity_failure",
+        "pressure::governance_reporting_or_capacity_failure->risk::risk__project_remains_eib_eligible_and_contract_aligned__governance_reporting_or_capacity_failure"
+      ],
+      "consequence": {
+        "description": "costs become ineligible, disbursement is blocked, or contractual remedies become available",
+        "end_state_id": "financing_ineligible_or_contract_breached"
+      },
+      "domain_id": "eib_financed_university_campus",
+      "evidence_state": "NO_LIVE_DOMAIN_EVIDENCE",
+      "exposure_or_failure_routes": [
+        "audit failure",
+        "late approval",
+        "missing evidence",
+        "unreported variance",
+        "weak contract administration"
+      ],
+      "health_or_mission_effects": [
+        "financing block",
+        "procurement error",
+        "systemic delay",
+        "uncontrolled change"
+      ],
+      "likelihood_state": "UNSEATED_DOMAIN_ADAPTER_REQUIRED",
+      "parent_invariant_digest": "fecd89be6d4be1c7243faeabb16398f16d6157ee84de8687934f452ab607f685",
+      "parent_invariant_id": "project_remains_eib_eligible_and_contract_aligned",
+      "pressure_id": "governance_reporting_or_capacity_failure",
+      "pressure_kind": "common_cause_descendant",
+      "protected_predicate": {
+        "operator": "==",
+        "target": true,
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "boolean"
+      },
+      "required_input_ids": [
+        "eib_product_and_finance_contract",
+        "project_scope_cost_schedule_and_contingency"
+      ],
+      "risk_id": "risk__project_remains_eib_eligible_and_contract_aligned__governance_reporting_or_capacity_failure",
+      "risk_kind": "domain_bound_operational_invariant_boundary_violation",
+      "source_ids": [
+        "eib_project_cycle"
+      ],
+      "violation_predicate": {
+        "operator": "!=",
+        "target": true,
+        "target_input_id": "eib_product_and_finance_contract",
+        "value_type": "boolean"
+      }
+    }
+  ],
+  "route_inventory": {
+    "common_cause_descendant": 3,
+    "compound": 2,
+    "dependency": 2,
+    "direct": 5
+  },
+  "runtime_operator": {
+    "law_ids": [
+      "common_cause_non_erasure",
+      "disagreement_non_erasure",
+      "domain_binding_interface_commutation",
+      "evidence_non_creation",
+      "operational_invariant_primacy",
+      "predicate_family_extensibility",
+      "recoverable_risk_ancestry",
+      "residue_driven_next_route",
+      "typed_measure_noncollapse",
+      "unlicensed_closure_obstruction"
+    ],
+    "operator_identity": "RuntimeClosure(O_ring;I_D)|Y_risk_D",
+    "phase_ids": [
+      "COMPILE",
+      "GENERATE",
+      "RECOVER",
+      "SORT"
+    ],
+    "runtime_factorization": "C_o_R_o_S_o_G",
+    "target_role": "recover and compile domain-bound possible violations of typed operational demands without erasing ancestry or residue",
+    "universality_boundaries": {
+      "applicability_condition": "the domain must expose at least one typed operational demand and one admitted route capable of crossing its boundary",
+      "causal_completeness": false,
+      "complete_risk_enumeration": false,
+      "guaranteed_finite_termination": false,
+      "unique_best_method": false,
+      "universal_probability_model": false,
+      "universal_risk_ranking": false
+    },
+    "universality_kind": "DOMAIN_NEUTRAL_INSTANTIATION_INTERFACE"
+  },
+  "schema": "pie-domain-instantiated-risk-catalog-v0.9",
+  "source_count": 6,
+  "source_pack_digest": "4871ab9c569529547a0b9108d719a2a0457167a1493646f45d6a5889a978dc18",
+  "source_pack_id": "eib_financed_university_campus_v0_1",
+  "theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "uncovered_invariant_ids": []
+}

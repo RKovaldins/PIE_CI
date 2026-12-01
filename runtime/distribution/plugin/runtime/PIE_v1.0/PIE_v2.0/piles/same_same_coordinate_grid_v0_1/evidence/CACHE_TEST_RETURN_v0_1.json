@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-m",
+    "unittest",
+    "test_pie_development_assistant.PIEDevelopmentAssistantTests.test_hex_dec_lemma_cache_recovers_without_originating_receipt",
+    "test_pie_development_assistant.PIEDevelopmentAssistantTests.test_lemma_cache_invalidates_when_authority_dependency_changes",
+    "test_pie_development_assistant.PIEDevelopmentAssistantTests.test_obstruction_signature_ignores_question_instance"
+  ],
+  "cwd": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\Fin\\tests",
+  "return_code": 0,
+  "stdout": "",
+  "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.092s\n\nOK\n",
+  "scope": "three existing cache unit tests, using temporary fixtures; not world-certified solved-cell integration"
+}

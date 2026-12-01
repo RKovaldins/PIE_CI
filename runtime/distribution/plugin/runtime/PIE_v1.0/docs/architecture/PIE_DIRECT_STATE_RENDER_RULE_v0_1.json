@@ -1,0 +1,69 @@
+{
+  "schema": "pie_direct_state_render_rule_v0_1",
+  "name": "DirectStateRenderRule",
+  "status": "active_candidate",
+  "core_claim": "Rendered images are direct system-state representations by default; exact mechanics are described inside the system, not explained away inside the image.",
+  "applies_to": [
+    "CA renders",
+    "hex/dec state projections",
+    "doodle renders",
+    "comparison screens",
+    "other system-generated visualization faces"
+  ],
+  "default_mode": "direct_state_representation",
+  "allowed_modes": {
+    "direct_state_representation": {
+      "meaning": "the image is a direct face of current system state",
+      "requirements": [
+        "render is generated from seated system state or exact render spec",
+        "exact mechanics are referenced in system files, receipts, tools, or grammar",
+        "overlay text is minimal and only enough to preserve state readability",
+        "question answered, state source, and wrong-face conditions live in the companion packet"
+      ]
+    },
+    "composite_explanatory_face": {
+      "meaning": "collage or explanation-heavy image for human orientation",
+      "requirements": [
+        "must be explicitly typed as composite, not mistaken for default direct state",
+        "must point back to one or more direct-state faces",
+        "must not silently replace the direct-state artifact"
+      ]
+    },
+    "comparison_face": {
+      "meaning": "multiple state faces shown together under one lawful compare question",
+      "requirements": [
+        "comparison operator must be typed",
+        "representative rule must be explicit",
+        "non-comparable residue must be carried in the companion packet"
+      ]
+    }
+  },
+  "render_packet_fields": [
+    "render_mode",
+    "question_answered",
+    "render_file",
+    "system_state_source",
+    "mechanics_source",
+    "state_coordinates_rendered",
+    "representative_rule",
+    "wrong_face_conditions",
+    "exact_mechanics_described_inside_system"
+  ],
+  "doodle_clause": {
+    "rule": "For doodles, exact mechanics are the doodle grammar and the render spec; the image itself should remain a direct readable face, not a paragraph.",
+    "mechanics_sources": [
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\doodling conservation laws\\lawful_doodle_generator_v0_1.py",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\doodling conservation laws\\lawful_doodle_instructions_v0_1.md",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\doodling conservation laws\\ratio_and_landscape.md",
+      "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\doodling conservation laws\\CONSERVATION_COLLAPSE_REPORT.md"
+    ]
+  },
+  "wrong_face_conditions": [
+    "image carries so much explanatory text that it ceases to be a direct state face",
+    "collage or explanation-heavy image is presented as if it were the default state artifact",
+    "mechanics are only in human narration and not seated in system files",
+    "render mixes unrelated states without a typed comparison operator"
+  ],
+  "separation_rule": "Collages are allowed, but they are separate faces and mostly unnecessary for default system-state output.",
+  "verdict": "RENDERED_IMAGES_DIRECT_STATE_BY_DEFAULT_EXACT_MECHANICS_IN_SYSTEM"
+}

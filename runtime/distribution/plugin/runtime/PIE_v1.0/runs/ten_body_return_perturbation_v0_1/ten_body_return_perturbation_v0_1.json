@@ -1,0 +1,61 @@
+{
+  "schema": "pie_ten_body_return_perturbation_v0_1",
+  "candidate_name": "ten_body_dual_chart_with_hidden_return",
+  "parent_audit_verdict": "CORE_UPDATE_CANDIDATE_PASS",
+  "scenarios": [
+    {
+      "name": "chart_face_permutation_only",
+      "perturbation": "\\Phi_{\\rm phys}(B_8)=4_{\\rm force}+1_{\\rm time}+3_{\\rm spatial}",
+      "type": "chart_phrase_only",
+      "expectation": "same world-octet count and same slot ownership should survive",
+      "verdict": "PASS_LOCAL_STABILITY",
+      "read": "chart phrasing can move without changing the seated role structure"
+    },
+    {
+      "name": "swap_reconstruct_with_render",
+      "perturbation": "R=9,\\quad \\operatorname{Render\\_face}=7",
+      "type": "role_migration",
+      "expectation": "source-seated ring should reject reconstruct leaving slot 7",
+      "verdict": "FAIL_ROLE_BREAK",
+      "read": "reconstruct is rigid at slot 7"
+    },
+    {
+      "name": "swap_close_with_carry",
+      "perturbation": "C=10,\\quad \\operatorname{Transport\\_nonerase}=8",
+      "type": "role_migration",
+      "expectation": "close should not flatten into carry",
+      "verdict": "FAIL_ROLE_BREAK",
+      "read": "close is rigid at slot 8 and carry remains the final body action"
+    },
+    {
+      "name": "promote_return_into_body",
+      "perturbation": "11\\in \\mathcal T_{10}",
+      "type": "body_return_collapse",
+      "expectation": "hidden return is not an ordinary body slot",
+      "verdict": "FAIL_RETURN_COLLAPSE",
+      "read": "the return seat is real but must stay hidden from ordinary ten-body membership"
+    },
+    {
+      "name": "drop_render_carry_from_world_octet",
+      "perturbation": "B_8=\\{1,2,3,4,5,6,7,8\\}",
+      "type": "body_membership_break",
+      "expectation": "render and carry belong to the body chart",
+      "verdict": "FAIL_WORLD_OCTET_BREAK",
+      "read": "render and carry are load-bearing body members, not optional afterthoughts"
+    }
+  ],
+  "summary": {
+    "stable_under": [
+      "chart_face_permutation_only"
+    ],
+    "breaks_under": [
+      "swap_reconstruct_with_render",
+      "swap_close_with_carry",
+      "promote_return_into_body",
+      "drop_render_carry_from_world_octet"
+    ]
+  },
+  "direct_read": "the 11-split candidate is locally stable under chart-face rephrasing and rigid against slot migration, hidden-return promotion, and world-octet collapse",
+  "intuitive_read": "no major reorg is demanded; the update mostly needed its missing slot map filled, then it behaves stiffly where it should",
+  "verdict": "TEN_BODY_RETURN_LOCAL_STABILITY_PASS"
+}

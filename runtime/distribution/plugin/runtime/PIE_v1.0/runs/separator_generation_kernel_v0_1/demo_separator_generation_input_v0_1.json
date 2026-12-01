@@ -1,0 +1,28 @@
+{
+  "translation_form": {
+    "declared_input_cards": [
+      {
+        "input_id": "left_clause",
+        "authority_state": "candidate",
+        "role_votes": {
+          "carrier": 1,
+          "distinction": 1
+        }
+      },
+      {
+        "input_id": "right_clause",
+        "authority_state": "witness",
+        "role_votes": {
+          "carrier": 1,
+          "distinction": 1
+        }
+      }
+    ],
+    "domain_fields": [
+      {
+        "field_id": "separator_generation_kernel",
+        "state": "SEATED"
+      }
+    ]
+  }
+}

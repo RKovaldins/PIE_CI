@@ -1,0 +1,36 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "missing_seats_as_derived_input_obligations_of_operational_invariants_v0_1",
+  "parent_theorem_id": "domain_instantiation_as_operator_conserving_risk_projection_v0_1",
+  "status": "CYCLE_0010_EXECUTABLE_VALIDATION_PASSED",
+  "domain_scope": "domain_neutral_input_obligation_derivation",
+  "claims": [
+    "invariant_derived_seat_obligations",
+    "analysis_depth_separation",
+    "declared_input_traceability",
+    "form_representation_invariance",
+    "seat_answer_provenance_requirement"
+  ],
+  "nonclaims": [
+    "domain_answer_invention",
+    "competent_authority_substitution",
+    "automatic_likelihood_or_priority",
+    "operational_authorization",
+    "questionnaire_completeness_for_all_future_domains"
+  ],
+  "required_controls": [
+    "three_domain_form_generation",
+    "invariant_and_pressure_card_coverage",
+    "declared_input_traceability",
+    "form_permutation_invariance",
+    "generic_rule_deletion_rejection",
+    "invariant_deletion_visibility",
+    "false_seat_rejection",
+    "seat_answer_provenance_rejection"
+  ],
+  "validation_artifacts": {
+    "runner": "runner/run_risk_analysis_cycle_0010_v0_1.py",
+    "summary": "runs/cycle_0010/cycle_summary.json",
+    "result": "PASS"
+  }
+}

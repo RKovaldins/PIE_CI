@@ -1,0 +1,24 @@
+{
+  "schema": "pie_v1_0_cycle_1_current_reality_placement_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "inputs": {
+    "domain_probe": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_epoch_domain_probe_v0_1\\cycle_1_epoch_domain_probe_v0_1.json",
+    "recurrence": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_recurrent_epoch_family_v0_2\\cycle_1_recurrent_epoch_family_v0_2.json",
+    "h0_raylaw": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\cycle_1_h0_raylaw_candidate_v0_1\\cycle_1_h0_raylaw_candidate_v0_1.json"
+  },
+  "predicates": {
+    "domain_ok": true,
+    "recurrence_ok": true,
+    "h0_ok": true
+  },
+  "placement_status": "PROMOTE_CURRENT_REALITY_CLASS_PARTIAL",
+  "placement_loss": 1.0,
+  "external_residue": [
+    "S8_transverse_screen_compare",
+    "baryon_column_compare",
+    "constants_crosslane_projection",
+    "direct_survey_numeric_identity"
+  ],
+  "resolved_statement": "PIE_v1.0 now supports an early current-reality class placement: the toy epoch family is lawfully open, nonidentical under carried residue, and structurally compatible with the archived H0 shell-uplift bridge under a tested ray-law readout candidate. Placement is still partial because only one anomaly family is promoted so far.",
+  "next_pressure": "test S8 / baryon / constants-crosslane under the same placement law"
+}

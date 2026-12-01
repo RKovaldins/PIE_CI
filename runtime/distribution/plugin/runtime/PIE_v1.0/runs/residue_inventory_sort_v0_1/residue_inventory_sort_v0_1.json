@@ -1,0 +1,442 @@
+{
+  "schema": "pie_residue_inventory_sort_v0_1",
+  "date": "2026-08-21",
+  "tool_surface": "Sort_2",
+  "question": "does the discarded block partition into the same seats as the built one",
+  "files_scanned": 2748,
+  "distinct_residue_strings": 90,
+  "total_occurrences": 12127,
+  "seat_totals_by_occurrence": {
+    "seat": 12060,
+    "failure": 4589,
+    "class": 806,
+    "witness": 600,
+    "receipt": 245,
+    "operation": 47,
+    "residue": 10,
+    "promote": 7
+  },
+  "seat_totals_by_distinct_string": {
+    "operation": 37,
+    "seat": 32,
+    "class": 15,
+    "residue": 10,
+    "failure": 10,
+    "promote": 6,
+    "witness": 6,
+    "receipt": 3
+  },
+  "tau_by_seat": {
+    "class": {
+      "0": 3,
+      "None": 8,
+      "-1": 792,
+      "1": 3
+    },
+    "failure": {
+      "None": 2,
+      "0": 2,
+      "-1": 4585
+    },
+    "operation": {
+      "0": 4,
+      "1": 1,
+      "None": 42
+    },
+    "promote": {
+      "None": 6,
+      "0": 1
+    },
+    "receipt": {
+      "None": 2,
+      "1": 243
+    },
+    "residue": {
+      "None": 6,
+      "0": 1,
+      "-1": 3
+    },
+    "seat": {
+      "1": 1582,
+      "-1": 9252,
+      "0": 1218,
+      "None": 8
+    },
+    "witness": {
+      "None": 3,
+      "-1": 1,
+      "1": 596
+    }
+  },
+  "multi_seat_strings": [
+    {
+      "residue": "occupancy_lost_at_cell_0",
+      "count": 795,
+      "seats": [
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "healed_cell_identity_not_recovered",
+      "count": 792,
+      "seats": [
+        "class",
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "occupancy_lost_at_cell_3",
+      "count": 775,
+      "seats": [
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "occupancy_lost_at_cell_9",
+      "count": 771,
+      "seats": [
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "occupancy_lost_at_cell_1",
+      "count": 751,
+      "seats": [
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "occupancy_lost_at_cell_2",
+      "count": 701,
+      "seats": [
+        "failure",
+        "seat"
+      ]
+    },
+    {
+      "residue": "likelihood_measure_model_unseated",
+      "count": 353,
+      "seats": [
+        "seat",
+        "witness"
+      ]
+    },
+    {
+      "residue": "live_evidence_contract_unseated",
+      "count": 243,
+      "seats": [
+        "receipt",
+        "seat",
+        "witness"
+      ]
+    },
+    {
+      "residue": "separator_operator_SeparateByAuthorityState_seated_for_left_clause_right_clause",
+      "count": 2,
+      "seats": [
+        "operation",
+        "promote",
+        "seat"
+      ]
+    },
+    {
+      "residue": "rho_projection_stable_but_not_promoted",
+      "count": 1,
+      "seats": [
+        "promote",
+        "residue"
+      ]
+    },
+    {
+      "residue": "rho_cross_domain_parent_promotion",
+      "count": 1,
+      "seats": [
+        "promote",
+        "residue"
+      ]
+    },
+    {
+      "residue": "rho_quotient_faces_not_yet_split",
+      "count": 1,
+      "seats": [
+        "class",
+        "operation",
+        "residue"
+      ]
+    },
+    {
+      "residue": "rho_epoch5_requires_live_pressure_to_force_nonquotient_witness",
+      "count": 1,
+      "seats": [
+        "class",
+        "residue",
+        "witness"
+      ]
+    },
+    {
+      "residue": "common owner relation was active but unrouted before the vocabulary lift",
+      "count": 1,
+      "seats": [
+        "failure",
+        "operation"
+      ]
+    },
+    {
+      "residue": "owner remains unseated even though the vocabulary operator now exists",
+      "count": 1,
+      "seats": [
+        "operation",
+        "seat"
+      ]
+    },
+    {
+      "residue": "typed witnesses across Epoch 8 and Epoch 9 remain insufficient for lawful same-same/Hessian compare",
+      "count": 1,
+      "seats": [
+        "class",
+        "failure",
+        "witness"
+      ]
+    },
+    {
+      "residue": "no civilization-scale transfer mechanism with observable residue is seated from the shell family alone",
+      "count": 1,
+      "seats": [
+        "residue",
+        "seat",
+        "witness"
+      ]
+    },
+    {
+      "residue": "BAO shape wound and civilization-transfer wound still leave more than one lawful continuation",
+      "count": 1,
+      "seats": [
+        "class",
+        "failure"
+      ]
+    },
+    {
+      "residue": "split_unenforced_for_carry",
+      "count": 1,
+      "seats": [
+        "operation",
+        "residue"
+      ]
+    },
+    {
+      "residue": "split_unenforced_for_face",
+      "count": 1,
+      "seats": [
+        "class",
+        "operation"
+      ]
+    }
+  ],
+  "unclassified": [
+    {
+      "residue": "E=1/c",
+      "count": 1
+    },
+    {
+      "residue": "band-coupled reciprocity not yet real",
+      "count": 1
+    },
+    {
+      "residue": "angle-coupled transfer still boundary-seeking",
+      "count": 1
+    },
+    {
+      "residue": "m_5_built_before_ancestry_was_recovered",
+      "count": 1
+    },
+    {
+      "residue": "m_6_built_before_ancestry_was_recovered",
+      "count": 1
+    },
+    {
+      "residue": "is_tau_-1_unwritten",
+      "count": 1
+    }
+  ],
+  "unclassified_total": 6,
+  "top_by_seat": {
+    "seat": [
+      {
+        "residue": "open seat fiber",
+        "count": 1180
+      },
+      {
+        "residue": "occupied_cell_count_changed_3_to_2",
+        "count": 796
+      },
+      {
+        "residue": "occupancy_lost_at_cell_0",
+        "count": 795
+      },
+      {
+        "residue": "healed_cell_identity_not_recovered",
+        "count": 792
+      },
+      {
+        "residue": "occupied_cell_count_changed_2_to_3",
+        "count": 788
+      }
+    ],
+    "failure": [
+      {
+        "residue": "occupancy_lost_at_cell_0",
+        "count": 795
+      },
+      {
+        "residue": "healed_cell_identity_not_recovered",
+        "count": 792
+      },
+      {
+        "residue": "occupancy_lost_at_cell_3",
+        "count": 775
+      },
+      {
+        "residue": "occupancy_lost_at_cell_9",
+        "count": 771
+      },
+      {
+        "residue": "occupancy_lost_at_cell_1",
+        "count": 751
+      }
+    ],
+    "class": [
+      {
+        "residue": "healed_cell_identity_not_recovered",
+        "count": 792
+      },
+      {
+        "residue": "rho_quotient_faces_not_yet_split",
+        "count": 1
+      },
+      {
+        "residue": "rho_epoch5_requires_live_pressure_to_force_nonquotient_witness",
+        "count": 1
+      },
+      {
+        "residue": "typed witnesses across Epoch 8 and Epoch 9 remain insufficient for lawful same-same/Hessian compare",
+        "count": 1
+      },
+      {
+        "residue": "BAO shape wound and civilization-transfer wound still leave more than one lawful continuation",
+        "count": 1
+      }
+    ],
+    "witness": [
+      {
+        "residue": "likelihood_measure_model_unseated",
+        "count": 353
+      },
+      {
+        "residue": "live_evidence_contract_unseated",
+        "count": 243
+      },
+      {
+        "residue": "rho_epoch5_requires_live_pressure_to_force_nonquotient_witness",
+        "count": 1
+      },
+      {
+        "residue": "typed witnesses across Epoch 8 and Epoch 9 remain insufficient for lawful same-same/Hessian compare",
+        "count": 1
+      },
+      {
+        "residue": "no civilization-scale transfer mechanism with observable residue is seated from the shell family alone",
+        "count": 1
+      }
+    ],
+    "receipt": [
+      {
+        "residue": "live_evidence_contract_unseated",
+        "count": 243
+      },
+      {
+        "residue": "m_5_unreceipted_built_form",
+        "count": 1
+      },
+      {
+        "residue": "m_3_session_source_not_derived_receipt",
+        "count": 1
+      }
+    ],
+    "operation": [
+      {
+        "residue": "external executable consumer transport is not in the compiled move",
+        "count": 10
+      },
+      {
+        "residue": "separator_operator_SeparateByAuthorityState_seated_for_left_clause_right_clause",
+        "count": 2
+      },
+      {
+        "residue": "rho_quotient_faces_not_yet_split",
+        "count": 1
+      },
+      {
+        "residue": "common owner relation was active but unrouted before the vocabulary lift",
+        "count": 1
+      },
+      {
+        "residue": "owner remains unseated even though the vocabulary operator now exists",
+        "count": 1
+      }
+    ],
+    "residue": [
+      {
+        "residue": "rho_readability_causal_stack",
+        "count": 1
+      },
+      {
+        "residue": "rho_projection_stable_but_not_promoted",
+        "count": 1
+      },
+      {
+        "residue": "rho_curvature_requires_live_epoch_4_pressure",
+        "count": 1
+      },
+      {
+        "residue": "rho_cross_domain_parent_promotion",
+        "count": 1
+      },
+      {
+        "residue": "rho_quotient_faces_not_yet_split",
+        "count": 1
+      }
+    ],
+    "promote": [
+      {
+        "residue": "separator_operator_SeparateByAuthorityState_seated_for_left_clause_right_clause",
+        "count": 2
+      },
+      {
+        "residue": "rho_projection_stable_but_not_promoted",
+        "count": 1
+      },
+      {
+        "residue": "rho_cross_domain_parent_promotion",
+        "count": 1
+      },
+      {
+        "residue": "terrestrial 60 Hz baseline promoted too hard",
+        "count": 1
+      },
+      {
+        "residue": "unfaced_value_closure=proof_admitted_route_v0_1_x2",
+        "count": 1
+      }
+    ]
+  },
+  "typed_read": "a residue string names a seat and a face; if the discarded block mirrors the built one the inventory partitions into the seated seats rather than into a pile",
+  "closure": "ACCEPTED_WITH_RESIDUE",
+  "carried_residue": [
+    "unclassified_residue_x6"
+  ]
+}

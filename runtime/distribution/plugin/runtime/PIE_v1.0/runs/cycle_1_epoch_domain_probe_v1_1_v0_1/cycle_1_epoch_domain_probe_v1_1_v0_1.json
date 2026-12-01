@@ -1,0 +1,36 @@
+{
+  "schema": "pie_v1_1_cycle_1_epoch_domain_probe_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_15",
+  "cycle_1_open": true,
+  "imported_epoch_close": true,
+  "version_promoted": true,
+  "projection_recovers_face": true,
+  "invariants_ok": true,
+  "unique_operational_surplus": true,
+  "payload_counts": {
+    "ca": 9,
+    "survey_compare": 16,
+    "renders": 0,
+    "ca_run_artifacts": 33
+  },
+  "domain_gate": {
+    "status": "PROMOTE_DOMAIN",
+    "reason": "domain claim is lawful and operationally nontrivial"
+  },
+  "closure": {
+    "epoch_close": true,
+    "reason": "epoch closure lawful",
+    "partition": {
+      "internal_open": [],
+      "external_pressure": [],
+      "next_seed": []
+    }
+  },
+  "will_it_work_verdict": "YES_DOMAIN_ACCEPTED",
+  "resolved_question": "PIE_v1.1 opens Cycle 1 on top of a carried prior epoch and lawfully accepts toy-universe domain instantiation because the promoted self-interaction core, carried bridge, and nontrivial runtime lanes now coexist.",
+  "next_move": [
+    "start the first live PIE_v1.1 cycle iteration",
+    "extend the CA lane into multi-epoch recurrence",
+    "add survey-compare witness against external sky structure"
+  ]
+}

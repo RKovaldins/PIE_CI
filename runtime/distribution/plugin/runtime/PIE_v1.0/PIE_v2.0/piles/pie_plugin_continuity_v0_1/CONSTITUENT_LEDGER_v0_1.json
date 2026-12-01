@@ -1,0 +1,58 @@
+{
+  "schema": "pie_v2_constraint_pile_constituent_ledger_v0_1",
+  "pile_id": "pie_plugin_continuity_v0_1",
+  "membership_count": 277,
+  "distinct_path_count": 275,
+  "constituents": [
+    {"id": "C_K_t", "seat": "K_t", "root": "core", "file_count": 24, "aggregate_sha256": "d4491627e633b011fa99368b5c9acfb3b02ecb34f13ef0dfd147fd841af49e2f", "contribution": "core legality, invariant intake, and typed ring lineage"},
+    {"id": "C_O_t", "seat": "O_t", "root": "operators", "file_count": 15, "aggregate_sha256": "50e40b699fc36aaa7e292806d62d994610dea43ccbf4b4fcae160928b31da5b8", "contribution": "operator ownership, transforms, Ratio Construendi, and Sort_2"},
+    {"id": "C_T_t", "seat": "T_t", "root": "tools", "file_count": 146, "aggregate_sha256": "249b6018771f9dd860df497152adcd7d0d18fede5cde4d59f28e575cf6872174", "contribution": "callable tool surfaces and registries"},
+    {"id": "C_A_t", "seat": "A_t", "root": "orchestrator", "file_count": 49, "aggregate_sha256": "74dd881b7681d98444a6bf668d2dd4c33eb184165cbc76dbb2f4c2f8420bcd6a", "contribution": "ordered execution, servers, monitors, actuation, and core-update sequencing"},
+    {"id": "C_B_t", "seat": "B_t", "root": "PIE_v2.0/Fin", "file_count": 29, "aggregate_sha256": "b1ac8d24d80b4d9c3081b40e2383f33ecfe19729130939e2ce4c9b3b48ecea30", "contribution": "partial BRAIN inventory: dual-Qwen prison-array faces, warden, resident array, and learned Factorio cortex lineage; dual Z3 and Serena-language components remain to be added"},
+    {"id": "C_Xi_t", "seat": "Xi_t", "root": "named storage implementations and indexes", "file_count": 10, "aggregate_sha256": "9052c7d7c38c2a507c4d5a20412882af16065bdff127ec20eec76680f527b47d", "contribution": "lemma, atlas, cell, return, Qwen, and receipt lineage continuity"},
+    {"id": "C_LANGUAGE_SERENA_NL", "seat": "B_t.S_language_t", "root": "piles/serena_nl_translation_v0_1", "file_count": 4, "aggregate_sha256": "71196386257a60c4aed4cc636fc6f2c0bb65bc9a1a18eb73f4b0529e22e7f741", "contribution": "count-grounded NL-to-symbol DAG, Sort_2/declension cut, conjugate translation specification, two- and six-language toy machinery, same-invariant/different-residue result, and explicit arbitrary-document residue"}
+  ],
+  "overlaps": [
+    {"path": "PIE_v2.0/Fin/factorio_factory/dual_qwen_lineage.py", "seats": ["B_t.Q_t", "Xi_t"]},
+    {"path": "PIE_v2.0/Fin/factorio_factory/guard_memory.py", "seats": ["B_t.Q_t", "Xi_t"]}
+  ],
+  "live_witnesses": [
+    "FIRST_ORDER_RESIDUE_INPUT_v0_1.json",
+    "RATIO_CONSTRUENDI_ROUTE_RECEIPT_v0_1.json",
+    "MCP_SOLVER_DELTA_ITEM_50_v0_1.py",
+    "solver_replays/INDEX_v0_1.json",
+    "solver_replays/revision_0002_item_0050.py",
+    "solver_replays/revision_0003_item_0050.py",
+    "THEOREM_FIRST_ORDER_SPECIFICATION_BEFORE_SECOND_ORDER_REALIZATION_v0_1.md",
+    "../serena_nl_translation_v0_1/DAG_SPEC_serena_nl_from_number_primitives_v0_1.md",
+    "../serena_nl_translation_v0_1/TOY_number_grammar_1_100_v0_1.py",
+    "../serena_nl_translation_v0_1/TOY_number_grammar_1_100_multilang_v0_2.py",
+    "../serena_nl_translation_v0_1/TOY_number_grammar_1_100_RESULT_v0_1.md",
+    "runs/constraint_pile_factory_v0_1/PIE_PLUGIN_CONTINUITY_LATEST_v0_1.json"
+  ],
+  "replay_storage": {
+    "seat": "Xi_t",
+    "policy": "APPEND_ONLY_CONTENT_ADDRESSED_REPLAY_INDEX",
+    "observed_revisions": 4,
+    "full_item_50_payloads": [2, 3],
+    "digest_only_item_50_payloads": [1],
+    "automatic_capture": false,
+    "index": "solver_replays/INDEX_v0_1.json",
+    "current_live_process_candidate": {
+      "bootstrap_timestamp_unix": 1790537399.8349617,
+      "revision": 3,
+      "model_digest": "4db7ff136981232ab3a3a12f8c64d62112d7c5c382f04dbbf787dfbc14b307f0",
+      "satisfiable": true,
+      "exact_item_body": "MCP_SOLVER_DELTA_ITEM_50_v0_1.py",
+      "promotion_state": "ACTIVE_UNDECIDED_CANDIDATE"
+    },
+    "revision_identity_rule": "bootstrap_digest + process_timestamp + revision + model_digest; never merge process-local revision numbers by integer alone"
+  },
+  "attribution": {
+    "user": "six-seat continuity object and the first-order specification / second-order realization split",
+    "existing_repository": "resident artifacts, operator ownership, tool surfaces, orchestration, partial BRAIN/prison-array components, ingested Serena-LANGUAGE specification and toy evidence, and lineage mechanisms",
+    "live_serena": "bounded symbol and file-role recovery",
+    "live_mcp_solver": "mutable BRAIN working projection; satisfiable first-order specification plus forced bridge, dual-model, current-anchor, and persistence residues",
+    "ratio_construendi": "unique bridge_recovery route and five-constraint minimal basis"
+  }
+}

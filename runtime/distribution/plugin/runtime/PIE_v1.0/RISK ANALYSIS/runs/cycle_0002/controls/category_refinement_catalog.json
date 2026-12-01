@@ -1,0 +1,416 @@
+{
+  "catalog_id": "risk_catalog__community_water_service_v0_1",
+  "domain_binding": {
+    "binding_note": "A physical-service replay domain for the Cycle 0002 portability controls.",
+    "domain_id": "community_water_service_example",
+    "domain_label": "small community water continuity"
+  },
+  "relative_completeness_domain": {
+    "claim": "complete_only_if_admitted_pressure_family_covers_all_admitted_reachable_violation_routes",
+    "invariant_ids": [
+      "minimum_storage_volume",
+      "primary_pump_available",
+      "minimum_delivery_flow",
+      "maximum_contaminant_level"
+    ],
+    "pressure_ids": [
+      "sustained_source_shortfall",
+      "pump_mechanical_failure",
+      "contaminant_inflow",
+      "demand_surge"
+    ]
+  },
+  "residue": [
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__minimum_storage_volume__sustained_source_shortfall"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__minimum_storage_volume__demand_surge"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__primary_pump_available__pump_mechanical_failure"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "risk possibility is seated without inventing a probability",
+      "risk_id": "risk__maximum_contaminant_level__contaminant_inflow"
+    },
+    {
+      "code": "pressure_coverage_not_claimed_complete",
+      "read": "the catalog is complete only relative to the admitted pressure family"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "possible route is seated without inventing probability",
+      "risk_id": "risk__minimum_delivery_flow__dependency__delivery_depends_on_pump"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "possible route is seated without inventing probability",
+      "risk_id": "risk__minimum_delivery_flow__dependency__delivery_depends_on_storage"
+    },
+    {
+      "code": "likelihood_unseated",
+      "read": "possible route is seated without inventing probability",
+      "risk_id": "risk__minimum_storage_volume__compound__shortfall_plus_demand_surge"
+    }
+  ],
+  "risks": [
+    {
+      "ancestry_edge": "maximum_contaminant_level->risk__maximum_contaminant_level__contaminant_inflow",
+      "category": {
+        "category_id": "accepted_category__water_quality",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "Water release must be blocked under the admitted quality contract.",
+        "end_state_id": "quality_release_block",
+        "severity_ordinal": 5
+      },
+      "horizon": {
+        "kind": "sample_window",
+        "unit": "hour",
+        "value": 1
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "validated_quality_sample"
+      ],
+      "parent_invariant_digest": "4342b55dca9cae232cdd984973fdd70b5e24f4eaf054930516b9447e4c1844b8",
+      "parent_invariant_id": "maximum_contaminant_level",
+      "pressure_id": "contaminant_inflow",
+      "pressure_kind": "positive_level_shift",
+      "protected_predicate": {
+        "comparator": "<=",
+        "metric": "contaminant_concentration",
+        "threshold": 10,
+        "unit": "concentration_unit"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__maximum_contaminant_level__contaminant_inflow",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": ">",
+        "metric": "contaminant_concentration",
+        "threshold": 10,
+        "unit": "concentration_unit"
+      }
+    },
+    {
+      "ancestry_edge": "minimum_delivery_flow->risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+      "category": {
+        "category_id": "accepted_category__water_service",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "The declared minimum water delivery service is not maintained.",
+        "end_state_id": "service_delivery_failure",
+        "severity_ordinal": 4
+      },
+      "dependency_description": "The declared delivery-flow floor depends on an available primary pump.",
+      "dependency_id": "delivery_depends_on_pump",
+      "horizon": {
+        "kind": "rolling",
+        "unit": "minute",
+        "value": 15
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_delivery_flow"
+      ],
+      "parent_invariant_digest": "1e7a64de8bf942f85a1c884b982090f4ccaae6a7d2f5e5aedbbbdf22689ebb56",
+      "parent_invariant_id": "minimum_delivery_flow",
+      "pressure_id": "dependency::delivery_depends_on_pump",
+      "pressure_kind": "dependency_support_loss",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "verified_delivery_flow",
+        "threshold": 5,
+        "unit": "flow_unit"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "dependency",
+      "support_ancestry_edge": "primary_pump_available->risk__minimum_delivery_flow__dependency__delivery_depends_on_pump",
+      "support_parent_invariant_digest": "1fcac3111517e209ff09beabda29924c08cbcb7353c4655230e38ff30cfa4310",
+      "support_parent_invariant_id": "primary_pump_available",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "verified_delivery_flow",
+        "threshold": 5,
+        "unit": "flow_unit"
+      }
+    },
+    {
+      "ancestry_edge": "minimum_delivery_flow->risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+      "category": {
+        "category_id": "accepted_category__water_service",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "The declared minimum water delivery service is not maintained.",
+        "end_state_id": "service_delivery_failure",
+        "severity_ordinal": 4
+      },
+      "dependency_description": "The declared delivery-flow floor depends on sufficient usable stored water.",
+      "dependency_id": "delivery_depends_on_storage",
+      "horizon": {
+        "kind": "rolling",
+        "unit": "minute",
+        "value": 15
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_delivery_flow"
+      ],
+      "parent_invariant_digest": "1e7a64de8bf942f85a1c884b982090f4ccaae6a7d2f5e5aedbbbdf22689ebb56",
+      "parent_invariant_id": "minimum_delivery_flow",
+      "pressure_id": "dependency::delivery_depends_on_storage",
+      "pressure_kind": "dependency_support_loss",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "verified_delivery_flow",
+        "threshold": 5,
+        "unit": "flow_unit"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "dependency",
+      "support_ancestry_edge": "minimum_storage_volume->risk__minimum_delivery_flow__dependency__delivery_depends_on_storage",
+      "support_parent_invariant_digest": "8aa26074c2373bc2f6f4209dd8082491d482f4cb7666067d2d861d9f18e74700",
+      "support_parent_invariant_id": "minimum_storage_volume",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "verified_delivery_flow",
+        "threshold": 5,
+        "unit": "flow_unit"
+      }
+    },
+    {
+      "ancestry_edge": "minimum_storage_volume->risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+      "category": {
+        "category_id": "accepted_category__water_continuity",
+        "derivation_route": "explicit_rule"
+      },
+      "combination_rule": "all",
+      "compound_description": "Supply shortfall and demand surge jointly accelerate loss of the storage floor.",
+      "compound_id": "shortfall_plus_demand_surge",
+      "consequence": {
+        "description": "The declared minimum water-service continuity window cannot be maintained.",
+        "end_state_id": "continuity_window_loss",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "hour",
+        "value": 24
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "member_pressure_ids": [
+        "sustained_source_shortfall",
+        "demand_surge"
+      ],
+      "observables": [
+        "verified_tank_volume"
+      ],
+      "parent_invariant_digest": "8aa26074c2373bc2f6f4209dd8082491d482f4cb7666067d2d861d9f18e74700",
+      "parent_invariant_id": "minimum_storage_volume",
+      "pressure_id": "compound::shortfall_plus_demand_surge",
+      "pressure_kind": "compound_all",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__minimum_storage_volume__compound__shortfall_plus_demand_surge",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "compound",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      }
+    },
+    {
+      "ancestry_edge": "minimum_storage_volume->risk__minimum_storage_volume__demand_surge",
+      "category": {
+        "category_id": "accepted_category__water_continuity",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "The declared minimum water-service continuity window cannot be maintained.",
+        "end_state_id": "continuity_window_loss",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "hour",
+        "value": 24
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_tank_volume"
+      ],
+      "parent_invariant_digest": "8aa26074c2373bc2f6f4209dd8082491d482f4cb7666067d2d861d9f18e74700",
+      "parent_invariant_id": "minimum_storage_volume",
+      "pressure_id": "demand_surge",
+      "pressure_kind": "negative_level_shift",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__minimum_storage_volume__demand_surge",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      }
+    },
+    {
+      "ancestry_edge": "minimum_storage_volume->risk__minimum_storage_volume__sustained_source_shortfall",
+      "category": {
+        "category_id": "accepted_category__water_continuity",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "The declared minimum water-service continuity window cannot be maintained.",
+        "end_state_id": "continuity_window_loss",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "rolling",
+        "unit": "hour",
+        "value": 24
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "verified_tank_volume"
+      ],
+      "parent_invariant_digest": "8aa26074c2373bc2f6f4209dd8082491d482f4cb7666067d2d861d9f18e74700",
+      "parent_invariant_id": "minimum_storage_volume",
+      "pressure_id": "sustained_source_shortfall",
+      "pressure_kind": "negative_level_shift",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__minimum_storage_volume__sustained_source_shortfall",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "usable_storage_volume",
+        "threshold": 500,
+        "unit": "cubic_metre"
+      }
+    },
+    {
+      "ancestry_edge": "primary_pump_available->risk__primary_pump_available__pump_mechanical_failure",
+      "category": {
+        "category_id": "accepted_category__water_delivery",
+        "derivation_route": "explicit_rule"
+      },
+      "consequence": {
+        "description": "Stored water cannot be delivered through the declared primary route.",
+        "end_state_id": "delivery_route_loss",
+        "severity_ordinal": 4
+      },
+      "horizon": {
+        "kind": "instantaneous",
+        "unit": "minute",
+        "value": 0
+      },
+      "likelihood": {
+        "read": "possible risk is derived, but no probability measure or calibration model is admitted",
+        "state": "UNSEATED"
+      },
+      "observables": [
+        "pump_availability_signal",
+        "verified_delivery_flow"
+      ],
+      "parent_invariant_digest": "1fcac3111517e209ff09beabda29924c08cbcb7353c4655230e38ff30cfa4310",
+      "parent_invariant_id": "primary_pump_available",
+      "pressure_id": "pump_mechanical_failure",
+      "pressure_kind": "availability_loss",
+      "protected_predicate": {
+        "comparator": ">=",
+        "metric": "available_primary_pump_count",
+        "threshold": 1,
+        "unit": "pump"
+      },
+      "residue": [
+        "likelihood_unseated"
+      ],
+      "risk_id": "risk__primary_pump_available__pump_mechanical_failure",
+      "risk_kind": "operational_invariant_boundary_violation",
+      "route_type": "direct",
+      "violation_predicate": {
+        "comparator": "<",
+        "metric": "available_primary_pump_count",
+        "threshold": 1,
+        "unit": "pump"
+      }
+    }
+  ],
+  "route_inventory": {
+    "compound": 1,
+    "dependency": 2,
+    "direct": 4,
+    "explicit_seed": 0
+  },
+  "schema": "pie-derived-risk-catalog-v0.2",
+  "source_pack_digest": "afbec0a2aadf0407c9f9585238d79e0be88e6a077d934e3cd53f1b724665c361",
+  "source_pack_id": "community_water_service_v0_1",
+  "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1"
+}

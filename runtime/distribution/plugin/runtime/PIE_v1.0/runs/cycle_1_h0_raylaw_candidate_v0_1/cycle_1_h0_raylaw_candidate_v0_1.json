@@ -1,0 +1,38 @@
+{
+  "schema": "pie_v1_0_cycle_1_h0_raylaw_candidate_v0_1",
+  "core_version": "TYPED_OPERATOR_RING_v0_14",
+  "target_packet": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\sim\\survey_compare\\H0_SURVEY_TARGET_PACKET_v0_1.json",
+  "kappa_ray_best": 0.1,
+  "structural_score": 1.0,
+  "B_ray": [
+    0.2283821362546991,
+    0.221356864645685,
+    0.21475527292334431
+  ],
+  "G_ray": [
+    0.011556719258578704,
+    0.012479032339184995,
+    0.012387487552449828
+  ],
+  "G_over_B_ray": [
+    0.05060255345755361,
+    0.056375176614285566,
+    0.05768187846484902
+  ],
+  "Z_ray": [
+    9.776748280233786e-05,
+    9.493052053317948e-05,
+    9.213681576981978e-05
+  ],
+  "predicates": {
+    "three_shell_support": true,
+    "pair_residue_separable": true,
+    "B_descends_outward": true,
+    "G_descends_slower_than_B": true,
+    "Z_local_uplift": true,
+    "gradient_pressure_typed": true
+  },
+  "verdict": "RAYLAW_H0_BRIDGE_STRONG",
+  "resolved_statement": "A simple ray-law readout candidate already recovers the archived H0 shell pattern strongly from the current PIE v1.0 toy epoch family without a core patch.",
+  "next_pressure": "promote ray-law shell readout into placement / survey-compare lane and test against additional anomaly families"
+}

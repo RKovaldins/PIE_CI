@@ -1,0 +1,58 @@
+{
+  "schema": "epoch_5_theory_import_scaffold_v0_2",
+  "epoch": 5,
+  "epoch_5_open": true,
+  "parent_object": "M_star",
+  "parent_core": "TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt",
+  "pressure_source": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\EPOCH 5\\runs\\epoch_5_big_boy_plan_pressure_v0_1\\EPOCH_5_BIG_BOY_PLAN_PRESSURE_v0_1.md",
+  "packet_schema_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\PIE_EPOCH_5_THEORY_PACKET_SCHEMA_v0_2.json",
+  "witness_registry_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\PIE_EPOCH_5_THEORY_WITNESS_REGISTRY_v0_2.json",
+  "import_contract_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\docs\\architecture\\PIE_EPOCH_5_IMPORT_CONTRACT_v0_1.json",
+  "packet_index_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\theory_import_packets_v0_2\\THEORY_IMPORT_PACKET_INDEX_v0_2.json",
+  "packet_count": 6,
+  "witness_count": 29,
+  "import_order": [
+    "LambdaCDM",
+    "Standard Model",
+    "Systems Theory",
+    "Quantum Gravity (generic)",
+    "Loop Quantum Gravity",
+    "String Theory"
+  ],
+  "improvements": [
+    "expanded D/A/L/X/Pi/O/G/U/B/C/rho/W/Prov/lambda packet fields",
+    "import-loss receipt I_k and recovery contract",
+    "explicit ImportOK / PacketAdmissionOK / ComparatorAdmissionOK / HessianAdmissionOK gates",
+    "typed W_plus / W_minus / W_perp / W_D witness families",
+    "invariant Hessian basis instead of raw matrix-only compare",
+    "forbidden-promotion contract from the Epoch 5 pressure note"
+  ],
+  "phases": [
+    {
+      "phase": "near_observable",
+      "goal": "seat theories already touching current constants, anomaly, and sky lanes"
+    },
+    {
+      "phase": "structural_bridge",
+      "goal": "seat theories that may match the outer-half mechanism without direct physics closure"
+    },
+    {
+      "phase": "high_speculation",
+      "goal": "seat proposals that likely require stronger transport, projection, or import residue witnesses"
+    }
+  ],
+  "first_targets": [
+    "LambdaCDM",
+    "Standard Model"
+  ],
+  "structural_bridge_target": [
+    "Systems Theory"
+  ],
+  "high_speculation_targets": [
+    "Quantum Gravity (generic)",
+    "Loop Quantum Gravity",
+    "String Theory"
+  ],
+  "next_pressure": "Populate source-backed LambdaCDM and Standard Model packets under ImportOK_k, then build the first import-loss receipts before any class-membership claim.",
+  "reason": "Epoch 5 scaffold now matches the compiler-boundary pressure more closely and forbids premature theory comparison before recoverability is demonstrated."
+}

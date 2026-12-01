@@ -1,0 +1,277 @@
+{
+  "schema": "pie-response-constraint-face-v0.1",
+  "origins": [
+    {
+      "title": "TYPED_VARIATIONAL_DISTINCTION_ENGINE.md",
+      "sha256": "8a630523a982d57c1421768d1376858b5744e37cf0bbe64ba614cc6119f940b0",
+      "excerpts": [
+        {
+          "line_span": [
+            130,
+            162
+          ],
+          "text": [
+            "### Law of Two / \\(\\mathcal Z\\)",
+            "",
+            "$$",
+            "\\boxed{",
+            "\\mathcal Z:",
+            "X\\to(X^-,X^+)\\to Ferment(X^-,X^+)\\to X_{\\rm rec}",
+            "}",
+            "$$",
+            "",
+            "$$",
+            "\\boxed{",
+            "\\mathcal Z^2=2,",
+            "\\qquad",
+            "\\mathcal Z^{-1}=\\frac{\\mathcal Z}{2}",
+            "}",
+            "$$",
+            "",
+            "Clean readout:",
+            "",
+            "$$",
+            "Read_0(\\mathcal Z)=\\zeta=\\sqrt2.",
+            "$$",
+            "",
+            "Two-face balance:",
+            "",
+            "$$",
+            "\\boxed{\\mathcal Z^2C_T+C_L=0}",
+            "$$",
+            "",
+            "At clean face:",
+            "",
+            "$$",
+            "2C_T+C_L=0."
+          ]
+        },
+        {
+          "line_span": [
+            415,
+            478
+          ],
+          "text": [
+            "",
+            "$$",
+            "\\boxed{",
+            "S[\\Theta]",
+            "=",
+            "\\int d^4x\\,\\sqrt{|g|}\\,\\mathscr L[\\Theta]",
+            "}",
+            "$$",
+            "",
+            "with:",
+            "",
+            "$$",
+            "\\boxed{",
+            "\\begin{aligned}",
+            "\\mathscr L[\\Theta]",
+            "=&\\;",
+            "\\frac12",
+            "\\mathcal L[X,\\Pi]",
+            "\\left(",
+            "\\mathfrak R[R]",
+            "-",
+            "2\\mathcal L[X,\\Pi]",
+            "\\right)",
+            "\\\\[4pt]",
+            "&+",
+            "\\frac{\\lambda_E}{4}",
+            "E_{\\mu\\nu}E^{\\mu\\nu}",
+            "\\\\[4pt]",
+            "&+",
+            "\\frac{\\lambda_D}{2}",
+            "\\mathfrak D_{ab}\\mathfrak D^{ab}",
+            "\\\\[4pt]",
+            "&+",
+            "\\frac{\\lambda_Z}{2}",
+            "\\left(",
+            "\\mathcal Z^2C_T+C_L",
+            "\\right)^2",
+            "\\\\[4pt]",
+            "&+",
+            "\\frac{\\lambda_F}{2}",
+            "\\sum_\\alpha w_\\alpha f_\\alpha^2",
+            "\\\\[4pt]",
+            "&+",
+            "\\frac{\\lambda_I}{2}",
+            "\\|I_X\\|^2",
+            "+",
+            "\\frac{\\lambda_J}{2}",
+            "\\|\\nabla_JO\\|^2",
+            "+",
+            "V_{\\rm illegal}",
+            "+",
+            "\\mathscr L_X.",
+            "\\end{aligned}",
+            "}",
+            "$$",
+            "",
+            "Clean scalar face:",
+            "",
+            "$$",
+            "\\mathcal L=\\frac{11}{4},",
+            "\\qquad",
+            "\\mathfrak D_{\\rm clean}",
+            "=",
+            "\\frac1{60}\\operatorname{diag}(1,1,-2),"
+          ]
+        },
+        {
+          "line_span": [
+            675,
+            696
+          ],
+          "text": [
+            "## 9. Producer equation",
+            "",
+            "Varying \\(R^a{}_i\\):",
+            "",
+            "$$",
+            "\\boxed{",
+            "0=",
+            "\\frac12",
+            "\\mathcal L[X,\\Pi]",
+            "\\frac{\\delta\\mathfrak R[R]}{\\delta R^a{}_i}",
+            "+",
+            "\\lambda_D",
+            "\\mathfrak D^{bc}",
+            "\\frac{\\delta\\mathfrak D_{bc}}{\\delta R^a{}_i}",
+            "+",
+            "\\frac{\\lambda_Z}{2}",
+            "\\frac{\\delta}{\\delta R^a{}_i}",
+            "(\\mathcal Z^2C_T+C_L)^2",
+            "}",
+            "$$",
+            "",
+            "This is the \\(R^a{}_i\\) equation: response-frame geometry is forced by curvature plus distinction-cost consistency."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Updated_11D_Registry_Compact_Handoff.txt",
+      "sha256": "816358789f4aedd22501407eb983d2ddec80a35e4e510d1a6336d0552ff44eaa",
+      "excerpts": [
+        {
+          "line_span": [
+            14,
+            17
+          ],
+          "text": [
+            "PRIMARY ANCHORS",
+            "Lambda = 11/4",
+            "zeta = sqrt(2)",
+            "beta = 1/60"
+          ]
+        },
+        {
+          "line_span": [
+            35,
+            50
+          ],
+          "text": [
+            "1. Symmetry-compression law:",
+            "11/4 -> 4phi -> 6/4 -> 4/2 -> 2T+1L -> (beta,beta,-2beta).",
+            "r42 = 4/2 = 2 = zeta^2.",
+            "r42 C_T + C_L = 0.",
+            "D_clean = beta T - zeta^2 beta L = diag(beta,beta,-2beta).",
+            "",
+            "2. Projection-debt observation law:",
+            "D_ab = STF_q[ R_a^i R_b^j Sigma_aniso_ijkl Q_metric^kl ].",
+            "O_local = P_O^ab D_ab.",
+            "Delta O_O = I_O[ integral W_O S_O P_O^ab D_ab dlambda ] - C_O[g^(5),Xi_phys].",
+            "",
+            "3. Variational realization law:",
+            "The old center K[Xi]Xi=lambda Xi is now only a reduced skeleton.",
+            "Active center:",
+            "delta S_engine[Xi,R]/delta Xi* = 0,",
+            "delta S_engine[Xi,R]/delta R^a_i = 0."
+          ]
+        },
+        {
+          "line_span": [
+            69,
+            79
+          ],
+          "text": [
+            "ACTIVE EQUATIONS",
+            "Xi = sqrt(rho) exp(i theta)",
+            "Y = 1/2 ln(rho/rho0)",
+            "J_i = rho partial_i theta",
+            "n_i = partial_i Y / |grad Y|",
+            "Q_metric^kl = kappa( partial^kY partial^lY - (1/3)|grad Y|^2 delta^kl )",
+            "R^a_i = e^a_mu Pi^mu_i",
+            "R_clean = diag(Lambda/zeta, Lambda/zeta, Lambda)",
+            "g_L/g_T = zeta^2 = 2",
+            "Lambda = R_proj zeta, with R_proj = Lambda/zeta",
+            "D_skeleton_ab = STF_q[ R_a^i R_b^j Sigma_aniso_ijkl Q_metric^kl ]"
+          ]
+        }
+      ]
+    }
+  ],
+  "translation_role": "DECLARED_EXECUTABLE_RESTRICTION_OF_SOURCED_CLEAN_FACE_NOT_A_FULL_ACTION_SOLUTION",
+  "constraints": [
+    {
+      "id": "clean_anisotropy",
+      "parameter": "zeta",
+      "polynomial": [
+        {
+          "coefficient": 1,
+          "powers": [
+            2
+          ]
+        },
+        {
+          "coefficient": -2,
+          "powers": [
+            0
+          ]
+        }
+      ],
+      "source_origin": 0,
+      "line_span": [
+        139,
+        150
+      ],
+      "meaning": "Clean readout of Z; positive zeta root, not an arbitrary identification of operator and scalar."
+    },
+    {
+      "id": "clean_scale",
+      "parameter": "Lambda",
+      "polynomial": [
+        {
+          "coefficient": 4,
+          "powers": [
+            1
+          ]
+        },
+        {
+          "coefficient": -11,
+          "powers": [
+            0
+          ]
+        }
+      ],
+      "source_origin": 1,
+      "line_span": [
+        14,
+        16
+      ],
+      "meaning": "Archived clean branch premise; not a claim that all later conjugate scale branches are excluded."
+    }
+  ],
+  "action_boundary": {
+    "status": "FUNCTIONAL_ACTION_LOCATED_NUMERICAL_PULLBACK_OPEN",
+    "equation": "delta S_engine[Xi,R]/delta R=0",
+    "required_relations": [
+      "BIND_CURVATURE_AND_DISTINCTION_FUNCTIONALS_OF_R",
+      "BIND_FIELDS_COUPLINGS_AND_BOUNDARY_DATA",
+      "BIND_ACTION_TO_CHOSEN_FINITE_PARAMETER_FAMILY"
+    ],
+    "construction_blocked": false,
+    "reason": "The sourced clean restriction can be instantiated while the full action pullback remains carried."
+  }
+}

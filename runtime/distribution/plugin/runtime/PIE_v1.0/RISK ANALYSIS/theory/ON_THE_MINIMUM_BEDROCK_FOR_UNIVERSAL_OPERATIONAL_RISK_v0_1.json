@@ -1,0 +1,35 @@
+{
+  "schema": "pie-theorem-object-v0.1",
+  "theorem_id": "minimum_bedrock_for_universal_operational_risk_v0_1",
+  "parent_theorem_id": "risk_as_recoverable_operational_invariant_violation_v0_1",
+  "status": "CYCLE_0002_CROSS_DOMAIN_EXECUTABLE_VALIDATION_PASSED_WITH_RESIDUE",
+  "domain_scope": "domain_neutral_generator_with_domain_bound_facts",
+  "minimum_surfaces": [
+    "operational_invariants",
+    "failure_routes",
+    "category_projection",
+    "likelihood_state",
+    "evidence_and_provenance"
+  ],
+  "claims": [
+    "structural_soundness",
+    "multi_parent_recoverability",
+    "taxonomy_independence",
+    "pressure_expansion_monotonicity",
+    "domain_binding_commutation"
+  ],
+  "nonclaims": [
+    "one_best_risk_method",
+    "one_universal_taxonomy",
+    "one_universal_probability_model",
+    "global_completeness_over_unknown_pressures",
+    "global_empirical_validation"
+  ],
+  "required_controls": [
+    "cycle_0001_replay",
+    "second_domain_closure",
+    "category_non_erasure",
+    "pressure_expansion_monotonicity",
+    "dependency_parent_corruption_rejection"
+  ]
+}

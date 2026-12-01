@@ -1,0 +1,24 @@
+{
+  "adapter_permutation_invariance": true,
+  "clean_closure": "ACCEPTED_WITH_RESIDUE",
+  "cross_measure_ranking_withheld": true,
+  "cycle_id": "risk_analysis_cycle_0004",
+  "empirical_rate_correct": true,
+  "evidence_identity_conserved": true,
+  "four_measure_classes_seated": true,
+  "next_routes": [
+    "seat_conflicting_evidence_reconciliation",
+    "expand_set_valued_and_multi_label_invariant_predicates",
+    "seat_common_cause_feedback_and_control_routes",
+    "expand_likelihood_validation_across_independent_domains"
+  ],
+  "ordinal_non_numeric": true,
+  "parent_theorem_id": "evidence_as_non_creative_risk_readout_v0_1",
+  "promotion_state": "LIKELIHOOD_ADAPTER_FAMILY_SEATED_CROSS_MEASURE_AGGREGATION_WITHHELD",
+  "risk_identity_conserved": true,
+  "schema": "pie-risk-analysis-cycle-summary-v0.4",
+  "status": "PASS",
+  "theorem_id": "likelihood_as_typed_non_erasing_calibration_family_v0_1",
+  "unknown_route_rejected": true,
+  "zero_exposure_rejected": true
+}

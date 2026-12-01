@@ -1,0 +1,3262 @@
+{
+  "chart": {
+    "basis": [
+      "K_history",
+      "K_zoo",
+      "K_lineage",
+      "K_cache",
+      "K_hessian",
+      "K_comparison",
+      "K_forcing"
+    ],
+    "labels": {
+      "K_history": "history",
+      "K_zoo": "zoo",
+      "K_lineage": "lineage",
+      "K_cache": "cache",
+      "K_hessian": "hessian",
+      "K_comparison": "comparison",
+      "K_forcing": "forcing"
+    },
+    "unit": "authored source-binding incidence",
+    "incidence_a": {
+      "K_history": [
+        "F_A9",
+        "F_P2",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_generation",
+        "F_lifecycle",
+        "F_provenance",
+        "F_stop",
+        "F_target",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule"
+      ],
+      "K_zoo": [
+        "F_P5",
+        "F_provenance",
+        "I_chart_curvature",
+        "I_request_field"
+      ],
+      "K_lineage": [
+        "F_A2",
+        "F_A4",
+        "F_A6",
+        "F_A8",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_deployment",
+        "F_provenance",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue"
+      ],
+      "K_cache": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P3",
+        "F_P4",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_deployment",
+        "F_generation",
+        "F_lifecycle",
+        "F_static",
+        "F_stop",
+        "F_target",
+        "I_admission_effect",
+        "I_change_restart",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_return_schedule"
+      ],
+      "K_hessian": [
+        "F_A7",
+        "F_P5",
+        "I_chart_curvature"
+      ],
+      "K_comparison": [
+        "F_A3",
+        "F_A7",
+        "F_P2",
+        "F_P3",
+        "F_P5",
+        "F_P7",
+        "F_models",
+        "I_change_restart",
+        "I_chart_curvature",
+        "I_coordinate_trace",
+        "I_system_domain"
+      ],
+      "K_forcing": [
+        "F_A0",
+        "F_A1",
+        "F_A2",
+        "F_A3",
+        "F_A4",
+        "F_A5",
+        "F_A6",
+        "F_A8",
+        "F_A9",
+        "F_P0",
+        "F_P1",
+        "F_P2",
+        "F_P3",
+        "F_P4",
+        "F_P5",
+        "F_P6",
+        "F_P7",
+        "F_cache_scope",
+        "F_generation",
+        "F_lifecycle",
+        "F_models",
+        "F_static",
+        "F_stop",
+        "F_surfaces",
+        "F_target",
+        "F_working_set",
+        "I_admission_effect",
+        "I_coordinate_trace",
+        "I_gap_generation",
+        "I_install_witness",
+        "I_part_glue",
+        "I_request_field",
+        "I_return_schedule",
+        "I_system_domain"
+      ]
+    },
+    "incidence_b": {
+      "K_history": [
+        "C_field_atlas",
+        "C_inventory",
+        "C_physics_atlas",
+        "C_rank_atlas",
+        "C_request",
+        "C_sector_atlas",
+        "C_staged_atlas",
+        "C_staged_receipt"
+      ],
+      "K_zoo": [
+        "C_zoo_index",
+        "C_zoo_ledger",
+        "C_zoo_packet",
+        "C_zoo_pile"
+      ],
+      "K_lineage": [
+        "C_atlas_cli",
+        "C_ratio",
+        "C_runtime_atlas",
+        "C_sort2",
+        "C_sort_exact"
+      ],
+      "K_cache": [
+        "C_assistant",
+        "C_cache",
+        "C_cache_readme",
+        "C_cache_tests",
+        "C_runtime_status"
+      ],
+      "K_hessian": [
+        "C_cross_receipt",
+        "C_cross_tool",
+        "C_lane_arity",
+        "C_response_tool"
+      ],
+      "K_comparison": [
+        "C_cross_comparator",
+        "C_gauge",
+        "C_zoo_comparator"
+      ],
+      "K_forcing": [
+        "C_forcing_request",
+        "C_forcing_spec"
+      ]
+    },
+    "normalization_scales": [
+      16.0,
+      4.0,
+      23.0,
+      25.0,
+      4.0,
+      11.0,
+      34.0
+    ]
+  },
+  "input_sigmas": {
+    "A": {
+      "lane": "SORT_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 39
+      },
+      "contract_incidence": {
+        "K_history": 16.0,
+        "K_zoo": 4.0,
+        "K_lineage": 23.0,
+        "K_cache": 25.0,
+        "K_hessian": 3.0,
+        "K_comparison": 11.0,
+        "K_forcing": 34.0,
+        "presentation_kind": 1.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "SORT_PAIR"
+      }
+    },
+    "B": {
+      "lane": "SORT_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 31
+      },
+      "contract_incidence": {
+        "K_history": 8.0,
+        "K_zoo": 4.0,
+        "K_lineage": 5.0,
+        "K_cache": 5.0,
+        "K_hessian": 4.0,
+        "K_comparison": 3.0,
+        "K_forcing": 2.0,
+        "presentation_kind": 0.0
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "witness_artifacts": [],
+      "input_payload": {
+        "binding_label": "SORT_PAIR"
+      }
+    }
+  },
+  "freeze_transport": {
+    "transport_compare": {
+      "schema": "pie_cross_lane_transport_compare_v0_1",
+      "common_chart": {
+        "basis": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "transported_delta": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0,
+        "presentation_kind": 1.0
+      },
+      "group_norms": {
+        "E_grid": 21.2602916254693,
+        "E_curvature": 8.06225774829855,
+        "E_reuse": 42.567593307585526,
+        "E_pressure": 21.540659228538015,
+        "E_force": 42.567593307585526,
+        "E_composition": 37.57658845611187
+      },
+      "largest_mismatches": [
+        {
+          "feature": "K_forcing",
+          "delta": 32.0,
+          "abs_delta": 32.0
+        },
+        {
+          "feature": "K_cache",
+          "delta": 20.0,
+          "abs_delta": 20.0
+        },
+        {
+          "feature": "K_lineage",
+          "delta": 18.0,
+          "abs_delta": 18.0
+        },
+        {
+          "feature": "K_history",
+          "delta": 8.0,
+          "abs_delta": 8.0
+        },
+        {
+          "feature": "K_comparison",
+          "delta": 8.0,
+          "abs_delta": 8.0
+        },
+        {
+          "feature": "K_hessian",
+          "delta": -1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "presentation_kind",
+          "delta": 1.0,
+          "abs_delta": 1.0
+        },
+        {
+          "feature": "K_zoo",
+          "delta": 0.0,
+          "abs_delta": 0.0
+        }
+      ]
+    },
+    "core_relation": {
+      "same_parent": true,
+      "same_child": false
+    },
+    "dominant_sector": "E_reuse",
+    "probe_spaces": {
+      "user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "SORT_PAIR_A",
+        "basis": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "values": {
+          "K_history": 16.0,
+          "K_zoo": 4.0,
+          "K_lineage": 23.0,
+          "K_cache": 25.0,
+          "K_hessian": 3.0,
+          "K_comparison": 11.0,
+          "K_forcing": 34.0,
+          "presentation_kind": 1.0
+        },
+        "hash": "cc16f6e98d38415f074165e985c1025710b79e2e81df4bb506f38644756fdecb"
+      },
+      "no_user": {
+        "schema": "pie_cross_lane_probe_space_v0_1",
+        "lane": "SORT_PAIR_B",
+        "basis": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "values": {
+          "K_history": 8.0,
+          "K_zoo": 4.0,
+          "K_lineage": 5.0,
+          "K_cache": 5.0,
+          "K_hessian": 4.0,
+          "K_comparison": 3.0,
+          "K_forcing": 2.0,
+          "presentation_kind": 0.0
+        },
+        "hash": "c350ef1f543e7a9e0c7ed054a7a012c6c2625aed0c0c2bef0ed5b77711dad732"
+      }
+    },
+    "lane_states": {
+      "user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      }
+    },
+    "lane_hashes": {
+      "user_sigma": "6326e16909d63414beb79729528c95e26f7cd083aaac239e5873bc2701fcee6c",
+      "nouser_sigma": "a53c2f7fa8bf23684f104513c5c7c31af7ec56f9ac06d175f7dd1eaafae00621",
+      "user_probe": "cc16f6e98d38415f074165e985c1025710b79e2e81df4bb506f38644756fdecb",
+      "nouser_probe": "c350ef1f543e7a9e0c7ed054a7a012c6c2625aed0c0c2bef0ed5b77711dad732"
+    }
+  },
+  "transfer": {
+    "weak": {
+      "schema": "cross_lane_transfer_layer_weak_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "transported probe-space delta",
+      "dominant_sector": "E_reuse",
+      "core_relation": {
+        "same_parent": true,
+        "same_child": false
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "group_norms_substantive": {
+        "E_grid": 21.2602916254693,
+        "E_curvature": 8.06225774829855,
+        "E_reuse": 42.567593307585526,
+        "E_pressure": 21.540659228538015,
+        "E_force": 42.567593307585526,
+        "E_composition": 37.57658845611187
+      },
+      "top_mismatch_names_substantive": [
+        "K_forcing",
+        "K_cache",
+        "K_lineage",
+        "K_history",
+        "K_comparison"
+      ],
+      "user_only_feature_count": 0,
+      "no_user_only_feature_count": 0,
+      "instruction": {
+        "do": [
+          "Recover the retained typed bindings and interface differences."
+        ],
+        "dont": [
+          "Do not identify this local-action curvature with runtime quality."
+        ]
+      }
+    },
+    "medium": {
+      "schema": "cross_lane_transfer_layer_medium_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "sector-projected transported probe delta",
+      "dominant_sector": "E_reuse",
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "sector_blocks_substantive": {
+        "E_grid": {
+          "K_history": 8.0,
+          "K_zoo": 0.0,
+          "K_lineage": 18.0,
+          "K_comparison": 8.0
+        },
+        "E_curvature": {
+          "K_zoo": 0.0,
+          "K_hessian": -1.0,
+          "K_comparison": 8.0
+        },
+        "E_reuse": {
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0,
+          "K_forcing": 32.0
+        },
+        "E_pressure": {
+          "K_history": 8.0,
+          "K_cache": 20.0
+        },
+        "E_force": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0
+        },
+        "E_composition": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_history": 8.0
+        }
+      },
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "descent_question": {
+        "prompt": "Which predecessor/admission-class discrepancy could generate this sector geometry without handing over the direct lower-order answer?",
+        "preferred_sector": "E_reuse"
+      }
+    },
+    "strong": {
+      "schema": "cross_lane_transfer_layer_strong_v0_1",
+      "object": "transported_susceptibility_guidance",
+      "order": 2,
+      "carrier": "full transported probe delta",
+      "common_chart": {
+        "basis": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "transport_rule": "Exact source-bound chart IDs and retained authored incidence",
+        "common_features": [
+          "K_history",
+          "K_zoo",
+          "K_lineage",
+          "K_cache",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing",
+          "presentation_kind"
+        ],
+        "user_only_features": [],
+        "nouser_only_features": []
+      },
+      "alignment_quotient": {
+        "quotient_features": [
+          "presentation_kind"
+        ],
+        "delta": {
+          "presentation_kind": 1.0
+        },
+        "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+      },
+      "transported_delta_full": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0,
+        "presentation_kind": 1.0
+      },
+      "transported_delta_substantive": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0
+      },
+      "group_norms_substantive": {
+        "E_grid": 21.2602916254693,
+        "E_curvature": 8.06225774829855,
+        "E_reuse": 42.567593307585526,
+        "E_pressure": 21.540659228538015,
+        "E_force": 42.567593307585526,
+        "E_composition": 37.57658845611187
+      },
+      "user_probe_only_values": {},
+      "no_user_probe_only_values": {},
+      "user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "no_user_lane_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "source_hashes": {
+        "user_sigma": "6326e16909d63414beb79729528c95e26f7cd083aaac239e5873bc2701fcee6c",
+        "nouser_sigma": "a53c2f7fa8bf23684f104513c5c7c31af7ec56f9ac06d175f7dd1eaafae00621",
+        "user_probe": "cc16f6e98d38415f074165e985c1025710b79e2e81df4bb506f38644756fdecb",
+        "nouser_probe": "c350ef1f543e7a9e0c7ed054a7a012c6c2625aed0c0c2bef0ed5b77711dad732"
+      },
+      "user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ],
+      "no_user_sigma_sources": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "alignment_quotient": {
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "current_carrier": "retained source-bound specification incidence and interface packet",
+    "package_paths": {
+      "weak_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/weak",
+      "medium_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/medium",
+      "strong_json": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/strong"
+    },
+    "historical_guidance_not_applied": {
+      "do": [
+        "treat this as Hessian-level guidance, not a first-order answer",
+        "search predecessor/admission ancestry before searching literal files",
+        "if descent is non-unique, carry typed order residue"
+      ],
+      "dont": [
+        "do not collapse this into a missing flag hunt",
+        "do not treat sky-survey witness as the parent question",
+        "do not interpret local phase mismatch as the substantive admission delta"
+      ]
+    }
+  },
+  "comparator_C": {
+    "schema": "cross_lane_comparator_object_v0_2",
+    "symbol": "C_ab",
+    "Sigma_a": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/input_sigmas/A",
+      "sha256": "6326e16909d63414beb79729528c95e26f7cd083aaac239e5873bc2701fcee6c",
+      "probe_sha256": "cc16f6e98d38415f074165e985c1025710b79e2e81df4bb506f38644756fdecb",
+      "lane": "SORT_PAIR_A",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 39
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "SORT_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "Sigma_b": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/input_sigmas/B",
+      "sha256": "a53c2f7fa8bf23684f104513c5c7c31af7ec56f9ac06d175f7dd1eaafae00621",
+      "probe_sha256": "c350ef1f543e7a9e0c7ed054a7a012c6c2625aed0c0c2bef0ed5b77711dad732",
+      "lane": "SORT_PAIR_B",
+      "compare_state": {
+        "kind": "SOURCE_BOUND_SPECIFICATION",
+        "epoch": 13
+      },
+      "core_state": {
+        "core_sha256": "ea9f6a9648b254880b4f48853491ccdd365290006b8f5ff6d4525f6dcdf33e6a"
+      },
+      "state_diagnostics": {
+        "units": 31
+      },
+      "residue_state": {
+        "external_pressure": [],
+        "next_seed": [],
+        "typed_residue_remaining": [
+          "Runtime execution remains unobserved."
+        ]
+      },
+      "input_payload": {
+        "binding_label": "SORT_PAIR"
+      },
+      "witness_artifacts": [],
+      "source_paths": [
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\epoch_5_theory_zoo_generative_structure_v0_1\\PILE_SPEC_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PLAN_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_INVERSION_BINDINGS_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT2_TOOL_COMPOSITION_TRACE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SORT_GEN_CONJUGATE_COLLISION_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\architecture\\ratio_construendi_workspace_contract_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_DESCRIPTION_CORE_CANDIDATE_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\META_PROCESS_REASONING_RECORD_v0_1.json",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_35_EPOCH_13_REFLEXIVE_PILE_PLAN_DEVELOPMENT_CANDIDATE.txt",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_comparator_apparatus_v0_1.py",
+        "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py"
+      ]
+    },
+    "iota_a": {
+      "name": "iota_a",
+      "map": "Sigma_a -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "6326e16909d63414beb79729528c95e26f7cd083aaac239e5873bc2701fcee6c",
+      "source_probe_sha256": "cc16f6e98d38415f074165e985c1025710b79e2e81df4bb506f38644756fdecb",
+      "admitted": true
+    },
+    "iota_b": {
+      "name": "iota_b",
+      "map": "Sigma_b -> X_common (+ side-face carry)",
+      "source_sigma_sha256": "a53c2f7fa8bf23684f104513c5c7c31af7ec56f9ac06d175f7dd1eaafae00621",
+      "source_probe_sha256": "c350ef1f543e7a9e0c7ed054a7a012c6c2625aed0c0c2bef0ed5b77711dad732",
+      "admitted": true
+    },
+    "X_common": {
+      "chart_name": "shared_probe_chart_v0_1",
+      "basis": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_cache",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing",
+        "presentation_kind"
+      ],
+      "common_features": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_cache",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing",
+        "presentation_kind"
+      ],
+      "substantive_features": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_cache",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "user_only_features": [],
+      "nouser_only_features": []
+    },
+    "T_b_to_a": {
+      "name": "T_b_to_a",
+      "law": "Exact source-bound chart IDs and retained authored incidence",
+      "direction": "b_to_a",
+      "same_parent": true,
+      "same_child": false,
+      "recoverable": true
+    },
+    "alpha": {
+      "name": "alpha_cmp",
+      "disclosure_order": [
+        "weak",
+        "medium",
+        "strong"
+      ],
+      "weak_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/weak",
+      "medium_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/medium",
+      "strong_layer_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\evidence\\pile_collision_pass_0001\\SORT_PAIR_v0_1.json#/transfer/strong",
+      "substantive_mask": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_cache",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "do_not_rule": [
+        "Do not identify this local-action curvature with runtime quality."
+      ]
+    },
+    "Q_align": {
+      "name": "Q_align",
+      "features": [
+        "presentation_kind"
+      ],
+      "delta": {
+        "presentation_kind": 1.0
+      },
+      "reason": "local phase mismatch is quotiented out of substantive transfer geometry before interpreting admission norms"
+    },
+    "Delta": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0
+      },
+      "sector_blocks": {
+        "E_grid": {
+          "K_history": 8.0,
+          "K_zoo": 0.0,
+          "K_lineage": 18.0,
+          "K_comparison": 8.0
+        },
+        "E_curvature": {
+          "K_zoo": 0.0,
+          "K_hessian": -1.0,
+          "K_comparison": 8.0
+        },
+        "E_reuse": {
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0,
+          "K_forcing": 32.0
+        },
+        "E_pressure": {
+          "K_history": 8.0,
+          "K_cache": 20.0
+        },
+        "E_force": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0
+        },
+        "E_composition": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_history": 8.0
+        }
+      },
+      "group_norms": {
+        "E_grid": 21.2602916254693,
+        "E_curvature": 8.06225774829855,
+        "E_reuse": 42.567593307585526,
+        "E_pressure": 21.540659228538015,
+        "E_force": 42.567593307585526,
+        "E_composition": 37.57658845611187
+      },
+      "top_substantive_features": [
+        "K_forcing",
+        "K_cache",
+        "K_lineage",
+        "K_history",
+        "K_comparison"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "Adm_C": {
+      "name": "Adm_C",
+      "admitted": true,
+      "reason": "lawful embeddings into one common chart exist and parent ancestry is preserved"
+    },
+    "R_C": {
+      "name": "R_C",
+      "recoverable_fields": [
+        "Sigma_a",
+        "Sigma_b",
+        "iota_a",
+        "iota_b",
+        "T_b_to_a",
+        "alpha_cmp",
+        "Q_align"
+      ],
+      "recoverable": true
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "e7b1ce191a080604081cdcb6f10dd638ca386f9a3b2495a6fde8227f9c0899af",
+      "transfer_receipt_sha256": "da2117b97e77a137ff3703f8b1fb070c53dc9d5dddf8544b5203fff4b418fa48",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "ChartInvariant_C": {
+      "name": "ChartInvariant_C",
+      "law": "D_ab^C ~_gen D_ab^Cprime after lawful transport and quotient",
+      "status": "declared_not_yet_stressed_on_new_pair",
+      "residue_if_fail": "rho_chart"
+    },
+    "Audit_C": {
+      "name": "Audit_C",
+      "target": "Audit(S_a,S_b,C_ab,D_ab)",
+      "mode": "reflexive_comparator_audit"
+    },
+    "source_bound_chart": {
+      "basis": [
+        "K_history",
+        "K_zoo",
+        "K_lineage",
+        "K_cache",
+        "K_hessian",
+        "K_comparison",
+        "K_forcing"
+      ],
+      "labels": {
+        "K_history": "history",
+        "K_zoo": "zoo",
+        "K_lineage": "lineage",
+        "K_cache": "cache",
+        "K_hessian": "hessian",
+        "K_comparison": "comparison",
+        "K_forcing": "forcing"
+      },
+      "incidence_a": {
+        "K_history": [
+          "F_A9",
+          "F_P2",
+          "F_P4",
+          "F_P6",
+          "F_P7",
+          "F_generation",
+          "F_lifecycle",
+          "F_provenance",
+          "F_stop",
+          "F_target",
+          "I_coordinate_trace",
+          "I_gap_generation",
+          "I_install_witness",
+          "I_part_glue",
+          "I_request_field",
+          "I_return_schedule"
+        ],
+        "K_zoo": [
+          "F_P5",
+          "F_provenance",
+          "I_chart_curvature",
+          "I_request_field"
+        ],
+        "K_lineage": [
+          "F_A2",
+          "F_A4",
+          "F_A6",
+          "F_A8",
+          "F_P0",
+          "F_P1",
+          "F_P2",
+          "F_P3",
+          "F_P4",
+          "F_P6",
+          "F_P7",
+          "F_deployment",
+          "F_provenance",
+          "F_surfaces",
+          "F_target",
+          "F_working_set",
+          "I_admission_effect",
+          "I_change_restart",
+          "I_chart_curvature",
+          "I_coordinate_trace",
+          "I_gap_generation",
+          "I_install_witness",
+          "I_part_glue"
+        ],
+        "K_cache": [
+          "F_A0",
+          "F_A1",
+          "F_A2",
+          "F_A5",
+          "F_A6",
+          "F_A8",
+          "F_A9",
+          "F_P0",
+          "F_P1",
+          "F_P3",
+          "F_P4",
+          "F_P6",
+          "F_P7",
+          "F_cache_scope",
+          "F_deployment",
+          "F_generation",
+          "F_lifecycle",
+          "F_static",
+          "F_stop",
+          "F_target",
+          "I_admission_effect",
+          "I_change_restart",
+          "I_gap_generation",
+          "I_install_witness",
+          "I_return_schedule"
+        ],
+        "K_hessian": [
+          "F_A7",
+          "F_P5",
+          "I_chart_curvature"
+        ],
+        "K_comparison": [
+          "F_A3",
+          "F_A7",
+          "F_P2",
+          "F_P3",
+          "F_P5",
+          "F_P7",
+          "F_models",
+          "I_change_restart",
+          "I_chart_curvature",
+          "I_coordinate_trace",
+          "I_system_domain"
+        ],
+        "K_forcing": [
+          "F_A0",
+          "F_A1",
+          "F_A2",
+          "F_A3",
+          "F_A4",
+          "F_A5",
+          "F_A6",
+          "F_A8",
+          "F_A9",
+          "F_P0",
+          "F_P1",
+          "F_P2",
+          "F_P3",
+          "F_P4",
+          "F_P5",
+          "F_P6",
+          "F_P7",
+          "F_cache_scope",
+          "F_generation",
+          "F_lifecycle",
+          "F_models",
+          "F_static",
+          "F_stop",
+          "F_surfaces",
+          "F_target",
+          "F_working_set",
+          "I_admission_effect",
+          "I_coordinate_trace",
+          "I_gap_generation",
+          "I_install_witness",
+          "I_part_glue",
+          "I_request_field",
+          "I_return_schedule",
+          "I_system_domain"
+        ]
+      },
+      "incidence_b": {
+        "K_history": [
+          "C_field_atlas",
+          "C_inventory",
+          "C_physics_atlas",
+          "C_rank_atlas",
+          "C_request",
+          "C_sector_atlas",
+          "C_staged_atlas",
+          "C_staged_receipt"
+        ],
+        "K_zoo": [
+          "C_zoo_index",
+          "C_zoo_ledger",
+          "C_zoo_packet",
+          "C_zoo_pile"
+        ],
+        "K_lineage": [
+          "C_atlas_cli",
+          "C_ratio",
+          "C_runtime_atlas",
+          "C_sort2",
+          "C_sort_exact"
+        ],
+        "K_cache": [
+          "C_assistant",
+          "C_cache",
+          "C_cache_readme",
+          "C_cache_tests",
+          "C_runtime_status"
+        ],
+        "K_hessian": [
+          "C_cross_receipt",
+          "C_cross_tool",
+          "C_lane_arity",
+          "C_response_tool"
+        ],
+        "K_comparison": [
+          "C_cross_comparator",
+          "C_gauge",
+          "C_zoo_comparator"
+        ],
+        "K_forcing": [
+          "C_forcing_request",
+          "C_forcing_spec"
+        ]
+      }
+    },
+    "sha256": "91ad847a48ad273dd694ecb1e86a6b941b44191804e6233d92d1e77fcad16244"
+  },
+  "comparison_D0": {
+    "schema": "compare_recoverably_debt_v0_2",
+    "symbol": "D_ab",
+    "definition": "CompareRecoverably(S_a,S_b;C_ab)",
+    "order": 0,
+    "Delta_ab": {
+      "name": "Delta_ab",
+      "order": 0,
+      "carrier": "retained source-bound specification incidence and interface packet",
+      "full": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0,
+        "presentation_kind": 1.0
+      },
+      "substantive": {
+        "K_history": 8.0,
+        "K_zoo": 0.0,
+        "K_lineage": 18.0,
+        "K_cache": 20.0,
+        "K_hessian": -1.0,
+        "K_comparison": 8.0,
+        "K_forcing": 32.0
+      },
+      "sector_blocks": {
+        "E_grid": {
+          "K_history": 8.0,
+          "K_zoo": 0.0,
+          "K_lineage": 18.0,
+          "K_comparison": 8.0
+        },
+        "E_curvature": {
+          "K_zoo": 0.0,
+          "K_hessian": -1.0,
+          "K_comparison": 8.0
+        },
+        "E_reuse": {
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0,
+          "K_forcing": 32.0
+        },
+        "E_pressure": {
+          "K_history": 8.0,
+          "K_cache": 20.0
+        },
+        "E_force": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_cache": 20.0,
+          "K_comparison": 8.0
+        },
+        "E_composition": {
+          "K_forcing": 32.0,
+          "K_lineage": 18.0,
+          "K_history": 8.0
+        }
+      },
+      "group_norms": {
+        "E_grid": 21.2602916254693,
+        "E_curvature": 8.06225774829855,
+        "E_reuse": 42.567593307585526,
+        "E_pressure": 21.540659228538015,
+        "E_force": 42.567593307585526,
+        "E_composition": 37.57658845611187
+      },
+      "top_substantive_features": [
+        "K_forcing",
+        "K_cache",
+        "K_lineage",
+        "K_history",
+        "K_comparison"
+      ]
+    },
+    "rho_ab": {
+      "user_external_pressure": [],
+      "user_next_seed": [],
+      "no_user_typed_residue": [
+        "Runtime execution remains unobserved."
+      ],
+      "joint_statement": "comparable but unresolved disagreement remains after lawful transport and quotient"
+    },
+    "nu_ab": {
+      "user_only_features": [],
+      "no_user_only_features": [],
+      "quotient_features": [
+        "presentation_kind"
+      ],
+      "reason": "portion for which no lawful comparison exists or which remains alignment metadata rather than substantive debt"
+    },
+    "W_C": {
+      "name": "W_C",
+      "compare_receipt_sha256": "e7b1ce191a080604081cdcb6f10dd638ca386f9a3b2495a6fde8227f9c0899af",
+      "transfer_receipt_sha256": "da2117b97e77a137ff3703f8b1fb070c53dc9d5dddf8544b5203fff4b418fa48",
+      "same_parent": true,
+      "same_child_false": true,
+      "alignment_declared": true,
+      "substantive_mask_declared": true,
+      "deletion_leaves_residue": true,
+      "weak_instruction_preserved": true
+    },
+    "descendant_faces": {
+      "D_ab^(1)": "not built",
+      "D_ab^(2)": "cross_lane_hessian_upgrade_v0_1.json"
+    },
+    "interpretation": "recoverable comparison debt at lawful order 0; higher-order faces descend from the same comparator object",
+    "sha256": "bd0af7d4c62f808cc3599f1717e7c64a6cd0b554160a969b188900f4ab3b6ab6"
+  },
+  "hessians": {
+    "H_A": [
+      [
+        8.0,
+        2.0,
+        3.9999999999999987,
+        2.0,
+        0.0,
+        2.0,
+        2.0
+      ],
+      [
+        2.0,
+        5.916666666666666,
+        1.9999999999999996,
+        0.0,
+        1.9166666666666659,
+        3.916666666666667,
+        0.0
+      ],
+      [
+        3.9999999999999987,
+        1.9999999999999996,
+        10.0,
+        3.9999999999999987,
+        0.0,
+        6.0,
+        6.0
+      ],
+      [
+        2.0,
+        0.0,
+        3.9999999999999987,
+        8.0,
+        0.0,
+        4.0,
+        4.000000000000001
+      ],
+      [
+        0.0,
+        1.9166666666666659,
+        0.0,
+        0.0,
+        3.666666666666666,
+        1.9166666666666659,
+        0.0
+      ],
+      [
+        2.0,
+        3.916666666666667,
+        6.0,
+        4.0,
+        1.9166666666666659,
+        9.916666666666666,
+        4.000000000000002
+      ],
+      [
+        2.0,
+        0.0,
+        6.0,
+        4.000000000000001,
+        0.0,
+        4.000000000000002,
+        8.0
+      ]
+    ],
+    "H_B": [
+      [
+        5.606267922188637,
+        1.4975296442687744,
+        2.756267922188638,
+        1.3499999999999999,
+        0.0,
+        1.4975296442687744,
+        1.2587382779198641
+      ],
+      [
+        1.4975296442687744,
+        5.255105401844532,
+        1.4975296442687744,
+        0.0,
+        1.7575757575757567,
+        3.255105401844532,
+        0.0
+      ],
+      [
+        2.756267922188638,
+        1.4975296442687744,
+        6.3481302797798955,
+        2.3744710532434317,
+        0.0,
+        3.872000697512206,
+        3.633209331163295
+      ],
+      [
+        1.3499999999999999,
+        0.0,
+        2.3744710532434317,
+        4.924471053243431,
+        0.0,
+        2.3744710532434326,
+        2.374471053243432
+      ],
+      [
+        0.0,
+        1.7575757575757567,
+        0.0,
+        0.0,
+        3.7575757575757573,
+        1.7575757575757571,
+        0.0
+      ],
+      [
+        1.4975296442687744,
+        3.255105401844532,
+        3.872000697512206,
+        2.3744710532434326,
+        1.7575757575757571,
+        6.9023037278152355,
+        2.374471053243431
+      ],
+      [
+        1.2587382779198641,
+        0.0,
+        3.633209331163295,
+        2.374471053243432,
+        0.0,
+        2.374471053243431,
+        4.692032860575059
+      ]
+    ],
+    "Delta_H": [
+      [
+        2.3937320778113627,
+        0.5024703557312256,
+        1.2437320778113605,
+        0.6500000000000001,
+        0.0,
+        0.5024703557312256,
+        0.7412617220801359
+      ],
+      [
+        0.5024703557312256,
+        0.6615612648221338,
+        0.5024703557312251,
+        0.0,
+        0.15909090909090917,
+        0.6615612648221352,
+        0.0
+      ],
+      [
+        1.2437320778113605,
+        0.5024703557312251,
+        3.6518697202201045,
+        1.625528946756567,
+        0.0,
+        2.127999302487794,
+        2.366790668836705
+      ],
+      [
+        0.6500000000000001,
+        0.0,
+        1.625528946756567,
+        3.0755289467565694,
+        0.0,
+        1.6255289467565674,
+        1.6255289467565688
+      ],
+      [
+        0.0,
+        0.15909090909090917,
+        0.0,
+        0.0,
+        -0.09090909090909127,
+        0.15909090909090873,
+        0.0
+      ],
+      [
+        0.5024703557312256,
+        0.6615612648221352,
+        2.127999302487794,
+        1.6255289467565674,
+        0.15909090909090873,
+        3.0143629388514306,
+        1.6255289467565706
+      ],
+      [
+        0.7412617220801359,
+        0.0,
+        2.366790668836705,
+        1.6255289467565688,
+        0.0,
+        1.6255289467565706,
+        3.3079671394249406
+      ]
+    ],
+    "frobenius_delta_h": 9.895855558949238,
+    "top_rows": [
+      {
+        "feature": "K_lineage",
+        "row_norm": 5.282794890155271
+      },
+      {
+        "feature": "K_forcing",
+        "row_norm": 4.730592174317712
+      },
+      {
+        "feature": "K_comparison",
+        "row_norm": 4.428871566759835
+      },
+      {
+        "feature": "K_cache",
+        "row_norm": 4.220001347460463
+      },
+      {
+        "feature": "K_history",
+        "row_norm": 2.958672776621065
+      },
+      {
+        "feature": "K_zoo",
+        "row_norm": 1.1855755768228464
+      },
+      {
+        "feature": "K_hessian",
+        "row_norm": 0.24266086936434794
+      }
+    ],
+    "analytic_replay_max_abs_error": 1.7763568394002505e-15,
+    "action_source": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+    }
+  },
+  "scope": "Declared local-action incidence curvature, not semantic equivalence, executable completion or evidence rank.",
+  "initial_pile": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+    "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+  },
+  "initial_plan": {
+    "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+    "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4"
+  },
+  "refined_plan": {
+    "schema": "pie_same_same_grid_plugin_implementation_plan_v0_1",
+    "pile_id": "same_same_coordinate_grid_v0_1",
+    "state": "CONSTRUCTIVELY_REFINED_NOT_IMPLEMENTED",
+    "request": "Make a plan to implement this pile in the plugin system.",
+    "ancestry": {
+      "pile_specification": "piles/same_same_coordinate_grid_v0_1/PILE_SPEC_v0_1.json",
+      "forcing_specification": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+      "source_snapshot": "piles/same_same_coordinate_grid_v0_1/SOURCE_SNAPSHOT_v0_1.json",
+      "pile_generation": 5,
+      "parent_diagnostic": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/REFINEMENT_RETURN_v0_1.json",
+      "domain_solver_parent": {
+        "domain_id": "plugin_development",
+        "solver_parent": "sha256:c4ef25168c9414be5c1315a33de7e5827022eb12918377ce99313adc2071c75f",
+        "grammar_ref": "piles/same_same_coordinate_grid_v0_1/FORCING_MAP_SPEC_v0_1.md",
+        "memory_head": "piles/same_same_coordinate_grid_v0_1/evidence/refinement_0001/SOLVER_FINAL_MONITOR_v0_1.json"
+      },
+      "anchors": [
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\core\\TYPED_OPERATOR_RING_v0_34_EPOCH_13_COUNTERFACTUAL_AUTHORITY_MAINTENANCE_CANDIDATE.txt",
+          "sha256": "5c6791c99884e9cc9a8fb04c40c7febf1d3e7dac63f251e99454dd82104c43a5"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+          "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+          "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\FORCING_MAP_SPEC_v0_1.md",
+          "sha256": "39957ea359380c7802680955e23b52a7b31d9880521e784fef4d974fee446c2c"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\SOURCE_SNAPSHOT_v0_1.json",
+          "sha256": "91a237749850e75c454ffdd5a028da6c6ca58feb8bc0e65795999fb0140e3b1e"
+        }
+      ],
+      "implementation_source_snapshot": [
+        {
+          "path": "Fin/pie_runtime/development_assistant.py",
+          "sha256": "aefc2e2f07290d91db275ff552f46649b904307652590cce9c551e1107969dea"
+        },
+        {
+          "path": "Fin/pie_runtime/lemma_cache.py",
+          "sha256": "e91f43608ef5befc114b5ac56b9ee4f103d3690ec1a7023113b8326e67bd96de"
+        },
+        {
+          "path": "Fin/pie_runtime/derivation_atlas.py",
+          "sha256": "e7a7ccdaac59e41ffbe9124e4780260b5f7e616197254b329e819d60c5e4b014"
+        },
+        {
+          "path": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "sha256": "627246758775d5309650cf8304346a5bcb50be1247ab298568b0fe86f1cf0ea1"
+        },
+        {
+          "path": "Fin/tests/test_pie_development_assistant.py",
+          "sha256": "42cb19f4822efea095d73020006821b29f9db59b8800ea585e22d0ad488c84a8"
+        },
+        {
+          "path": "Fin/tests/test_derivation_atlas.py",
+          "sha256": "32294f72a074f16d5f16b1abc23370f670c6403c32eb7f4184ed637100698d9d"
+        },
+        {
+          "path": "Fin/tests/test_pie_plugin_hook.py",
+          "sha256": "7f211aab9a73021b4b794fef3d6186a51c10a08dffbd4aff3b28e8f8cf7eead1"
+        }
+      ],
+      "owner_resolution": "Core v0.34 names PIEMainOperatorV24; its declared compiler resolves that class to operators/pie_main_operator_v1_14.py. Root anchors are pinned; transitive operator imports must be pinned before an executable trace is admitted."
+    },
+    "target": {
+      "equation": "(W_t,R_formal,R_context,rho_unencoded) -> C_X -> chart/ancestry lookup -> recover/check D_i -> K_X -> existing tool/composition -> execution return -> updated lineage/cache",
+      "reuse_equation": "construction: G_min(c) -> tau_c -> cache; normal runtime: current obligation -> recover necessity/applicability of cached tau, not regenerate tau",
+      "missing_object": "Executable forcing-map recovery over source-linked contracts/compositions, connected to the existing atlas, cache, solver, route/return and orchestration.",
+      "retain": [
+        "Existing PIE core/operators and main tool surfaces",
+        "Existing HexDecLemmaCache byte/dependency recovery",
+        "PIEDerivationAtlas and native incremental Sort_2",
+        "Existing universal-translation intake surface",
+        "Existing Qwen proposer pair and scoped warden",
+        "Distinct plugin-owned ZP and domain-owned ZS",
+        "Existing hook threads, monitors and client-owned Xi"
+      ],
+      "no_new_parent_system": true,
+      "no_new_dashboard_or_solver_daemon": true,
+      "scope": "Implement the pile's runtime relationships. Do not replace known operators with hand-written name/category heuristics or infer tool authority from coordinate proximity."
+    },
+    "observed_pressure": [
+      {
+        "id": "return_boundary",
+        "source": "PIEDevelopmentAssistant.return_result",
+        "line": 748,
+        "receipt_cell": "pie-cell::e911902c9f2192f887eed76c",
+        "fact": "Successful refinement reopened because 16 generated ledger/snapshot/receipt paths were outside the six admitted edit files.",
+        "consequence": "Represent declared producer effects separately from editable sources; keep unrelated-escape rejection."
+      },
+      {
+        "id": "cache_scope",
+        "source": "HexDecLemmaCache.lookup",
+        "line": 226,
+        "fact": "Current cache verifies canonical/hex bytes and dependencies of route certificates; it lacks the forcing-trace/contract tuple. Ordinary route-only query bypasses lookup.",
+        "consequence": "Extend this store with typed entries and integrate checked applicability into the ordinary route path without raising old certificate authority."
+      },
+      {
+        "id": "ancestry_edge",
+        "source": "PIEDerivationAtlas._partial_refresh",
+        "line": 915,
+        "fact": "Changed extraction resolves path strings. The retained fresh four-file replay did not recover module-import ancestry, although _python_import_candidates exists.",
+        "consequence": "Wire import resolution into the affected-file update; keep executable dependence distinct from a mathematical derivation edge."
+      },
+      {
+        "id": "solver_semantics",
+        "source": "_compile_plugin_projection",
+        "line": 1565,
+        "fact": "Inspected plugin projection seats metadata as constrained strings and asserts a well-typed flag; this is not a forcing-trace entailment checker.",
+        "consequence": "Compile actual supported predicates/relations and counterexample queries; never substitute asserted booleans for a check."
+      },
+      {
+        "id": "planning_scope",
+        "source": "_compile_conjugate_plan",
+        "line": 1164,
+        "fact": "Current planner checks its fixed authority-role involution. That result does not certify the proposed forcing-map implementation.",
+        "consequence": "Retain the plan's authority split while implementing and testing the new trace semantics separately."
+      }
+    ],
+    "implementation_rules": {
+      "phase_working_set": "Recover and admit the exact files for each phase, at most six editable source files; read-only anchors and producer-declared outputs have separate typed roles. Reroute before changing the cell, rather than append arbitrary files.",
+      "lifecycle": "Start ENGINE only after implementation is authorized. Use the stored plan if its anchors/cell are still valid; otherwise recover/recompile it. Complete each phase and report its useful finished layer.",
+      "model_ownership": "ZP holds versioned protected laws and remains frozen within a transaction. ZS holds mutable current-domain premises, alternatives, translations and tests. Compare through chi, not structural equality.",
+      "static_vs_dynamic": "Compile the protected structure once per relevant source version, not per candidate/token. Check new domain obligations against it; no gradient through the cut.",
+      "provenance": "Every participating contract, coordinate, trace and composition interface has a recoverable source/parent. Imported theory observations remain source facts, not automatic core authority.",
+      "cache_compatibility": "Old PIE_TOOL_ROUTE_ONLY entries remain narrow route entries. Never silently migrate them into necessity, implementation or world certificates.",
+      "tools": "Keep the existing public route/return/status and hook surfaces where possible; extend typed payloads rather than introduce a new tool for every phase.",
+      "generation": "Use existing derivation/generation tools only for the identified missing trace/interface/realization, with continuation authority kept explicit.",
+      "deployment": "Implement in repository source, verify, then update the installed plugin and reload the Codex-owned backend. Any app restart is requested from the user.",
+      "stop": "No automatic execution of carried children, core promotion or next research experiment."
+    },
+    "phases": [
+      {
+        "id": "P0",
+        "name": "Repair the demonstrated cell/effect boundary",
+        "depends_on": [],
+        "edit_files": [
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_development_assistant.py"
+        ],
+        "symbols": [
+          "PIEDevelopmentAssistant._cell_boundary",
+          "PIEDevelopmentAssistant.return_result",
+          "_normalize_route_inventory",
+          "_project_cell"
+        ],
+        "build": [
+          "Give a cell separate editable-source admission and producer-bound generated-output declarations. Use the actual tool contract to declare ledger/snapshot/receipt outputs; no blanket directory exemption.",
+          "Normalize identities consistently and return a compact reason/witness for a reopen while preserving the three closure verdicts.",
+          "Keep the six-source working budget and the existing outsider rejection. Treat read-only ancestry and generated data as different roles."
+        ],
+        "completion": [
+          "A successful producer return with only its declared outputs closes, with exterior residue carried if present.",
+          "An unrelated changed file still returns REOPEN_CURRENT.",
+          "The existing valid-close/child-stop tests remain true."
+        ],
+        "not_needed": [
+          "A new orchestration daemon",
+          "A guard protecting this guard"
+        ]
+      },
+      {
+        "id": "P1",
+        "name": "Seat typed contract/trace entries in the existing cache",
+        "depends_on": [
+          "P0"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "proposed_new_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "build": [
+          "Define versioned identity/mechanism/description, typed preconditions and consequence, input/output ports, invariant/gauge/scope, forcing trace, alternative/elimination witnesses, parents/dependencies, certificate scope and residue.",
+          "Represent a single operation and an ordered composition with explicit intermediate-interface records.",
+          "Extend the existing canonical-dec/hex store and index with an entry-kind discriminator and trace/contract identifiers. Preserve legacy route lookup and admission semantics.",
+          "Allow only source-linked supported trace records into the executable index; unsupported descriptions remain intake residue."
+        ],
+        "completion": [
+          "Exact entry round-trip and hash/dependency invalidation pass.",
+          "Old route certificates cannot be read as forcing or world certificates.",
+          "A composition without its intermediate interface remains incomplete rather than acquire a guessed connection."
+        ]
+      },
+      {
+        "id": "P2",
+        "name": "Connect labeled coordinates, Sort_2 and ancestry to those entries",
+        "depends_on": [
+          "P1"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_derivation_atlas.py"
+        ],
+        "symbols": [
+          "PIEDerivationAtlas._extract",
+          "_python_import_candidates",
+          "PIEDerivationAtlas._partial_refresh",
+          "PIEDerivationAtlas._apply_incremental_sort_2",
+          "PIEDerivationAtlas.neighborhood"
+        ],
+        "build": [
+          "Resolve module-import edges on the changed-artifact path, reusing the existing import resolver. Tag executable reference versus mathematical predecessor/forcing relation separately.",
+          "Add source-derived coordinate bindings for contract conditions, operation/composition identity, trace ancestry and affected interfaces; retain labels, value conventions, types, gauge and witnesses.",
+          "Index source-linked roots and explicit outputs already relevant to the active tool basis. Use the existing historical atlas inventory as locators; do not re-ingest 182,354 excerpts into working context.",
+          "Return bounded candidate contracts/traces from coordinates and ancestry. Retrieval produces candidates, never a nearest-name tool decision."
+        ],
+        "completion": [
+          "A fresh bounded import example recovers the actual dependency edge.",
+          "A changed interface reopens only dependent entries; unrelated history remains cached.",
+          "Missing ancestry prevents executable participation, and equal hashes do not fabricate equal-force witnesses."
+        ]
+      },
+      {
+        "id": "P3",
+        "name": "Implement executable forcing and composition recovery",
+        "depends_on": [
+          "P1",
+          "P2"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "proposed_new_files": [
+          "Fin/pie_runtime/forcing_map.py"
+        ],
+        "symbols": [
+          "New forcing_map contract checker",
+          "Existing universal translator via _universal_translator_module",
+          "_compile_plugin_projection",
+          "_verify_brain_sync"
+        ],
+        "build": [
+          "Partition formal demand, context-cluster contribution and unencoded residue against the active field. Translate supported obligations using the existing translator and actual newest core/operator contracts.",
+          "Extend the protected ZP projection with the relevant source-derived laws. Add current typed premises/contracts/alternative fibers to recoverable domain ZS without rewriting ZP or falsely aliasing the older bootstrap.",
+          "Check Gamma consistency, transported preconditions and requested consequences using SAT/counterexample queries. Gamma AND NOT transported_premise must be UNSAT for an entailment claim; unknown/untranslated results remain residue.",
+          "Compile the finite declared alternative fiber and its coverage boundary; recover exclusion reasons and the nonempty survivor fiber. Preserve distinct survivors and witnessed equivalence classes rather than select an arbitrary representative.",
+          "Check composition transitions, intermediate obligations/ports and invariant-preserving transport. Recover compact trace witnesses from the cache instead of rerunning the original discovery.",
+          "Expose distinct outcomes: known applicable/forced family, unresolved OR, stale premise/dependency, missing trace, missing composition interface, missing realization, inconsistent/unknown translation."
+        ],
+        "completion": [
+          "Mutation tests remove a premise, alter a gauge/port, introduce an alternative and corrupt a dependency; each changes the correct result.",
+          "An empty/inconsistent fiber cannot be claimed as necessity.",
+          "The finite arity example from the pile generalizes into real contract records and elimination witnesses, not asserted ready flags.",
+          "ZP/ZS comparison checks protected shared coordinates without demanding identical structures."
+        ]
+      },
+      {
+        "id": "P4",
+        "name": "Make the first ordinary plugin route/return/cache slice usable",
+        "depends_on": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_pie_development_assistant.py"
+        ],
+        "symbols": [
+          "PIEDevelopmentAssistant.query",
+          "PIEDevelopmentAssistant._route_only_receipt",
+          "PIEDevelopmentAssistant.return_result",
+          "DualQwenCPUSlot.run",
+          "_project_cell",
+          "_call_tool"
+        ],
+        "build": [
+          "Place checked forcing-map recovery on the ordinary pie_route_task path after typed obligation intake and before unnecessary face generation/actuation. The old route signature remains a candidate locator, not an applicability proof.",
+          "Project current obligation, trace/certificate scope, lawful survivor route and exact artifact/interface boundary into the existing compact cell.",
+          "Execute the selected existing tool only within the authorized cell; return its actual consequence and update the entry's scoped witness/lineage. A checked applicability hit never substitutes for a new world result.",
+          "On a miss, call the existing PIE derivation path for the located gap. Qwens may propose typed faces; the checker/warden retains admission authority. Do not add Qwen retraining to this implementation.",
+          "First pilot: request a changed-artifact coordinate refresh with unaffected-history preservation. Recover the existing refresh_changed -> affected cone -> Sort_2 -> saved delta composition, run it, return it, then reuse its forcing trace on a second matching typed demand."
+        ],
+        "completion": [
+          "Cold run creates a scoped entry with actual ancestry and consequence.",
+          "Warm run recovers current applicability without broad search, full receipt reads or unnecessary Qwen generation.",
+          "Changed assumptions cannot reuse a stale hit; a missing trace does not silently manufacture a new primitive.",
+          "A finished in-scope layer closes even when a recorded implementation/research child survives."
+        ]
+      },
+      {
+        "id": "P5",
+        "name": "Attach the zoo and comparative-curvature chart faces",
+        "depends_on": [
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "edit_files": [
+          "Fin/pie_runtime/runtime_contracts.py",
+          "Fin/pie_runtime/forcing_map.py",
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/tests/test_pie_forcing_map.py"
+        ],
+        "read_only_sources": [
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_1.py",
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_4.py",
+          "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+          "piles/same_same_coordinate_grid_v0_1/evidence/EXISTING_COORDINATE_CHARTS_v0_1.json",
+          "piles/same_same_coordinate_grid_v0_1/evidence/CROSS_LANE_HESSIAN_REPLAY_v0_1.json"
+        ],
+        "build": [
+          "Bind typed zoo facts/observations/rules and validity boundaries to the existing chart coordinates with exact source ancestry.",
+          "Register the existing common-face/transport/Hessian composition contract and call its pure existing functions only when the current obligation requires a matched second-order comparison.",
+          "Keep sparse incidence, eight-axis zoo response, seven-axis packet Hessian and sixteen-axis lane Hessian as distinct labeled charts. Derive/check only the supported transitions; store noncomparability instead of an invented global metric.",
+          "Recover cross-chart contracts and composition edges through the same forcing map used by the pilot, not a parallel name-based selector."
+        ],
+        "completion": [
+          "A comparative request recovers the correct arity-two composition; within-lane variance cannot replace it.",
+          "Unsupported chart transport produces the precise missing-interface residue.",
+          "Measured source structure and heuristic text-response weights remain distinguishable in the readout."
+        ]
+      },
+      {
+        "id": "P6",
+        "name": "Wire monitor and existing hook-thread continuity",
+        "depends_on": [
+          "P4",
+          "P5"
+        ],
+        "edit_files": [
+          "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+          "Fin/pie_runtime/development_assistant.py",
+          "Fin/pie_runtime/derivation_atlas.py",
+          "Fin/pie_runtime/lemma_cache.py",
+          "Fin/tests/test_pie_forcing_map.py",
+          "Fin/tests/test_pie_plugin_hook.py"
+        ],
+        "symbols": [
+          "DerivationAtlasMonitor._run",
+          "_dispatch_hook_event",
+          "_hook_apply_tool_result",
+          "_hook_apply_explicit_return",
+          "_hook_unique_edge",
+          "_xi_checkpoint",
+          "_xi_recover"
+        ],
+        "build": [
+          "Feed actual changed artifacts and affected interfaces from monitoring/returns into incremental Sort_2, trace invalidation and coordinate updates; never full-refresh merely because a hook fired.",
+          "Carry compact obligation/trace/cache/domain-memory/certificate IDs in existing intake, planning, building, testing and report threads.",
+          "Make hook continuation depend on remaining current obligations and already authorized edges. Preserve CLOSE_AND_CARRY_CHILD and report_stop; cache misses and residue do not authorize their own execution.",
+          "Restore stored cache heads, trace ancestry, solver reference/domain parents and pending residues after process restart in the Codex-owned run root."
+        ],
+        "completion": [
+          "Process restart recovers the same compact referents without replaying all history.",
+          "A completed cell with child residue stops; an authorized same-cell mechanical retry remains bounded.",
+          "A monitor change touches only the affected ancestry/trace cone; no new receipt-dump hook is introduced."
+        ]
+      },
+      {
+        "id": "P7",
+        "name": "Install, reload and demonstrate the completed integration",
+        "depends_on": [
+          "P0",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6"
+        ],
+        "edit_files": [],
+        "build": [
+          "Run only the focused affected contract/cache/atlas/route/return/hook tests plus source-matched solver diagnostics.",
+          "Package the verified repository plugin, install/update the Codex copy and reload the Codex-owned backend. Ask the user for any required app restart; do not launch Factorio.",
+          "Run the cold/warm pilot, a changed-interface request and a matched comparative request through the installed tools, not just direct Python helpers.",
+          "Record files read, commands/tool calls, cache/solver/CPU activity, completion layer and drift. Record token/compaction counts only if the product supplies them; do not estimate unavailable counters.",
+          "Save the install/source hashes, scoped runtime results and carried outside-chart/translation residue in Xi; report completion and stop."
+        ],
+        "completion": [
+          "Installed plugin handles known methods through recovered necessity/applicability.",
+          "Cold/warm and stale-interface runs demonstrate actual cache behavior.",
+          "Ordinary requests do not cause full-repo searches or raw-history loading.",
+          "Source -> coordinate -> forcing trace -> realization -> consequence ancestry is recoverable.",
+          "Every phase has a saved completed layer; no undefined child is executed to postpone completion."
+        ]
+      }
+    ],
+    "acceptance_cases": [
+      "Matching typed obligation, different wording: recover the same applicable trace without treating question text as authority.",
+      "Same broad obstruction label, different premises: no false cache hit.",
+      "Changed dependency/interface: invalidate and reopen only affected traces.",
+      "Plural distinct lawful survivors: preserve OR and the missing separator; no first-result selection.",
+      "Known primitive parts, missing composition seam: locate the interface gap; do not regenerate the primitive basis.",
+      "Narrow old route certificate: never becomes a new implementation/world certificate.",
+      "Declared generated receipts: valid close; unrelated source escape: reopen.",
+      "Cross-lane comparison: verify common face/gauge/ports/arity before Hessian subtraction.",
+      "Restart: recover compact ZP/ZS/trace/cache lineage, not an assumed surviving in-memory mutation.",
+      "Surviving exterior residue: close the finished layer and stop without executing the child."
+    ],
+    "definition_of_done": "The installed plugin performs the supported source-grounded path from partitioned demand to a recovered known method/composition, executes and returns it within its declared boundary, incrementally updates ancestry/cache, survives restart, and stops after the completed requested layer. Unsupported domains/charts have explicit located boundaries, not false full coverage.",
+    "first_build_cell": "P0 only; no implementation began during this request.",
+    "constructive_faces": [
+      {
+        "id": "F_target",
+        "source": "/target",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Realize the requested demand-to-known-method path using the existing operators, service and cache. Recover the operation's current contract and forcing ancestry before selecting its realization; bind an explicit missing realization to the existing generation machinery. Extend the existing runtime and public surfaces to supply the requested capability.",
+        "invariant": "The requested PIE runtime relationships and source-derived operator authority; coordinate proximity is a locator, not a forcing witness.",
+        "original_constraints": {
+          "equation": "(W_t,R_formal,R_context,rho_unencoded) -> C_X -> chart/ancestry lookup -> recover/check D_i -> K_X -> existing tool/composition -> execution return -> updated lineage/cache",
+          "reuse_equation": "construction: G_min(c) -> tau_c -> cache; normal runtime: current obligation -> recover necessity/applicability of cached tau, not regenerate tau",
+          "missing_object": "Executable forcing-map recovery over source-linked contracts/compositions, connected to the existing atlas, cache, solver, route/return and orchestration.",
+          "retain": [
+            "Existing PIE core/operators and main tool surfaces",
+            "Existing HexDecLemmaCache byte/dependency recovery",
+            "PIEDerivationAtlas and native incremental Sort_2",
+            "Existing universal-translation intake surface",
+            "Existing Qwen proposer pair and scoped warden",
+            "Distinct plugin-owned ZP and domain-owned ZS",
+            "Existing hook threads, monitors and client-owned Xi"
+          ],
+          "no_new_parent_system": true,
+          "no_new_dashboard_or_solver_daemon": true,
+          "scope": "Implement the pile's runtime relationships. Do not replace known operators with hand-written name/category heuristics or infer tool authority from coordinate proximity."
+        }
+      },
+      {
+        "id": "F_working_set",
+        "source": "/implementation_rules/phase_working_set",
+        "residents": [
+          "K_lineage",
+          "K_forcing"
+        ],
+        "positive": "Derive the source-edit aperture and producer-effect cone from the active obligation and tool contract. Partition larger work into linked six-source cells; bind read-only anchors and generated outputs separately and recover the next cell through its witnessed interface.",
+        "invariant": "Exact source admission, explicit producer effects and the existing host working budget.",
+        "original_constraints": "Recover and admit the exact files for each phase, at most six editable source files; read-only anchors and producer-declared outputs have separate typed roles. Reroute before changing the cell, rather than append arbitrary files."
+      },
+      {
+        "id": "F_lifecycle",
+        "source": "/implementation_rules/lifecycle",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Recover a current, user-authorized plan and its anchors; compile the next ENGINE input from that plan and finish each declared layer with a durable return. Recompile a stale plan from its changed referents before resuming it.",
+        "invariant": "Authorization and recoverable completed layers.",
+        "original_constraints": "Start ENGINE only after implementation is authorized. Use the stored plan if its anchors/cell are still valid; otherwise recover/recompile it. Complete each phase and report its useful finished layer."
+      },
+      {
+        "id": "F_models",
+        "source": "/implementation_rules/model_ownership",
+        "residents": [
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Compile source-derived system laws into ZP for the transaction and instantiate current-domain premises in recoverable ZS descendants. Derive chi on the protected shared coordinates and transport differences through it; compile an explicit successor between transactions when a core-update decision requires one.",
+        "invariant": "Distinct system/domain authorities and a recoverable frozen transaction reference.",
+        "original_constraints": "ZP holds versioned protected laws and remains frozen within a transaction. ZS holds mutable current-domain premises, alternatives, translations and tests. Compare through chi, not structural equality."
+      },
+      {
+        "id": "F_static",
+        "source": "/implementation_rules/static_vs_dynamic",
+        "residents": [
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Key the protected compiled structure to its relevant source versions and reuse it across candidate checks. Bind smooth proposer training and discrete structural certification to their separate update mechanisms.",
+        "invariant": "Versioned structural recovery and the discrete cut's authority.",
+        "original_constraints": "Compile the protected structure once per relevant source version, not per candidate/token. Check new domain obligations against it; no gradient through the cut."
+      },
+      {
+        "id": "F_provenance",
+        "source": "/implementation_rules/provenance",
+        "residents": [
+          "K_history",
+          "K_zoo",
+          "K_lineage"
+        ],
+        "positive": "Recover and store every participant's actual parent and source relation, including the source/observation/inference boundary. Use those relations to transport an admitted external claim into a scoped comparison and, where required, a separately decided core-update candidate.",
+        "invariant": "Ancestry and source attribution survive transport.",
+        "original_constraints": "Every participating contract, coordinate, trace and composition interface has a recoverable source/parent. Imported theory observations remain source facts, not automatic core authority."
+      },
+      {
+        "id": "F_cache_scope",
+        "source": "/implementation_rules/cache_compatibility",
+        "residents": [
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Retain each certificate's original claim and scope; construct additional forcing, execution or world witnesses as distinct descendants linked to the old route certificate when those claims are needed.",
+        "invariant": "Certificate scope and witness identity.",
+        "original_constraints": "Old PIE_TOOL_ROUTE_ONLY entries remain narrow route entries. Never silently migrate them into necessity, implementation or world certificates."
+      },
+      {
+        "id": "F_surfaces",
+        "source": "/implementation_rules/tools",
+        "residents": [
+          "K_lineage",
+          "K_forcing"
+        ],
+        "positive": "Bind the recovered operation/composition contracts to the existing route, return, status and hook ports. Derive any necessary payload/port extension from an observed missing capability and version its transport.",
+        "invariant": "Existing tool ancestry and explicit interface changes.",
+        "original_constraints": "Keep the existing public route/return/status and hook surfaces where possible; extend typed payloads rather than introduce a new tool for every phase."
+      },
+      {
+        "id": "F_generation",
+        "source": "/implementation_rules/generation",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Locate the exact missing trace, seam or realization; recover the corresponding generation contract and invoke its semantic or executable face under the current authorization. Return a typed candidate to the checking/admission path and cache its recovered ancestry after admission.",
+        "invariant": "Generation addresses the located gap and does not grant itself authority.",
+        "original_constraints": "Use existing derivation/generation tools only for the identified missing trace/interface/realization, with continuation authority kept explicit."
+      },
+      {
+        "id": "F_deployment",
+        "source": "/implementation_rules/deployment",
+        "residents": [
+          "K_lineage",
+          "K_cache"
+        ],
+        "positive": "Produce and test the source successor, package its exact hashes, activate the client-owned installed copy, and obtain user participation where app restart is required.",
+        "invariant": "Recoverable deployment identity and user-controlled app restart.",
+        "original_constraints": "Implement in repository source, verify, then update the installed plugin and reload the Codex-owned backend. Any app restart is requested from the user."
+      },
+      {
+        "id": "F_stop",
+        "source": "/implementation_rules/stop",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Compute which remaining obligations belong to the authorized plan and which are exterior children. Continue through a witnessed already-authorized same-plan edge; close and report a finished layer and retain exterior child/core-promotion requests for a separate decision.",
+        "invariant": "Residue survives valid closure without becoming continuation authority.",
+        "original_constraints": "No automatic execution of carried children, core promotion or next research experiment."
+      },
+      {
+        "id": "F_P0",
+        "source": "/phases/0",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Derive separate source-edit, read-only-parent and generated-effect declarations from the actual producer contract. Normalize identities, return exact outside-effect witnesses, and use the existing three closure verdicts. Exercise declared-output success, unrelated-source rejection and valid-close-with-child cases through that same mechanism.",
+        "invariant": "The six-source aperture and actual producer effects stay distinguishable; closure is not revoked by exterior residue.",
+        "original_constraints": {
+          "id": "P0",
+          "name": "Repair the demonstrated cell/effect boundary",
+          "depends_on": [],
+          "edit_files": [
+            "Fin/pie_runtime/development_assistant.py",
+            "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+            "Fin/tests/test_pie_development_assistant.py"
+          ],
+          "symbols": [
+            "PIEDevelopmentAssistant._cell_boundary",
+            "PIEDevelopmentAssistant.return_result",
+            "_normalize_route_inventory",
+            "_project_cell"
+          ],
+          "build": [
+            "Give a cell separate editable-source admission and producer-bound generated-output declarations. Use the actual tool contract to declare ledger/snapshot/receipt outputs; no blanket directory exemption.",
+            "Normalize identities consistently and return a compact reason/witness for a reopen while preserving the three closure verdicts.",
+            "Keep the six-source working budget and the existing outsider rejection. Treat read-only ancestry and generated data as different roles."
+          ],
+          "completion": [
+            "A successful producer return with only its declared outputs closes, with exterior residue carried if present.",
+            "An unrelated changed file still returns REOPEN_CURRENT.",
+            "The existing valid-close/child-stop tests remain true."
+          ],
+          "not_needed": [
+            "A new orchestration daemon",
+            "A guard protecting this guard"
+          ]
+        }
+      },
+      {
+        "id": "F_P1",
+        "source": "/phases/1",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Construct typed identity/mechanism/description, conditions, ports, forcing ancestry, certificates and residues in the existing hex/dec store. For a needed unsupported description, derive its trace from recovered premises. For known parts with a missing seam, derive and check the intermediate port/invariant transport before indexing the ordered composition. Demonstrate exact recovery and dependency invalidation with legacy scopes retained.",
+        "invariant": "Executable admission requires a source-linked checked trace; missing structure is a located construction demand.",
+        "original_constraints": {
+          "id": "P1",
+          "name": "Seat typed contract/trace entries in the existing cache",
+          "depends_on": [
+            "P0"
+          ],
+          "edit_files": [
+            "Fin/pie_runtime/runtime_contracts.py",
+            "Fin/pie_runtime/lemma_cache.py",
+            "Fin/tests/test_pie_forcing_map.py"
+          ],
+          "proposed_new_files": [
+            "Fin/pie_runtime/runtime_contracts.py",
+            "Fin/tests/test_pie_forcing_map.py"
+          ],
+          "build": [
+            "Define versioned identity/mechanism/description, typed preconditions and consequence, input/output ports, invariant/gauge/scope, forcing trace, alternative/elimination witnesses, parents/dependencies, certificate scope and residue.",
+            "Represent a single operation and an ordered composition with explicit intermediate-interface records.",
+            "Extend the existing canonical-dec/hex store and index with an entry-kind discriminator and trace/contract identifiers. Preserve legacy route lookup and admission semantics.",
+            "Allow only source-linked supported trace records into the executable index; unsupported descriptions remain intake residue."
+          ],
+          "completion": [
+            "Exact entry round-trip and hash/dependency invalidation pass.",
+            "Old route certificates cannot be read as forcing or world certificates.",
+            "A composition without its intermediate interface remains incomplete rather than acquire a guessed connection."
+          ]
+        }
+      },
+      {
+        "id": "F_P2",
+        "source": "/phases/2",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Recover actual module-import and mathematical-predecessor edges as distinct relations. Bind conditions, traces and interfaces to labeled source-derived coordinates. Use historical locators to recover the bounded ancestry needed now; attempt ancestry pullback for a required unlinked object before deciding its participation. Propagate a changed interface through its dependent cone and return witnessed candidates for forcing checks.",
+        "invariant": "Ancestry, coordinate conventions and witnessed equivalence determine admission; retrieval alone does not choose a tool.",
+        "original_constraints": {
+          "id": "P2",
+          "name": "Connect labeled coordinates, Sort_2 and ancestry to those entries",
+          "depends_on": [
+            "P1"
+          ],
+          "edit_files": [
+            "Fin/pie_runtime/derivation_atlas.py",
+            "Fin/pie_runtime/runtime_contracts.py",
+            "Fin/tests/test_pie_forcing_map.py",
+            "Fin/tests/test_derivation_atlas.py"
+          ],
+          "symbols": [
+            "PIEDerivationAtlas._extract",
+            "_python_import_candidates",
+            "PIEDerivationAtlas._partial_refresh",
+            "PIEDerivationAtlas._apply_incremental_sort_2",
+            "PIEDerivationAtlas.neighborhood"
+          ],
+          "build": [
+            "Resolve module-import edges on the changed-artifact path, reusing the existing import resolver. Tag executable reference versus mathematical predecessor/forcing relation separately.",
+            "Add source-derived coordinate bindings for contract conditions, operation/composition identity, trace ancestry and affected interfaces; retain labels, value conventions, types, gauge and witnesses.",
+            "Index source-linked roots and explicit outputs already relevant to the active tool basis. Use the existing historical atlas inventory as locators; do not re-ingest 182,354 excerpts into working context.",
+            "Return bounded candidate contracts/traces from coordinates and ancestry. Retrieval produces candidates, never a nearest-name tool decision."
+          ],
+          "completion": [
+            "A fresh bounded import example recovers the actual dependency edge.",
+            "A changed interface reopens only dependent entries; unrelated history remains cached.",
+            "Missing ancestry prevents executable participation, and equal hashes do not fabricate equal-force witnesses."
+          ]
+        }
+      },
+      {
+        "id": "F_P3",
+        "source": "/phases/3",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Partition formal demand, contextual contribution and unencoded content. Recover the domain grammar and derive the remaining required predicate translations; instantiate premises and alternative fibers in ZS against the versioned ZP projection. Use consistency and counterexample checks to recover entailment, exclusions and nonempty survivors. Derive a requested discriminator when distinct survivors require separation, and retain lawful plurality otherwise. Recover/check each composition seam and expose the precise next construction demand.",
+        "invariant": "Actual predicates and witnessed transport replace asserted readiness; necessity remains aperture-relative and nonvacuous.",
+        "original_constraints": {
+          "id": "P3",
+          "name": "Implement executable forcing and composition recovery",
+          "depends_on": [
+            "P1",
+            "P2"
+          ],
+          "edit_files": [
+            "Fin/pie_runtime/forcing_map.py",
+            "Fin/pie_runtime/runtime_contracts.py",
+            "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+            "Fin/tests/test_pie_forcing_map.py"
+          ],
+          "proposed_new_files": [
+            "Fin/pie_runtime/forcing_map.py"
+          ],
+          "symbols": [
+            "New forcing_map contract checker",
+            "Existing universal translator via _universal_translator_module",
+            "_compile_plugin_projection",
+            "_verify_brain_sync"
+          ],
+          "build": [
+            "Partition formal demand, context-cluster contribution and unencoded residue against the active field. Translate supported obligations using the existing translator and actual newest core/operator contracts.",
+            "Extend the protected ZP projection with the relevant source-derived laws. Add current typed premises/contracts/alternative fibers to recoverable domain ZS without rewriting ZP or falsely aliasing the older bootstrap.",
+            "Check Gamma consistency, transported preconditions and requested consequences using SAT/counterexample queries. Gamma AND NOT transported_premise must be UNSAT for an entailment claim; unknown/untranslated results remain residue.",
+            "Compile the finite declared alternative fiber and its coverage boundary; recover exclusion reasons and the nonempty survivor fiber. Preserve distinct survivors and witnessed equivalence classes rather than select an arbitrary representative.",
+            "Check composition transitions, intermediate obligations/ports and invariant-preserving transport. Recover compact trace witnesses from the cache instead of rerunning the original discovery.",
+            "Expose distinct outcomes: known applicable/forced family, unresolved OR, stale premise/dependency, missing trace, missing composition interface, missing realization, inconsistent/unknown translation."
+          ],
+          "completion": [
+            "Mutation tests remove a premise, alter a gauge/port, introduce an alternative and corrupt a dependency; each changes the correct result.",
+            "An empty/inconsistent fiber cannot be claimed as necessity.",
+            "The finite arity example from the pile generalizes into real contract records and elimination witnesses, not asserted ready flags.",
+            "ZP/ZS comparison checks protected shared coordinates without demanding identical structures."
+          ]
+        }
+      },
+      {
+        "id": "F_P4",
+        "source": "/phases/4",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Recover current applicability before choosing a semantic or executable realization of the existing operation. Bind its current source/effect boundary, perform the admitted action, and return its actual consequence. On a cache miss, recover or construct the located trace/seam/realization through existing PIE generation and checking, with the Qwen proposals' role explicit. Start with the declared refresh/affected-cone/Sort_2 composition, then recover the same forcing trace for a warm request and repair only changed premises on invalidation.",
+        "invariant": "A cache certificate and a new execution result are separate claims; the current implementation scope does not include Qwen retraining.",
+        "original_constraints": {
+          "id": "P4",
+          "name": "Make the first ordinary plugin route/return/cache slice usable",
+          "depends_on": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "edit_files": [
+            "Fin/pie_runtime/development_assistant.py",
+            "Fin/pie_runtime/lemma_cache.py",
+            "Fin/pie_runtime/forcing_map.py",
+            "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+            "Fin/tests/test_pie_forcing_map.py",
+            "Fin/tests/test_pie_development_assistant.py"
+          ],
+          "symbols": [
+            "PIEDevelopmentAssistant.query",
+            "PIEDevelopmentAssistant._route_only_receipt",
+            "PIEDevelopmentAssistant.return_result",
+            "DualQwenCPUSlot.run",
+            "_project_cell",
+            "_call_tool"
+          ],
+          "build": [
+            "Place checked forcing-map recovery on the ordinary pie_route_task path after typed obligation intake and before unnecessary face generation/actuation. The old route signature remains a candidate locator, not an applicability proof.",
+            "Project current obligation, trace/certificate scope, lawful survivor route and exact artifact/interface boundary into the existing compact cell.",
+            "Execute the selected existing tool only within the authorized cell; return its actual consequence and update the entry's scoped witness/lineage. A checked applicability hit never substitutes for a new world result.",
+            "On a miss, call the existing PIE derivation path for the located gap. Qwens may propose typed faces; the checker/warden retains admission authority. Do not add Qwen retraining to this implementation.",
+            "First pilot: request a changed-artifact coordinate refresh with unaffected-history preservation. Recover the existing refresh_changed -> affected cone -> Sort_2 -> saved delta composition, run it, return it, then reuse its forcing trace on a second matching typed demand."
+          ],
+          "completion": [
+            "Cold run creates a scoped entry with actual ancestry and consequence.",
+            "Warm run recovers current applicability without broad search, full receipt reads or unnecessary Qwen generation.",
+            "Changed assumptions cannot reuse a stale hit; a missing trace does not silently manufacture a new primitive.",
+            "A finished in-scope layer closes even when a recorded implementation/research child survives."
+          ]
+        }
+      },
+      {
+        "id": "F_P5",
+        "source": "/phases/5",
+        "residents": [
+          "K_zoo",
+          "K_hessian",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Recover common structure across the labeled incidence, zoo-response, packet-Hessian and lane-Hessian charts. Derive and verify coordinate transitions and any shared metric from that structure. Bind the existing descriptor/admission/transport/quotient/second-order comparison composition to the requested pair, with its actual action, basis and sources explicit. Carry unsupported connections as located derivation obligations and measured observations separately from text-response conventions.",
+        "invariant": "Chart identities and source meanings survive a witnessed transition; arity-two comparison is not replaced by within-lane variance.",
+        "original_constraints": {
+          "id": "P5",
+          "name": "Attach the zoo and comparative-curvature chart faces",
+          "depends_on": [
+            "P2",
+            "P3",
+            "P4"
+          ],
+          "edit_files": [
+            "Fin/pie_runtime/runtime_contracts.py",
+            "Fin/pie_runtime/forcing_map.py",
+            "Fin/pie_runtime/derivation_atlas.py",
+            "Fin/tests/test_pie_forcing_map.py"
+          ],
+          "read_only_sources": [
+            "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_1.py",
+            "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/EPOCH 5/specialized tools/run_epoch_5_theory_zoo_expansion_v0_4.py",
+            "C:/Users/Administrator/Downloads/11D/FIIIIIIn/PIE_v1.0/tools/run_cross_lane_hessian_upgrade_v0_1.py",
+            "piles/same_same_coordinate_grid_v0_1/evidence/EXISTING_COORDINATE_CHARTS_v0_1.json",
+            "piles/same_same_coordinate_grid_v0_1/evidence/CROSS_LANE_HESSIAN_REPLAY_v0_1.json"
+          ],
+          "build": [
+            "Bind typed zoo facts/observations/rules and validity boundaries to the existing chart coordinates with exact source ancestry.",
+            "Register the existing common-face/transport/Hessian composition contract and call its pure existing functions only when the current obligation requires a matched second-order comparison.",
+            "Keep sparse incidence, eight-axis zoo response, seven-axis packet Hessian and sixteen-axis lane Hessian as distinct labeled charts. Derive/check only the supported transitions; store noncomparability instead of an invented global metric.",
+            "Recover cross-chart contracts and composition edges through the same forcing map used by the pilot, not a parallel name-based selector."
+          ],
+          "completion": [
+            "A comparative request recovers the correct arity-two composition; within-lane variance cannot replace it.",
+            "Unsupported chart transport produces the precise missing-interface residue.",
+            "Measured source structure and heuristic text-response weights remain distinguishable in the readout."
+          ]
+        }
+      },
+      {
+        "id": "F_P6",
+        "source": "/phases/6",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Compute the affected ancestry/effect cone of each actual monitor or return change, feed it through incremental Sort_2 and recheck dependent traces. Carry compact contract, model-parent and return IDs through the existing hook threads. Derive the next authorized edge from remaining current obligations; checkpoint and recover the same source/model/cache heads and bounded retries across restart.",
+        "invariant": "Incremental changes preserve unaffected history and continuity; child residue remains separate from authorized current-plan progress.",
+        "original_constraints": {
+          "id": "P6",
+          "name": "Wire monitor and existing hook-thread continuity",
+          "depends_on": [
+            "P4",
+            "P5"
+          ],
+          "edit_files": [
+            "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py",
+            "Fin/pie_runtime/development_assistant.py",
+            "Fin/pie_runtime/derivation_atlas.py",
+            "Fin/pie_runtime/lemma_cache.py",
+            "Fin/tests/test_pie_forcing_map.py",
+            "Fin/tests/test_pie_plugin_hook.py"
+          ],
+          "symbols": [
+            "DerivationAtlasMonitor._run",
+            "_dispatch_hook_event",
+            "_hook_apply_tool_result",
+            "_hook_apply_explicit_return",
+            "_hook_unique_edge",
+            "_xi_checkpoint",
+            "_xi_recover"
+          ],
+          "build": [
+            "Feed actual changed artifacts and affected interfaces from monitoring/returns into incremental Sort_2, trace invalidation and coordinate updates; never full-refresh merely because a hook fired.",
+            "Carry compact obligation/trace/cache/domain-memory/certificate IDs in existing intake, planning, building, testing and report threads.",
+            "Make hook continuation depend on remaining current obligations and already authorized edges. Preserve CLOSE_AND_CARRY_CHILD and report_stop; cache misses and residue do not authorize their own execution.",
+            "Restore stored cache heads, trace ancestry, solver reference/domain parents and pending residues after process restart in the Codex-owned run root."
+          ],
+          "completion": [
+            "Process restart recovers the same compact referents without replaying all history.",
+            "A completed cell with child residue stops; an authorized same-cell mechanical retry remains bounded.",
+            "A monitor change touches only the affected ancestry/trace cone; no new receipt-dump hook is introduced."
+          ]
+        }
+      },
+      {
+        "id": "F_P7",
+        "source": "/phases/7",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Derive the focused verification set from changed contracts and interfaces, then package and activate the verified source identity. Run installed-tool cold/warm, stale-interface, matched-pair and restart witnesses. Record actual available cost counters and source-to-consequence ancestry, save each finished layer, and report the requested integration's completed scope and exterior residue.",
+        "invariant": "Verification observes the installed requested system; unavailable counters are not fabricated and unrelated Factorio execution is outside this task.",
+        "original_constraints": {
+          "id": "P7",
+          "name": "Install, reload and demonstrate the completed integration",
+          "depends_on": [
+            "P0",
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5",
+            "P6"
+          ],
+          "edit_files": [],
+          "build": [
+            "Run only the focused affected contract/cache/atlas/route/return/hook tests plus source-matched solver diagnostics.",
+            "Package the verified repository plugin, install/update the Codex copy and reload the Codex-owned backend. Ask the user for any required app restart; do not launch Factorio.",
+            "Run the cold/warm pilot, a changed-interface request and a matched comparative request through the installed tools, not just direct Python helpers.",
+            "Record files read, commands/tool calls, cache/solver/CPU activity, completion layer and drift. Record token/compaction counts only if the product supplies them; do not estimate unavailable counters.",
+            "Save the install/source hashes, scoped runtime results and carried outside-chart/translation residue in Xi; report completion and stop."
+          ],
+          "completion": [
+            "Installed plugin handles known methods through recovered necessity/applicability.",
+            "Cold/warm and stale-interface runs demonstrate actual cache behavior.",
+            "Ordinary requests do not cause full-repo searches or raw-history loading.",
+            "Source -> coordinate -> forcing trace -> realization -> consequence ancestry is recoverable.",
+            "Every phase has a saved completed layer; no undefined child is executed to postpone completion."
+          ]
+        }
+      },
+      {
+        "id": "F_A0",
+        "source": "/acceptance_cases/0",
+        "residents": [
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Recover the same typed obligation and transported trace from different wording, with formal and contextual contributions retained as their own input faces.",
+        "invariant": "Wording is not sufficient forcing authority.",
+        "original_constraints": "Matching typed obligation, different wording: recover the same applicable trace without treating question text as authority."
+      },
+      {
+        "id": "F_A1",
+        "source": "/acceptance_cases/1",
+        "residents": [
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Bind reuse to the actual current premises and transport; derive distinct cache outcomes for different premise sets sharing a broad obstruction label.",
+        "invariant": "Current applicability, not label equality, authorizes reuse.",
+        "original_constraints": "Same broad obstruction label, different premises: no false cache hit."
+      },
+      {
+        "id": "F_A2",
+        "source": "/acceptance_cases/2",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Recover the changed dependency's affected trace cone and rederive/recheck its broken interface while retaining every unaffected entry.",
+        "invariant": "A current dependency witness is required for reuse.",
+        "original_constraints": "Changed dependency/interface: invalidate and reopen only affected traces."
+      },
+      {
+        "id": "F_A3",
+        "source": "/acceptance_cases/3",
+        "residents": [
+          "K_comparison",
+          "K_forcing"
+        ],
+        "positive": "Recover what distinction the demand requires between lawful survivors, construct/check that separator if required, and export their common forced behavior and remaining OR.",
+        "invariant": "Plurality is resolved only by an admitted separator or explicit choice.",
+        "original_constraints": "Plural distinct lawful survivors: preserve OR and the missing separator; no first-result selection."
+      },
+      {
+        "id": "F_A4",
+        "source": "/acceptance_cases/4",
+        "residents": [
+          "K_lineage",
+          "K_forcing"
+        ],
+        "positive": "Recover the existing parts' ports, derive their joining invariant-preserving seam, and retain the completed composition with its ordered forcing ancestry.",
+        "invariant": "Known primitive identity is preserved while the missing glue is constructed.",
+        "original_constraints": "Known primitive parts, missing composition seam: locate the interface gap; do not regenerate the primitive basis."
+      },
+      {
+        "id": "F_A5",
+        "source": "/acceptance_cases/5",
+        "residents": [
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Keep the narrow route certificate and derive the additional witness required for each broader implementation or world claim.",
+        "invariant": "Every claim retains its own certification scope.",
+        "original_constraints": "Narrow old route certificate: never becomes a new implementation/world certificate."
+      },
+      {
+        "id": "F_A6",
+        "source": "/acceptance_cases/6",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Recover the actual producer-effect declaration, accept its witnessed generated outputs, and expose any unrelated source change as an exact boundary conflict.",
+        "invariant": "Declared effects and source-edit authority are different roles.",
+        "original_constraints": "Declared generated receipts: valid close; unrelated source escape: reopen."
+      },
+      {
+        "id": "F_A7",
+        "source": "/acceptance_cases/7",
+        "residents": [
+          "K_hessian",
+          "K_comparison"
+        ],
+        "positive": "Recover a common face with matched gauges, ports, arity, normalization and action; compute both transported second-order responses and compare their Hessians through that face.",
+        "invariant": "Second-order comparison preserves its comparison parent and matched perturbations.",
+        "original_constraints": "Cross-lane comparison: verify common face/gauge/ports/arity before Hessian subtraction."
+      },
+      {
+        "id": "F_A8",
+        "source": "/acceptance_cases/8",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Reconstruct the exact compact system/domain parents, trace/cache heads and pending obligations from durable lineage at a fresh-process start.",
+        "invariant": "Recovery is anchored in stored identity, not assumed live memory.",
+        "original_constraints": "Restart: recover compact ZP/ZS/trace/cache lineage, not an assumed surviving in-memory mutation."
+      },
+      {
+        "id": "F_A9",
+        "source": "/acceptance_cases/9",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "positive": "Close and preserve a completed in-scope layer, name its exterior residue and obtain a new decision before entering that child's work.",
+        "invariant": "A valid close and a surviving child can coexist.",
+        "original_constraints": "Surviving exterior residue: close the finished layer and stop without executing the child."
+      }
+    ],
+    "interfaces": [
+      {
+        "id": "I_request_field",
+        "from": "partitioned request",
+        "to": "current obligation",
+        "residents": [
+          "K_history",
+          "K_zoo",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_force"
+        ],
+        "construct": "Recover the active world-state constraints and distinguish formal demand, context-cluster contribution and unencoded residue before deriving a tool requirement."
+      },
+      {
+        "id": "I_admission_effect",
+        "from": "tool contract",
+        "to": "source/effect aperture",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_reuse",
+          "E_composition"
+        ],
+        "construct": "Bind producer-declared output paths and directly affected interfaces to an admitted source cell and its return/monitor checkpoint."
+      },
+      {
+        "id": "I_coordinate_trace",
+        "from": "chart candidate",
+        "to": "transported forcing trace",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_grid",
+          "E_force"
+        ],
+        "construct": "Recover the candidate's source-to-current ancestry transport and check the obligation premises rather than choose by proximity."
+      },
+      {
+        "id": "I_part_glue",
+        "from": "component consequence",
+        "to": "next component input",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_composition"
+        ],
+        "construct": "Derive the intermediate obligation, port binding and conserved invariant; retain its witness with the ordered composition."
+      },
+      {
+        "id": "I_system_domain",
+        "from": "ZP source-version reference",
+        "to": "recoverable ZS premises",
+        "residents": [
+          "K_comparison",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_force"
+        ],
+        "construct": "Derive the domain-relative chi interface and distinguish current-domain learning from an explicitly decided system successor."
+      },
+      {
+        "id": "I_gap_generation",
+        "from": "located missing trace/interface/realization",
+        "to": "candidate construction and checking",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_force",
+          "E_composition"
+        ],
+        "construct": "Recover the admissible construction face of the existing generation pile and Ratio Construendi construction plan, then bind its typed output to this sorting/recovery plan. GENERATION_LINEAGE_RECOVERY_v0_1.json retains the source paths and the outstanding domain-specific seam; physics G, pile creation and tool recovery are distinct realizations."
+      },
+      {
+        "id": "I_chart_curvature",
+        "from": "source-linked charts",
+        "to": "matched second-order face",
+        "residents": [
+          "K_zoo",
+          "K_hessian",
+          "K_comparison",
+          "K_lineage"
+        ],
+        "hyperedges": [
+          "E_grid",
+          "E_curvature"
+        ],
+        "construct": "Recover common descriptors, embeddings, transport and quotient; bind an actual action and matched perturbations before the existing Hessian comparison."
+      },
+      {
+        "id": "I_return_schedule",
+        "from": "scoped consequence and residue",
+        "to": "next authorized current-plan edge or report",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_reuse"
+        ],
+        "construct": "Discharge the current obligation, retain exterior child pressure, and recover whether the next edge is already authorized by the requested plan."
+      },
+      {
+        "id": "I_change_restart",
+        "from": "changed source/interface",
+        "to": "current trace/cache/model heads",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_comparison"
+        ],
+        "hyperedges": [
+          "E_reuse"
+        ],
+        "construct": "Propagate invalidation through explicit dependencies, recheck the affected interface and recover its versioned heads at restart."
+      },
+      {
+        "id": "I_install_witness",
+        "from": "source successor",
+        "to": "installed-system consequence",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_reuse"
+        ],
+        "construct": "Bind source and installed identities to focused cold/warm/change/restart tests and return a durable completed layer."
+      }
+    ],
+    "composition_trace": {
+      "schema": "source_bound_sort2_tool_composition_trace_v0_1",
+      "authority": "MANUAL_TYPED_BINDING_FROM_EXISTING_PLAN_AND_OPERATOR_SOURCES",
+      "parent_pile": "PILE_SPEC_v0_1.json",
+      "parent_plan": "IMPLEMENTATION_PLAN_v0_1.json",
+      "law_source": "../../architecture/PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json#sort_2",
+      "composition_source": "../../../theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md#8",
+      "equation": "Trace(P_S,Description(Sort_2,T_S)) -> (chi_S,I_S)",
+      "trace": [
+        {
+          "id": "S_intake",
+          "plan": "/phases/3/build/0",
+          "demand": "A query alone does not contain its field or complete notion.",
+          "input": "(active field, formal demand, context cluster, unencoded residue)",
+          "output": "typed current obligation",
+          "contract": "Retain each input contribution and its ancestry.",
+          "operator": "typed admission and translation",
+          "executable": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py::_universal_translator_module",
+          "ratio_stages": [
+            "intake",
+            "admit",
+            "attach"
+          ],
+          "status": "EXISTING_TRANSLATOR_SURFACE; forcing-map intake binding planned"
+        },
+        {
+          "id": "S_locate",
+          "plan": "/phases/2",
+          "demand": "Recover source-linked contracts and composition candidates.",
+          "input": "typed obligation + artifact coordinates",
+          "output": "candidate contracts + typed dependency cone",
+          "contract": "Coordinates locate; ancestry and current premises establish applicability.",
+          "operator": "Sort_2 + ancestry pullback",
+          "executable": "Fin/pie_runtime/derivation_atlas.py::PIEDerivationAtlas.neighborhood",
+          "ratio_stages": [
+            "attach",
+            "classify_fiber"
+          ],
+          "status": "EXISTING_LOCATOR; contract/trace index extension planned"
+        },
+        {
+          "id": "S_sort",
+          "plan": "/phases/2/build/0",
+          "demand": "A changed interface must revisit only affected relations.",
+          "input": "changed artifacts + affected cone",
+          "output": "same-operation classes, separators, ancestry, residue",
+          "contract": "Keep executable dependence distinguishable from mathematical forcing ancestry.",
+          "operator": "Sort_2",
+          "executable": "Fin/pie_runtime/derivation_atlas.py::PIEDerivationAtlas._apply_incremental_sort_2",
+          "ratio_stages": [
+            "attach",
+            "classify_fiber",
+            "bind"
+          ],
+          "status": "EXISTING_EXECUTABLE; source-import ancestry repair remains in P2"
+        },
+        {
+          "id": "S_recover",
+          "plan": "/phases/3",
+          "demand": "Recover why the current obligation admits or forces an existing method.",
+          "input": "current premises + transported forcing traces + declared alternative coverage",
+          "output": "nonempty survivor classes or located inconsistency/OR/gap",
+          "contract": "Check preconditions and consequences; preserve distinct survivors and equal-force witnesses.",
+          "operator": "Rec o Sort_2; constraint intersection",
+          "executable": "Fin/pie_runtime/forcing_map.py::planned checker",
+          "ratio_stages": [
+            "intersect",
+            "classify_fiber",
+            "recover_minimal_basis"
+          ],
+          "status": "MISSING_RUNTIME_BINDING; existing operators do not make this new checker implemented"
+        },
+        {
+          "id": "S_compose",
+          "plan": "/phases/3/build/4",
+          "demand": "Known parts do not establish a usable composition.",
+          "input": "ordered component contracts + intermediate consequence",
+          "output": "witnessed compatible composition or missing interface",
+          "contract": "out(tau_i) must transport into in(tau_(i+1)) while retaining the invariant.",
+          "operator": "Comp o Rec",
+          "executable": "Fin/pie_runtime/runtime_contracts.py::planned typed port contracts",
+          "ratio_stages": [
+            "compile",
+            "bind"
+          ],
+          "status": "MISSING_TYPED_COMPOSITION_INTERFACE"
+        },
+        {
+          "id": "S_reuse",
+          "plan": "/phases/1",
+          "demand": "Reuse the recovered necessity without repeating discovery.",
+          "input": "current applicability witness + retained realization",
+          "output": "compact recovered entry",
+          "contract": "Retain identity, mechanism, description, forcing trace, dependencies and scoped result.",
+          "operator": "recoverable cache lookup",
+          "executable": "Fin/pie_runtime/lemma_cache.py::HexDecLemmaCache.lookup",
+          "ratio_stages": [
+            "attach",
+            "bind",
+            "carry"
+          ],
+          "status": "EXISTING_ROUTE_CACHE; forcing-entry extension planned"
+        },
+        {
+          "id": "S_gap",
+          "plan": "/phases/4/build/3",
+          "demand": "A missing trace, interface or realization needs a construction, not a guessed route.",
+          "input": "located typed gap + existing parents",
+          "output": "Gen_2 construction request",
+          "contract": "Recover the missing object and preserve all settled parts.",
+          "operator": "Gen_2 / RatioConstruendi",
+          "executable": "tools/run_constraint_pile_factory_v0_1.py + tools/construct_forced_generator_g_v0_1.py",
+          "ratio_stages": [
+            "intake",
+            "intersect",
+            "compile",
+            "execute"
+          ],
+          "status": "EXISTING_CONSTRUCTORS; targeted plugin handoff planned"
+        },
+        {
+          "id": "S_return",
+          "plan": "/phases/4/build/2",
+          "demand": "An applicable method must return its actual consequence.",
+          "input": "authorized execution + test/world result",
+          "output": "bound result, cache applicability update, residue",
+          "contract": "Preserve consequence scope and ancestry; new evidence is not supplied by a cached route.",
+          "operator": "Execute -> Bind -> Perturb -> Carry",
+          "executable": "Fin/pie_runtime/development_assistant.py::PIEDevelopmentAssistant.return_result",
+          "ratio_stages": [
+            "execute",
+            "bind",
+            "perturb",
+            "carry"
+          ],
+          "status": "EXISTING_RETURN; contract entry and producer-effect transport planned"
+        }
+      ],
+      "composition": [
+        "S_intake",
+        "S_locate",
+        "S_sort",
+        "S_recover",
+        "S_compose",
+        "S_reuse",
+        "S_return"
+      ],
+      "conditional_branch": {
+        "at": "S_recover or S_compose",
+        "when": "a specific missing trace/interface/realization is located",
+        "edge": "S_gap -> Gen_2 -> S_recover",
+        "result_port": "constructed contract + mechanism + forcing ancestry"
+      },
+      "not_a_fixed_sequence": "A valid cache recovery can omit repeated discovery; a located gap activates construction. Bind the current contracts and ports rather than always running all nodes.",
+      "actual_implementation_order": "The original P0..P7 dependency plan remains retained; this composition describes capability/data transport, not a replacement build order."
+    },
+    "joint_gen_plan": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\GEN2_PLUGIN_IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "30c9853ebb6325558d8ef0912c5dd66732eb25300819d08e80f6b787dbdc991a"
+    },
+    "parent_plan": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\IMPLEMENTATION_PLAN_v0_1.json",
+      "sha256": "c16958a6333c7092dadb335d5822bc377b0429b6c71899397ef07cdb71105eb4"
+    }
+  },
+  "refined_pile_face": {
+    "parent": {
+      "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\PIE_v2.0\\piles\\same_same_coordinate_grid_v0_1\\PILE_SPEC_v0_1.json",
+      "sha256": "311d126ae3006bf80fb5473a77c6cb272d4f1ccd1ef3b4448607905ecd42b274"
+    },
+    "construction_interfaces": [
+      {
+        "id": "I_request_field",
+        "from": "partitioned request",
+        "to": "current obligation",
+        "residents": [
+          "K_history",
+          "K_zoo",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_force"
+        ],
+        "construct": "Recover the active world-state constraints and distinguish formal demand, context-cluster contribution and unencoded residue before deriving a tool requirement."
+      },
+      {
+        "id": "I_admission_effect",
+        "from": "tool contract",
+        "to": "source/effect aperture",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_reuse",
+          "E_composition"
+        ],
+        "construct": "Bind producer-declared output paths and directly affected interfaces to an admitted source cell and its return/monitor checkpoint."
+      },
+      {
+        "id": "I_coordinate_trace",
+        "from": "chart candidate",
+        "to": "transported forcing trace",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_comparison",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_grid",
+          "E_force"
+        ],
+        "construct": "Recover the candidate's source-to-current ancestry transport and check the obligation premises rather than choose by proximity."
+      },
+      {
+        "id": "I_part_glue",
+        "from": "component consequence",
+        "to": "next component input",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_composition"
+        ],
+        "construct": "Derive the intermediate obligation, port binding and conserved invariant; retain its witness with the ordered composition."
+      },
+      {
+        "id": "I_system_domain",
+        "from": "ZP source-version reference",
+        "to": "recoverable ZS premises",
+        "residents": [
+          "K_comparison",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_force"
+        ],
+        "construct": "Derive the domain-relative chi interface and distinguish current-domain learning from an explicitly decided system successor."
+      },
+      {
+        "id": "I_gap_generation",
+        "from": "located missing trace/interface/realization",
+        "to": "candidate construction and checking",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_force",
+          "E_composition"
+        ],
+        "construct": "Recover the admissible construction face of the existing generation pile and Ratio Construendi construction plan, then bind its typed output to this sorting/recovery plan. GENERATION_LINEAGE_RECOVERY_v0_1.json retains the source paths and the outstanding domain-specific seam; physics G, pile creation and tool recovery are distinct realizations."
+      },
+      {
+        "id": "I_chart_curvature",
+        "from": "source-linked charts",
+        "to": "matched second-order face",
+        "residents": [
+          "K_zoo",
+          "K_hessian",
+          "K_comparison",
+          "K_lineage"
+        ],
+        "hyperedges": [
+          "E_grid",
+          "E_curvature"
+        ],
+        "construct": "Recover common descriptors, embeddings, transport and quotient; bind an actual action and matched perturbations before the existing Hessian comparison."
+      },
+      {
+        "id": "I_return_schedule",
+        "from": "scoped consequence and residue",
+        "to": "next authorized current-plan edge or report",
+        "residents": [
+          "K_history",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_reuse"
+        ],
+        "construct": "Discharge the current obligation, retain exterior child pressure, and recover whether the next edge is already authorized by the requested plan."
+      },
+      {
+        "id": "I_change_restart",
+        "from": "changed source/interface",
+        "to": "current trace/cache/model heads",
+        "residents": [
+          "K_lineage",
+          "K_cache",
+          "K_comparison"
+        ],
+        "hyperedges": [
+          "E_reuse"
+        ],
+        "construct": "Propagate invalidation through explicit dependencies, recheck the affected interface and recover its versioned heads at restart."
+      },
+      {
+        "id": "I_install_witness",
+        "from": "source successor",
+        "to": "installed-system consequence",
+        "residents": [
+          "K_history",
+          "K_lineage",
+          "K_cache",
+          "K_forcing"
+        ],
+        "hyperedges": [
+          "E_pressure",
+          "E_reuse"
+        ],
+        "construct": "Bind source and installed identities to focused cold/warm/change/restart tests and return a durable completed layer."
+      }
+    ],
+    "new_binding": {
+      "schema": "source_bound_sort2_tool_composition_trace_v0_1",
+      "authority": "MANUAL_TYPED_BINDING_FROM_EXISTING_PLAN_AND_OPERATOR_SOURCES",
+      "parent_pile": "PILE_SPEC_v0_1.json",
+      "parent_plan": "IMPLEMENTATION_PLAN_v0_1.json",
+      "law_source": "../../architecture/PIE_ENTIRE_SYSTEM_DAG_INTERNAL_MODEL_v0_1.json#sort_2",
+      "composition_source": "../../../theorems/THEOREM_10_SECOND_ORDER_RECOVERY_OF_THE_GENERATIVE_LAW_v0_1.md#8",
+      "equation": "Trace(P_S,Description(Sort_2,T_S)) -> (chi_S,I_S)",
+      "trace": [
+        {
+          "id": "S_intake",
+          "plan": "/phases/3/build/0",
+          "demand": "A query alone does not contain its field or complete notion.",
+          "input": "(active field, formal demand, context cluster, unencoded residue)",
+          "output": "typed current obligation",
+          "contract": "Retain each input contribution and its ancestry.",
+          "operator": "typed admission and translation",
+          "executable": "Fin/codex_plugin_pie_host_v0_1/mcp_proxy/pie_mcp_proxy_v0_1.py::_universal_translator_module",
+          "ratio_stages": [
+            "intake",
+            "admit",
+            "attach"
+          ],
+          "status": "EXISTING_TRANSLATOR_SURFACE; forcing-map intake binding planned"
+        },
+        {
+          "id": "S_locate",
+          "plan": "/phases/2",
+          "demand": "Recover source-linked contracts and composition candidates.",
+          "input": "typed obligation + artifact coordinates",
+          "output": "candidate contracts + typed dependency cone",
+          "contract": "Coordinates locate; ancestry and current premises establish applicability.",
+          "operator": "Sort_2 + ancestry pullback",
+          "executable": "Fin/pie_runtime/derivation_atlas.py::PIEDerivationAtlas.neighborhood",
+          "ratio_stages": [
+            "attach",
+            "classify_fiber"
+          ],
+          "status": "EXISTING_LOCATOR; contract/trace index extension planned"
+        },
+        {
+          "id": "S_sort",
+          "plan": "/phases/2/build/0",
+          "demand": "A changed interface must revisit only affected relations.",
+          "input": "changed artifacts + affected cone",
+          "output": "same-operation classes, separators, ancestry, residue",
+          "contract": "Keep executable dependence distinguishable from mathematical forcing ancestry.",
+          "operator": "Sort_2",
+          "executable": "Fin/pie_runtime/derivation_atlas.py::PIEDerivationAtlas._apply_incremental_sort_2",
+          "ratio_stages": [
+            "attach",
+            "classify_fiber",
+            "bind"
+          ],
+          "status": "EXISTING_EXECUTABLE; source-import ancestry repair remains in P2"
+        },
+        {
+          "id": "S_recover",
+          "plan": "/phases/3",
+          "demand": "Recover why the current obligation admits or forces an existing method.",
+          "input": "current premises + transported forcing traces + declared alternative coverage",
+          "output": "nonempty survivor classes or located inconsistency/OR/gap",
+          "contract": "Check preconditions and consequences; preserve distinct survivors and equal-force witnesses.",
+          "operator": "Rec o Sort_2; constraint intersection",
+          "executable": "Fin/pie_runtime/forcing_map.py::planned checker",
+          "ratio_stages": [
+            "intersect",
+            "classify_fiber",
+            "recover_minimal_basis"
+          ],
+          "status": "MISSING_RUNTIME_BINDING; existing operators do not make this new checker implemented"
+        },
+        {
+          "id": "S_compose",
+          "plan": "/phases/3/build/4",
+          "demand": "Known parts do not establish a usable composition.",
+          "input": "ordered component contracts + intermediate consequence",
+          "output": "witnessed compatible composition or missing interface",
+          "contract": "out(tau_i) must transport into in(tau_(i+1)) while retaining the invariant.",
+          "operator": "Comp o Rec",
+          "executable": "Fin/pie_runtime/runtime_contracts.py::planned typed port contracts",
+          "ratio_stages": [
+            "compile",
+            "bind"
+          ],
+          "status": "MISSING_TYPED_COMPOSITION_INTERFACE"
+        },
+        {
+          "id": "S_reuse",
+          "plan": "/phases/1",
+          "demand": "Reuse the recovered necessity without repeating discovery.",
+          "input": "current applicability witness + retained realization",
+          "output": "compact recovered entry",
+          "contract": "Retain identity, mechanism, description, forcing trace, dependencies and scoped result.",
+          "operator": "recoverable cache lookup",
+          "executable": "Fin/pie_runtime/lemma_cache.py::HexDecLemmaCache.lookup",
+          "ratio_stages": [
+            "attach",
+            "bind",
+            "carry"
+          ],
+          "status": "EXISTING_ROUTE_CACHE; forcing-entry extension planned"
+        },
+        {
+          "id": "S_gap",
+          "plan": "/phases/4/build/3",
+          "demand": "A missing trace, interface or realization needs a construction, not a guessed route.",
+          "input": "located typed gap + existing parents",
+          "output": "Gen_2 construction request",
+          "contract": "Recover the missing object and preserve all settled parts.",
+          "operator": "Gen_2 / RatioConstruendi",
+          "executable": "tools/run_constraint_pile_factory_v0_1.py + tools/construct_forced_generator_g_v0_1.py",
+          "ratio_stages": [
+            "intake",
+            "intersect",
+            "compile",
+            "execute"
+          ],
+          "status": "EXISTING_CONSTRUCTORS; targeted plugin handoff planned"
+        },
+        {
+          "id": "S_return",
+          "plan": "/phases/4/build/2",
+          "demand": "An applicable method must return its actual consequence.",
+          "input": "authorized execution + test/world result",
+          "output": "bound result, cache applicability update, residue",
+          "contract": "Preserve consequence scope and ancestry; new evidence is not supplied by a cached route.",
+          "operator": "Execute -> Bind -> Perturb -> Carry",
+          "executable": "Fin/pie_runtime/development_assistant.py::PIEDevelopmentAssistant.return_result",
+          "ratio_stages": [
+            "execute",
+            "bind",
+            "perturb",
+            "carry"
+          ],
+          "status": "EXISTING_RETURN; contract entry and producer-effect transport planned"
+        }
+      ],
+      "composition": [
+        "S_intake",
+        "S_locate",
+        "S_sort",
+        "S_recover",
+        "S_compose",
+        "S_reuse",
+        "S_return"
+      ],
+      "conditional_branch": {
+        "at": "S_recover or S_compose",
+        "when": "a specific missing trace/interface/realization is located",
+        "edge": "S_gap -> Gen_2 -> S_recover",
+        "result_port": "constructed contract + mechanism + forcing ancestry"
+      },
+      "not_a_fixed_sequence": "A valid cache recovery can omit repeated discovery; a located gap activates construction. Bind the current contracts and ports rather than always running all nodes.",
+      "actual_implementation_order": "The original P0..P7 dependency plan remains retained; this composition describes capability/data transport, not a replacement build order."
+    },
+    "meaning": "Source-bound refinement face; initial pile remains intact."
+  },
+  "verification": {
+    "authored_inversion_coverage": 29,
+    "interface_count": 10,
+    "full_semantic_entailment_proved": false
+  }
+}

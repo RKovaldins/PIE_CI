@@ -1,0 +1,16 @@
+{
+  "schema": "runtime_ancestor_candidate_formalizer_v0_1",
+  "input_route_discovery_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\runtime_singular_route_discovery_v0_1\\runtime_singular_route_discovery_v0_1.json",
+  "input_ident_audit_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_blinded_ancestral_identifiability_audit_v0_1\\epoch_5_blinded_ancestral_identifiability_audit_v0_1.json",
+  "input_runtime_object_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\runs\\epoch_5_second_phase_runtime_update_v0_7\\theoretical_cabbage_runtime_v0_7.json",
+  "t_star_equation": "T_\\star=\\operatorname{Compare}\\rightarrow\\operatorname{Distinguish}\\rightarrow\\operatorname{Audit}\\rightarrow\\operatorname{Select}\\rightarrow\\operatorname{Project}\\rightarrow\\operatorname{Close/Carry}",
+  "ancestor_candidate_equation": "\\mathfrak M_\\star=\\operatorname{LocalizeRecoverableDistinction}\\circ T_\\star",
+  "localization_law": "\\operatorname{LocalizeRecoverableDistinction}(C,\\mathcal D)=1\\iff\\operatorname{AncestralIdentifiabilityOK}=1",
+  "conservation_statement": "\\text{parent is lawful iff recoverable parent information is localized in descendant-invariant structure rather than branch or auditor side channels}",
+  "common_parent_name": "ancestral_identifiability",
+  "ancestor_candidate_seated": true,
+  "verdict": "ANCESTOR_CANDIDATE_SEATED",
+  "next_pressure": [
+    "reuse this candidate whenever a future multi-gate wound can be collapsed into one parent-information localization question"
+  ]
+}

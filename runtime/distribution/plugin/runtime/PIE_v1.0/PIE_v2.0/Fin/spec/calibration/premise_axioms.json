@@ -1,0 +1,41 @@
+{
+  "observed_working": {
+    "role": "evidence",
+    "expression": {
+      "op": "eq",
+      "args": [
+        {
+          "var": "works"
+        },
+        true
+      ]
+    }
+  },
+  "recognition_rule": {
+    "role": "descriptive_choice",
+    "expression": {
+      "op": "eq",
+      "args": [
+        {
+          "var": "recognizable"
+        },
+        {
+          "var": "works"
+        }
+      ]
+    }
+  },
+  "display_rule": {
+    "role": "descriptive_choice",
+    "expression": {
+      "op": "eq",
+      "args": [
+        {
+          "var": "short_name"
+        },
+        true
+      ]
+    }
+  },
+  "attribution": "All three records are SYNTHETIC logical demonstration inputs. No empirical claim about humans or science is measured."
+}

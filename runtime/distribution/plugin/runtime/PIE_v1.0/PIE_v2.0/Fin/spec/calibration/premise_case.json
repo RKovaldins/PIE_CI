@@ -1,0 +1,31 @@
+{
+  "schema": "pie-calibration-case-v0.1",
+  "kind": "premise_dependence",
+  "question": "Does the encoded recognizability conclusion depend on the descriptive recognition rule while the working observation remains fixed?",
+  "synthetic": true,
+  "request_source": {
+    "path": "./premise_request.json",
+    "sha256": "ab5ef40766c5804c8df817575acba58f8df2277bdb67937d0d00dce7145566aa"
+  },
+  "candidate_sources": [
+    {
+      "path": "./premise_candidate.json",
+      "sha256": "bf3caeb4d39a9f3b3139eb76dea259855c3aff0c059f390d19b369204b9e6655"
+    }
+  ],
+  "variations": [
+    {
+      "id": "remove_recognition_rule",
+      "remove_premise_ids": [
+        "recognition_rule"
+      ]
+    },
+    {
+      "id": "remove_irrelevant_display_rule",
+      "remove_premise_ids": [
+        "display_rule"
+      ]
+    }
+  ],
+  "attribution": "The LLM proposes the hidden-premise analogy; roles and formulae are explicit synthetic inputs, not inferred facts about existing science."
+}

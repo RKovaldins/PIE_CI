@@ -1,0 +1,185 @@
+{
+  "schema": "epoch_5_theory_zoo_profile_v0_2",
+  "theory_id": "P_warped_brane_sms",
+  "label": "Warped Brane / SMS Effective Equation",
+  "shared_coordinate_basis": [
+    "projection_bridge",
+    "constraint_admissibility",
+    "readout_surface",
+    "carry_residue",
+    "quotient_label_control",
+    "boundary_preservation",
+    "exact_recovery_bridge",
+    "ancestry_preservation"
+  ],
+  "raw_response_vector": [
+    3.5,
+    5.8,
+    9.6,
+    7.2,
+    8.9,
+    7.4,
+    4.2,
+    5.6
+  ],
+  "normalized_response_vector": [
+    0.36458333333333337,
+    0.6041666666666666,
+    1.0,
+    0.75,
+    0.9270833333333334,
+    0.7708333333333334,
+    0.43750000000000006,
+    0.5833333333333334
+  ],
+  "probes": [
+    {
+      "coordinate": "projection_bridge",
+      "paths": [
+        "Pi_k.projection_route",
+        "Pi_k.measurement_route"
+      ],
+      "items": [
+        "effective-field comparison",
+        "effective 4D projected equation"
+      ],
+      "clause_count": 2.0,
+      "route_depth": 2.0,
+      "unique_token_count": 5.0,
+      "raw_response": 3.5
+    },
+    {
+      "coordinate": "constraint_admissibility",
+      "paths": [
+        "C_k.closure_rule",
+        "C_k.admissibility_rule",
+        "C_k.selection_rule"
+      ],
+      "items": [
+        "bulk residue must remain carried",
+        "effective brane face is the compare face",
+        "unrecovered bulk Weyl structure remains active"
+      ],
+      "clause_count": 3.0,
+      "route_depth": 3.0,
+      "unique_token_count": 13.0,
+      "raw_response": 5.8
+    },
+    {
+      "coordinate": "readout_surface",
+      "paths": [
+        "Pi_k.readout_route",
+        "O_k.structural_observables",
+        "O_k.empirical_observables",
+        "O_k.surrogate_observables"
+      ],
+      "items": [
+        "brane Einstein tensor",
+        "local quadratic correction",
+        "projected Weyl residue",
+        "effective 4D gravity face",
+        "projection-plus-residue grammar",
+        "brane/bulk covariance"
+      ],
+      "clause_count": 6.0,
+      "route_depth": 4.0,
+      "unique_token_count": 16.0,
+      "raw_response": 9.6
+    },
+    {
+      "coordinate": "carry_residue",
+      "paths": [
+        "rho_k.residue_rule",
+        "rho_k.mismatch_rule",
+        "rho_k.unresolved_structure_rule",
+        "I_k.import_residue"
+      ],
+      "items": [
+        "bulk and brane are not identical",
+        "full bulk reconstruction unavailable",
+        "effective 4D law with explicit residue",
+        "effective 4D law with explicit residue"
+      ],
+      "clause_count": 4.0,
+      "route_depth": 4.0,
+      "unique_token_count": 12.0,
+      "raw_response": 7.2
+    },
+    {
+      "coordinate": "quotient_label_control",
+      "paths": [
+        "G_k.symmetries",
+        "G_k.gauge_freedoms",
+        "G_k.quotient_structure",
+        "lambda_k.scope_label",
+        "lambda_k.story_label"
+      ],
+      "items": [
+        "bulk-to-brane projection freedom",
+        "brane observables are quotient face over higher-dimensional mechanism",
+        "brane coordinates",
+        "partial_reconciler",
+        "imported"
+      ],
+      "clause_count": 5.0,
+      "route_depth": 5.0,
+      "unique_token_count": 14.0,
+      "raw_response": 8.9
+    },
+    {
+      "coordinate": "boundary_preservation",
+      "paths": [
+        "B_k.validity_domain",
+        "B_k.limits",
+        "B_k.boundary_conditions",
+        "B_k.low_energy_recovery"
+      ],
+      "items": [
+        "not exact bulk recovery",
+        "effective 4D recovery under projected regime",
+        "compare on projected effective law plus explicit residue",
+        "projection boundary declared"
+      ],
+      "clause_count": 4.0,
+      "route_depth": 4.0,
+      "unique_token_count": 14.0,
+      "raw_response": 7.4
+    },
+    {
+      "coordinate": "exact_recovery_bridge",
+      "paths": [
+        "I_k.recovery_map",
+        "W_k.agreement_witnesses"
+      ],
+      "items": [
+        "recover effective brane law from projected face while carrying Weyl residue",
+        "higher-dimensional presentation"
+      ],
+      "clause_count": 2.0,
+      "route_depth": 2.0,
+      "unique_token_count": 12.0,
+      "raw_response": 4.2
+    },
+    {
+      "coordinate": "ancestry_preservation",
+      "paths": [
+        "Prov_k.ancestry_notes",
+        "W_k.scope_witnesses",
+        "W_k.agreement_witnesses"
+      ],
+      "items": [
+        "projected residue must preserve ancestry of higher-dimensional bulk structure",
+        "projected brane face only",
+        "higher-dimensional presentation"
+      ],
+      "clause_count": 3.0,
+      "route_depth": 3.0,
+      "unique_token_count": 11.0,
+      "raw_response": 5.6
+    }
+  ],
+  "compare_mode": "edge_operator",
+  "fiber_compare": {
+    "is_fibered": false
+  }
+}

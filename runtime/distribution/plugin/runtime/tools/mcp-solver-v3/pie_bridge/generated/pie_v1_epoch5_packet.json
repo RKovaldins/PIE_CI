@@ -1,0 +1,868 @@
+{
+  "schema": "pie_theory_packet_v0_2",
+  "theory_id": "P_pie_v1_runtime",
+  "label": "PIE v1.0 core/operator runtime",
+  "family": "PIE runtime model",
+  "import_priority": 0,
+  "import_phase": "solver_projection",
+  "status": "SOURCE_GROUNDED_RUNTIME",
+  "D_k": {
+    "declared_scope": "current PIE v1.0 core and operator runtime",
+    "regime": "constraint model and executable operator surface",
+    "scale": "symbolic and instantiation-relative",
+    "domain_exclusions": [
+      "no external domain is silently supplied by the solver backend",
+      "unsupported backend mathematics remains in rho_Z3 rather than becoming zero"
+    ]
+  },
+  "A_k": {
+    "primitive_assumptions": [
+      {
+        "label": "I_cov",
+        "equation": "E[X] = 0 iff E[T(X)] = 0 for admissible frame change T",
+        "meaning": "law does not depend on arbitrary coordinates / representation",
+        "route_pressure": "all faces must be compared up to admissible representation change"
+      },
+      {
+        "label": "I_act",
+        "equation": "delta S = 0",
+        "meaning": "stationary action for reversible / lawful evolution",
+        "route_pressure": "legal reversible routes must be stationary under allowed variation"
+      },
+      {
+        "label": "I_stab",
+        "equation": "delta^2 S determines stable / unstable / neutral modes",
+        "meaning": "second variation decides persistence of a stationary route",
+        "route_pressure": "stationary routes must be classified by stability, not merely found"
+      },
+      {
+        "label": "I_cons",
+        "equation": "partial_mu J^mu = 0",
+        "meaning": "generic continuity / conservation equation",
+        "route_pressure": "transport and carry must account for what is conserved"
+      },
+      {
+        "label": "I_caus",
+        "equation": "|v_signal| <= c",
+        "meaning": "finite lawful propagation",
+        "route_pressure": "carry cannot be instant magic; transport must be lawful"
+      },
+      {
+        "label": "I_prob",
+        "equation": "U_dagger U = I,    sum_i p_i = 1",
+        "meaning": "normalization / unitarity / probability accounting",
+        "route_pressure": "readout and evolution cannot leak total probability"
+      },
+      {
+        "label": "I_ent",
+        "equation": "dot S_tot >= 0",
+        "meaning": "entropy arrow under closed total accounting",
+        "route_pressure": "closed accounting must carry mixing / decoherence / thermalization pressure"
+      },
+      {
+        "label": "I_diss",
+        "equation": "dot F <= 0",
+        "meaning": "dissipative descent when free energy is the right potential",
+        "route_pressure": "irreversible relaxation is downhill, not stationary-action closure"
+      },
+      {
+        "label": "I_erase",
+        "equation": "E_erase >= k_B T ln 2",
+        "meaning": "erasure has cost",
+        "route_pressure": "deletion is not free; non-erasure must carry cost/residue"
+      },
+      {
+        "label": "I_obs",
+        "equation": "H_int = 0 => no transferred readout",
+        "meaning": "observation requires coupling",
+        "route_pressure": "rendered readout requires interaction and is not the whole object"
+      }
+    ],
+    "starting_objects": [
+      "audit-side domain intake for the completed typed operator ring",
+      "core ring is not changed here",
+      "mechanism remains the v0_4 ring",
+      "invariants enter as legality pressure",
+      "output is the route taken to reconcile the invariant pack",
+      "strict transport is faithful recoverability, not probability preservation alone",
+      "mode seating now descends through stationary self-check and epoch-selection descent"
+    ],
+    "admitted_defaults_forbidden": true
+  },
+  "L_k": {
+    "core_law_statements": [
+      {
+        "label": "Faith_transport_I",
+        "equation": "Faith_transport_I(T_cont, R_rec; K) = 1 iff R_rec o T_cont = Id on Adm_dom(K)",
+        "meaning": "strict non-erasure requires faithful recoverability, not only preserved normalization"
+      },
+      {
+        "label": "I_reality",
+        "equation": "I_reality = {I_cov, I_act, I_stab, I_cons, I_caus, I_prob, I_ent, I_diss, I_erase, I_obs}",
+        "meaning": "full invariant pack entering through audit side"
+      },
+      {
+        "label": "I_gen",
+        "equation": "I_gen = I_reality",
+        "meaning": "generic intake law; the system speaks only through invariant-preserving descendants"
+      },
+      {
+        "label": "RealityOK",
+        "equation": "RealityOK(Y) = 1 iff Audit_min(Y) preserves or derives from I_gen",
+        "meaning": "a reality-facing artifact is legal only if the audit can carry the invariant pack"
+      },
+      {
+        "label": "InvOK",
+        "equation": "InvOK(Z; I_gen) = 1 iff del(I_i from Z) => rho_i for every active invariant I_i",
+        "meaning": "an invariant is active when deleting it changes the next legal operation"
+      },
+      {
+        "label": "Cat_reality",
+        "equation": "Cat_reality(X) = {Pi in Cat(X) : InvOK(All_split(X; Pi); I_gen)}",
+        "meaning": "legal face category after invariant pressure"
+      },
+      {
+        "label": "E_face_I",
+        "equation": "E_face_I[Pi] = E_face[Pi] + Penalty_I[Pi]",
+        "meaning": "selection score after invariant penalties"
+      },
+      {
+        "label": "Pi_star_I",
+        "equation": "Pi_star_I = mu(Cat_reality(X)) = argmin_{Pi in Cat_reality(X)} E_face_I[Pi]",
+        "meaning": "canonical selected face after reality intake"
+      },
+      {
+        "label": "PiXPi_reality",
+        "equation": "Pi X Pi is reality-facing only through I_obs + I_cov + Pi_star_I",
+        "meaning": "readable face must be coupled, representation-stable, and canonically selected"
+      },
+      {
+        "label": "I_X_reality",
+        "equation": "I_X is reality-facing only through I_obs + I_cons + I_caus + I_erase",
+        "meaning": "interface must carry coupling, conservation, finite transport, and deletion cost"
+      },
+      {
+        "label": "QXQ_reality",
+        "equation": "QXQ is reality-facing only through I_cov + I_cons + I_ent + I_erase",
+        "meaning": "unread complement must remain lawfully accounted, not erased for free"
+      },
+      {
+        "label": "Render_reality",
+        "equation": "Render_face_I(S_exact, F_face) = I_F only if H_int != 0",
+        "meaning": "rendered face requires interaction; readout is not the whole object"
+      },
+      {
+        "label": "Transport_reality",
+        "equation": "Transport_nonerase_I = Transport_nonerase constrained by I_cons + I_caus + I_prob + I_erase + Faith_transport_I",
+        "meaning": "runtime carry must conserve, propagate lawfully, normalize, account for deletion, and remain faithfully recoverable"
+      }
+    ],
+    "action_or_update_law": [
+      {
+        "index": 1,
+        "label": "Audit intake",
+        "equation": "Audit_min(I_gen) = (Extract(I_gen), WrongFace(I_gen), DeleteStress(I_gen), Carry_iter(I_gen), rho(I_gen))",
+        "meaning": "invariants enter as audit-side legality pressure"
+      },
+      {
+        "index": 2,
+        "label": "Build reality face category",
+        "equation": "Face_cat_I(X) = Cat_reality(X)",
+        "meaning": "candidate faces are admitted only if invariant deletion produces typed residue"
+      },
+      {
+        "index": 3,
+        "label": "Canonical reality selection",
+        "equation": "Canon_select_I(X) = Pi_star_I",
+        "meaning": "mu selects the minimal lawful face after invariant penalties"
+      },
+      {
+        "index": 4,
+        "label": "Reality all-split",
+        "equation": "All_split_I(X; Pi_star_I) = (Pi_star_I X Pi_star_I, I_X, QXQ)",
+        "meaning": "readable face, interface, and unread complement are all constrained by the invariant pack"
+      },
+      {
+        "index": 5,
+        "label": "Mode selection",
+        "equation": "Mode_I = reversible if Mode_rev_self(C_t, P_t; K) passes; dissipative if Mode_diss_select(e; K) passes; residue otherwise",
+        "meaning": "stationary self-check seats the reversible lane; epoch-selection descent seats the dissipative lane"
+      },
+      {
+        "index": 6,
+        "label": "Transport and faithful non-erasure",
+        "equation": "Transport_nonerase_I(S_iter_t, S_any) = (T_cont constrained by I_cons/I_caus/I_prob, N_del constrained by I_erase/I_ent), strict closure only if Faith_transport_I(T_cont, R_rec; K)",
+        "meaning": "carry and deletion accounting are forced before closure, but strict lawful use also requires faithful recoverability"
+      },
+      {
+        "index": 7,
+        "label": "Render with coupling",
+        "equation": "Render_face_I(S_exact, F_face) = I_F,    allowed only if I_obs passes",
+        "meaning": "no interaction means no transferred readout"
+      },
+      {
+        "index": 8,
+        "label": "Close or carry residue",
+        "equation": "Close_I(X) = Close_one(X) if all active invariants pass, else rho_I",
+        "meaning": "the output is lawful closure or typed invariant residue"
+      },
+      {
+        "label": "Route_reality",
+        "equation": "Route_reality(X) = Audit_min(I_gen) -> Cat_reality(X) -> Pi_star_I -> All_split_I -> Mode_I -> Transport_nonerase_I(Faith_transport_I) -> Render_face_I -> Close_I/rho_I",
+        "meaning": "the route the completed ring takes to reconcile the invariant pack"
+      },
+      {
+        "label": "rho_I",
+        "equation": "rho_I = typed residue of invariants that cannot be jointly closed by the current route",
+        "meaning": "failed reconciliation is not discarded; it becomes typed invariant residue"
+      }
+    ],
+    "operator_family": [
+      {
+        "owner": "promoted_runtime_core",
+        "operator_surface": "PIEMainOperatorV11",
+        "role": "promoted PIE_v1.1 runtime identity and stable live core surface"
+      },
+      {
+        "owner": "primitive_family_inventory",
+        "operator_surface": "PIEMainOperatorV14",
+        "role": "canonical primitive-family inventory"
+      },
+      {
+        "owner": "primitive_path_cleanup",
+        "operator_surface": "PIEMainOperatorV17",
+        "role": "positive-domain primitive recovery-path cleanup"
+      },
+      {
+        "owner": "runtime_closure_owner",
+        "operator_surface": "PIEMainOperatorV18",
+        "role": "explicit owner of runtime-closure topology over the ring with primitive recovery seated inside recovery"
+      },
+      {
+        "owner": "external_authority_seat",
+        "operator_surface": "PIEMainOperatorV20",
+        "role": "live owner of externally seated authority seats that remain claimed by ancestry"
+      },
+      {
+        "owner": "interface_measurement_registry",
+        "operator_surface": "PIEMainOperatorV20",
+        "role": "live owner of carried interface-measurement descendants under runtime closure"
+      },
+      {
+        "owner": "conjugate_operational_lanes",
+        "operator_surface": "PIEMainOperatorV21",
+        "role": "construct the cyclic/minimal and DAG/maximum-entropy lanes generated by the odd-carrier interface tie without collapsing their shared interface"
+      },
+      {
+        "owner": "self_projection_primitive",
+        "operator_surface": "PIEMainOperatorV22",
+        "primitive_parent": "P_local_cut",
+        "role": "generate and re-place the local aperture cut from pressure descendants, recover its basis, and evaluate the signed projection faces"
+      }
+    ]
+  },
+  "X_k": {
+    "state_objects": [
+      "X",
+      "Pi",
+      "Pi_star_I",
+      "Pi X Pi",
+      "I_X",
+      "QXQ",
+      "rho_I"
+    ],
+    "state_space": [
+      "admissible artifact states",
+      "candidate projector faces",
+      "selected/interface/reservoir split"
+    ],
+    "degrees_of_freedom": [
+      "representation transform",
+      "candidate face",
+      "transport route",
+      "closure or carried residue"
+    ]
+  },
+  "Pi_k": {
+    "projection_route": [
+      {
+        "label": "PiXPi_reality",
+        "equation": "Pi X Pi is reality-facing only through I_obs + I_cov + Pi_star_I",
+        "meaning": "readable face must be coupled, representation-stable, and canonically selected"
+      },
+      {
+        "label": "I_X_reality",
+        "equation": "I_X is reality-facing only through I_obs + I_cons + I_caus + I_erase",
+        "meaning": "interface must carry coupling, conservation, finite transport, and deletion cost"
+      },
+      {
+        "label": "QXQ_reality",
+        "equation": "QXQ is reality-facing only through I_cov + I_cons + I_ent + I_erase",
+        "meaning": "unread complement must remain lawfully accounted, not erased for free"
+      },
+      {
+        "label": "Render_reality",
+        "equation": "Render_face_I(S_exact, F_face) = I_F only if H_int != 0",
+        "meaning": "rendered face requires interaction; readout is not the whole object"
+      },
+      {
+        "label": "Transport_reality",
+        "equation": "Transport_nonerase_I = Transport_nonerase constrained by I_cons + I_caus + I_prob + I_erase + Faith_transport_I",
+        "meaning": "runtime carry must conserve, propagate lawfully, normalize, account for deletion, and remain faithfully recoverable"
+      }
+    ],
+    "measurement_route": [
+      {
+        "carrier": 11,
+        "anchors": [
+          2.75,
+          0.016666666666666666,
+          1.4142135623730951
+        ],
+        "wobble": "Pi_(t+1)=U_t Pi_t U_t^-1; k=5<->k=6 is the seated conjugate realization",
+        "role_faces": [
+          {
+            "tau": 1,
+            "block": "selected",
+            "operator": "Identify",
+            "direct_read": "read the retained identity face"
+          },
+          {
+            "tau": 0,
+            "block": "interface",
+            "operator": "Generate",
+            "direct_read": "produce the distinction at the moving cut"
+          },
+          {
+            "tau": -1,
+            "block": "reservoir",
+            "operator": "DescribeRecover",
+            "direct_read": "recover the carried exterior face"
+          }
+        ],
+        "owner_coordinates": [
+          "place_cut",
+          "recover_basis",
+          "evaluate_read"
+        ],
+        "equivalence_class": "[anchor grading o moving projector o (+1,0,-1) split o (Identify,Generate,DescribeRecover)]_I"
+      }
+    ],
+    "readout_route": [
+      {
+        "index": 1,
+        "label": "Audit intake",
+        "equation": "Audit_min(I_gen) = (Extract(I_gen), WrongFace(I_gen), DeleteStress(I_gen), Carry_iter(I_gen), rho(I_gen))",
+        "meaning": "invariants enter as audit-side legality pressure"
+      },
+      {
+        "index": 2,
+        "label": "Build reality face category",
+        "equation": "Face_cat_I(X) = Cat_reality(X)",
+        "meaning": "candidate faces are admitted only if invariant deletion produces typed residue"
+      },
+      {
+        "index": 3,
+        "label": "Canonical reality selection",
+        "equation": "Canon_select_I(X) = Pi_star_I",
+        "meaning": "mu selects the minimal lawful face after invariant penalties"
+      },
+      {
+        "index": 4,
+        "label": "Reality all-split",
+        "equation": "All_split_I(X; Pi_star_I) = (Pi_star_I X Pi_star_I, I_X, QXQ)",
+        "meaning": "readable face, interface, and unread complement are all constrained by the invariant pack"
+      },
+      {
+        "index": 5,
+        "label": "Mode selection",
+        "equation": "Mode_I = reversible if Mode_rev_self(C_t, P_t; K) passes; dissipative if Mode_diss_select(e; K) passes; residue otherwise",
+        "meaning": "stationary self-check seats the reversible lane; epoch-selection descent seats the dissipative lane"
+      },
+      {
+        "index": 6,
+        "label": "Transport and faithful non-erasure",
+        "equation": "Transport_nonerase_I(S_iter_t, S_any) = (T_cont constrained by I_cons/I_caus/I_prob, N_del constrained by I_erase/I_ent), strict closure only if Faith_transport_I(T_cont, R_rec; K)",
+        "meaning": "carry and deletion accounting are forced before closure, but strict lawful use also requires faithful recoverability"
+      },
+      {
+        "index": 7,
+        "label": "Render with coupling",
+        "equation": "Render_face_I(S_exact, F_face) = I_F,    allowed only if I_obs passes",
+        "meaning": "no interaction means no transferred readout"
+      },
+      {
+        "index": 8,
+        "label": "Close or carry residue",
+        "equation": "Close_I(X) = Close_one(X) if all active invariants pass, else rho_I",
+        "meaning": "the output is lawful closure or typed invariant residue"
+      }
+    ]
+  },
+  "O_k": {
+    "structural_observables": [
+      {
+        "label": "Route_reality",
+        "equation": "Route_reality(X) = Audit_min(I_gen) -> Cat_reality(X) -> Pi_star_I -> All_split_I -> Mode_I -> Transport_nonerase_I(Faith_transport_I) -> Render_face_I -> Close_I/rho_I",
+        "meaning": "the route the completed ring takes to reconcile the invariant pack"
+      },
+      {
+        "label": "rho_I",
+        "equation": "rho_I = typed residue of invariants that cannot be jointly closed by the current route",
+        "meaning": "failed reconciliation is not discarded; it becomes typed invariant residue"
+      }
+    ],
+    "empirical_observables": [],
+    "surrogate_observables": [
+      "Z3 satisfiability",
+      "model assignment",
+      "typed solver residue"
+    ]
+  },
+  "G_k": {
+    "symmetries": [
+      {
+        "label": "I_cov",
+        "equation": "E[X] = 0 iff E[T(X)] = 0 for admissible frame change T",
+        "meaning": "law does not depend on arbitrary coordinates / representation",
+        "route_pressure": "all faces must be compared up to admissible representation change"
+      },
+      {
+        "label": "I_prob",
+        "equation": "U_dagger U = I,    sum_i p_i = 1",
+        "meaning": "normalization / unitarity / probability accounting",
+        "route_pressure": "readout and evolution cannot leak total probability"
+      }
+    ],
+    "gauge_freedoms": [
+      "admissible representation changes remain quotient-equivalent"
+    ],
+    "quotient_structure": [
+      {
+        "name": "conjugacy",
+        "role": "point recovered by constrained cross-artifact search",
+        "equations": [
+          "R_alpha O = O_alpha R_alpha",
+          "K_alpha R_alpha = Id",
+          "P_(a,o) S_s = S_(o s) P_(a,o)"
+        ],
+        "scope": "indexed readout from PIE-related artifacts; not a replacement for the PIE model"
+      }
+    ]
+  },
+  "U_k": {
+    "unit_system": "Z3 Bool/Int/Real and uninterpreted-sort typing",
+    "dimension_conventions": [
+      "physical units remain attached to the domain packet that supplies them"
+    ],
+    "normalization_conventions": [
+      "exact rationals are retained as exact Z3 rationals"
+    ],
+    "coordinate_conventions": [
+      "representation changes are constrained by I_cov"
+    ]
+  },
+  "B_k": {
+    "validity_domain": [
+      "constraints compiled by an explicit label adapter"
+    ],
+    "limits": [
+      "unadapted prose or unsupported mathematics is carried in rho_Z3"
+    ],
+    "low_energy_recovery": [],
+    "boundary_conditions": [
+      {
+        "label": "I_caus",
+        "equation": "|v_signal| <= c",
+        "meaning": "finite lawful propagation",
+        "route_pressure": "carry cannot be instant magic; transport must be lawful"
+      },
+      {
+        "label": "I_ent",
+        "equation": "dot S_tot >= 0",
+        "meaning": "entropy arrow under closed total accounting",
+        "route_pressure": "closed accounting must carry mixing / decoherence / thermalization pressure"
+      },
+      {
+        "label": "I_diss",
+        "equation": "dot F <= 0",
+        "meaning": "dissipative descent when free energy is the right potential",
+        "route_pressure": "irreversible relaxation is downhill, not stationary-action closure"
+      },
+      {
+        "label": "I_erase",
+        "equation": "E_erase >= k_B T ln 2",
+        "meaning": "erasure has cost",
+        "route_pressure": "deletion is not free; non-erasure must carry cost/residue"
+      }
+    ]
+  },
+  "C_k": {
+    "closure_rule": [
+      {
+        "label": "Route_reality",
+        "equation": "Route_reality(X) = Audit_min(I_gen) -> Cat_reality(X) -> Pi_star_I -> All_split_I -> Mode_I -> Transport_nonerase_I(Faith_transport_I) -> Render_face_I -> Close_I/rho_I",
+        "meaning": "the route the completed ring takes to reconcile the invariant pack"
+      }
+    ],
+    "admissibility_rule": [
+      {
+        "label": "RealityOK",
+        "equation": "RealityOK(Y) = 1 iff Audit_min(Y) preserves or derives from I_gen",
+        "meaning": "a reality-facing artifact is legal only if the audit can carry the invariant pack"
+      },
+      {
+        "label": "InvOK",
+        "equation": "InvOK(Z; I_gen) = 1 iff del(I_i from Z) => rho_i for every active invariant I_i",
+        "meaning": "an invariant is active when deleting it changes the next legal operation"
+      },
+      {
+        "label": "Cat_reality",
+        "equation": "Cat_reality(X) = {Pi in Cat(X) : InvOK(All_split(X; Pi); I_gen)}",
+        "meaning": "legal face category after invariant pressure"
+      }
+    ],
+    "selection_rule": [
+      {
+        "label": "E_face_I",
+        "equation": "E_face_I[Pi] = E_face[Pi] + Penalty_I[Pi]",
+        "meaning": "selection score after invariant penalties"
+      },
+      {
+        "label": "Pi_star_I",
+        "equation": "Pi_star_I = mu(Cat_reality(X)) = argmin_{Pi in Cat_reality(X)} E_face_I[Pi]",
+        "meaning": "canonical selected face after reality intake"
+      }
+    ]
+  },
+  "rho_k": {
+    "residue_rule": [
+      {
+        "label": "rho_I",
+        "equation": "rho_I = typed residue of invariants that cannot be jointly closed by the current route",
+        "meaning": "failed reconciliation is not discarded; it becomes typed invariant residue"
+      }
+    ],
+    "mismatch_rule": [
+      "a missing Z3 adapter is compiler residue, not failure of the PIE constraint"
+    ],
+    "unresolved_structure_rule": []
+  },
+  "W_k": {
+    "agreement_witnesses": [
+      "source equation and generated assertion share one constraint record"
+    ],
+    "split_witnesses": [
+      "compiled_Z3",
+      "rho_Z3"
+    ],
+    "noncomparability_witnesses": [],
+    "scope_witnesses": [
+      "solver projection is one output face of the PIE packet"
+    ]
+  },
+  "Prov_k": {
+    "source_receipts": [
+      {
+        "path": "core\\reality_invariant_intake_v0_1.py",
+        "sha256": "9118711e76fb37c0931ec26d88f5b16943a49f5bb7771b70ec752cafae1a1424",
+        "bytes": 11766
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_12.txt",
+        "sha256": "bb1ff1a9843807cad419fa2ed47ee3f2b3a950999c386b9e4c3502b427d3f775",
+        "bytes": 32328
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_13.txt",
+        "sha256": "f0f6b5f17f1ba1591decc2dc450bd24ed721960ad48d97a132c0df74756e4de9",
+        "bytes": 34770
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_14.txt",
+        "sha256": "6ad906123d339238598b08962c3474f445bbae7a9ab891b405fedaac0c14095a",
+        "bytes": 35348
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_15.txt",
+        "sha256": "29a31705b76889fcf791d92eb733e59047504ea1298a59820a5f0870ef1941dd",
+        "bytes": 40507
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_16_EPOCH_4_READABILITY_CAUSAL_STACK_CANDIDATE.txt",
+        "sha256": "8591a2b97cc4dbad36f4b56881cb59a2ab7a2cf54ef405be147dd738a5bf9eb9",
+        "bytes": 2681
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_17_EPOCH_5_CROSS_DOMAIN_OBJECT_CANDIDATE.txt",
+        "sha256": "e0624418862e71f230e5950506195a979d08c4a3a6bdf7cae5b281511d611567",
+        "bytes": 2760
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_18_EPOCH_5_SAME_SAME_SPACE_CANDIDATE.txt",
+        "sha256": "be9a5153bee5608e3c6d5942ed6f48c2cbd839b0b5f616dfad6526be9b492da2",
+        "bytes": 2696
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_19_EPOCH_5_OBSERVABLE_BRANCH_CANDIDATE.txt",
+        "sha256": "5b5366cd0e5b2b1064975d95b14311d21e16f7c268c5ee75a8c3aba46e869be2",
+        "bytes": 4504
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_20_EPOCH_5_OBSERVABLE_SELECTOR_LAW_CANDIDATE.txt",
+        "sha256": "2b73661f31ec853be9c9d0cddef4f3cbe123ef7a99f792bea9267e316676beb4",
+        "bytes": 4202
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_21_EPOCH_5_OBSERVABLE_Q_LIVE_DRIVER_CANDIDATE.txt",
+        "sha256": "39bc476a7ba6aa74b9243b19fd4b35f7462a805fedd617f54c305418faeb683c",
+        "bytes": 3293
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_22_EPOCH_5_OBSERVABLE_Q_FIBER_FAMILY_CANDIDATE.txt",
+        "sha256": "c9b38adc63cc27a39a4508441c06118b299a036c3fdaf1341ed061dca5ef915e",
+        "bytes": 3109
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_23_EPOCH_5_Q_CONSTANTS_POSITIVITY_QUOTIENT_CANDIDATE.txt",
+        "sha256": "e98e0b94720fee6017a026db8d55514fcca2bbad34b05bcd7aaedcbbcafeef83",
+        "bytes": 3021
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_24_EPOCH_5_HINGE_BOUNDARY_PROJECTION_CANDIDATE.txt",
+        "sha256": "58089a212c016c0bc42e8eab2d08cf44efcce85c6aaea1f235c3ffc45d55efdd",
+        "bytes": 3859
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_25_EPOCH_6_TEMPORAL_PULLBACK_RECOVERY_CANDIDATE.txt",
+        "sha256": "c5ca269e4e948c278d38c54fed7507d9323711aeb8e052ac12c2e6ff79f2ac56",
+        "bytes": 3824
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_26_EPOCH_7_TURTLE_INVARIANT_CANDIDATE.txt",
+        "sha256": "f2a82bad42265c85c555056807db2d9f05ee49e80a3abf05f3a3edc9e6c462b4",
+        "bytes": 4439
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_27_EPOCH_9_TRIGGER_PULLBACK_CANDIDATE.txt",
+        "sha256": "d8345d68abe8d1d3b634ed6f49366fa2ba48cc8752c3bfdbf4d6624bfba58a8e",
+        "bytes": 5017
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_28_EPOCH_9_RECURSIVE_CONTROL_SHELL_CANDIDATE.txt",
+        "sha256": "c77647891e1b7bdba75516c2e789d5a2a2aa2bb5c7b3bd48e765e9c566d18975",
+        "bytes": 5880
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_29_EPOCH_9_LOCAL_CUT_PRIMITIVE_FAMILIES_CANDIDATE.txt",
+        "sha256": "29d26dda99fb73532d1c69b8c71a81730f579de358f8967ad172fa0aa848f951",
+        "bytes": 7553
+      },
+      {
+        "path": "core\\TYPED_OPERATOR_RING_v0_30_EPOCH_11_TEN_BODY_RETURN_CANDIDATE.txt",
+        "sha256": "374f5084f0840d53c8c9b6cab7b05dad28ae969901819552998a395b3b02fe5d",
+        "bytes": 3750
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_0.py",
+        "sha256": "847ecbcf40ad3d89e72f1e16e7f8f723955ba17df32e615c207645aba52d60ae",
+        "bytes": 11578
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_1.py",
+        "sha256": "3bd56b0f8272dd853714bb152ed18c16fdaa09b8460e8b73e4be4635b9f4f819",
+        "bytes": 17194
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_10.py",
+        "sha256": "8f3c3cdbdda327062263d21120020237e7c136a4ee7dcf20cfad654fa1126e55",
+        "bytes": 5700
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_11.py",
+        "sha256": "47332e228e132b08efa0957e6e5bd604e853a1fbd955ad7855691f66682b86ae",
+        "bytes": 4348
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_12.py",
+        "sha256": "db7a6457042e8aecbb8b1228db4d02632e7454c3ff021910afb113dbcf6906c3",
+        "bytes": 7437
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_2.py",
+        "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865",
+        "bytes": 30948
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_3.py",
+        "sha256": "366a91cade683c4e90a9d3f2a80d990c87d78acf15d4aaacff5d3d0fd58799c6",
+        "bytes": 8302
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_4.py",
+        "sha256": "7ca0d5b9f0c2b6e7ba4d7a8d8e6818e1a3d97eaa1a1423a68757b648cd87ec58",
+        "bytes": 8288
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_5.py",
+        "sha256": "d7650445fd57cb6fb630c374b9f101ac27839b39f8ad09f079a1138d2df959a2",
+        "bytes": 12703
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_6.py",
+        "sha256": "d3609a63e8eafee38ad6a245a426e36a0e92f9ca05fbd01d8887fcdf83294572",
+        "bytes": 12919
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_7.py",
+        "sha256": "55d7de0b77723dc0e8e0d3609099d65e04456db9ca97629d321478413ba8562d",
+        "bytes": 14433
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_8.py",
+        "sha256": "58277fb5eb5c34dc06e78edd905c86509b851acec1e3e949882ffd02dffe8224",
+        "bytes": 7451
+      },
+      {
+        "path": "operators\\pie_main_operator_v1_9.py",
+        "sha256": "3d5912a91e5c2b6c7063f13b5931c6fb559c7cbc21cc3f53f78c0411a1f7eef4",
+        "bytes": 6812
+      }
+    ],
+    "transformation_receipts": [
+      {
+        "schema": "docs\\architecture\\PIE_EPOCH_5_THEORY_PACKET_SCHEMA_v0_2.json",
+        "sha256": "2fb1386c8febbaf833134d3aecf1b1125567230e96f3331b292a3350adc8a426"
+      },
+      {
+        "contract": "docs\\architecture\\PIE_EPOCH_5_IMPORT_CONTRACT_v0_1.json",
+        "sha256": "8fcab3d6bdc05f90967265fb8104f876e14cbdd4d808b543e344e8619110a43c"
+      }
+    ],
+    "ancestry_notes": [
+      "PIE constraints are projected through the existing Epoch 5 packet contract"
+    ]
+  },
+  "lambda_k": {
+    "scope_label": "solver_projection",
+    "recurrence_label": "runtime_constraint_surface",
+    "interior_name": "P_pie_v1_runtime",
+    "story_label": "quotient_only"
+  },
+  "I_k": {
+    "partial_embedding": "iota_Z3 : P_pie_v1_runtime -> Z_pie_Z3",
+    "common_space_image": [
+      "invariants_accounting",
+      "invariants_dynamics",
+      "invariants_geometry",
+      "invariants_observation",
+      "invariants_transport",
+      "operator_surface",
+      "route",
+      "rules_admission",
+      "rules_faces",
+      "rules_recovery",
+      "rules_selection"
+    ],
+    "import_residue": [],
+    "recovery_map": [
+      "constraint record -> source label + equation + packet field + provenance"
+    ],
+    "provenance_receipt": [
+      {
+        "schema": "docs\\architecture\\PIE_EPOCH_5_THEORY_PACKET_SCHEMA_v0_2.json",
+        "sha256": "2fb1386c8febbaf833134d3aecf1b1125567230e96f3331b292a3350adc8a426"
+      },
+      {
+        "contract": "docs\\architecture\\PIE_EPOCH_5_IMPORT_CONTRACT_v0_1.json",
+        "sha256": "8fcab3d6bdc05f90967265fb8104f876e14cbdd4d808b543e344e8619110a43c"
+      }
+    ],
+    "recoverability_contract": "R_Z3(iota_Z3(P_pie_v1_runtime), rho_Z3) ~= P_pie_v1_runtime",
+    "recovery_demo_sections": {
+      "compiled": [
+        "I_cov",
+        "I_act",
+        "I_stab",
+        "I_cons",
+        "I_caus",
+        "I_prob",
+        "I_ent",
+        "I_diss",
+        "I_erase",
+        "I_obs",
+        "Faith_transport_I",
+        "I_reality",
+        "I_gen",
+        "RealityOK",
+        "InvOK",
+        "Cat_reality",
+        "E_face_I",
+        "Pi_star_I",
+        "PiXPi_reality",
+        "I_X_reality",
+        "QXQ_reality",
+        "Render_reality",
+        "Transport_reality",
+        "Route_1_Audit intake",
+        "Route_2_Build reality face category",
+        "Route_3_Canonical reality selection",
+        "Route_4_Reality all-split",
+        "Route_5_Mode selection",
+        "Route_6_Transport and faithful non-erasure",
+        "Route_7_Render with coupling",
+        "Route_8_Close or carry residue",
+        "Route_reality",
+        "rho_I",
+        "SelfProjectionPrimitive",
+        "OperatorOwnership"
+      ],
+      "rho_Z3": []
+    },
+    "silent_loss": []
+  },
+  "audit_hooks": {
+    "compare_target": "M_star",
+    "common_space_parent": "M_star",
+    "required_basis": [
+      "projection_bridge",
+      "readability_null",
+      "lawful_comparator",
+      "hessian_audit",
+      "carry_residue",
+      "closure_selection",
+      "epoch_reseed",
+      "counterfactual_branching",
+      "sky_structure_compare",
+      "constants_anchor_reuse",
+      "constraint_admissibility"
+    ],
+    "hessian_invariants": [
+      "rank",
+      "signature",
+      "nullity",
+      "spectrumBands",
+      "eigenspaceStructure"
+    ],
+    "requires_import_ok": true,
+    "requires_hessian_audit": true,
+    "requires_nonquotient_witness_test": true
+  },
+  "admission_state": {
+    "SourceGrounded_k": true,
+    "Typed_k": true,
+    "UnitsExplicit_k": true,
+    "ScopeExplicit_k": true,
+    "Recoverable_k": true,
+    "ProvenancePreserved_k": true,
+    "NoncollapsePreserved_k": true,
+    "ImportOK_k": true,
+    "PacketAdmissionOK_k": true,
+    "ComparatorAdmissionOK_k": false,
+    "HessianAdmissionOK_k": false,
+    "ClassPromotionOK_k": false,
+    "ReuseOK_k": false,
+    "ExternalAuditReady_k": false,
+    "RecoveryDemonstrated_k": true
+  }
+}

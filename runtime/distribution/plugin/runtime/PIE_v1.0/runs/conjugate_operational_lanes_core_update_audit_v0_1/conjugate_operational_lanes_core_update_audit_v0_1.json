@@ -1,0 +1,53 @@
+{
+  "schema": "pie_conjugate_operational_lanes_core_update_audit_v0_1",
+  "candidate_packet_path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\candidates\\conjugate_operational_lanes_core_update_package_v0_1\\conjugate_operational_lanes_core_update_package_v0_1.json",
+  "checks": {
+    "frozen_parent_is_v0_30": true,
+    "parent_source_exists": true,
+    "parent_hidden_return_preserved": true,
+    "all_sources_exist": true,
+    "carrier_is_odd": true,
+    "conjugate_ranks": true,
+    "shared_interface_60": true,
+    "selected_reservoir_swap": true,
+    "carrier_square_closes": true,
+    "beta_is_inverse_interface": true,
+    "isospectral_pair": true,
+    "chart_is_involution": true,
+    "ring_is_cycle": true,
+    "theorem_is_dag": true,
+    "min_max_distinction_preserved": true,
+    "shared_laws_present": true,
+    "receipt_support_not_lane": true,
+    "parent_recovery_declared": true,
+    "child_core_written": true,
+    "theorem_markdown_dependency_is_acyclic": true
+  },
+  "dependency_scan": {
+    "scanned": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "forward_references": [],
+    "markdown_dag_pass": true,
+    "carried_residue": "Theorem 11 is PDF-backed and outside this markdown-only scan"
+  },
+  "verdict": "CORE_UPDATE_CANDIDATE_PASS_WITH_CARRIED_RESIDUE",
+  "direct_read": "one odd-carrier interface maximum generates two conjugate operational lanes; their selected/reservoir faces swap while INT=60, beta=1/60, and spectrum=(61,0) remain fixed",
+  "intuitive_read": "PIE has two ways to move over the same cut: one executes and returns, the other derives and terminates. The receipt ledger remembers both; it is not either one.",
+  "carried_residue": [
+    "theorem 11 is PDF-backed and must be scanned separately from the markdown dependency audit",
+    "Lane B native normalization remains a descendant test and is not required to type the lane generator",
+    "the current package seats the two-lane owner; it does not identify either lane with append-only storage"
+  ]
+}
