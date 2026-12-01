@@ -47,3 +47,5 @@ MIT licensing applies to the PIE integration source; bundled dependencies retain
 ## Executed integration
 
 The [acceptance record](evidence/ACCEPTANCE.md) links the actual GitHub-to-PIE return, recovery trial, complete cross-lane composition and native binding successor. It also retains the generator's open construction seat and the on-demand runner lifecycle.
+
+The [original finite-construction acceptance](evidence/READOUT_ACCEPTANCE.md) additionally executes the installed lossless/erasure pair, carries the lossless case through interruption and recovery, and links its actual GitHub-issued run.

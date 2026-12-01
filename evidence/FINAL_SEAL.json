@@ -1,0 +1,7 @@
+{
+  "schema": "pie-ci-integrity-projection-v0.1",
+  "verdict": "BYTE_BINDINGS_CURRENT",
+  "selected_bindings_checked": 68,
+  "execution_witness_sha256": "33e08f3fc6f62e94d8ebb635ccd95ff92fd3e0acd77f59cdaf7cef55e5ad3dbe",
+  "scope": "Selected source/evidence bytes including original pile/plan, completed integration, finite cases and actual returns."
+}

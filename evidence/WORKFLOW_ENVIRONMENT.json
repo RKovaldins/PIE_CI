@@ -1,0 +1,11 @@
+{
+  "schema": "pie-ci-observed-workflow-environment-v0.1",
+  "run": "https://github.com/RKovaldins/PIE_CI/actions/runs/46727678288",
+  "runtime_conclusion": "success",
+  "publisher_conclusion": "success",
+  "retained_annotations": [
+    "Windows checkout/post-job steps emitted invalid-pattern annotations for temporary git-credentials configuration paths."
+  ],
+  "annotation_root_cause": "UNESTABLISHED",
+  "scope": "Recorded environment diagnostic; the finite native return and publisher completed."
+}

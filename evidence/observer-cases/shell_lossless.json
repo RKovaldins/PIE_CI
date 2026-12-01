@@ -1,0 +1,189 @@
+{
+  "schema": "pie-readout-transport-case-v0.1",
+  "scope": {
+    "domain": "finite_shell_observer",
+    "basis": "fixed_two_sector_chart",
+    "units": "dimensionless intensity coordinates"
+  },
+  "sources": [
+    {
+      "path": "./FORMALISM.json",
+      "sha256": "2723c79c8f8088514d24b9ccce67fe088c498c2d5b6f7cd820d90a2fdbdd1cde"
+    }
+  ],
+  "input_axes": [
+    "sector_5",
+    "sector_6"
+  ],
+  "stages": [
+    {
+      "id": "lossless_split",
+      "input_axes": [
+        "sector_5",
+        "sector_6"
+      ],
+      "output_axes": [
+        "even_5",
+        "even_6",
+        "odd_5",
+        "odd_6"
+      ],
+      "matrix": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "-1/2",
+          "1/2"
+        ]
+      ]
+    }
+  ],
+  "visible_rows": [
+    0,
+    1
+  ],
+  "residue_rows": [
+    2,
+    3
+  ],
+  "states": [
+    {
+      "id": "baseline",
+      "values": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "redistributed",
+      "values": [
+        13,
+        7
+      ]
+    },
+    {
+      "id": "extra_even_beacon",
+      "values": [
+        11,
+        11
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "source_quadratic",
+      "on": "source",
+      "terms": [
+        {
+          "coefficient": 1,
+          "powers": [
+            2,
+            0
+          ]
+        },
+        {
+          "coefficient": -2,
+          "powers": [
+            1,
+            1
+          ]
+        },
+        {
+          "coefficient": 1,
+          "powers": [
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "downstream_quadratic",
+      "on": "visible",
+      "terms": [
+        {
+          "coefficient": 1,
+          "powers": [
+            2,
+            0
+          ]
+        },
+        {
+          "coefficient": -2,
+          "powers": [
+            1,
+            1
+          ]
+        },
+        {
+          "coefficient": 1,
+          "powers": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "order_test": {
+    "source_terms": [
+      {
+        "coefficient": 1,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -2,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 1,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ],
+    "visible_terms": [
+      {
+        "coefficient": 1,
+        "powers": [
+          2,
+          0
+        ]
+      },
+      {
+        "coefficient": -2,
+        "powers": [
+          1,
+          1
+        ]
+      },
+      {
+        "coefficient": 1,
+        "powers": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "carried_residue": [
+    "Actual galaxy encoding and observer coupling remain separate constructions. Same-shell identity propagation is not replaced by this split."
+  ]
+}

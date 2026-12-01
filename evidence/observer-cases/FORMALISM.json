@@ -1,0 +1,57 @@
+{
+  "schema": "pie-observer-formalism-excerpt-v0.1",
+  "origin": {
+    "title": "Updated_11D_Registry_Compact_Handoff.txt",
+    "sha256": "816358789f4aedd22501407eb983d2ddec80a35e4e510d1a6336d0552ff44eaa",
+    "line_span": [
+      58,
+      80
+    ]
+  },
+  "source_excerpt": [
+    "R^a_i -> e^a_mu -> omega^a_bmu -> Riemann^a_bmunu -> G_munu[R].",
+    "g_obs_munu[R] = eta_ab e^a_mu e^b_nu.",
+    "G_munu[R] = 8*pi*G_eff*T_eff_munu + Delta_munu[D_eff,Xi,l].",
+    "GR limit: D_eff -> 0 and Delta_munu -> 0 gives G_munu = 8*pi*G_eff*T_munu.",
+    "",
+    "6. Superionic debt law:",
+    "D_eff_ab = D_skeleton_ab + D_mobile_ab.",
+    "q^ab D_skeleton_ab = 0.",
+    "G_shear_eff = G_shear/(1+chi_mobile), while K_bulk_eff ~= K_bulk.",
+    "Shear can soften while threshold/bulk remains stiff.",
+    "",
+    "ACTIVE EQUATIONS",
+    "Xi = sqrt(rho) exp(i theta)",
+    "Y = 1/2 ln(rho/rho0)",
+    "J_i = rho partial_i theta",
+    "n_i = partial_i Y / |grad Y|",
+    "Q_metric^kl = kappa( partial^kY partial^lY - (1/3)|grad Y|^2 delta^kl )",
+    "R^a_i = e^a_mu Pi^mu_i",
+    "R_clean = diag(Lambda/zeta, Lambda/zeta, Lambda)",
+    "g_L/g_T = zeta^2 = 2",
+    "Lambda = R_proj zeta, with R_proj = Lambda/zeta",
+    "D_skeleton_ab = STF_q[ R_a^i R_b^j Sigma_aniso_ijkl Q_metric^kl ]",
+    "D_eff_ab = D_skeleton_ab + D_mobile_ab + D_local_ab"
+  ],
+  "source_equations": [
+    "R^a_i=e^a_mu Pi^mu_i",
+    "g_obs_munu=eta_ab e^a_mu e^b_nu",
+    "R_clean=diag(Lambda/zeta,Lambda/zeta,Lambda)",
+    "g_L/g_T=zeta^2=2"
+  ],
+  "instantiation_choices": [
+    "The clean example uses an explicit identity index bridge in a 3D spatial chart and eta=I. These are declared example choices, not an inferred universal observer.",
+    "Lambda=11/4, zeta=sqrt(2); the second producer varies Lambda to 11/5, and the third reverses the frame orientation."
+  ],
+  "shell_ancestry": {
+    "title": "shell_fermi_quotient_audit_v0_1.json",
+    "sha256": "d0bada29d11e62015fb4913e4d9c505138a78a8f7d8f5b3f9c35934974cfe35b"
+  },
+  "shell_equations": [
+    "Pplus=(I+J)/2",
+    "Pminus=(I-J)/2",
+    "full=(Pplus*x,Pminus*x)",
+    "visible=Pplus*x"
+  ],
+  "attribution": "Archive formulas plus explicitly selected finite examples. No action solution, galaxy/civilization encoding or automatic physical interpretation."
+}
