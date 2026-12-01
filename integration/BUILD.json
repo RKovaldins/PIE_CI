@@ -1,0 +1,106 @@
+{
+  "schema": "pie-ci-integrated-build-v0.1",
+  "undertaking": "pie-dev-repo-v1",
+  "constructed_by": "codex-integration",
+  "source_files": [
+    {
+      "path": "runtime/runner.py",
+      "sha256": "065204c4230895706983123cb710a6cd9ab30b3a27dd6c23d4aa289f4ef191cf"
+    },
+    {
+      "path": ".github/PIE/adapter.py",
+      "sha256": "09c7aeed6d6f530842338f2d28e8fc580fb749a9868ad4f233a5167dd3c33ffa"
+    },
+    {
+      "path": "generators/worker.py",
+      "sha256": "9362d84f3ddab0af5ac7f317c69ddbf85ef795b39920498fea26964dfcb6ceb3"
+    },
+    {
+      "path": "verification/verification_gate.py",
+      "sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253"
+    },
+    {
+      "path": "integration/controller.py",
+      "sha256": "12a3229bf74a052d4a4a5f99d3ecac7507392032116575475c3dca7f8711a361"
+    },
+    {
+      "path": "integration/live_trial.py",
+      "sha256": "21e235f530946fb8dc7741b7e594abdd1b18c22a80184f284904121a4d7f9f09"
+    },
+    {
+      "path": "integration/diagnostic_frame.py",
+      "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2"
+    }
+  ],
+  "actual_local_trial_sha256": "e362952dce7d3dc4f6fb9ecf90a0946a773e69a1254ad92d5f059c8964826042",
+  "full_four_stage_execution_sha256": "8a5d9e35a7b31d9e9fa1ffae11f985c3445381d2b6db7348212145fefe57e017",
+  "chart": {
+    "axes": [
+      {
+        "id": "consequence_reused",
+        "label": "consequence_reused",
+        "type": "Real",
+        "unit": "task predicate indicator",
+        "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+      },
+      {
+        "id": "duplicate_guard",
+        "label": "duplicate_guard",
+        "type": "Real",
+        "unit": "task predicate indicator",
+        "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+      },
+      {
+        "id": "native_execution",
+        "label": "native_execution",
+        "type": "Real",
+        "unit": "task predicate indicator",
+        "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+      },
+      {
+        "id": "recovery_return",
+        "label": "recovery_return",
+        "type": "Real",
+        "unit": "task predicate indicator",
+        "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+      },
+      {
+        "id": "source_bindings",
+        "label": "source_bindings",
+        "type": "Real",
+        "unit": "task predicate indicator",
+        "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+      }
+    ],
+    "gauge": "pie_ci_shared_observed_task_predicates_v0_1",
+    "invariant": "identical source readouts and declared fixed action; cycle_index quotiented; one-sided readouts and full lane-specific biases retained outside this matched projection",
+    "values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "scope": "EXECUTABLE_SOFTWARE_ASSEMBLY_AND_OBSERVED_TRIALS; LOCAL_ACTION_CURVATURE",
+  "full_action_context": {
+    "lane_biases": {
+      "integrated": {
+        "admission": 2.0,
+        "core_ancestry": 0.0,
+        "identity_transport": 0.0,
+        "stabilization": 0.0,
+        "survey_witness": 0.0
+      },
+      "unbound": {
+        "admission": 0.0,
+        "core_ancestry": 0.0,
+        "identity_transport": 1.0,
+        "stabilization": 0.0,
+        "survey_witness": 0.0
+      }
+    },
+    "full_four_stage_witness_sha256": "8a5d9e35a7b31d9e9fa1ffae11f985c3445381d2b6db7348212145fefe57e017",
+    "matched_projection": "HOLD_CONTEXT_BIASES_AT_ZERO_IN_BOTH_CHARTS; THIS_IS_A_SEPARATE_DECLARED_ACTION"
+  }
+}

@@ -69,14 +69,19 @@
       }
     },
     "raw_receipt_sha256": [
-      "d312208b5321f555ed70b412e6b3314516bbc3140f7fd50f9aebfebe9bed6021",
-      "7a56997c9ea5e7346696dec683b9fda0ea8cbd8afefb485d9a0053ad8dc2dfe0",
-      "2b5a5c660be1b2825cfb13995288f9621458d85a9afb88c7890e25abe79ed1d8"
+      "b69bf23bf44f909bdcd1e522896f02ffa6008f932017c6e5ff8b67a63981b8d0",
+      "76563095ebcaf1dc43d2f22300e5ffa13a85e5ccd92aa7d232d58505fb7f4523",
+      "e205a3fc2dee5605d859dc91c310de3a6251529cbc9afde68572b81ce4e0dac5"
     ],
     "scope": "LOCAL_CONTROLLED_EVENT_STIMULI_AND_ACTUAL_RESIDENT_PIE"
   },
-  "github_issued_event": "PENDING_SEPARATE_WORKFLOW_RUN",
-  "full_local_trial_result_sha256": "169f0d58fb4bb64d23e18cc79385b6e42042451b89a95c46c88c1be1714372d0",
+  "github_issued_event": {
+    "status": "EXECUTED_AND_PUBLISHED",
+    "run": "https://github.com/RKovaldins/PIE_CI/actions/runs/46723388720",
+    "source_commit": "fcac26d164526bbccfa448d2ef78cfa7b7652490",
+    "projection": "GITHUB_EXECUTION.json"
+  },
+  "full_local_trial_result_sha256": "e362952dce7d3dc4f6fb9ecf90a0946a773e69a1254ad92d5f059c8964826042",
   "generator": {
     "actual_model_invocations": 2,
     "generated_tokens": [
@@ -86,5 +91,18 @@
     "raw_alternatives_preserved": true,
     "meaningful_new_tests_established": false,
     "executable_candidate_admission": "OPEN"
+  },
+  "verification_gate": {
+    "status": "SCOPED_CHECKS_PASSED",
+    "checks_passed": 2,
+    "projection": "VERIFICATION_GATE.json"
+  },
+  "full_cross_lane": {
+    "executed_stages": 4,
+    "comparator_checks": [
+      12,
+      12
+    ],
+    "projection": "FULL_CROSS_LANE.json"
   }
 }

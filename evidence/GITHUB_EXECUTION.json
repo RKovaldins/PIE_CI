@@ -1,0 +1,132 @@
+{
+  "schema": "pie-ci-receipt-projection-v0.1",
+  "projection_of_sha256": "6a320a49a01132c550dad307a4192de87f375dae148303835feff7ac7360c960",
+  "transformation": "Selected observed fields; local absolute roots replaced with role variables. Original receipts retained in the shared field.",
+  "observed": {
+    "id": 46723388720,
+    "html_url": "https://github.com/RKovaldins/PIE_CI/actions/runs/46723388720",
+    "head_sha": "fcac26d164526bbccfa448d2ef78cfa7b7652490",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "created_at": "2026-12-01T19:11:07Z",
+    "updated_at": "2026-12-01T19:14:22Z",
+    "issue": "https://github.com/RKovaldins/PIE_CI/issues/1",
+    "published_return": "https://github.com/RKovaldins/PIE_CI/issues/1#issuecomment-7322450823",
+    "event_key": "2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac",
+    "adapter_report": {
+      "event_key": "2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac",
+      "export_failures": [],
+      "kind": "issue",
+      "native_result_sha256": "595f712f50a50d4b6367ccb270a33b497286906818fc148ee685940f5672d3ef",
+      "number": 1,
+      "operation": "run",
+      "patches": [],
+      "reason": "ACTUAL_RUNTIME_RETURN",
+      "repository_id": 1479598233,
+      "runtime_exit": 0,
+      "schema": "pie-github-status-v0.1",
+      "status": "EXECUTED",
+      "steps": 1,
+      "target": "1479598233:issue:1",
+      "witness_sha256": "b89dac100206a55a9e01844570354b1795eeece1a8ab4eb6175db68cac74a40c"
+    },
+    "runtime_result": {
+      "actual_consequence": {
+        "contract_identity": "CheckEvidenceManifest::7b71d05538db1a394cff",
+        "executed_step_count": 1,
+        "execution_witness": {
+          "path": "${BACKEND}\\forcing-returns\\9cfbf32ba656f2e34b76282870338f0ebbe28b8ebeca6f7569fc2ce82d91c085.json",
+          "sha256": "b89dac100206a55a9e01844570354b1795eeece1a8ab4eb6175db68cac74a40c"
+        },
+        "observed_values": {
+          "evidence_checked": true
+        },
+        "output": {
+          "certificate_scope": "EVIDENCE_BYTE_CHECK_NOT_SEMANTIC_OR_TASK_COMPLETION_CERTIFICATION",
+          "checked_bindings": [
+            {
+              "actual_sha256": "12a3229bf74a052d4a4a5f99d3ecac7507392032116575475c3dca7f8711a361",
+              "binding_kind": "receipt",
+              "expected_sha256": "12a3229bf74a052d4a4a5f99d3ecac7507392032116575475c3dca7f8711a361",
+              "group": "artifacts",
+              "path": "${REPOSITORY}\\integration\\controller.py",
+              "role": null,
+              "status": "CURRENT"
+            },
+            {
+              "actual_sha256": "065204c4230895706983123cb710a6cd9ab30b3a27dd6c23d4aa289f4ef191cf",
+              "binding_kind": "receipt",
+              "expected_sha256": "065204c4230895706983123cb710a6cd9ab30b3a27dd6c23d4aa289f4ef191cf",
+              "group": "artifacts",
+              "path": "${REPOSITORY}\\runtime\\runner.py",
+              "role": null,
+              "status": "CURRENT"
+            },
+            {
+              "actual_sha256": "09c7aeed6d6f530842338f2d28e8fc580fb749a9868ad4f233a5167dd3c33ffa",
+              "binding_kind": "receipt",
+              "expected_sha256": "09c7aeed6d6f530842338f2d28e8fc580fb749a9868ad4f233a5167dd3c33ffa",
+              "group": "artifacts",
+              "path": "${REPOSITORY}\\.github\\PIE\\adapter.py",
+              "role": null,
+              "status": "CURRENT"
+            },
+            {
+              "actual_sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253",
+              "binding_kind": "receipt",
+              "expected_sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253",
+              "group": "artifacts",
+              "path": "${REPOSITORY}\\verification\\verification_gate.py",
+              "role": null,
+              "status": "CURRENT"
+            }
+          ],
+          "claim_completed": false,
+          "evidence_checked": true,
+          "execution_authorized": false,
+          "historical_cell_acknowledged": false,
+          "live_references_current": true,
+          "manifest_source": {
+            "path": "${HOST_STATE}\\host-v4\\INPUT_MANIFEST.json",
+            "sha256": "18f461f2468c808abcc22e8b39df63a877472e806c141c28a4c02a578b72d4a9"
+          },
+          "parent_scope": "IMMEDIATE_PARENT_MANIFEST_BYTES_NOT_TRANSITIVE_CLOSURE",
+          "port": "EvidenceManifestReadout",
+          "promotion_requested": false,
+          "receipt_integrity": true,
+          "verdict": "BYTE_BINDINGS_CURRENT"
+        },
+        "passed": true,
+        "produced_artifacts": [],
+        "readout_verdict": "FORCED_WITHIN_DECLARED_FIBER",
+        "scope": "OBSERVED_CONTRACT_TOOL_RETURN"
+      },
+      "artifacts": [],
+      "budget_usage": {
+        "candidates": 0,
+        "model_tokens": 0,
+        "seconds": 56,
+        "tool_steps": 1
+      },
+      "event_key": "2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac",
+      "isolation_witness": {
+        "path": "${HOST_STATE}\\host-v4\\journal\\2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac\\operation\\isolation.json",
+        "sha256": "587ba0135800e0f911cde703aca3691e1875a6865ed8441de83eb17ff4a53201"
+      },
+      "lease_witness": {
+        "path": "${HOST_STATE}\\host-v4\\journal\\2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac\\operation\\lease-acquired.json",
+        "sha256": "83390d9255e49fedaa90047f3fe6949a275a147a9bb9ef74a627482c0233ac47"
+      },
+      "native_return_ref": {
+        "path": "${HOST_STATE}\\host-v4\\journal\\2762c603a9bc27c46b60f4a23ed28f8529a7fdaeed4ec84d97c81b50995793ac\\operation\\native-return.json",
+        "sha256": "6f66358b9cc6a281d2c692d3cceeb37493aebdf2ae856931618b38e38a279899"
+      },
+      "request_sha256": "75f9c0d4ffb88db68a74061de1c49c8a2934bc89cc6a87eb44474f76e03c3202",
+      "schema": "pie-github-runtime-result-v0.1",
+      "status": "EXECUTED"
+    },
+    "runtime_result_sha256": "595f712f50a50d4b6367ccb270a33b497286906818fc148ee685940f5672d3ef",
+    "scope": "Actual GitHub-issued issue-targeted workflow; native source-integrity operation and separate publisher executed."
+  }
+}

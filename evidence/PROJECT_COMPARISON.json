@@ -1,0 +1,622 @@
+{
+  "schema": "pie-ci-receipt-projection-v0.1",
+  "projection_of_sha256": "2e07ebde9e105be495f38c49da912488b704a4105820a640465637bb1567c1db",
+  "transformation": "Selected observed fields; local absolute roots replaced with role variables. Original receipts retained in the shared field.",
+  "observed": {
+    "status": "COMPARED",
+    "comparison_kind": "chart_pair",
+    "actual": {
+      "verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+      "axes": [
+        {
+          "id": "consequence_reused",
+          "label": "consequence_reused",
+          "type": "Real",
+          "unit": "task predicate indicator",
+          "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+        },
+        {
+          "id": "duplicate_guard",
+          "label": "duplicate_guard",
+          "type": "Real",
+          "unit": "task predicate indicator",
+          "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+        },
+        {
+          "id": "native_execution",
+          "label": "native_execution",
+          "type": "Real",
+          "unit": "task predicate indicator",
+          "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+        },
+        {
+          "id": "recovery_return",
+          "label": "recovery_return",
+          "type": "Real",
+          "unit": "task predicate indicator",
+          "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+        },
+        {
+          "id": "source_bindings",
+          "label": "source_bindings",
+          "type": "Real",
+          "unit": "task predicate indicator",
+          "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+        }
+      ],
+      "charts": [
+        {
+          "axes": [
+            {
+              "id": "consequence_reused",
+              "label": "consequence_reused",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "duplicate_guard",
+              "label": "duplicate_guard",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "native_execution",
+              "label": "native_execution",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "recovery_return",
+              "label": "recovery_return",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "source_bindings",
+              "label": "source_bindings",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            }
+          ],
+          "gauge": "pie_ci_shared_observed_task_predicates_v0_1",
+          "invariant": "identical source readouts and declared fixed action; cycle_index quotiented; one-sided readouts and full lane-specific biases retained outside this matched projection",
+          "values": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "source": {
+            "path": "${REPOSITORY}\\integration\\BUILD.json",
+            "sha256": "1d1a36c2ca6ff510e571041035b6d80cfc5dee65378ce4b769aecf7bb273a116"
+          },
+          "source_pointer": "/chart"
+        },
+        {
+          "axes": [
+            {
+              "id": "consequence_reused",
+              "label": "consequence_reused",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "duplicate_guard",
+              "label": "duplicate_guard",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "native_execution",
+              "label": "native_execution",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "recovery_return",
+              "label": "recovery_return",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            },
+            {
+              "id": "source_bindings",
+              "label": "source_bindings",
+              "type": "Real",
+              "unit": "task predicate indicator",
+              "value_convention": "diagnostic_frame source function applied to retained actual observations; absent readouts excluded"
+            }
+          ],
+          "gauge": "pie_ci_shared_observed_task_predicates_v0_1",
+          "invariant": "identical source readouts and declared fixed action; cycle_index quotiented; one-sided readouts and full lane-specific biases retained outside this matched projection",
+          "values": [
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "source": {
+            "path": "${HOST_STATE}\\binding-successor\\BASELINE_CHART.json",
+            "sha256": "c35ebbc0874605fba0c006cb58025713f23967143f3ed75fccd2165f5644352c"
+          },
+          "source_pointer": ""
+        }
+      ],
+      "normalization_scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sector_weights": [
+        {
+          "admission": 2.0,
+          "core_ancestry": 2.0,
+          "identity_transport": 2.0,
+          "stabilization": 2.0,
+          "survey_witness": 2.0
+        },
+        {
+          "admission": 1.0,
+          "core_ancestry": 2.0,
+          "identity_transport": 2.0,
+          "stabilization": 1.0,
+          "survey_witness": 1.0
+        }
+      ],
+      "H_a": [
+        [
+          4.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0
+        ]
+      ],
+      "H_b": [
+        [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0
+        ]
+      ],
+      "delta_H": [
+        [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "frobenius_delta": 3.4641016151377544,
+      "implementation": {
+        "path": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+        "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+      },
+      "meaning": "Curvature of the declared local action, not a universal similarity metric or a physics certificate."
+    },
+    "hyperedges": [
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_admission",
+        "specification": {
+          "id": "H_admission",
+          "members": [
+            "R_event",
+            "R_identity",
+            "R_claim"
+          ],
+          "joint_obligations": [
+            "Only admitted immutable event can create one claim"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "duplicate_guard",
+            "hyperedge_ids": [
+              "H_admission",
+              "H_recovery"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 1,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      },
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_execution",
+        "specification": {
+          "id": "H_execution",
+          "members": [
+            "R_claim",
+            "R_runtime",
+            "R_proposal",
+            "R_trial"
+          ],
+          "joint_obligations": [
+            "Only claimant under correct lease and verified binding may execute a candidate"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "native_execution",
+            "hyperedge_ids": [
+              "H_execution",
+              "H_first_case"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 2,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      },
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_first_case",
+        "specification": {
+          "id": "H_first_case",
+          "members": [
+            "R_event",
+            "R_proposal",
+            "R_trial",
+            "R_contribution",
+            "R_e2e"
+          ],
+          "joint_obligations": [
+            "First local acceptance case must have actual executor and retained outcome"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "native_execution",
+            "hyperedge_ids": [
+              "H_execution",
+              "H_first_case"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 2,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              2.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      },
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_recovery",
+        "specification": {
+          "id": "H_recovery",
+          "members": [
+            "R_identity",
+            "R_claim",
+            "R_restart"
+          ],
+          "joint_obligations": [
+            "Duplicate/restart preserves same work identity and does not repeat external effects"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "consequence_reused",
+            "hyperedge_ids": [
+              "H_return",
+              "H_recovery"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 0,
+            "delta_H_row": [
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          },
+          {
+            "coordinate": "duplicate_guard",
+            "hyperedge_ids": [
+              "H_admission",
+              "H_recovery"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 1,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          },
+          {
+            "coordinate": "recovery_return",
+            "hyperedge_ids": [
+              "H_recovery"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 3,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              0.0,
+              2.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      },
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_return",
+        "specification": {
+          "id": "H_return",
+          "members": [
+            "R_trial",
+            "R_contribution"
+          ],
+          "joint_obligations": [
+            "Actual result hashes and negatives precede review or placement"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "consequence_reused",
+            "hyperedge_ids": [
+              "H_return",
+              "H_recovery"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 0,
+            "delta_H_row": [
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      },
+      {
+        "schema": "pie-project-hyperedge-v0.1",
+        "id": "H_scope",
+        "specification": {
+          "id": "H_scope",
+          "members": [
+            "R_isolation",
+            "R_runtime",
+            "R_handoff"
+          ],
+          "joint_obligations": [
+            "No live-install, frozen experiment or publication edits; actual portable dependency and handoff bindings required"
+          ]
+        },
+        "readouts": [
+          {
+            "coordinate": "source_bindings",
+            "hyperedge_ids": [
+              "H_scope"
+            ],
+            "relation": "DECLARED_CURVATURE_DELTA",
+            "axis_index": 4,
+            "delta_H_row": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "column_axes": [
+              "consequence_reused",
+              "duplicate_guard",
+              "native_execution",
+              "recovery_return",
+              "source_bindings"
+            ]
+          }
+        ],
+        "comparison_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+        "certificate_scope": "PROJECT_INTEGRATION_COMPARISON_NOT_CERTIFICATION"
+      }
+    ],
+    "contribution_receipt_sha256": "90d728618931de99ea865571acb328a80f8b5f6cc91b11967f9af58f27d198d2",
+    "comparison_receipt_sha256": "2e07ebde9e105be495f38c49da912488b704a4105820a640465637bb1567c1db",
+    "binding_successor": "pie-dev-repo-v1-integrated-v0_2",
+    "original_project_retained": "pie-dev-repo-v1",
+    "full_action_context": {
+      "lane_biases": {
+        "integrated": {
+          "admission": 2.0,
+          "core_ancestry": 0.0,
+          "identity_transport": 0.0,
+          "stabilization": 0.0,
+          "survey_witness": 0.0
+        },
+        "unbound": {
+          "admission": 0.0,
+          "core_ancestry": 0.0,
+          "identity_transport": 1.0,
+          "stabilization": 0.0,
+          "survey_witness": 0.0
+        }
+      },
+      "full_four_stage_witness_sha256": "8a5d9e35a7b31d9e9fa1ffae11f985c3445381d2b6db7348212145fefe57e017",
+      "matched_projection": "HOLD_CONTEXT_BIASES_AT_ZERO_IN_BOTH_CHARTS; THIS_IS_A_SEPARATE_DECLARED_ACTION"
+    },
+    "scope": "Native contribution binding and fixed-context matched comparison; full lane-specific biases remain in the separate full-composition result."
+  }
+}

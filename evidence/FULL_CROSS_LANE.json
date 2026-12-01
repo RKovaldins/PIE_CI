@@ -1,0 +1,488 @@
+{
+  "schema": "pie-ci-receipt-projection-v0.1",
+  "projection_of_sha256": "bca626534cdcf9c7499ecd0f1e80156039518093e8267e1a71b3b3fe68b1b5a7",
+  "transformation": "Selected observed fields; local absolute roots replaced with role variables. Original receipts retained in the shared field.",
+  "observed": {
+    "contract_identity": "CrossLaneRecoverableHessian::f476e7a5c46d937c312d",
+    "executed_step_count": 4,
+    "execution_witness": {
+      "path": "${BACKEND}\\forcing-returns\\2b946dea260edb3ba86b9f1bbba0ffb9ce3ecadcf9fb71615caab1fdad39ac8a.json",
+      "sha256": "8a5d9e35a7b31d9e9fa1ffae11f985c3445381d2b6db7348212145fefe57e017"
+    },
+    "output": {
+      "binding_mode": "SOURCE_BOUND_LANE_PAIR",
+      "comparator_audit": {
+        "checks": {
+          "alignment_before_subtraction": true,
+          "chart_invariance_declared": true,
+          "chart_witness_present": true,
+          "common_space_admission": true,
+          "comparator_recoverability": true,
+          "debt_carries_nu": true,
+          "debt_carries_rho": true,
+          "embeddings_exist": true,
+          "missing_not_zeroed": true,
+          "noncomparability_preserved": true,
+          "reflexive_audit_declared": true,
+          "substantive_features_nonempty": true
+        },
+        "count": 12,
+        "interpretation": "the comparator object now carries its own admission, quotient, transport, debt, witness, and recoverability contracts",
+        "schema": "cross_lane_comparator_self_audit_v0_2",
+        "score": 1.0,
+        "sha256": "4aa13556e5e8ae3a8185a75bb61e873075bab530ea52bf4e05bc3c17a8b42c1d",
+        "target": "Audit(S_a,S_b,C_ab,D_ab)",
+        "total": 12,
+        "verdict": "COMPARATOR_OBJECT_LAWFUL"
+      },
+      "cross_lane_hessian_built": true,
+      "hessian": {
+        "Delta_H_transported": [
+          [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "H_a": [
+          [
+            4.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            4.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            6.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            4.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "H_b": [
+          [
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            5.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "basis": [
+          "consequence_reused",
+          "duplicate_guard",
+          "native_execution",
+          "recovery_return",
+          "source_bindings"
+        ],
+        "carrier_upgrade": {
+          "from": "D_ab^(0)",
+          "status": "built_as_matched_comparator_local_perturbation_sweep",
+          "to": "D_ab^(2)"
+        },
+        "checks": {
+          "comparator_object_present": true,
+          "debt_parent_present": true,
+          "delta_h_nonzero": true,
+          "descendant_face_declared": true,
+          "finite_step_positive": true,
+          "quotient_excluded": true,
+          "residue_bias_applied": true,
+          "substantive_basis_nonempty": true
+        },
+        "definition": "CompareRecoverably(nabla^2 S_a, nabla^2 S_b; C_ab^(2))",
+        "frobenius_delta_h": 5.0,
+        "interpretation": "This is the order-2 descendant face of CompareRecoverably. The parent object remains D_ab; the Hessian is one lawful higher-order face of that debt.",
+        "normalization_scales": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent_comparator_sha256": "5b364609dee8697b722b7e5be8c7daebcc8fcb078f4cf37ea745604441f95500",
+        "parent_debt_sha256": "244d9860c384f0fc816fac5ab017eef4f089bf1661906822ac169c806d1f8265",
+        "schema": "compare_recoverably_order2_face_v0_2",
+        "score": 1.0,
+        "sector_indices": {
+          "admission": [
+            2
+          ],
+          "core_ancestry": [
+            4
+          ],
+          "identity_transport": [
+            1
+          ],
+          "stabilization": [
+            3
+          ],
+          "survey_witness": [
+            0
+          ]
+        },
+        "sector_weights_a": {
+          "admission": 4.0,
+          "core_ancestry": 2.0,
+          "identity_transport": 2.0,
+          "stabilization": 2.0,
+          "survey_witness": 2.0
+        },
+        "sector_weights_b": {
+          "admission": 1.0,
+          "core_ancestry": 2.0,
+          "identity_transport": 3.0,
+          "stabilization": 1.0,
+          "survey_witness": 1.0
+        },
+        "sources": {
+          "comparator": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\comparator_apparatus_C_v0_1.json",
+          "compare": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\cross_lane_freeze_probe_compare_v0_1.json",
+          "debt": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\runs\\cross_lane_comparator_apparatus_v0_1\\typed_debt_D_UN_v0_1.json",
+          "no_user_sigma": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_no_user_lane_v0_1.json",
+          "user_sigma": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\runs\\cross_lane_freeze_probe_compare_v0_1\\sigma_user_lane_v0_1.json"
+        },
+        "step": 0.05,
+        "symbol": "D_ab^(2)",
+        "top_delta_h_rows": [
+          {
+            "feature": "native_execution",
+            "row_norm": 4.0
+          },
+          {
+            "feature": "consequence_reused",
+            "row_norm": 2.0
+          },
+          {
+            "feature": "recovery_return",
+            "row_norm": 2.0
+          },
+          {
+            "feature": "duplicate_guard",
+            "row_norm": 1.0
+          },
+          {
+            "feature": "source_bindings",
+            "row_norm": 0.0
+          }
+        ],
+        "vector_a_normalized": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "vector_b_normalized": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "verdict": "D_AB_ORDER2_FACE_BUILT"
+      },
+      "lane_sources": {
+        "left": {
+          "path": "${HOST_STATE}\\comparison-02\\LANE_B.json",
+          "sha256": "a7de9f8f72a57db5342174e53f7471a809a8e874ccc1ae5b8302ecba95906d53"
+        },
+        "right": {
+          "path": "${HOST_STATE}\\comparison-02\\LANE_A.json",
+          "sha256": "7df7ceec9bbd2b9ae549d14bb0f6066d40d382f86c5b5bd66c38d93cedfffa7c"
+        }
+      },
+      "original_tool_outputs_overwritten": false,
+      "port": "CrossLaneHessianReturn",
+      "scope": "SOURCE_BOUND_FOUR_STAGE_COMPOSITION; DOMAIN_FRAME_APPLICABILITY_REMAINS_EXPLICIT",
+      "stage_receipts": [
+        {
+          "output_sha256": "559a1fccbc975b40bc4058b5d66384f3943c99065fc44dd19cc0166345f086b8",
+          "parameter_binding": {
+            "bound_ports": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py": [
+                "global:GROUPS",
+                "global:PROBE_BASIS"
+              ]
+            },
+            "completion_requires": "ORIGINAL_DECLARED_STAGE_RESULTS",
+            "control_flow_preserved": true,
+            "control_sha256": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py": "d1c2d91952ef12f5beadf8e36514f83dee77d3f1837bc2998ffc79049ad50b7a"
+            },
+            "input_sources": [
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "binding_obstruction"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "consequence_reused"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "cycle_index"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "duplicate_guard"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "native_execution"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "native_integrity"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "recovery_return"
+              },
+              {
+                "path": "${REPOSITORY}\\integration\\diagnostic_frame.py",
+                "role": "EXECUTABLE_INPUT",
+                "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+                "symbol": "source_bindings"
+              }
+            ],
+            "modules": [
+              {
+                "path": "tools/run_cross_lane_freeze_probe_compare_v0_1.py",
+                "sha256": "1001d891ea17e1ecde60f501d3e157a511075a09b07a5872784670b834b4d35c"
+              }
+            ],
+            "schema": "pie-script-rebinding-v0.1",
+            "scope": "DATA_BINDING_NOT_DOMAIN_OR_COMPOSITION_CERTIFICATION",
+            "used_ports": [
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+                "port": "global:PROBE_BASIS"
+              },
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_freeze_probe_compare_v0_1.py",
+                "port": "global:GROUPS"
+              }
+            ],
+            "working_directory": "${FIELD}"
+          },
+          "source": {
+            "path": "tools/run_cross_lane_freeze_probe_compare_v0_1.py",
+            "sha256": "1001d891ea17e1ecde60f501d3e157a511075a09b07a5872784670b834b4d35c"
+          },
+          "stage": "freeze"
+        },
+        {
+          "output_sha256": "78fceb857d74e4aa25c02d23869bf9cb2327014b916d6e3503e76c5074067b46",
+          "parameter_binding": {
+            "bound_ports": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py": [
+                "global:GROUPS",
+                "global:QUOTIENT_FEATURES"
+              ]
+            },
+            "completion_requires": "ORIGINAL_DECLARED_STAGE_RESULTS",
+            "control_flow_preserved": true,
+            "control_sha256": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py": "8ed70eae1923c87ca971e2a035efc26611dddcfb039526ec167560d35a7f40c8"
+            },
+            "input_sources": [],
+            "modules": [
+              {
+                "path": "tools/run_cross_lane_transfer_package_v0_1.py",
+                "sha256": "79260f7d3f11d20fabfd487a684b652448b4fdecf00be3e08153650effd79206"
+              }
+            ],
+            "schema": "pie-script-rebinding-v0.1",
+            "scope": "DATA_BINDING_NOT_DOMAIN_OR_COMPOSITION_CERTIFICATION",
+            "used_ports": [
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+                "port": "global:QUOTIENT_FEATURES"
+              },
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_transfer_package_v0_1.py",
+                "port": "global:GROUPS"
+              }
+            ],
+            "working_directory": "${FIELD}"
+          },
+          "source": {
+            "path": "tools/run_cross_lane_transfer_package_v0_1.py",
+            "sha256": "79260f7d3f11d20fabfd487a684b652448b4fdecf00be3e08153650effd79206"
+          },
+          "stage": "transport"
+        },
+        {
+          "output_sha256": "0756b1ed477357a3a8e92e92842333490caa657ed85312997fe0d160d9889326",
+          "parameter_binding": null,
+          "source": {
+            "path": "tools/run_cross_lane_comparator_apparatus_v0_1.py",
+            "sha256": "a47921599641e802f83fede6103702fdc0b2da760c01c82da01a780fdd6ceb88"
+          },
+          "stage": "comparator"
+        },
+        {
+          "output_sha256": "b7332a9231cfdd1f6453962ed82af621632980bcde334d2acb0ca286ef4eafc9",
+          "parameter_binding": {
+            "bound_ports": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py": [
+                "global:SECTOR_MAP",
+                "global:STEP"
+              ]
+            },
+            "completion_requires": "ORIGINAL_DECLARED_STAGE_RESULTS",
+            "control_flow_preserved": true,
+            "control_sha256": {
+              "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py": "a5fe240e7eba25808a354fb004ed02ff9920f0a648c44c05f904b48a7d493814"
+            },
+            "input_sources": [],
+            "modules": [
+              {
+                "path": "tools/run_cross_lane_hessian_upgrade_v0_1.py",
+                "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+              }
+            ],
+            "schema": "pie-script-rebinding-v0.1",
+            "scope": "DATA_BINDING_NOT_DOMAIN_OR_COMPOSITION_CERTIFICATION",
+            "used_ports": [
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+                "port": "global:STEP"
+              },
+              {
+                "module": "${INSTALLED_PLUGIN}\\runtime\\PIE_v1.0\\tools\\run_cross_lane_hessian_upgrade_v0_1.py",
+                "port": "global:SECTOR_MAP"
+              }
+            ],
+            "working_directory": "${FIELD}"
+          },
+          "source": {
+            "path": "tools/run_cross_lane_hessian_upgrade_v0_1.py",
+            "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee"
+          },
+          "stage": "hessian"
+        }
+      ]
+    },
+    "first_frame_audit": {
+      "schema": "cross_lane_comparator_self_audit_v0_2",
+      "target": "Audit(S_a,S_b,C_ab,D_ab)",
+      "checks": {
+        "common_space_admission": true,
+        "embeddings_exist": true,
+        "alignment_before_subtraction": false,
+        "noncomparability_preserved": false,
+        "missing_not_zeroed": false,
+        "comparator_recoverability": true,
+        "reflexive_audit_declared": true,
+        "chart_witness_present": true,
+        "chart_invariance_declared": true,
+        "debt_carries_rho": false,
+        "debt_carries_nu": false,
+        "substantive_features_nonempty": true
+      },
+      "count": 7,
+      "total": 12,
+      "score": 0.5833333333333334,
+      "verdict": "COMPARATOR_OBJECT_PARTIAL",
+      "interpretation": "the comparator object now carries its own admission, quotient, transport, debt, witness, and recoverability contracts",
+      "sha256": "b44525a26056106e715d8139f9069f19fca5fc473e60108d940fecfdc0f20539"
+    },
+    "scope": "Rebound source functions applied to actual retained states; full freeze, transport, comparator, Hessian composition."
+  }
+}

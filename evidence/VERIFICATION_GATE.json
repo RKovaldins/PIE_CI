@@ -1,0 +1,40 @@
+{
+  "schema": "pie-ci-receipt-projection-v0.1",
+  "projection_of_sha256": "3e514af7e2f6351bbc5093f4e3283b1d64241fc70a1da4b4ebd3e3dce6cde1ca",
+  "transformation": "Selected observed fields; local absolute roots replaced with role variables. Original receipts retained in the shared field.",
+  "observed": {
+    "artifact": {
+      "path": "PIE_v2.0/exchange/pie_dev_repo_local_20261201/runner-integration/repository/integration/BUILD.json",
+      "sha256": "1d1a36c2ca6ff510e571041035b6d80cfc5dee65378ce4b769aecf7bb273a116"
+    },
+    "certification": "NOT_GLOBAL_CERTIFICATION; CHECK_SCOPES_RETAINED",
+    "input_sha256": "f528ec14205b444e9cc05f45919577706b6d553fb46ba3fd46c7c0efb8f69c16",
+    "run": "257fc9b74b06a1f39892c107ccf88216bf64747bcd2a642cce0bf5accfa3257a",
+    "schema": "pie-ci-verification-return-v0.1",
+    "status": "SCOPED_CHECKS_PASSED",
+    "step_refs": [
+      {
+        "path": "step-000.json",
+        "sha256": "422e09a7cac285feb7ec19fa982f84716e9f79422a5774ea7cc3bc7eccdd3edb"
+      },
+      {
+        "path": "step-001.json",
+        "sha256": "9a961b2344252ee1c6111c798e6c5af40ff9aba4d24846133f87a41cc588dca4"
+      }
+    ],
+    "verdicts": [
+      {
+        "scope": "SCOPED_NATIVE_READOUT",
+        "status": "CHECK_PASSED",
+        "witness": {
+          "path": "${BACKEND}\\forcing-returns\\4bf743674ada9458a3ecd7e32288c0e10be1b9122cf3738c38b70431657dcaa3.json",
+          "sha256": "242328dd06a151629a31dcbedc6f28221dd2f7df324876800af758ef12ac8627"
+        }
+      },
+      {
+        "scope": "OPERATIONAL_SOFTWARE_TRIAL",
+        "status": "CHECK_PASSED"
+      }
+    ]
+  }
+}

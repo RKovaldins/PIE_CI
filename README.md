@@ -43,3 +43,7 @@ python integration/live_trial.py --host YOUR_PRIVATE_HOST_DIRECTORY --out A_FRES
 The live trial uses explicit local event stimuli and the actual PIE service. It interrupts the controller after a real consequence is saved, restarts the event ledger, and checks that recovery reuses that consequence. GitHub-issued workflow runs are recorded separately under `evidence/`.
 
 MIT licensing applies to the PIE integration source; bundled dependencies retain their own licenses and provenance in the distribution.
+
+## Executed integration
+
+The [acceptance record](evidence/ACCEPTANCE.md) links the actual GitHub-to-PIE return, recovery trial, complete cross-lane composition and native binding successor. It also retains the generator's open construction seat and the on-demand runner lifecycle.

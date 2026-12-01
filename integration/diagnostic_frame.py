@@ -28,3 +28,18 @@ def source_bindings(sigma):
     return float(all(Path(row["path"]).is_file() and
                      hashlib.sha256(Path(row["path"]).read_bytes()).hexdigest() == row["sha256"]
                      for row in sigma["source_refs"]))
+
+
+def cycle_index(sigma):
+    """Recorded protocol position; explicitly quotiented as alignment metadata."""
+    return float(sigma["state_diagnostics"]["cycle"])
+
+
+def native_integrity(sigma):
+    value = sigma.get("native_readout")
+    return None if value is None else float(value["receipt_integrity"])
+
+
+def binding_obstruction(sigma):
+    value = sigma["observations"]["normal"]
+    return 1.0 if value.get("reason") == "RUNTIME_ENTRYPOINT_UNBOUND" else None

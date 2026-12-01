@@ -2,14 +2,19 @@
   "schema": "pie-ci-integration-changes-v0.1",
   "changes": [
     {
+      "path": ".github/PIE/adapter.py",
+      "browser_parent_sha256": "05cf06d0252bbcd908a5e24050a2ddbd9973a36ab62116711cba907c068d8fbf",
+      "integrated_sha256": "09c7aeed6d6f530842338f2d28e8fc580fb749a9868ad4f233a5167dd3c33ffa"
+    },
+    {
       "path": ".github/workflows/pie-ci.yml",
       "browser_parent_sha256": "931a18821a41a53f767889baa416d2b2b0f3d33b526c1fc1cc0170d1520ff722",
-      "integrated_sha256": "0f55b27f2506402779d1899e5725090fc57adb8425fcc1e7cab2767d1c8e1a1c"
+      "integrated_sha256": "c33580a4ba6919b5aa375c557b9f7e6ae589a047b10ca41919177fccaaa4dd63"
     },
     {
       "path": ".github/workflows/pie-orchestrate.yml",
       "browser_parent_sha256": "d7f00ad00a4d563e3eb4e7a7061867fc3f5abe233f2c3c73b126d1f77088fe97",
-      "integrated_sha256": "e857709cc5419384f55b62c1f4533c031cbef86606e963745113cdb04f9a41f1"
+      "integrated_sha256": "b7fafb50e69320923cecec4b3b25727386d373a9060eb04e1a71716b4b8fcd55"
     },
     {
       "path": "runtime/runner.py",
@@ -23,5 +28,37 @@
     }
   ],
   "browser_staging_preserved": true,
-  "original_research_and_frozen_experiments_changed": false
+  "original_research_and_frozen_experiments_changed": false,
+  "locally_constructed": [
+    {
+      "path": "integration/assemble.py",
+      "sha256": "53c274672d9a6f2d4ec72ad5d4430d29cceba2304bde277cef948aa9318a016e",
+      "origin": "CODEX_INTEGRATION"
+    },
+    {
+      "path": "integration/configure.py",
+      "sha256": "d3130697d412de735338d7d5b79d37bfb8f061f0b327e1d483c008cf625db721",
+      "origin": "CODEX_INTEGRATION"
+    },
+    {
+      "path": "integration/controller.py",
+      "sha256": "12a3229bf74a052d4a4a5f99d3ecac7507392032116575475c3dca7f8711a361",
+      "origin": "CODEX_INTEGRATION"
+    },
+    {
+      "path": "integration/diagnostic_frame.py",
+      "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+      "origin": "CODEX_INTEGRATION"
+    },
+    {
+      "path": "integration/live_trial.py",
+      "sha256": "21e235f530946fb8dc7741b7e594abdd1b18c22a80184f284904121a4d7f9f09",
+      "origin": "CODEX_INTEGRATION"
+    },
+    {
+      "path": "generators/worker.py",
+      "sha256": "9362d84f3ddab0af5ac7f317c69ddbf85ef795b39920498fea26964dfcb6ceb3",
+      "origin": "CODEX_INTEGRATION"
+    }
+  ]
 }

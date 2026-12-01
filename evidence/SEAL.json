@@ -1,0 +1,8 @@
+{
+  "schema": "pie-ci-final-integrity-projection-v0.1",
+  "witness_sha256": "105cd51aef935fecab7d3562fb5aab729511ee7532f39147c52a0445fb2ec4b0",
+  "selected_bindings_checked": 50,
+  "verdict": "BYTE_BINDINGS_CURRENT",
+  "scope": "EVIDENCE_BYTE_CHECK_NOT_SEMANTIC_OR_TASK_COMPLETION_CERTIFICATION",
+  "sealed_manifest_sha256": "21d4581316bd1bd057ab96a1b28ba2ec0ae6bebe4919c85ec37e94223190f5c0"
+}
