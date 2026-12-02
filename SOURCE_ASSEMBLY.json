@@ -13,7 +13,7 @@
     },
     {
       "path": ".github/PIE/adapter.py",
-      "sha256": "61dce8f0d74adec2081a506c221c76e86afd3990dd7ebcf5c09fb6cf93b8cbcb",
+      "sha256": "cad860ddee76c8f85f0a48c704e38fa7b6796e26bd116f03a39d82964fa31fd1",
       "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
       "parent_sha256": "05cf06d0252bbcd908a5e24050a2ddbd9973a36ab62116711cba907c068d8fbf"
     },
@@ -167,8 +167,9 @@
     },
     {
       "path": "integration/checks.py",
-      "sha256": "c69de96fbb09640eefbf3121f5ef1c897e1317244bb6837379feb3fcec8d776b",
-      "origin": "COUPLED_METHOD_SUCCESSOR"
+      "sha256": "0c94bb4272b95b7d303947a40ddf8f4c729dc56f7585d1abbb87ae487ef79ccc",
+      "origin": "COUPLED_METHOD_SUCCESSOR",
+      "parent_sha256": "c69de96fbb09640eefbf3121f5ef1c897e1317244bb6837379feb3fcec8d776b"
     },
     {
       "path": "integration/prepare_case.py",
@@ -182,8 +183,9 @@
     },
     {
       "path": "integration/test_coupled.py",
-      "sha256": "fd65cdff69a9cfc7475e759e5d96461b93d7a920c14c0e73c5a6e2c68113f25e",
-      "origin": "COUPLED_METHOD_SUCCESSOR"
+      "sha256": "335aaed90d6691739a7e4564d4001aa551f4edcbbbb7cda27ca697a2153f8118",
+      "origin": "COUPLED_METHOD_SUCCESSOR",
+      "parent_sha256": "fd65cdff69a9cfc7475e759e5d96461b93d7a920c14c0e73c5a6e2c68113f25e"
     },
     {
       "path": "runtime/coupled_review.py",

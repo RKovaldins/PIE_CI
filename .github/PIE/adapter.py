@@ -112,7 +112,8 @@ class GitHub:
         self.opener = urllib.request.build_opener(NoRedirect())
 
     def api(self, path, method="GET", body=None):
-        require(path.startswith("/repos/" + self.repo + "/"), "API_PATH_OUTSIDE_REPO")
+        base = "/repos/" + self.repo
+        require((path == base and method == "GET") or path.startswith(base + "/"), "API_PATH_OUTSIDE_REPO")
         req = urllib.request.Request("https://api.github.com" + path, method=method,
             headers={"Authorization": "Bearer " + self.token, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "pie-github-adapter", "Content-Type": "application/json"},
             data=None if body is None else encoded(body))
@@ -138,11 +139,13 @@ class GitHub:
         original = repository.get("source") or repository.get("parent") if repository.get("fork") else repository
         name = original.get("full_name", "")
         require(bool(REPO.fullmatch(name)), "ORIGINAL_AUTHOR_REPOSITORY_UNBOUND")
+        owner_client = self
         if name != repository.get("full_name"):
-            original = self.api(f"/repos/{name}")
+            owner_client = GitHub(self.token, name)
+            original = owner_client.api(f"/repos/{name}")
         branch = original.get("default_branch", "")
         require(bool(branch), "AUTHOR_BRANCH_UNBOUND")
-        head = self.api(f"/repos/{name}/git/ref/heads/{urllib.parse.quote(branch, safe='')}")
+        head = owner_client.api(f"/repos/{name}/git/ref/heads/{urllib.parse.quote(branch, safe='')}")
         revision = (head.get("object") or {}).get("sha", "")
         require(bool(SHA.fullmatch(revision)), "AUTHOR_CURRENT_HEAD_UNBOUND")
         return {"schema": "pie-original-repo-authority-v0.1", "repository": name,

@@ -29,7 +29,15 @@ def main():
         authority = json.loads(args.authority.read_text(encoding="utf-8-sig"))
     else:
         adapter = load("check_adapter", ROOT / ".github/PIE/adapter.py")
-        authority = adapter.GitHub(os.environ.get("GH_TOKEN"), os.environ["GITHUB_REPOSITORY"]).authority()
+        try:
+            authority = adapter.GitHub(os.environ.get("GH_TOKEN"), os.environ["GITHUB_REPOSITORY"]).authority()
+        except Exception as error:
+            (args.out / "AUTHORITY_FAILURE.json").write_bytes(pile.canonical({
+                "status":"NEEDS_BINDINGS","error":str(error),
+                "repository":os.environ.get("GITHUB_REPOSITORY"),
+                "tested_revision":os.environ.get("GITHUB_SHA"),
+                "authority_invented":False}))
+            raise
     pile.check_authority(authority)
     (args.out / "AUTHORITY.json").write_bytes(pile.canonical(authority))
     env = {k: v for k, v in os.environ.items() if k not in {

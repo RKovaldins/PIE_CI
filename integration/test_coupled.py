@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+from unittest.mock import patch
 import unittest
 
 HERE = Path(__file__).resolve().parent
@@ -30,17 +31,28 @@ class CoupledTests(unittest.TestCase):
 
     def test_fork_resolves_to_original_authors_head(self):
         module = load(HERE.parent / ".github/PIE/adapter.py")
-        client = module.GitHub("fixture", "contributor/fork")
         seen = []
-        def api(path):
-            seen.append(path)
-            if path == "/repos/contributor/fork":
-                return {"fork":True,"full_name":"contributor/fork","source":{"full_name":"author/original"}}
-            if path == "/repos/author/original":
-                return {"id":9,"full_name":"author/original","default_branch":"main"}
-            return {"object":{"sha":"c"*40}}
-        client.api = api
-        authority = client.authority()
+        class Reply:
+            def __init__(self,value): self.value=value
+            def __enter__(self): return self
+            def __exit__(self,*args): pass
+            def read(self,limit): return json.dumps(self.value).encode()
+        class Opener:
+            def open(self,request,timeout):
+                path = request.full_url.removeprefix("https://api.github.com")
+                seen.append(path)
+                if path == "/repos/contributor/fork":
+                    return Reply({"fork":True,"full_name":"contributor/fork","source":{"full_name":"author/original"}})
+                if path == "/repos/author/original":
+                    return Reply({"id":9,"full_name":"author/original","default_branch":"main"})
+                return Reply({"object":{"sha":"c"*40}})
+        with patch.object(module.urllib.request,"build_opener",return_value=Opener()):
+            client = module.GitHub("fixture", "contributor/fork")
+            authority = client.authority()
+            with self.assertRaises(module.Refusal):
+                client.api("/repos/author/original")
+            with self.assertRaises(module.Refusal):
+                client.api("/repos/contributor/fork",method="PATCH",body={})
         self.assertEqual((authority["repository"], authority["repository_id"], authority["revision"]),
                          ("author/original",9,"c"*40))
         self.assertIn("/repos/author/original/git/ref/heads/main",seen)
