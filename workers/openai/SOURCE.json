@@ -1,0 +1,25 @@
+{
+  "schema": "pie-openai-frontend-source-copy-v0.1",
+  "files": [
+    {
+      "path": "pie_agent.py",
+      "parent_sha256": "c78ece8c2442a7c2664e0d37bdf2e13b85e402de99d47d5ba1197141b8696576",
+      "sha256": "cece37520d360e114807ec6af37be506909e671bb08f040a0140ccca7ab511f0",
+      "transformation": "receiver-selected PIE_PLUGIN_ROOT or repository-relative payload"
+    },
+    {
+      "path": "subscription_frontend.py",
+      "parent_sha256": "0601ed3bd505d636d01969c8d70e7d596d7febdc4908df5d824b0207cbe89649",
+      "sha256": "0601ed3bd505d636d01969c8d70e7d596d7febdc4908df5d824b0207cbe89649",
+      "transformation": "UTF-8 source copy"
+    },
+    {
+      "path": "test_controller.py",
+      "parent_sha256": "533027eb918bdd8ec8334aff987a59d8be8053093554eff2767db72d46d7b2f0",
+      "sha256": "5a376e24ef0db58856bb55d44b5ff1cfbc57a0490a139195d34cbcae9443ac6b",
+      "transformation": "UTF-8 source copy"
+    }
+  ],
+  "execution": "No new model session invoked by source copying",
+  "fixture_transport": "Original host paths projected to receiver role variables; tests bind their own local fixture bytes."
+}

@@ -1,0 +1,222 @@
+{
+  "schema": "pie-additional-tool-sources-v0.1",
+  "files": [
+    {
+      "path": "PIE_v2.0/piles/cognition_claim_certification_v0_1/verification_sources/rh_comparator.json",
+      "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/common.py",
+      "sha256": "2f67a4ffd4d9970e8cf029914c38bb2d118a8e5472283fe4ae70b3d3d274af76",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/dependency_receipts.py",
+      "sha256": "01bc57fa4b7d367133efd23984fa4638a68839fd772b517f49657aaeb9426f42",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/diagnostics.py",
+      "sha256": "ecc4273e257c64dded05ea91e1975e3e12565817f97df69a38245c5c86ecdf5d",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/lean_certify.py",
+      "sha256": "bddd084bc2871e67e8ff019df9dd3f1e089d99ffd52916c68d6eb74ea139d47d",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/manuscript_adapter.py",
+      "sha256": "afb249abf5db02b27f19e5c5d90682c187dff0928d7ffc961fbbf3fb56aab739",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/math_code.py",
+      "sha256": "d4094905e3e8ff9bc758eb5486abfc13242ab5bed2a3929fc8fc8cb3e65fb117",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/recovery.py",
+      "sha256": "8bbeee0cc91a7cceabab2fcc5e4ee0f39c805b86bd727a225b904384de7d1798",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/resume_polish.py",
+      "sha256": "1ee879f2d214c0df406f788c05b66e2466435ffeb359de4a0ff812ea3ff395fd",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/test_paragraph_contract.py",
+      "sha256": "545b9fe647c1de496deb45bee8680de408156510c30344cb3e48f8f1b834fd0d",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/write_sublime.py",
+      "sha256": "8749cdd01ae53bca95d9c61a3484073f4a9531d6d569436ed1ad02adb37f1a50",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/contracts.py",
+      "sha256": "b53ab19a7f01999885993ec0fd34eb2d4e29a39e7ce435b1eeee072f76bc762e",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/math_codegen.py",
+      "sha256": "46e693f2d42145d96ca959a1b7db78560343f0c43e9480892735fc39857f8152",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prepare_verification.py",
+      "sha256": "de01bee41e6b45881750baac28da551ffedf1a0eb9b6091e560c57cf32c50bc9",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prose_assessment.py",
+      "sha256": "028963a8dbfd7b99eb0e7f22483d0f34cbd0958a7e66131fef9b82fb163ae183",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prose_receiver.py",
+      "sha256": "19023c0a3db31deec37b22f00c931b76ac4cb92a4acd7febc79bf613fda5130b",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/run_trials.py",
+      "sha256": "59dcffdd39cbe055f76db3f69a1415bffedd45cdc3f7530bdd8e5e181b9648df",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/tool_gateway.py",
+      "sha256": "f190bc99444bb66d0920dec0afdec777081d785df7e1dfe2c4b8333ce3812f4f",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/writing.py",
+      "sha256": "6290f1e0f25c04cc8f2dd51e0a1102a79a952206c1017eebaec9743132c6ce85",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_observer_mechanisms_examples_v0_1.py",
+      "sha256": "6814bb27d2ad386b2cee3987930956bf195c348ba214e4f41ace62ff0e1d9ea8",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_research_discovery_example_v0_1.py",
+      "sha256": "1c26b5bae28455e7b11ee1ef1ae6cb154d0aa8f52eaddf8ca1a99907b985443f",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_response_producer_case_v0_1.py",
+      "sha256": "421ef5b1e8dfd8b2bf99b7850e20e37d2f74f3cf5b9c2c1cbbcf544a30005eb2",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_response_selection_cases_v0_1.py",
+      "sha256": "a935be75b0b75dd5874d2b11ef9e85814f39ff07a00b8203ee4d57048d1f1276",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/ems_inspect.py",
+      "sha256": "a3c7e00c7dec23505e58a364e890c8d21a71dcb523a5577d1f0d0e2f07dcafcd",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/ems_patch_inventory_keys.py",
+      "sha256": "7ebf7ddf803d87dd18618302dcd05b48bf435b3b083f846a7b53a462d7d7eb19",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/ems_patch_keys.py",
+      "sha256": "493cc31e5d92789ddcb58bebea38f1e8acf35e894a26ac26f51823da9f4a445a",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/fivew_to_cbrn1/convert.py",
+      "sha256": "5ce73b20b083fdb03e2b0710c534806f28c6fc088537330c9e820053fdf8272d",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/fivew_to_cbrn1/test_convert.py",
+      "sha256": "2d3f1476ff58e3822a7c05f502f95866f5b0318320a4062caf25fb872b738ee4",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/fivew_to_cbrn1/test_raw_message.py",
+      "sha256": "ad0f9c78bf6beb902389dd5fc21f3628fb5fb5c9a77bc8720e50e12a98a74bfb",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_calibration_update_v0_1.py",
+      "sha256": "d9ea96ea366820dd5325a6c99055d91ce0d0004d6c8f3f1b02d9b619c30000f2",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_construction_preparation_update_v0_1.py",
+      "sha256": "0d8c490571ed37588bbadf200b59f17f0cb9572fa5637c94b5779e57cfea5159",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_manuscript_path_v0_1.py",
+      "sha256": "6097c708cf5847f817a21878a4f005cb5c6349b7651f0bdc55888171899570e1",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_null_discovery_skill_v0_1.py",
+      "sha256": "09d4589719b38419931d02bded342b6c7f289f346e9dc6399cd237a93905e588",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_observer_mechanisms_update_v0_1.py",
+      "sha256": "75f814975cf83a3ba5ade1143403bc4da6a52522a031128ceef5585dccded5a5",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_research_discovery_update_v0_1.py",
+      "sha256": "031a6d0aaee6ca7d744ad703bde999b97def1f7f50160b9a25fcd36a9f8a5bb0",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_response_producer_update_v0_1.py",
+      "sha256": "c337da03fea8dc42a5b7226d51c1e179cbb3ccc7f14902e1a348bfdd91f08001",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_response_selection_update_v0_1.py",
+      "sha256": "3109980d6c1b25e758e0780d248b7cde96246e22693f2e3dd09278df25c053b6",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_source_admission_v0_1.py",
+      "sha256": "aa5cfde862d3ae0f462913d8fe415a1ac349591e266f105e59e3783eeb8374c7",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "tools/PIE_colloseum_certify_thelean.py",
+      "sha256": "0e94d86a2e4b1a7f6569fb6bd7479bc8adab5c2826ffe570e3d1c672c82cca21",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "tools/PIE_math_code.py",
+      "sha256": "a8b30ac9f7e74c9ad168ded1dae8d7991edb95dfa911b5290d9fd159322311e8",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "tools/PIE_math_code_score.py",
+      "sha256": "52f37c453e978cfad401b557f83492db1f5141f14fe719440b60b2cfbdfa83d6",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "tools/PIE_write_sublime.py",
+      "sha256": "bba27f714e79e86be4b2d3c460b3dfe9bd80be9396211099ab1772946a187a30",
+      "source": "development-tool-source"
+    },
+    {
+      "path": "tools/PIE_write_sublime_score.py",
+      "sha256": "20d3e86a1539595dffa6cb8d9165738bbcd4e8edf4989feeec9832574cb20285",
+      "source": "development-tool-source"
+    }
+  ],
+  "closure": "All Python tool, operator and orchestrator sources; math/prose implementation parents; scoped Comparator configuration.",
+  "external_formal_software": "Lean 4.36.0, matching Mathlib, leanexport, Lean paranoid and Nanoda remain explicit receiver-selected dependencies."
+}

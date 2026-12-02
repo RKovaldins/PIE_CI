@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "id": "raw_content_unchanged",
+      "passed": true
+    },
+    {
+      "id": "task_exact",
+      "passed": true
+    },
+    {
+      "id": "sources_exact",
+      "passed": true
+    },
+    {
+      "id": "host_source_pointer",
+      "passed": true
+    },
+    {
+      "id": "model_fields_only_content",
+      "passed": true
+    },
+    {
+      "id": "text_option_admitted",
+      "passed": true
+    },
+    {
+      "id": "compact_default_not_changed",
+      "passed": true
+    },
+    {
+      "id": "invalid_token_bound_True",
+      "passed": true
+    },
+    {
+      "id": "invalid_token_bound_0",
+      "passed": true
+    },
+    {
+      "id": "invalid_token_bound_-1",
+      "passed": true
+    },
+    {
+      "id": "invalid_token_bound_4097",
+      "passed": true
+    },
+    {
+      "id": "text_prompt_no_expected_answer",
+      "passed": true
+    },
+    {
+      "id": "text_declared",
+      "passed": true
+    },
+    {
+      "id": "administrative_ids_not_language_input",
+      "passed": true
+    },
+    {
+      "id": "actual_source_in_language_input",
+      "passed": true
+    }
+  ],
+  "source": "runtime/distribution/plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/factorio_factory/semantic_packet.py",
+  "sha256": "e2cc4899308f7df8e5bfa1142bd84e27647a3f8b90f5efc2f1ec35e901215bfb",
+  "original_receipt_sha256": "a121a002abebc5418f10e3c0748f0c33a99a88be86243e29158fb29abef9e0dd",
+  "scope": "Preserved existing source-bound semantic worker controls; not a new generation run"
+}

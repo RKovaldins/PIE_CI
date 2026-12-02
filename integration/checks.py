@@ -44,7 +44,8 @@ def main():
         "GH_TOKEN", "GITHUB_TOKEN", "ACTIONS_RUNTIME_TOKEN", "ACTIONS_ID_TOKEN_REQUEST_TOKEN"}}
     checks = [("adapter", ".github/tests", "test_adapter.py"), ("runtime", "runtime", "test_runtime.py"),
               ("verification", "verification", "test_verification_gate.py"),
-              ("coupled", "integration", "test_coupled.py")]
+              ("coupled", "integration", "test_coupled.py"),
+              ("source_admission", "integration", "test_source_admission.py")]
     passed, records = True, []
     revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, timeout=10)
     tested_revision = revision.stdout.strip() if revision.returncode == 0 else None

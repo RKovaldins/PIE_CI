@@ -1,0 +1,198 @@
+{
+  "status": "DECLARED_TOOL_CONTRACT",
+  "operation": {
+    "identity": "ReadoutTransport",
+    "aliases": [
+      "ReadoutTransport"
+    ],
+    "ancestry": [
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/readout_transport.py",
+        "sha256": "37bd7dba553ba2a49395c1e73ec815390f9d609efa6500d076b2df4b0d4100a2"
+      },
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/response_geometry.py",
+        "sha256": "fc54f31b2428e36e82954e986f177781edf44a6fd80f505c872fede844bf1176"
+      },
+      {
+        "path": "PIE_v2.0/Fin/pie_runtime/calibration.py",
+        "sha256": "5e4245720aaf909cd27076633a2ba765c0ef7bd3286c5c667a7a5f8f8df899ee"
+      },
+      {
+        "path": "PIE_v2.0/architecture/OBSERVER_MECHANISMS_v0_1.md",
+        "sha256": "e0dd0e663ab542077bd06440f6ecc9bb14a2a1ec7b02c4abd2d23e68e3a1ed10"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/bridge_gap.json",
+        "sha256": "2f5ce661a7fde9cfd2b1a267e8472999eb514c9b568505391525d686123a456b"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/clean_producer.json",
+        "sha256": "682d21b8df2e402703976480d6aa0f172faf472baa2655e06de0a05df44cee44"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/construct_clean_producer.json",
+        "sha256": "22aac7e37b8450d57136a24e0b882e4054b8a590ec06e21e1eebd2f2f1a3a268"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/CONVENTIONAL_QUESTIONS.json",
+        "sha256": "42ff588fba85175a5b0cda776fd329632fda36a157a2a7d444a72b545904b59b"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/FORMALISM.json",
+        "sha256": "2723c79c8f8088514d24b9ccce67fe088c498c2d5b6f7cd820d90a2fdbdd1cde"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/shell_erasure.json",
+        "sha256": "cc03db3a282a1dec4244f88e1511461b0dfcf7ccf2756e9145110829bad11b92"
+      },
+      {
+        "path": "PIE_v2.0/Fin/spec/observer_mechanisms/shell_lossless.json",
+        "sha256": "e09836000315983f876453feceedfcc518e0aecf347cdb5d882888688efe8ad5"
+      }
+    ],
+    "intake": {
+      "schema": "pie-obligation-intake-schema-v0.1",
+      "identity": "pie.intake.readouttransport",
+      "description": "Execute a declared finite map chain, visible/residue split, exact kernels and recovery map, pair distinctions, and source-versus-downstream polynomial probes. Inspect status and obligations; processed is not successful model construction or physical certification.",
+      "domain": "source_bound_observer_mechanisms",
+      "gauge": "declared_coordinates_and_apertures",
+      "invariant": "Preserve source, basis, units, measurement order and retained residue.",
+      "fields": {
+        "case_source": {
+          "type": "object",
+          "source_bound": true,
+          "source_closure": "BOUND_OBJECT_ONLY",
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string"
+            },
+            "pointer": {
+              "type": "string"
+            }
+          },
+          "description": "Current source-bound case; complete grammar is in case_form and ObserverMechanismExamples."
+        }
+      },
+      "variables": {
+        "inputs": "Int",
+        "transport_processed": "Bool"
+      },
+      "formal": [
+        {
+          "op": "eq",
+          "args": [
+            {
+              "var": "inputs"
+            },
+            1
+          ]
+        }
+      ],
+      "goal": {
+        "op": "eq",
+        "args": [
+          {
+            "var": "transport_processed"
+          },
+          true
+        ]
+      },
+      "case_form": {
+        "schema": "pie-readout-transport-case-v0.1",
+        "required": [
+          "scope",
+          "sources",
+          "input_axes",
+          "stages",
+          "visible_rows",
+          "residue_rows",
+          "states"
+        ],
+        "scope": {
+          "required": [
+            "domain",
+            "basis",
+            "units"
+          ],
+          "meaning": "Caller-declared common coordinates, never inferred or converted."
+        },
+        "sources": "1-16 current path/sha256 bindings for the supplied formalism, evidence or model.",
+        "stages": "1-8 {id,input_axes,output_axes,matrix}; adjacent axes must match exactly. Matrices have 1-8 rows/columns.",
+        "visible_rows": "Distinct final-output row indices. residue_rows must be disjoint and complete the output partition.",
+        "states": "2-32 {id,values}; values are vectors on input_axes. Pair comparisons report exact source/visible/residue differences.",
+        "probes": "Optional up to 8 {id,on: source|visible,terms:[{coefficient,powers}]}; degree <=4, at most 32 terms. Source probes are not granted to the visible observer.",
+        "order_test": "Optional {source_terms,visible_terms}; compare supplied source polynomial with supplied polynomial after the visible map. This tests this factorization, not every possible one.",
+        "numbers": "Integer, rational string, or explicit {sqrt:n}, {add:[...]}, {mul:[...]}, {div:[a,b]}, {pow:[a,k]}. No floats, code or arbitrary expression strings."
+      }
+    },
+    "components": [
+      {
+        "identity": "ReadoutTransport.execute",
+        "description": "Execute a declared finite map chain, visible/residue split, exact kernels and recovery map, pair distinctions, and source-versus-downstream polynomial probes. Inspect status and obligations; processed is not successful model construction or physical certification.",
+        "implementation": "PIE_v2.0/Fin/pie_runtime/readout_transport.py",
+        "symbol": "readout_transport",
+        "input_port": "BoundObserverCase",
+        "output_port": "ReadoutTransportResult",
+        "precondition": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "inputs"
+            },
+            1
+          ]
+        },
+        "transition": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "transport_processed"
+            },
+            true
+          ]
+        },
+        "consequence": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "transport_processed"
+            },
+            true
+          ]
+        }
+      }
+    ],
+    "interfaces": [],
+    "readout": {
+      "transport_processed": {
+        "pointer": "/actual_results/0/transport_processed"
+      }
+    }
+  },
+  "registry_source": {
+    "path": "${PIE_PLUGIN_ROOT}\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+    "sha256": "3234b1c06cd306277041227115523faae4c1034ba7fd6695194fd524f0950430"
+  },
+  "next_action": {
+    "tool": "pie_prepare_request",
+    "arguments": {
+      "question": "ReadoutTransport",
+      "scope": "registered_tool",
+      "context": {
+        "intake": {
+          "schema_id": "pie.intake.readouttransport"
+        }
+      }
+    }
+  },
+  "composition_path": "pie-tools skill -> recovered parts/interfaces -> existing ProposeConstruction/constructor -> pie_execute_contract -> actual return",
+  "execution_authorized": false
+}

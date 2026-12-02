@@ -15,6 +15,16 @@ GitHub events become admitted undertakings. An exclusive durable claim binds eac
 
 The repository contains the PIE runtime source distribution, browser-built GitHub and verification adapters, a trusted controller, and a bounded dreaming-derived worker. Source ancestry and dependency boundaries are recorded in `SOURCE_ASSEMBLY.json`.
 
+The [backend source map and complete tool index](backend/README.md) expose where
+supporting software enters the runtime. [Worker paths](docs/WORKERS.md) distinguish
+the non-LLM OpenCode cognition construction, the PIE-controlled OpenAI session
+and the resident-Qwen alternatives worker.
+
+[Source admission](docs/SOURCE_ADMISSION.md) carries the existing core-update,
+Colosseum, Verify and Certify decision into an exact-tree fast-forward update.
+The trusted promotion workflow consumes actual closed certification evidence;
+its publication credentials are separate from the workers.
+
 ## Use an existing PIE installation
 
 Configure the receiver field and private host state explicitly:

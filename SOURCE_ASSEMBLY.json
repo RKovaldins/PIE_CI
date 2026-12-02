@@ -167,7 +167,7 @@
     },
     {
       "path": "integration/checks.py",
-      "sha256": "0c94bb4272b95b7d303947a40ddf8f4c729dc56f7585d1abbb87ae487ef79ccc",
+      "sha256": "d9a4868d402855ff749cf152bc6c0bc2ae161ca720f32464e217fe2138c3be62",
       "origin": "COUPLED_METHOD_SUCCESSOR",
       "parent_sha256": "c69de96fbb09640eefbf3121f5ef1c897e1317244bb6837379feb3fcec8d776b"
     },
@@ -216,6 +216,147 @@
       "path": "skills/pie-ci-skills/SKILL.md",
       "sha256": "fce5951570f33f0b5c36d30e54d00e0b83337ada87d85b3e16617c8ca47661ab",
       "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "backend/DEPENDENCY_MAP.json",
+      "sha256": "5403012e03c18dc0d34401b64496ffe0372dc8e61a9d93f28e7166bb212e4631",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "14e5e3f3fc6cd7ed1174ea28782e92106076850b62ec972da8cb79802c2b3082"
+    },
+    {
+      "path": "backend/README.md",
+      "sha256": "13696f549cf626928b99f0a81f03c51440d88c2287a8db6100d496a4d13b5c56",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "backend/TOOLS.json",
+      "sha256": "d8efecfdd151825c33ad9db88844e7f6ef6343fe3683de081c5137ac8446f0c0",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "93b5bab1437406f05b5c6e450be1f7abe10f6ab9e109f82db98db3fc2a921fd3"
+    },
+    {
+      "path": "workers/openai/pie_agent.py",
+      "sha256": "cece37520d360e114807ec6af37be506909e671bb08f040a0140ccca7ab511f0",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/SOURCE.json",
+      "sha256": "cfc619680d56ccc794027c1f52779bc9d9483b36470b6a4cdd981218133fcb0e",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "5ce924d2ea72083c454b01b204dc3a4eeb8f7e625ab74075d95b544b466d0ee0"
+    },
+    {
+      "path": "workers/openai/subscription_frontend.py",
+      "sha256": "0601ed3bd505d636d01969c8d70e7d596d7febdc4908df5d824b0207cbe89649",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/test_controller.py",
+      "sha256": "5a376e24ef0db58856bb55d44b5ff1cfbc57a0490a139195d34cbcae9443ac6b",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "6a85c369050a376f0b246923cb18b46d1247baa6becb2564e8537f414e421af4"
+    },
+    {
+      "path": "integration/BUILD.json",
+      "sha256": "1d1a36c2ca6ff510e571041035b6d80cfc5dee65378ce4b769aecf7bb273a116",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/configure.py",
+      "sha256": "14969841fa9560f71315b9ef4c43ebd8747037290109f9888600cd4ced42a491",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/controller.py",
+      "sha256": "15730d84a5149693b5ea5e13b05488acd614631ccfa5bc8573a562dda3a4cdbd",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/diagnostic_frame.py",
+      "sha256": "ad24a2b025826606f53afbb36db42ab98517feab3b4e2faa174887297f9621c2",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/export_backend.py",
+      "sha256": "695c48d4807ebec2d752ebd497f57fb7deffaadd52520699c51abcb4344a418b",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/live_trial.py",
+      "sha256": "d251f69e055ab50c1e96668eecec56c4be942ed0714238144c03aa006d41855c",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/promote.py",
+      "sha256": "87bdfef0454f045d5f243712f98698854946a0bd2531472e7fbd1b273c6a1971",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/test_source_admission.py",
+      "sha256": "61484e963feba2369cae342c317bb5430134abede301103874356353dd570e60",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "71e61ac4f09eb61a5bf6906a5c13cda98d6a0d17c91fd9035b57b8b78baf7bb1"
+    },
+    {
+      "path": "runtime/source_admission.py",
+      "sha256": "c0105e8e5e7052fb6adc2c1e777b2540f020bff00046cbf9de5250b41f26fca6",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "82d8a962ff2911ae3cf81e453aca09b7882a27fd42993d938fd8788dc9c24c50"
+    },
+    {
+      "path": "docs/PIE_CI_METHODS.md",
+      "sha256": "c696ec262f0208784c3be56b885fb0c5481a58a2e76bdc3f1d0136272f3cf0ba",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "docs/SOURCE_ADMISSION.md",
+      "sha256": "a50db668a9dba3d1f561155b4756ffd660c32fb747732317c54adcae1741d6ed",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "docs/WORKERS.md",
+      "sha256": "e2f2a8424f728074d680e519d989a314c0d03d55388a0738b1eb1715a104999c",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": ".github/workflows/pie-promote.yml",
+      "sha256": "5d38d68a66acf0f1e3a292e9473d90efab4a8f1b189c44cac48b46993d5f5651",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "backend/ADDITIONAL_TOOL_SOURCES.json",
+      "sha256": "5e00c21040df62c176e4955909aa5244ffb2be6147a708c3f760782647fb8d99",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/NATIVE_DECLARATION.json",
+      "sha256": "089df3f180b6a31d6f4f8e34b381fca513880acdbb5cca390da0549026d1b0aa",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/NATIVE_FORM.json",
+      "sha256": "68c7beeff595379cf925b64cfab351f6f9dc3432582bd6394aaf1e6e746dd9ad",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/README.md",
+      "sha256": "442c137149c179e2f353e9c1abc24942f9761d5ddfb2c0f0110aeb2b65b43b52",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "workers/openai/requirements.txt",
+      "sha256": "32792010bd10193e1e3ceb549068298691d12f07fe0dbf82fdfe1bdfcbfd6291",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "integration/probe_source_admission.py",
+      "sha256": "77879c2f86a3b8dd5784d2d8f553a66a966fb604c20d17ca7196efe67ea3abb9",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+    },
+    {
+      "path": "evidence/workers/SEMANTIC_TEXT_CHECKS.json",
+      "sha256": "c4496a97ce43df9b934bb5bfbe704661b81e32a2a17c707c66312457cec298a6",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
     }
   ],
   "distribution_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
@@ -271,14 +412,7 @@
   ],
   "external_binary_acquisition": "Use runtime/bootstrap.py with the complete pinned distribution archive.",
   "source_attribution": "Original browser products remain unchanged; integration changes are separate successors.",
-  "source_successor": {
-    "version": "2026.12.02-coupled-1",
-    "release": {
-      "path": "runtime/COUPLED_RELEASE.json",
-      "sha256": "e92d42215fdeb37fa63abd37b354e71f525a40ab98eefd148b0aad84c1179907"
-    },
-    "binary_base_role": "Pinned historical archive supplies eight unchanged external binary dependencies; current sources use the checked source overlay."
-  },
+  "source_successor": "0.1.0+source.20261202.admission1",
   "source_overlay": {
     "path": "runtime/distribution/OVERLAY_MANIFEST.json",
     "sha256": "410a665def6081e6f6c20eda1971e4cc52915056cdc71ffd85482ca884b5a294",

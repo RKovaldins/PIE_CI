@@ -1,0 +1,150 @@
+{
+  "schema": "pie-intake-return-v0.1",
+  "intake": {
+    "status": "NEEDS_BINDINGS",
+    "operational_role": "construction_obligation",
+    "required_relation": "FILL_DECLARED_INTAKE_FIELDS",
+    "schema_id": "pie.intake.readouttransport",
+    "form": {
+      "required": [
+        "context.intake.values.case_source"
+      ],
+      "fields": {
+        "case_source": {
+          "type": "object",
+          "source_bound": true,
+          "source_closure": "BOUND_OBJECT_ONLY",
+          "required": [
+            "path",
+            "sha256"
+          ],
+          "properties": {
+            "path": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string"
+            },
+            "pointer": {
+              "type": "string"
+            }
+          },
+          "description": "Current source-bound case; complete grammar is in case_form and ObserverMechanismExamples."
+        }
+      },
+      "operation_recovery": {
+        "method": "caller-selected operation/form; not semantic entailment",
+        "candidates": [
+          {
+            "identity": "ReadoutTransport",
+            "source": {
+              "path": "${PIE_PLUGIN_ROOT}\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+              "sha256": "3234b1c06cd306277041227115523faae4c1034ba7fd6695194fd524f0950430",
+              "pointer": "/operations/1562"
+            },
+            "evidence": {
+              "mode": "caller_selected_form",
+              "matched_groups": []
+            }
+          }
+        ],
+        "referents": [
+          {
+            "identity": "ReadoutTransport",
+            "matched_aliases": [
+              "ReadoutTransport",
+              "ReadoutTransport"
+            ],
+            "role": "REFERENCE_NOT_EXECUTION"
+          }
+        ],
+        "request_aperture": {
+          "aperture_id": "request_aperture_016d298938b58d78",
+          "structural_signature_digest": "64569e405c36ecec691b51c2e73d2cdd116f5151bf665bbd5356f2b4566454d1",
+          "role": "DEMAND_RELATIVE_DOMAIN_EVIDENCE"
+        }
+      },
+      "schema_source": {
+        "path": "${PIE_PLUGIN_ROOT}\\runtime\\PIE_v1.0\\PIE_v2.0\\Fin\\spec\\tool_operations_v0_1.json",
+        "sha256": "3234b1c06cd306277041227115523faae4c1034ba7fd6695194fd524f0950430",
+        "pointer": "/operations/1562"
+      },
+      "pressure_source": {
+        "path": "C:\\Users\\Administrator\\.codex\\plugins\\data\\pie-host-runtime-personal\\backend\\intake-inputs\\pressures\\a6a2bd50bb3610be2204e246b199fefd39ff083b510c63e3ab27d509e3001e94.json",
+        "sha256": "0cec5c15fdb21d0a3692b0d8daa1a843a063b9f9c19329c356075c7c3c40f8e6"
+      },
+      "unencoded_demand": "ReadoutTransport"
+    }
+  },
+  "next_action": {
+    "tool": "pie_prepare_request",
+    "arguments": {
+      "question": "ReadoutTransport",
+      "scope": "pie_agents_contract_projection_v0_1",
+      "context": {
+        "intake": {
+          "schema_id": "pie.intake.readouttransport"
+        }
+      }
+    }
+  },
+  "cell_boundary": {
+    "scope": "pie_agents_contract_projection_v0_1",
+    "admitted_files": [],
+    "affected_interfaces": []
+  },
+  "authority": {
+    "certificate_scope": "INPUT_COMPILATION_NOT_APPLICABILITY_OR_EXECUTION"
+  },
+  "construction_elaboration": {
+    "operational_role": "construction_command_with_located_diagnosis",
+    "diagnosis": "FILL_DECLARED_INTAKE_FIELDS",
+    "target": "pie.intake.readouttransport",
+    "required_inputs": [
+      "context.intake.values.case_source"
+    ],
+    "input_contract": {
+      "case_source": {
+        "type": "object",
+        "source_bound": true,
+        "source_closure": "BOUND_OBJECT_ONLY",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          },
+          "pointer": {
+            "type": "string"
+          }
+        },
+        "description": "Current source-bound case; complete grammar is in case_form and ObserverMechanismExamples."
+      }
+    },
+    "next_action": {
+      "tool": "pie_prepare_request",
+      "arguments": {
+        "question": "ReadoutTransport",
+        "scope": "pie_agents_contract_projection_v0_1",
+        "context": {
+          "intake": {
+            "schema_id": "pie.intake.readouttransport"
+          }
+        }
+      }
+    },
+    "tool_discovery": {
+      "tool": "pie_tools",
+      "arguments": {
+        "action": "list",
+        "query": ""
+      }
+    },
+    "instruction": "Construct the named missing binding using these actual endpoints/form. This is not a failed execution. Do not infer predicates or missing mechanisms from a label."
+  }
+}

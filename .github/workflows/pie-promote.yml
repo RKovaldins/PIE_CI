@@ -1,0 +1,67 @@
+name: PIE certified source admission
+'on':
+  workflow_dispatch:
+    inputs:
+      admission_id:
+        description: SHA-256 identity of a host-owned source-admission request
+        required: true
+        type: string
+permissions: {}
+jobs:
+  certify:
+    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && vars.PIE_AUTOMATION_ENABLED == 'true' }}
+    runs-on: [pie-local-trusted, pie-runtime, windows-x64]
+    environment: pie-runtime
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      grant_id: ${{ steps.retain.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Consume actual PIE core-update and certification evidence
+        shell: pwsh
+        env:
+          ADMISSION_ID: ${{ inputs.admission_id }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:ADMISSION_ID -cnotmatch '^[0-9a-f]{64}$') { throw 'Invalid admission identity' }
+          if (-not $env:PIE_SOURCE_ADMISSION_ROOT -or -not $env:PIE_SOURCE_ADMISSION_POLICY) { throw 'Bind host admission root and policy' }
+          $request = Join-Path $env:PIE_SOURCE_ADMISSION_ROOT ($env:ADMISSION_ID + '.json')
+          if ((Get-FileHash -LiteralPath $request -Algorithm SHA256).Hash.ToLowerInvariant() -cne $env:ADMISSION_ID) { throw 'Admission request bytes changed' }
+          $out = Join-Path $env:RUNNER_TEMP ('pie-source-grant-' + $env:GITHUB_RUN_ID)
+          python integration/promote.py authorize --request $request --policy $env:PIE_SOURCE_ADMISSION_POLICY --repo $env:PIE_SOURCE_CHECKOUT --out $out
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Add-Content -LiteralPath $env:GITHUB_ENV -Value ('PIE_SOURCE_GRANT=' + $out)
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        id: retain
+        with:
+          name: pie-source-grant-${{ github.run_id }}
+          path: ${{ env.PIE_SOURCE_GRANT }}/GRANT.json
+          if-no-files-found: error
+  publish:
+    needs: certify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: pie-certified-source-main
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c
+        with:
+          artifact-ids: ${{ needs.certify.outputs.grant_id }}
+          path: ${{ runner.temp }}/pie-source-grant
+      - name: Admit the certified tree through an ordinary fast-forward push
+        env:
+          PIE_REPOSITORY: ${{ github.repository }}
+          PIE_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: python integration/promote.py publish --grant "$RUNNER_TEMP/pie-source-grant/GRANT.json" --repo "$GITHUB_WORKSPACE" --repository "$PIE_REPOSITORY" --branch "$PIE_DEFAULT_BRANCH"
