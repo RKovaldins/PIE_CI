@@ -22,7 +22,7 @@ REGISTRY = RUNTIME_ROOT / "PIE_v2.0/Fin/spec/runtime_operations_v0_1.json"
 
 
 def current_operator():
-    path = RUNTIME_ROOT / "operators/pie_main_operator_v1_15.py"
+    path = RUNTIME_ROOT / "operators/pie_main_operator_v1_17.py"
     name = "pie_modular_current_operator_" + file_digest(path)[:16]
     existing = sys.modules.get(name)
     if existing is None or not all(source_current(row, RUNTIME_ROOT) for row in getattr(existing, "_pie_dependency_hashes", [])):
@@ -233,9 +233,39 @@ def compile_composition(schema, request, input_ref, schema_ref, translator_ref, 
     return parts, proposal
 
 
+def bound_operation_declaration(context, *, root):
+    """Recover the retained declaration without duplicating it in the wire context."""
+    binding = context.get("operation_declaration_source")
+    if binding:
+        if not source_current(binding, root):
+            raise ValueError("stale retained operation declaration")
+        path = resolve_path(binding["path"], root)
+        if path.stat().st_size > 1024 * 1024:
+            raise ValueError("retained operation declaration exceeds its aperture")
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if record.get("schema") != "pie-retained-operation-declaration-v0.1":
+            raise ValueError("invalid retained operation declaration")
+        row = record["declaration"]
+        if not source_current(row.get("declaration_source") or {}, root):
+            raise ValueError("stale original operation declaration")
+        original_ref = row["declaration_source"]
+        original = json_pointer(json.loads(resolve_path(original_ref["path"], root).read_text(encoding="utf-8")),
+                                original_ref.get("pointer", ""))
+        if {k:v for k,v in row.items() if k not in {"ancestry", "declaration_source"}} != {
+                k:v for k,v in original.items() if k not in {"ancestry", "declaration_source"}}:
+            raise ValueError("retained declaration differs from its original source")
+        ancestors = row.get("ancestry", [])
+        if len(ancestors) != len(original.get("ancestry", [])) or any(
+                a.get("sha256") != b.get("sha256") or not source_current(a, root)
+                for a,b in zip(ancestors, original.get("ancestry", []))):
+            raise ValueError("retained declaration ancestry differs or is stale")
+        return row
+    return context.get("operation_declaration") or {}
+
+
 def transport_cached(packet, request, context, *, root):
     """Rebind host scope only under the retained declaration's explicit rule."""
-    row = context.get("operation_declaration") or {}
+    row = bound_operation_declaration(context, root=root)
     proposal = context.get("construction") or {}
     if not row.get("host_scope_transport") or not proposal.get("identity"):
         return None

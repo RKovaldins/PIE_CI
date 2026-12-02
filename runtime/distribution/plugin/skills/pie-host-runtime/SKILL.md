@@ -145,3 +145,8 @@ Keep Codex/OpenCode state separate and use the one shared guarded HTTP Serena.
 Use current tools/forms rather than remembered handles or sender paths.
 The supplied example is a demo plan only; in this situation the user supplies
 local theory artifacts. It does not authorize a game build or imply acceptance.
+
+For explicit method recovery or coupled improvement, load pie-methods. Its
+general entry is other systems, theories and models; plugin skills are working
+projections. PIE_CI methods/skills bind the same method to repository authority,
+actual jobs and continued evidence. Copying instructions alone is not execution.

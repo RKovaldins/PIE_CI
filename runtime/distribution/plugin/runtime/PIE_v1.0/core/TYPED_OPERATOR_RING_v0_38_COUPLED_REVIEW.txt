@@ -1,0 +1,29 @@
+TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW
+
+PARENT: TYPED_OPERATOR_RING_v0_37_PROJECTION_RECOVERY
+OPERATOR: operators/pie_main_operator_v1_17.py :: PIEMainOperatorV27
+IMPLEMENTATION: PIE_v2.0/Fin/pie_runtime/coupled_review.py
+
+Recover generating constructions from other systems, theories and models through
+bound projection relations and observed distinctions. Instantiate what is
+sufficiently recovered. Retain the distinct survivors and missing bindings.
+
+During refinement examine together:
+  (1) the candidate under investigation;
+  (2) the core/method/runtime performing that investigation;
+  (3) the selected comparison procedure and its own actual execution.
+
+For each seat use the same source-bound questions on the parent and successor.
+Derive improved / unchanged / open / regressed from actual probe outputs.
+An unchanged disposition is a result, not an exemption from examination.
+Closure requires an executed comparison for every seat and no unresolved
+declared exit predicate. Preserve broader residue outside that finite exit.
+
+Persist actual consequences before review. A failed review cannot erase or
+authorize repeating the operation. Carry the retained consequence, inquiry,
+comparison and residue into the next admitted decision. Review of the procedure
+is bounded; it does not assert an infinite self-certification.
+
+No mathematical law or primitive is added. Existing comparison, Valere,
+source-bound execution, recoverability and authority laws remain in force.
+This entry makes their coupled application executable at the host/CI boundary.

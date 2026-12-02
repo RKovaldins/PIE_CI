@@ -88,3 +88,9 @@ Keep Codex/OpenCode state separate and use the one shared guarded HTTP Serena.
 Use current tools/forms rather than remembered handles or sender paths.
 The supplied example is a demo plan only; in this situation the user supplies
 local theory artifacts. It does not authorize a game build or imply acceptance.
+
+For requested coupled method/core/CI improvements, use pie-methods. Examine the
+candidate and the machinery examining it in the same iteration, including the
+comparison procedure's actual execution. Preserve evidenced no-change and open
+results. Bind repository work to its original author's latest observed revision;
+retain tests, builds, experiments and PR preparation under that authority.

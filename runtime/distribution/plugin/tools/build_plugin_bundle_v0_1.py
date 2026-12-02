@@ -7,6 +7,7 @@ Python and third-party libraries are explicit installation prerequisites.
 from __future__ import annotations
 
 import argparse
+import ast
 import hashlib
 import importlib.util
 import json
@@ -98,6 +99,69 @@ def files(source: Path):
             yield path, relative
 
 
+def apply_launch_token_replacements(text: str, replacements: dict[str, str]) -> str:
+    """Preserve the exact already-seated stronger liveness implementation.
+
+    The historical transform still applies to its original unique source.
+    Only the witnessed stronger guard may satisfy that one transform early.
+    All other launch-token replacements retain the original source-match multiplicity.
+    """
+    for old, new in replacements.items():
+        count = text.count(old)
+        if count > 0:
+            text = text.replace(old, new)
+            continue
+        if count == 0 and old.startswith("def _service_alive("):
+            nodes = [n for n in ast.parse(text).body
+                     if isinstance(n, ast.FunctionDef) and n.name == "_service_alive"]
+            if len(nodes) == 1:
+                guard = ast.get_source_segment(text, nodes[0])
+                if guard is not None and hashlib.sha256(guard.encode("utf-8")).hexdigest() == "fa38d7e5b8cd392301c213434a0e0c38eae735ced034fb78852e2e5975976f2c":
+                    continue
+        raise ValueError(f"bundled launch-token transform is not uniquely locatable: {old!r}")
+    return text
+
+
+def backend_field_binding(source: Path, target: Path) -> tuple[bytes, str]:
+    text = source.read_text(encoding="utf-8")
+    marker = '            "schema": "pie-development-assistant-status-v0.1",'
+    if text.count(marker) != 1:
+        raise ValueError("backend status binding insertion is not uniquely located")
+    roots_marker = "PIE_V1_ROOT = V2_ROOT.parent"
+    router_marker = "def __init__(self, pie_root: Path = PIE_V1_ROOT)"
+    if text.count(roots_marker) != 1 or text.count(router_marker) != 1:
+        raise ValueError("runtime/field root split is not uniquely located")
+    text = text.replace(roots_marker, "RUNTIME_V1_ROOT = V2_ROOT.parent\nFIELD_V1_ROOT = Path(os.environ.get('PIE_REPOSITORY_ROOT') or RUNTIME_V1_ROOT).resolve()\nPIE_V1_ROOT = FIELD_V1_ROOT")
+    text = text.replace(router_marker, "def __init__(self, pie_root: Path = RUNTIME_V1_ROOT)")
+    execution_replacements = {
+        'core_path = PIE_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW.txt"':
+            'core_path = RUNTIME_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW.txt"',
+        'operator_path = PIE_V1_ROOT / "operators/pie_main_operator_v1_17.py"':
+            'operator_path = RUNTIME_V1_ROOT / "operators/pie_main_operator_v1_17.py"',
+        'if not source_current(row,PIE_V1_ROOT):\n                    raise ValueError("frozen system source changed; begin a successor transaction")':
+            'if not source_current(row,RUNTIME_V1_ROOT):\n                    raise ValueError("frozen bundled system source changed; rebuild/install a successor plugin")',
+        'root=PIE_V1_ROOT, runtime_python=runtime)':
+            'root=RUNTIME_V1_ROOT, runtime_python=runtime)',
+        'binding = bind_constructed_contract(generated, result, root=PIE_V1_ROOT)':
+            'binding = bind_constructed_contract(generated, result, root=RUNTIME_V1_ROOT)',
+        'expected = PIE_V1_ROOT / "tools/run_cross_lane_hessian_upgrade_v0_1.py"':
+            'expected = RUNTIME_V1_ROOT / "tools/run_cross_lane_hessian_upgrade_v0_1.py"',
+        'not source_current(step["implementation"],PIE_V1_ROOT)':
+            'not source_current(step["implementation"],RUNTIME_V1_ROOT)',
+        'matched_chart_hessians(dict(step_context["chart_pair"]),root=PIE_V1_ROOT)':
+            'matched_chart_hessians(dict(step_context["chart_pair"]),root=RUNTIME_V1_ROOT)',
+        'not source_current(implementation,PIE_V1_ROOT)':
+            'not source_current(implementation,RUNTIME_V1_ROOT)',
+    }
+    for old, new in execution_replacements.items():
+        if old not in text:
+            raise ValueError(f"bundled execution-root transform is not uniquely locatable: {old!r}")
+        text = text.replace(old, new)
+    text = text.replace(marker, marker + '\n            "path_bindings": {"pie_v1_root": str(FIELD_V1_ROOT), "workspace_root": str(FIELD_V1_ROOT / "PIE_v2.0"), "runtime_root": str(RUNTIME_V1_ROOT), "run_root": str(self.run_root), "bundle_sha256": os.environ.get("PIE_BUNDLE_DIGEST")},')
+    data, transform = text.encode(), "explicit-bundled-execution-vs-field-and-status-bindings"
+    return data, transform
+
+
 def build(source_v2: Path, output: Path, python: Path, backup_root: Path | None = None) -> dict:
     source_v2, output, python = source_v2.resolve(), output.resolve(), python.resolve()
     source_plugin = source_v2 / "Fin/codex_plugin_pie_host_v0_1"
@@ -183,49 +247,28 @@ def build(source_v2: Path, output: Path, python: Path, backup_root: Path | None 
                     "    serve_parser.add_argument(\"--active-manifest\", type=Path, default=DEFAULT_ACTIVE_MANIFEST)\n":
                         "    serve_parser.add_argument(\"--launch-id\", required=True)\n    serve_parser.add_argument(\"--active-manifest\", type=Path, default=DEFAULT_ACTIVE_MANIFEST)\n",
                 }
-                for old, new in replacements.items():
-                    if old not in text:
-                        raise ValueError(f"bundled launch-token transform is not uniquely locatable: {old!r}")
-                    text = text.replace(old, new)
+                text = apply_launch_token_replacements(text, replacements)
                 data, transform = text.encode(), "cross-machine-launch-token-readiness"
             elif target.as_posix().endswith("/pie_runtime/development_assistant.py"):
-                text = source.read_text(encoding="utf-8")
-                marker = '            "schema": "pie-development-assistant-status-v0.1",'
-                if text.count(marker) != 1:
-                    raise ValueError("backend status binding insertion is not uniquely located")
-                roots_marker = "PIE_V1_ROOT = V2_ROOT.parent"
-                router_marker = "def __init__(self, pie_root: Path = PIE_V1_ROOT)"
-                if text.count(roots_marker) != 1 or text.count(router_marker) != 1:
-                    raise ValueError("runtime/field root split is not uniquely located")
-                text = text.replace(roots_marker, "RUNTIME_V1_ROOT = V2_ROOT.parent\nFIELD_V1_ROOT = Path(os.environ.get('PIE_REPOSITORY_ROOT') or RUNTIME_V1_ROOT).resolve()\nPIE_V1_ROOT = FIELD_V1_ROOT")
-                text = text.replace(router_marker, "def __init__(self, pie_root: Path = RUNTIME_V1_ROOT)")
-                execution_replacements = {
-                    'core_path = PIE_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt"':
-                        'core_path = RUNTIME_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt"',
-                    'operator_path = PIE_V1_ROOT / "operators/pie_main_operator_v1_15.py"':
-                        'operator_path = RUNTIME_V1_ROOT / "operators/pie_main_operator_v1_15.py"',
-                    'if not source_current(row,PIE_V1_ROOT):\n                    raise ValueError("frozen system source changed; begin a successor transaction")':
-                        'if not source_current(row,RUNTIME_V1_ROOT):\n                    raise ValueError("frozen bundled system source changed; rebuild/install a successor plugin")',
-                    'root=PIE_V1_ROOT, runtime_python=runtime)':
-                        'root=RUNTIME_V1_ROOT, runtime_python=runtime)',
-                    'binding = bind_constructed_contract(generated, result, root=PIE_V1_ROOT)':
-                        'binding = bind_constructed_contract(generated, result, root=RUNTIME_V1_ROOT)',
-                    'expected = PIE_V1_ROOT / "tools/run_cross_lane_hessian_upgrade_v0_1.py"':
-                        'expected = RUNTIME_V1_ROOT / "tools/run_cross_lane_hessian_upgrade_v0_1.py"',
-                    'not source_current(step["implementation"],PIE_V1_ROOT)':
-                        'not source_current(step["implementation"],RUNTIME_V1_ROOT)',
-                    'matched_chart_hessians(dict(step_context["chart_pair"]),root=PIE_V1_ROOT)':
-                        'matched_chart_hessians(dict(step_context["chart_pair"]),root=RUNTIME_V1_ROOT)',
-                    'not source_current(implementation,PIE_V1_ROOT)':
-                        'not source_current(implementation,RUNTIME_V1_ROOT)',
-                }
-                for old, new in execution_replacements.items():
-                    if old not in text:
-                        raise ValueError(f"bundled execution-root transform is not uniquely locatable: {old!r}")
-                    text = text.replace(old, new)
-                text = text.replace(marker, marker + '\n            "path_bindings": {"pie_v1_root": str(FIELD_V1_ROOT), "workspace_root": str(FIELD_V1_ROOT / "PIE_v2.0"), "runtime_root": str(RUNTIME_V1_ROOT), "run_root": str(self.run_root), "bundle_sha256": os.environ.get("PIE_BUNDLE_DIGEST")},')
-                data, transform = text.encode(), "explicit-bundled-execution-vs-field-and-status-bindings"
+                data, transform = backend_field_binding(source, target)
             put(target, source=source, data=data, role=item.role, transform=transform)
+
+    # Explicit closure for the projection constructor and shared CI review.
+    for relative in (
+        "core/TYPED_OPERATOR_RING_v0_37_PROJECTION_RECOVERY.txt",
+        "core/TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW.txt",
+        "PIE_v2.0/Fin/pie_runtime/projection_recovery.py",
+        "PIE_v2.0/Fin/pie_runtime/coupled_review.py",
+        "PIE_v2.0/Fin/pie_runtime/repo_pile.py",
+        "PIE_v2.0/Fin/tests/test_compiled_context_v0_1.py",
+        "PIE_v2.0/Fin/tests/test_modular_operations_v0_1.py",
+        "PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
+        "PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
+        "PIE_v2.0/Fin/pie_runtime/thought_gremlin/opencode.py",
+        "PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py",
+    ):
+        put(Path("runtime/PIE_v1.0") / relative, source=source_v2.parent / relative,
+            role="projection-and-coupled-review-closure")
 
     # Source-backed modular operation declarations and their exact ancestry.
     put(Path("runtime/PIE_v1.0/PIE_v2.0/exchanges/pie_v2_research_v0_1/exchange_packet.py"),

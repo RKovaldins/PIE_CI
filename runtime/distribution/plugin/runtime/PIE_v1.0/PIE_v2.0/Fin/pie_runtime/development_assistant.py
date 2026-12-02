@@ -34,7 +34,7 @@ from factorio_factory.guard_memory import GuardWorldLedger
 from factorio_factory.qwen_guard import load_resident_qwen_pair
 
 from .derivation_atlas import DerivationAtlasMonitor, PIEDerivationAtlas
-from .runtime_contracts import normalized_identity, producer_outputs, content_digest, contract_residue, source_current
+from .runtime_contracts import normalized_identity, producer_outputs, content_digest, contract_residue, source_current, runtime_contract_packets
 from .obligation_intake import compile_intake
 from .modular_operations import execute_step, transport_cached, bind_generated_proposals
 from .workflow_runtime import materialize_generated_proposals, project_work_cone, construction_context
@@ -493,8 +493,8 @@ class PIEDevelopmentAssistant:
         self.run_root.mkdir(parents=True, exist_ok=True)
         report("LOADING_LEMMA_CACHE")
         self.lemma_cache = HexDecLemmaCache(self.run_root / "lemma-cache")
-        core_path = RUNTIME_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING.txt"
-        operator_path = RUNTIME_V1_ROOT / "operators/pie_main_operator_v1_15.py"
+        core_path = RUNTIME_V1_ROOT / "core/TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW.txt"
+        operator_path = RUNTIME_V1_ROOT / "operators/pie_main_operator_v1_17.py"
         self.system_reference = {
             "owner":"PIEplugin.BRAIN", "mode":"FROZEN_WITHIN_SERVICE_TRANSACTION",
             "core":{"path":str(core_path),"sha256":hashlib.sha256(core_path.read_bytes()).hexdigest()},
@@ -645,8 +645,8 @@ class PIEDevelopmentAssistant:
             "path_bindings": {"pie_v1_root": str(FIELD_V1_ROOT), "workspace_root": str(FIELD_V1_ROOT / "PIE_v2.0"), "runtime_root": str(RUNTIME_V1_ROOT), "run_root": str(self.run_root), "bundle_sha256": os.environ.get("PIE_BUNDLE_DIGEST")},
             "pid": os.getpid(),
             "state": "READY",
-            "pie_core": "TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING",
-            "legacy_router_core": "v0.34 inherited actuation; v0.36 task-relative recovery extends the preserved protected-law reference",
+            "pie_core": "TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW",
+            "legacy_router_core": "v0.34 inherited actuation; v0.36 task-relative recovery retained; v0.37 binds the existing finite projection constructor into the core owner",
             "recoverable_understanding": self.semantic_packet_status(),
             "system_reference": getattr(self,"system_reference",None),
             "qwen_generation": self.active_pair.generation_id,
@@ -817,7 +817,7 @@ class PIEDevelopmentAssistant:
             request_aperture=(context or {}).get("_pie_request_aperture") or (context or {}).get("request_aperture"),
         )
         boundary["work_cone"] = project_work_cone(boundary, root=PIE_V1_ROOT,
-            runtime_root=V2_ROOT.parent, contracts=(context or {}).get("runtime_contracts") or [])
+            runtime_root=V2_ROOT.parent, contracts=runtime_contract_packets(context or {}, root=PIE_V1_ROOT))
         receipt = {
             "schema": "pie-development-route-only-v0.1",
             "generated_at": _iso(),
@@ -1374,7 +1374,7 @@ class PIEDevelopmentAssistant:
             if hit is not None:
                 candidates[str(identity)] = dict(hit.certificate["packet"])
                 recovered_ids.append(str(identity))
-        for packet in context.get("runtime_contracts") or []:
+        for packet in runtime_contract_packets(context, root=PIE_V1_ROOT):
             if not contract_residue(packet, PIE_V1_ROOT):
                 candidates[str(packet["identity"])] = dict(packet)
         parents = request.get("parents") or []
@@ -1383,7 +1383,9 @@ class PIEDevelopmentAssistant:
         for packet in located["packets"]:
             if not contract_residue(packet, PIE_V1_ROOT):
                 candidates.setdefault(packet["identity"], packet)
-        if context.get("operation_declaration"):
+        if context.get("operation_declaration") or context.get("operation_declaration_source"):
+            from .modular_operations import bound_operation_declaration
+            bound_operation_declaration(context, root=PIE_V1_ROOT)
             related_ids = self.lemma_cache.related_contract_ids(parents)
             related = self.lemma_cache.lookup_contracts(related_ids, source_root=PIE_V1_ROOT)
             for identity in related_ids:
@@ -1453,8 +1455,12 @@ class PIEDevelopmentAssistant:
                     receipt["derivation"] = self._derive_located_gap(question, request, receipt["construction_gap"])
                     proposed = receipt["derivation"].get("construction_bindings") or []
                     if len(proposed) == 1:
-                        next_context = dict(context, construction=proposed[0]["construction"],
-                            runtime_contracts=list(context.get("runtime_contracts") or []) + proposed[0]["runtime_contracts"], derive_on_miss=False)
+                        from .obligation_intake import persist
+                        packets = runtime_contract_packets(context, root=PIE_V1_ROOT) + proposed[0]["runtime_contracts"]
+                        next_context = dict(context, construction=proposed[0]["construction"], derive_on_miss=False)
+                        next_context.pop("runtime_contracts", None)
+                        next_context["runtime_contracts_source"] = persist({"schema":"pie-retained-runtime-contracts-v0.1",
+                            "packets":packets}, self.run_root / "intake-inputs/contracts")
                         continued = self._forcing_receipt(question=question, context=next_context, scope=scope, execute_tools=execute_tools)
                         continued["derivation"] = receipt["derivation"]
                         return continued

@@ -11,6 +11,31 @@ import relocation_smoke
 import runner
 
 class RuntimeControls(unittest.TestCase):
+    def test_checked_source_overlay_retains_binary_base(self):
+        base, overlay = self.root / "base", self.root / "overlay"
+        base.mkdir(); overlay.mkdir()
+        (base / "model.bin").write_bytes(b"pinned model")
+        (base / "TRANSFER_MANIFEST.json").write_text('{}')
+        (overlay / "new.py").write_text("result = 7\n")
+        manifest = {"schema":"pie-ci-source-overlay-v0.1","parent_archive_sha256":"a"*64,
+                    "files":[{"path":"new.py","sha256":bootstrap.digest(overlay / "new.py")}]}
+        (overlay / "OVERLAY_MANIFEST.json").write_text(json.dumps(manifest))
+        receipt = bootstrap.apply_source_overlay(base,overlay,"a"*64)
+        self.assertEqual((base / "model.bin").read_bytes(),b"pinned model")
+        self.assertEqual((base / "new.py").read_text(),"result = 7\n")
+        self.assertEqual(receipt["members"],1)
+
+    def test_overlay_checks_all_sources_before_writing(self):
+        base, overlay = self.root / "base", self.root / "overlay"
+        base.mkdir(); overlay.mkdir()
+        (overlay / "new.py").write_text("result = 7\n")
+        manifest = {"schema":"pie-ci-source-overlay-v0.1","parent_archive_sha256":"a"*64,
+                    "files":[{"path":"new.py","sha256":"0"*64}]}
+        (overlay / "OVERLAY_MANIFEST.json").write_text(json.dumps(manifest))
+        with self.assertRaises(ValueError):
+            bootstrap.apply_source_overlay(base,overlay,"a"*64)
+        self.assertFalse((base / "new.py").exists())
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)

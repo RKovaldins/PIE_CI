@@ -4,8 +4,10 @@ No event body becomes code or an authorization. Results and dispatches are
 retained before reporting, so recovery can reuse a witnessed consequence.
 """
 import argparse
+import copy
 from contextlib import contextmanager
 import hashlib
+import importlib.util
 import json
 import math
 import os
@@ -17,6 +19,115 @@ import time
 
 HEX = re.compile(r"[0-9a-f]{64}\Z")
 RESULT = "pie-github-runtime-result-v0.1"
+
+
+def review_module():
+    path = Path(__file__).resolve().parents[1] / "runtime/coupled_review.py"
+    release = read(path.with_name("COUPLED_RELEASE.json"))
+    if sha(path) != release["shared_implementation_sha256"]:
+        raise ValueError("SHARED_REVIEW_RELEASE_MISMATCH")
+    spec = importlib.util.spec_from_file_location("pie_ci_coupled_review", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def reviewed(result):
+    receipt = result.get("coupled_review")
+    return bool(receipt and review_module().closure_ready(bound(receipt)))
+
+
+def pile_module():
+    path = Path(__file__).resolve().parents[1] / "runtime/repo_pile.py"
+    release = read(path.with_name("COUPLED_RELEASE.json"))
+    if sha(path) != release["repository_pile_sha256"]:
+        raise ValueError("REPOSITORY_PILE_RELEASE_MISMATCH")
+    spec = importlib.util.spec_from_file_location("pie_ci_repo_pile", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def freeze_comparison(config, source, work, previous):
+    """The last actual successor becomes the next baseline, with owned bytes."""
+    target = work / ("comparison-case-" + source["sha256"] + ".json")
+    if target.exists():
+        return ref(target)
+    case = copy.deepcopy(bound(source))
+    frozen = work / ("review-snapshot-" + source["sha256"])
+    original_operator_dir = Path(case["seats"]["core"]["after"]["path"]).parent
+
+    def freeze(binding, relative):
+        # read_bound also verifies non-JSON executable sources.
+        source_path = review_module().read_bound(binding, Path(config["checkout"]))
+        destination = frozen / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if destination.exists():
+            if sha(destination) != binding["sha256"]:
+                raise ValueError("FROZEN_REVIEW_SOURCE_CONFLICT")
+        else:
+            with destination.open("xb") as stream:
+                stream.write(source_path.read_bytes())
+        return ref(destination)
+
+    for seat, relative in (("candidate", "integration/controller.py"),
+                           ("core", "operators/" + Path(case["seats"]["core"]["after"]["path"]).name),
+                           ("examiner", "runtime/coupled_review.py")):
+        case["seats"][seat]["after"] = freeze(case["seats"][seat]["after"], relative)
+    dependencies = []
+    for binding in case.get("dependencies", []):
+        path = Path(binding["path"])
+        dependencies.append(freeze(binding, "operators/" + path.name)
+                            if path.parent == original_operator_dir else binding)
+    for name in ("coupled_review.py", "repo_pile.py", "COUPLED_RELEASE.json"):
+        binding = ref(Path(__file__).resolve().parents[1] / "runtime" / name)
+        dependencies.append(freeze(binding, "runtime/" + name))
+    case["dependencies"] = dependencies
+    if previous:
+        last = bound(previous[-1])
+        review = bound(last["review"])
+        if review_module().closure_ready(review):
+            for seat in review_module().SEATS:
+                baseline = review["seats"][seat]["executions"][-1]["snapshot"]
+                review_module().read_bound(baseline, Path(config["checkout"]))
+                case["seats"][seat]["before"] = baseline
+            case["prior_method_return"] = previous[-1]
+    new(target, case)
+    return ref(target)
+
+
+def paired_review(config, req, work):
+    """The trusted host binds the experiment; event text cannot replace it."""
+    source = config.get("coupled_review_case")
+    if not source:
+        raise ValueError("NEEDS_BINDINGS: COUPLED_REVIEW_CASE; CONSEQUENCE_RETAINED")
+    bound(source)
+    release_file = Path(config["plugin"]) / "COUPLED_RELEASE.json"
+    installed = read(release_file)
+    local = read(Path(__file__).resolve().parents[1] / "runtime/COUPLED_RELEASE.json")
+    if installed != local:
+        raise ValueError("CI_AND_PLUGIN_RELEASE_MISMATCH")
+    state = Path(config["method_state_root"])
+    state.mkdir(parents=True, exist_ok=True)
+    learned = state / (req["event_key"] + ".json")
+    previous = [ref(p) for p in sorted(state.glob("*.json"), key=lambda p:p.stat().st_mtime_ns) if p != learned]
+    comparison_source = freeze_comparison(config, source, work, previous)
+    path = work / ("coupled-review-" + source["sha256"] + ".json")
+    if path.exists():
+        receipt = read(path)
+    else:
+        receipt = review_module().run_review(comparison_source, python=config["python"],
+                                             timeout_seconds=min(60, req["budget"]["seconds"]))
+        new(path, receipt)
+    if not review_module().closure_ready(receipt):
+        raise ValueError("COUPLED_REVIEW_OPEN; CONSEQUENCE_RETAINED")
+    if not learned.exists():
+        new(learned, {"schema": "pie-ci-method-uptake-v0.1", "event_key": req["event_key"],
+                      "request": ref(work / "request.json"), "consequence": ref(work / "consequence.json"),
+                      "review": ref(path), "comparison_case": comparison_source, "prior_method_returns": previous,
+                      "dispositions": {k: v["disposition"] for k, v in receipt["seats"].items()},
+                      "residue": receipt["residue"]})
+    return ref(path), ref(learned)
 
 
 def encoded(value):
@@ -144,6 +255,7 @@ def base_request(req):
 
 
 def execute_event(config, req, fault_after_native=False):
+    authority = pile_module().check_authority(req.get("authority"))
     key = req.get("event_key", "")
     if not HEX.fullmatch(key) or req.get("repository_id") != config["repository_id"]:
         raise ValueError("EVENT_OR_REPOSITORY_UNBOUND")
@@ -162,13 +274,19 @@ def execute_event(config, req, fault_after_native=False):
         new(request_path, req)
     done = work / "result.json"
     if done.exists():
-        return read(done)
+        result = read(done)
+        if result.get("status") in {"EXECUTED", "RECOVERED_EXECUTED"} and not reviewed(result):
+            raise ValueError("LEGACY_RESULT_NEEDS_COUPLED_REVIEW")
+        return result
     recorded = work / "executed.json"
     if recorded.exists():
         result = read(recorded)
+        if not reviewed(result):
+            raise ValueError("RETAINED_RESULT_NEEDS_COUPLED_REVIEW")
         new(done, result)
         return result
-    if (work / "operation").exists():
+    consequence_path = work / "consequence.json"
+    if (work / "operation").exists() and not consequence_path.exists():
         raise ValueError("AMBIGUOUS_DISPATCH_REQUIRES_EXPLICIT_RECOVERY")
     operation = req.get("operation")
     if operation == "cancel":
@@ -184,6 +302,9 @@ def execute_event(config, req, fault_after_native=False):
             raise ValueError("RECOVERY_TARGET_UNBOUND")
         prior = Path(config["journal_root"]) / prior_key
         original = prior / "executed.json"
+        if not original.exists() and (prior / "consequence.json").exists():
+            # Resume the missing review, using the retained original operation.
+            execute_event(config, read(prior / "request.json"))
         if not original.exists():
             result = {"schema": RESULT, "event_key": key, "status": "RECOVERY_OPEN",
                       "prior_event_key": prior_key, "reason": "NO_RETAINED_EXECUTION; ORIGINAL_NOT_REPLAYED"}
@@ -200,9 +321,19 @@ def execute_event(config, req, fault_after_native=False):
         if not route:
             raise ValueError("NEEDS_BINDINGS: APPROVED_OPERATION_ROUTE")
         native_request = bound(route["request_source"])
-    actual = native_call(config, native_request, work / "operation", req["budget"]["seconds"])
-    usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"]["executed_step_count"],
-             "model_tokens": 0, "candidates": 0}
+    if consequence_path.exists():
+        retained = read(consequence_path)
+        actual, usage = retained["actual"], retained["usage"]
+        bound(actual["actual_consequence"]["execution_witness"])
+    else:
+        actual = native_call(config, native_request, work / "operation", req["budget"]["seconds"])
+        usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"]["executed_step_count"],
+                 "model_tokens": 0, "candidates": 0}
+        new(consequence_path, {"actual": actual, "usage": usage})
+    pile_root = Path(config.get("pile_root") or Path(config["journal_root"]).parent / "authority-pile")
+    consequence_record = pile_module().record(pile_root, authority, "experiment",
+        [ref(request_path), ref(consequence_path), actual["actual_consequence"]["execution_witness"]],
+        question=req.get("target") or "Repository operation and its consequences")
     # Model-free audit routes have exact zero model use. Generator routes bind
     # their own measured token/candidate counters rather than inventing them.
     if operation == "dream":
@@ -212,10 +343,15 @@ def execute_event(config, req, fault_after_native=False):
             raise ValueError("GENERATOR_ACCOUNTING_NEEDS_BINDINGS")
         usage.update(model_tokens=sum(row.get("provenance", {}).get("generated_token_count", 0) for row in workers),
                      candidates=sum(row.get("candidate") is not None for row in workers))
+    review_ref, uptake_ref = paired_review(config, req, work)
+    review_record = pile_module().record(pile_root, authority, "review", [review_ref, uptake_ref],
+        question="What changed in the candidate and the machinery examining it?", parents=[consequence_record])
+    usage["seconds"] += math.ceil(bound(review_ref)["elapsed_seconds"])
     result = {"schema": RESULT, "event_key": key,
               "status": "RECOVERED_EXECUTED" if recovered else "EXECUTED",
               "request_sha256": digest(encoded(base_request(req))), "budget_usage": usage,
-              "artifacts": [], **actual}
+              "artifacts": [], "authority": authority, "pile_records": [consequence_record, review_record],
+              "coupled_review": review_ref, "method_uptake": uptake_ref, **actual}
     if recovered:
         result.update(prior_event_key=req["prior_event_key"], recovered=recovered)
     if operation == "dream":

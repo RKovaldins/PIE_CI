@@ -29,11 +29,15 @@ jobs:
           python-version: '3.12'
       - name: Compile GitHub event boundary
         run: python -m compileall -q .github/PIE .github/tests
-      - name: Exercise event and execution fixtures
-        run: python -m unittest discover -s .github/tests -v
-      - name: Runtime controls
-        run: python -m unittest discover -s runtime -p test_runtime.py -v
-      - name: Verification controls
-        run: python -m unittest discover -s verification -p test_verification_gate.py -v
+      - name: Execute checks and retain their authority-bound pile records
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python integration/checks.py --out "${{ runner.temp }}/pie-software-records"
+      - name: Preserve tests and pile records
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: software-records-${{ matrix.os }}
+          path: ${{ runner.temp }}/pie-software-records
       # Model-backed and live-host trials run through explicit trusted dispatch.
       # No model credentials, self-hosted runner, or privileged execution in PR CI.

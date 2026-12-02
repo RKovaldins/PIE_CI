@@ -63880,7 +63880,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64155,7 +64155,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64422,7 +64422,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64685,7 +64685,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -75791,10 +75791,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76109,10 +76105,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76396,10 +76388,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -76687,10 +76675,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76974,10 +76958,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -77276,10 +77256,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -77566,10 +77542,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -77846,10 +77818,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -78130,10 +78098,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -78410,10 +78374,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -78702,10 +78662,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -78990,10 +78946,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -79282,10 +79234,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -79570,10 +79518,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -79862,10 +79806,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -80150,10 +80090,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -80442,10 +80378,6 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
-        },
-        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -80722,10 +80654,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -81013,10 +80941,6 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
-        },
-        {
-          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
-          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -135312,6 +135236,297 @@
       }
     },
     {
+      "identity": "PIE_v2.0.tools.run_coupled_review_v0_1::REBIND",
+      "aliases": [],
+      "ancestry": [
+        {
+          "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+          "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+        },
+        {
+          "path": "tools/TOOL_REGISTRY_v0_13.json",
+          "sha256": "ae34e7b0cf71530b03dbd53dcb78dfc692d7ddd3aa568f57e24b458518c952dc"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.PIE_v2.0.tools.run_coupled_review_v0_1::REBIND",
+        "description": "Rebind this script through its declared data ports and execute its original body or public entrypoint: PIE_v2.0/tools/run_coupled_review_v0_1.py",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "entrypoint": {
+                "type": "string",
+                "enum": [
+                  "__main__",
+                  "execute"
+                ],
+                "default": "__main__"
+              },
+              "argv": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "parameters": {
+                "type": "object"
+              },
+              "positional": {
+                "type": "array"
+              }
+            },
+            "source_bound": true
+          },
+          "bindings": {
+            "type": "object",
+            "optional": false,
+            "form_ref": "registry:rebinding_schema",
+            "description": "Source-bound data bindings. Complete schema and source ports are exposed by pie_tools describe."
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "PIE_v2.0.tools.run_coupled_review_v0_1::REBIND.call",
+          "description": "Rebind this script through its declared data ports and execute its original body or public entrypoint: PIE_v2.0/tools/run_coupled_review_v0_1.py",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "script",
+            "source": {
+              "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+              "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+            },
+            "symbol": "__main__",
+            "positional_only": [],
+            "binding_sources": [
+              {
+                "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+                "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+              }
+            ]
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      },
+      "rebinding": {
+        "script": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+        "operation": "PIE_v2.0.tools.run_coupled_review_v0_1::REBIND",
+        "contract_pointer": "/rebinding_contracts/PIE_v2.0~1tools~1run_coupled_review_v0_1.py",
+        "preserves": "original bodies, declared stage requirements and source ancestry"
+      }
+    },
+    {
+      "identity": "PIE_v2.0.tools.run_coupled_review_v0_1::execute",
+      "aliases": [
+        "PIE_v2.0.tools.run_coupled_review_v0_1::execute"
+      ],
+      "ancestry": [
+        {
+          "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+          "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+        },
+        {
+          "path": "tools/TOOL_REGISTRY_v0_13.json",
+          "sha256": "ae34e7b0cf71530b03dbd53dcb78dfc692d7ddd3aa568f57e24b458518c952dc"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.PIE_v2.0.tools.run_coupled_review_v0_1::execute",
+        "description": "Invoke PIE_v2.0/tools/run_coupled_review_v0_1.py:execute with its declared signature; return its actual result.",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "case_source": {
+                "python_annotation": "dict",
+                "type": "object",
+                "description": "Source-declared structured Python argument; fields are retained by the callable's definition."
+              },
+              "timeout_seconds": {
+                "python_annotation": "int",
+                "type": "integer",
+                "default_expression": "60",
+                "default": 60
+              }
+            },
+            "required": [
+              "case_source"
+            ],
+            "additionalProperties": false,
+            "source_bound": true
+          },
+          "bindings": {
+            "type": "object",
+            "optional": true,
+            "form_ref": "registry:rebinding_schema",
+            "description": "Source-bound data bindings. Complete schema and source ports are exposed by pie_tools describe."
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "PIE_v2.0.tools.run_coupled_review_v0_1::execute.call",
+          "description": "Invoke PIE_v2.0/tools/run_coupled_review_v0_1.py:execute with its declared signature; return its actual result.",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "function",
+            "source": {
+              "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+              "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+            },
+            "symbol": "execute",
+            "positional_only": [],
+            "return_annotation": "dict",
+            "binding_sources": [
+              {
+                "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+                "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+              }
+            ]
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      },
+      "rebinding": {
+        "script": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+        "operation": "PIE_v2.0.tools.run_coupled_review_v0_1::REBIND",
+        "contract_pointer": "/rebinding_contracts/PIE_v2.0~1tools~1run_coupled_review_v0_1.py",
+        "preserves": "original bodies, declared stage requirements and source ancestry"
+      }
+    },
+    {
       "identity": "PIE_v2.0.tools.run_em_gravity_scaling_coupling_experiment_v0_1::REBIND",
       "aliases": [],
       "ancestry": [
@@ -181354,7 +181569,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -181592,7 +181807,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -181806,7 +182021,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -182036,7 +182251,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -182250,7 +182465,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -182474,7 +182689,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -182699,7 +182914,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -202237,6 +202452,321 @@
         "script": "tools/run_core_mechanism_pull_up_v0_1.py",
         "operation": "tools.run_core_mechanism_pull_up_v0_1::REBIND",
         "contract_pointer": "/rebinding_contracts/tools~1run_core_mechanism_pull_up_v0_1.py",
+        "preserves": "original bodies, declared stage requirements and source ancestry"
+      }
+    },
+    {
+      "identity": "tools.run_core_projection_recovery_v0_1::REBIND",
+      "aliases": [],
+      "ancestry": [
+        {
+          "path": "tools/run_core_projection_recovery_v0_1.py",
+          "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+        },
+        {
+          "path": "tools/TOOL_REGISTRY_v0_13.json",
+          "sha256": "ae34e7b0cf71530b03dbd53dcb78dfc692d7ddd3aa568f57e24b458518c952dc"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.tools.run_core_projection_recovery_v0_1::REBIND",
+        "description": "Rebind this script through its declared data ports and execute its original body or public entrypoint: tools/run_core_projection_recovery_v0_1.py",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "entrypoint": {
+                "type": "string",
+                "enum": [
+                  "__main__",
+                  "main"
+                ],
+                "default": "__main__"
+              },
+              "argv": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "parameters": {
+                "type": "object"
+              },
+              "positional": {
+                "type": "array"
+              }
+            },
+            "source_bound": true
+          },
+          "bindings": {
+            "type": "object",
+            "optional": false,
+            "form_ref": "registry:rebinding_schema",
+            "description": "Source-bound data bindings. Complete schema and source ports are exposed by pie_tools describe."
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "tools.run_core_projection_recovery_v0_1::REBIND.call",
+          "description": "Rebind this script through its declared data ports and execute its original body or public entrypoint: tools/run_core_projection_recovery_v0_1.py",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "script",
+            "source": {
+              "path": "tools/run_core_projection_recovery_v0_1.py",
+              "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+            },
+            "symbol": "__main__",
+            "positional_only": [],
+            "binding_sources": [
+              {
+                "path": "tools/run_core_projection_recovery_v0_1.py",
+                "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+              }
+            ]
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      },
+      "rebinding": {
+        "script": "tools/run_core_projection_recovery_v0_1.py",
+        "operation": "tools.run_core_projection_recovery_v0_1::REBIND",
+        "contract_pointer": "/rebinding_contracts/tools~1run_core_projection_recovery_v0_1.py",
+        "preserves": "original bodies, declared stage requirements and source ancestry"
+      }
+    },
+    {
+      "identity": "tools.run_core_projection_recovery_v0_1::CLI",
+      "aliases": [
+        "tools.run_core_projection_recovery_v0_1::CLI",
+        "run_core_projection_recovery_v0_1"
+      ],
+      "ancestry": [
+        {
+          "path": "tools/run_core_projection_recovery_v0_1.py",
+          "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+        },
+        {
+          "path": "tools/TOOL_REGISTRY_v0_13.json",
+          "sha256": "ae34e7b0cf71530b03dbd53dcb78dfc692d7ddd3aa568f57e24b458518c952dc"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.tools.run_core_projection_recovery_v0_1::CLI",
+        "description": "Execute the source-declared CLI and retain its actual exit/output: tools/run_core_projection_recovery_v0_1.py",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "argv": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Exact command arguments. Empty argv executes this script's ORIGINAL defaults, not the current question.",
+                "source_argument_declarations": [
+                  {
+                    "names": [
+                      "'--case'"
+                    ],
+                    "settings": {
+                      "required": "True",
+                      "help": "'JSON projection-recovery case path'"
+                    }
+                  },
+                  {
+                    "names": [
+                      "'--sha256'"
+                    ],
+                    "settings": {
+                      "required": "True",
+                      "help": "'Expected whole-file case hash'"
+                    }
+                  },
+                  {
+                    "names": [
+                      "'--output'"
+                    ],
+                    "settings": {
+                      "help": "'Optional result JSON inside this source workspace'"
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "argv"
+            ],
+            "additionalProperties": false,
+            "source_bound": true
+          },
+          "bindings": {
+            "type": "object",
+            "optional": true,
+            "form_ref": "registry:rebinding_schema",
+            "description": "Source-bound data bindings. Complete schema and source ports are exposed by pie_tools describe."
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "tools.run_core_projection_recovery_v0_1::CLI.call",
+          "description": "Execute the source-declared CLI and retain its actual exit/output: tools/run_core_projection_recovery_v0_1.py",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "cli",
+            "source": {
+              "path": "tools/run_core_projection_recovery_v0_1.py",
+              "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+            },
+            "symbol": "main",
+            "positional_only": [],
+            "binding_sources": [
+              {
+                "path": "tools/run_core_projection_recovery_v0_1.py",
+                "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+              }
+            ]
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      },
+      "rebinding": {
+        "script": "tools/run_core_projection_recovery_v0_1.py",
+        "operation": "tools.run_core_projection_recovery_v0_1::REBIND",
+        "contract_pointer": "/rebinding_contracts/tools~1run_core_projection_recovery_v0_1.py",
         "preserves": "original bodies, declared stage requirements and source ancestry"
       }
     },
@@ -301464,7 +301994,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -301716,7 +302246,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -301959,7 +302489,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -302197,7 +302727,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -302428,7 +302958,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -302677,7 +303207,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -302928,7 +303458,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -303167,7 +303697,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -303401,7 +303931,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -303637,7 +304167,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -303863,7 +304393,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -304110,7 +304640,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -304358,7 +304888,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
+          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -325130,6 +325660,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -325322,6 +325860,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -325490,6 +326036,14 @@
         "assume_domain_or_refuse"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -325665,6 +326219,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -325832,6 +326394,14 @@
         "candidate_from_family"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -326224,6 +326794,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -326380,6 +326958,14 @@
         "classify_variational_branch"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -326564,6 +327150,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -326727,6 +327321,14 @@
         "counterfactual_authority_maintenance"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -327078,12 +327680,201 @@
       }
     },
     {
+      "identity": "operator::coupled_review",
+      "aliases": [
+        "operator::coupled_review",
+        "coupled_review"
+      ],
+      "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_15.py",
+          "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_14.py",
+          "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_13.py",
+          "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_12.py",
+          "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_11.py",
+          "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_10.py",
+          "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_9.py",
+          "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_8.py",
+          "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_7.py",
+          "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_6.py",
+          "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_4.py",
+          "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_3.py",
+          "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_2.py",
+          "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.operator::coupled_review",
+        "description": "{'operator_surface': 'PIEMainOperatorV27', 'primitive_parent': 'RatioConstruendi / comparison / recoverable execution', 'role': 'execute matched candidate, core and examiner probes; derive change, no-change or open residue', 'claim_boundary': 'finite declared probes; no new mathematical primitive or universal correctness'}",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "case_source": {
+                "python_annotation": "Any"
+              },
+              "source_root": {
+                "python_annotation": "Any",
+                "default_expression": "None",
+                "default": null
+              },
+              "timeout_seconds": {
+                "python_annotation": "Any",
+                "default_expression": "60",
+                "default": 60
+              }
+            },
+            "required": [
+              "case_source"
+            ],
+            "additionalProperties": false,
+            "source_bound": true
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "operator::coupled_review.call",
+          "description": "{'operator_surface': 'PIEMainOperatorV27', 'primitive_parent': 'RatioConstruendi / comparison / recoverable execution', 'role': 'execute matched candidate, core and examiner probes; derive change, no-change or open residue', 'claim_boundary': 'finite declared probes; no new mathematical primitive or universal correctness'}",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "operator",
+            "source": {
+              "path": "operators/pie_main_operator_v1_17.py",
+              "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+            },
+            "symbol": "coupled_review",
+            "positional_only": [],
+            "return_annotation": "Any"
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      }
+    },
+    {
       "identity": "operator::derive_better_primitive_law",
       "aliases": [
         "operator::derive_better_primitive_law",
         "derive_better_primitive_law"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -327324,6 +328115,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -327563,6 +328362,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -327731,6 +328538,14 @@
         "epoch_close"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -327945,6 +328760,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -328138,6 +328961,14 @@
         "evaluate_primitive_candidate"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -328383,6 +329214,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -328622,6 +329461,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -328808,6 +329655,14 @@
         "faithful_projection"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -329000,6 +329855,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -329188,6 +330051,14 @@
         "fiber_audit"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -329383,6 +330254,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -329570,6 +330449,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -329727,6 +330614,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -329883,6 +330778,14 @@
         "generator_equivalent"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -330077,6 +330980,14 @@
         "interface_measurement"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -330296,6 +331207,14 @@
         "interface_measurement_registry"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -330531,6 +331450,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -330733,6 +331660,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -330919,6 +331854,14 @@
         "mechanical_event_selection"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -331149,6 +332092,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -331327,6 +332278,14 @@
         "mode_gate"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -331507,6 +332466,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -331681,6 +332648,14 @@
         "operator_equivalent"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -331860,6 +332835,14 @@
         "outside_resolution"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -332052,6 +333035,14 @@
         "partition_residue"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -332264,6 +333255,14 @@
         "path_from_family"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -332641,6 +333640,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -332809,6 +333816,14 @@
         "pressure_audit"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -333016,6 +334031,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -333222,6 +334245,14 @@
         "primitive_recovery_owner_packet"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -333541,12 +334572,196 @@
       }
     },
     {
+      "identity": "operator::projection_recovery",
+      "aliases": [
+        "operator::projection_recovery",
+        "projection_recovery"
+      ],
+      "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_15.py",
+          "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_14.py",
+          "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_13.py",
+          "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_12.py",
+          "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_11.py",
+          "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_10.py",
+          "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_9.py",
+          "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_8.py",
+          "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_7.py",
+          "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_6.py",
+          "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_4.py",
+          "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_3.py",
+          "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_2.py",
+          "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
+        }
+      ],
+      "certificate_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "host_scope_transport": "same declared callable, inputs and ancestry; host scope only",
+      "intake": {
+        "schema": "pie-obligation-intake-schema-v0.1",
+        "identity": "pie.intake.operator::projection_recovery",
+        "description": "{'operator_surface': 'PIEMainOperatorV26', 'primitive_parent': 'RatioConstruendi / RecoverableUnderstanding', 'role': 'bind available model projections and observation sources; invoke the existing affine fibre, action-closed frame, separating probes and quotient constructor', 'claim_boundary': 'finite rational-linear declared model; no unknown projection synthesis, new mathematical primitive or external execution'}",
+        "domain": "declared_tool_invocation",
+        "gauge": "exact_source_binding",
+        "invariant": "callable identity, input signature, actual output and recoverable ancestry",
+        "fields": {
+          "arguments": {
+            "type": "object",
+            "properties": {
+              "payload": {
+                "python_annotation": "Any"
+              },
+              "source_root": {
+                "python_annotation": "Any",
+                "default_expression": "None",
+                "default": null
+              }
+            },
+            "required": [
+              "payload"
+            ],
+            "additionalProperties": false,
+            "source_bound": true
+          }
+        },
+        "variables": {
+          "inputs": "Int",
+          "invocation_returned": "Bool"
+        },
+        "formal": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          }
+        ],
+        "goal": {
+          "op": "eq",
+          "args": [
+            {
+              "var": "invocation_returned"
+            },
+            true
+          ]
+        }
+      },
+      "components": [
+        {
+          "identity": "operator::projection_recovery.call",
+          "description": "{'operator_surface': 'PIEMainOperatorV26', 'primitive_parent': 'RatioConstruendi / RecoverableUnderstanding', 'role': 'bind available model projections and observation sources; invoke the existing affine fibre, action-closed frame, separating probes and quotient constructor', 'claim_boundary': 'finite rational-linear declared model; no unknown projection synthesis, new mathematical primitive or external execution'}",
+          "implementation": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
+          "symbol": "invoke_declared",
+          "input_port": "DeclaredArguments",
+          "output_port": "ToolReturn",
+          "precondition": {
+            "op": "ge",
+            "args": [
+              {
+                "var": "inputs"
+              },
+              1
+            ]
+          },
+          "transition": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "consequence": {
+            "op": "eq",
+            "args": [
+              {
+                "var": "invocation_returned"
+              },
+              true
+            ]
+          },
+          "target": {
+            "kind": "operator",
+            "source": {
+              "path": "operators/pie_main_operator_v1_16.py",
+              "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+            },
+            "symbol": "projection_recovery",
+            "positional_only": [],
+            "return_annotation": "Any"
+          }
+        }
+      ],
+      "interfaces": [],
+      "readout": {
+        "invocation_returned": {
+          "pointer": "/actual_results/0/invocation_returned"
+        }
+      }
+    },
+    {
       "identity": "operator::q_q",
       "aliases": [
         "operator::q_q",
         "q_q"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -333716,6 +334931,14 @@
         "ratio_construendi"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -333955,6 +335178,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -334124,6 +335355,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -334292,6 +335531,14 @@
         "recover_navigation_packet"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -334480,6 +335727,14 @@
         "recoverable_understanding_continue"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -334672,6 +335927,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -334851,6 +336114,14 @@
         "recoverable_understanding_successor"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -335047,6 +336318,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -335218,6 +336497,14 @@
         "redundancy_quotient"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -335394,6 +336681,14 @@
         "runtime_closure_cycle"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -335647,6 +336942,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -335803,6 +337106,14 @@
         "runtime_compile_phase"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -335986,6 +337297,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -336164,6 +337483,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -336337,6 +337664,14 @@
         "runtime_sort_phase"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -336533,6 +337868,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -336702,6 +338045,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -336865,6 +338216,14 @@
         "self_sort_bounded_contract"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -337034,6 +338393,14 @@
         "self_sort_compile_packet"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -337305,6 +338672,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -337461,6 +338836,14 @@
         "self_sort_pressure_shell"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -337619,6 +339002,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -337775,6 +339166,14 @@
         "self_sort_runtime_closure"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -338004,6 +339403,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -338160,6 +339567,14 @@
         "separating_witness"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -338343,6 +339758,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -338517,6 +339940,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -338686,6 +340117,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -338854,6 +340293,14 @@
         "strict_nonerase"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -339028,6 +340475,14 @@
         "strictly_better"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -339342,6 +340797,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -339655,6 +341118,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -339833,6 +341304,14 @@
         "temporal_pullback_recovery"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -340046,6 +341525,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -340224,6 +341711,14 @@
         "temporal_trigger_pullback_recovery"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -340457,6 +341952,14 @@
       ],
       "ancestry": [
         {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
@@ -340662,6 +342165,14 @@
         "typed_incident"
       ],
       "ancestry": [
+        {
+          "path": "operators/pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "operators/pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
         {
           "path": "operators/pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
@@ -344483,55 +345994,63 @@
           "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_17.py",
+          "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_16.py",
+          "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
+        },
+        {
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
           "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
           "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
           "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
           "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
           "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
           "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
           "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
           "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
           "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
           "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
           "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
         },
         {
-          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
           "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
         }
       ],
@@ -344614,8 +346133,8 @@
                   "actor"
                 ],
                 "properties": {
-                  "actor": {},
                   "action": {},
+                  "actor": {},
                   "actionable_surface": {}
                 },
                 "additionalProperties": false
@@ -345291,7 +346810,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/piles/verification_path_v0_1/VERIFICATION_PATH_SPEC_v0_1.md",
@@ -345927,11 +347446,11 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         }
       ],
       "intake": {
@@ -346041,11 +347560,11 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         }
       ],
       "intake": {
@@ -346166,7 +347685,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/forcing_map.py",
@@ -346414,7 +347933,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         }
       ],
       "intake": {
@@ -346527,11 +348046,11 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-          "sha256": "3cb8886caf946ae1296499b6936034d4757bfb5b131be7f14b5774e3515049e2"
+          "sha256": "8be15b768c0754ac904ba69a06b1d3aa0a634b2a124de4bf8bf5744a7386e47e"
         }
       ],
       "intake": {
@@ -347045,7 +348564,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/forcing_map.py",
@@ -347189,7 +348708,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/forcing_map.py",
@@ -348426,19 +349945,19 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/pie_runtime/construction_preparation.py",
-          "sha256": "d6ac03ebbf9b78f884b42028916fe8d35bd68110d119e476390b8c23674e29d4"
+          "sha256": "b43f64941fbc46da8cb18aa58e9c4f4f0b4c9416f04d682257ed91dc2391cf1a"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/obligation_intake.py",
-          "sha256": "22410e5031556b1947c9fb4d3ea995cd66208e4efd366d80a9eb204e485a93e4"
+          "sha256": "0d13a2401b836cfef6db7df820aeb2376b8d3f6aa28860226975c4838eabf698"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-          "sha256": "3cb8886caf946ae1296499b6936034d4757bfb5b131be7f14b5774e3515049e2"
+          "sha256": "8be15b768c0754ac904ba69a06b1d3aa0a634b2a124de4bf8bf5744a7386e47e"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
-          "sha256": "3c3316236ba8a2c29feb21c94e70e994498089cecf64d793744272701cb6da25"
+          "sha256": "98cd4a443b06d0c9e3b0518dfc8c8d34d42010da43b07661c11d0f40668bd1f1"
         },
         {
           "path": "PIE_v2.0/architecture/CONSTRUCTION_PREPARATION_v0_1.md",
@@ -348554,7 +350073,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/construction_preparation.py",
-          "sha256": "d6ac03ebbf9b78f884b42028916fe8d35bd68110d119e476390b8c23674e29d4"
+          "sha256": "b43f64941fbc46da8cb18aa58e9c4f4f0b4c9416f04d682257ed91dc2391cf1a"
         },
         {
           "path": "PIE_v2.0/Fin/spec/observer_mechanisms/FORMALISM.json",
@@ -348708,7 +350227,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/construction_preparation.py",
-          "sha256": "d6ac03ebbf9b78f884b42028916fe8d35bd68110d119e476390b8c23674e29d4"
+          "sha256": "b43f64941fbc46da8cb18aa58e9c4f4f0b4c9416f04d682257ed91dc2391cf1a"
         },
         {
           "path": "PIE_v2.0/Fin/spec/observer_mechanisms/FORMALISM.json",
@@ -350226,7 +351745,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/piles/present_arms_onboarding/construction/present-arms-navigation-v0.1/scripts/navigation.py",
@@ -350417,7 +351936,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/piles/present_arms_onboarding/construction/present-arms-navigation-v0.1/scripts/navigation.py",
@@ -350538,11 +352057,11 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/runtime_contracts.py",
-          "sha256": "483c977c1e36b82475f92a7601c1f0909a28269b8d3c68aa53902831455a865c"
+          "sha256": "1e612db5b491e5375a2b9c437af5fffe58d491b9fc17f79cad7dc9f7198f3ecd"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-          "sha256": "3cb8886caf946ae1296499b6936034d4757bfb5b131be7f14b5774e3515049e2"
+          "sha256": "8be15b768c0754ac904ba69a06b1d3aa0a634b2a124de4bf8bf5744a7386e47e"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/recoverable_understanding.py",
@@ -365835,6 +367354,56 @@
         "use_defaults": false
       }
     },
+    "PIE_v2.0/tools/run_coupled_review_v0_1.py": {
+      "schema": "pie-script-rebinding-v0.1",
+      "source": {
+        "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+        "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+      },
+      "control_sha256": "491d53be7121cbd492c259fc13deffda7047196efcdfb5638e3963f15350f3ef",
+      "entrypoints": [
+        "__main__",
+        "execute"
+      ],
+      "has_main_guard": false,
+      "ports": {
+        "global:ROOT": {
+          "kind": "module_data",
+          "name": "ROOT",
+          "python_type": "Path",
+          "line": 5,
+          "column": 7,
+          "default_expression": "Path(__file__).resolve().parents[2]"
+        },
+        "literal:6:30": {
+          "kind": "path_literal",
+          "python_type": "str",
+          "default": "PIE_v2.0/Fin",
+          "line": 6,
+          "column": 30
+        }
+      },
+      "argv_declared": false,
+      "protected": "imports, function bodies, control flow, declared composition stages and contracts",
+      "completion_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "binding_form": {
+        "modules": [
+          {
+            "source": {
+              "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+              "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9"
+            },
+            "values": {
+              "<returned port id>": {
+                "value": "<JSON data>"
+              }
+            }
+          }
+        ],
+        "working_directory": "<optional receiver directory>",
+        "use_defaults": false
+      }
+    },
     "PIE_v2.0/tools/run_em_gravity_scaling_coupling_experiment_v0_1.py": {
       "schema": "pie-script-rebinding-v0.1",
       "source": {
@@ -373758,6 +375327,56 @@
             "source": {
               "path": "tools/run_core_mechanism_pull_up_v0_1.py",
               "sha256": "077043a1e7f1b76266be2d7fc67be43956144bad51d9accb6c99847476695c53"
+            },
+            "values": {
+              "<returned port id>": {
+                "value": "<JSON data>"
+              }
+            }
+          }
+        ],
+        "working_directory": "<optional receiver directory>",
+        "use_defaults": false
+      }
+    },
+    "tools/run_core_projection_recovery_v0_1.py": {
+      "schema": "pie-script-rebinding-v0.1",
+      "source": {
+        "path": "tools/run_core_projection_recovery_v0_1.py",
+        "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
+      },
+      "control_sha256": "0fb5e1ce76a8f5fbe69b4dedb57134bc128c750406d8cbeb4387f1c4df333530",
+      "entrypoints": [
+        "__main__",
+        "main"
+      ],
+      "has_main_guard": true,
+      "ports": {
+        "global:ROOT": {
+          "kind": "module_data",
+          "name": "ROOT",
+          "python_type": "Path",
+          "line": 7,
+          "column": 7,
+          "default_expression": "Path(__file__).resolve().parents[1]"
+        },
+        "literal:8:30": {
+          "kind": "path_literal",
+          "python_type": "str",
+          "default": "PIE_v2.0/Fin",
+          "line": 8,
+          "column": 30
+        }
+      },
+      "argv_declared": true,
+      "protected": "imports, function bodies, control flow, declared composition stages and contracts",
+      "completion_scope": "SOURCE_BOUND_INVOCATION_NOT_DOMAIN_GOAL",
+      "binding_form": {
+        "modules": [
+          {
+            "source": {
+              "path": "tools/run_core_projection_recovery_v0_1.py",
+              "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a"
             },
             "values": {
               "<returned port id>": {
@@ -388151,8 +389770,8 @@
     }
   },
   "rebinding_coverage": {
-    "scripts": 216,
-    "covered": 216,
+    "scripts": 218,
+    "covered": 218,
     "uncovered": []
   },
   "coverage": [
@@ -388592,6 +390211,11 @@
       "operation_count": 12
     },
     {
+      "source": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+      "status": "CALLABLE_FORMS",
+      "operation_count": 2
+    },
+    {
       "source": "PIE_v2.0/tools/run_em_gravity_scaling_coupling_experiment_v0_1.py",
       "status": "CALLABLE_FORMS",
       "operation_count": 6
@@ -388820,6 +390444,11 @@
       "source": "tools/run_core_mechanism_pull_up_v0_1.py",
       "status": "CALLABLE_FORMS",
       "operation_count": 24
+    },
+    {
+      "source": "tools/run_core_projection_recovery_v0_1.py",
+      "status": "CALLABLE_FORMS",
+      "operation_count": 2
     },
     {
       "source": "tools/run_counterfactual_authority_core_update_audit_v0_1.py",
@@ -389272,6 +390901,6 @@
       "status": "NO_BOUND_REALIZATION"
     }
   ],
-  "operator_method_count": 78,
+  "operator_method_count": 80,
   "coverage_boundary": "declared v1 registry, v1/v2/Fin tool roots, inherited current operator and native gateways; signatures are not domain proofs"
 }

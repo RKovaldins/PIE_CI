@@ -1,0 +1,9 @@
+{
+  "kind": "controller",
+  "expected": {
+    "single_result_withheld": true,
+    "consequence_retained": true,
+    "resume_without_reexecution": true,
+    "cancel_preserved": true
+  }
+}

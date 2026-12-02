@@ -155,3 +155,8 @@ Keep Codex/OpenCode state separate and use the one shared guarded HTTP Serena.
 Use current tools/forms rather than remembered handles or sender paths.
 The supplied example is a demo plan only; in this situation the user supplies
 local theory artifacts. It does not authorize a game build or imply acceptance.
+
+When coupled improvement is requested, instantiate pie-methods and the CI host
+projection together. Use the same implementation/release binding in backend and
+CI, actual matched probes for candidate/core/examiner, and retained consequences
+before closure. A missing review never authorizes replaying completed work.

@@ -39,6 +39,14 @@ result = {'schema':'pie-github-runtime-result-v0.1','event_key':req['event_key']
           'actual_consequence':{'passed': mode!='failed','executed_step_count':1,'contract_identity':'FIXTURE_ONLY','execution_witness':witness},
           'lease_witness':lease,'isolation_witness':isolation,'budget_usage':usage,'artifacts':[dict(patch,role='review_patch',export_safe=True)],
           'alternatives':[{'fixture_only':True,'id':'candidate-a'}]}
+# Unit-test-only paired receipt. Complete live probes are tested separately.
+seat = {'disposition':'UNCHANGED','observations':[{'id':'fixture','expected':True,'before':True,'after':True,'before_holds':True,'after_holds':True}],
+        'improved':[], 'regressions':[], 'unresolved':[],
+        'executions':[{'phase':phase,'returncode':0,'stdout':'{"fixture":true}'} for phase in ('before','after')]}
+paired = {'schema':'pie-coupled-review-result-v0.1','status':'COUPLED_REVIEW_CLOSED',
+          'seats':{k:seat for k in ('candidate','core','examiner')},'fixture_only':True}
+result['coupled_review'] = receipt('fixture-paired.json',json.dumps(paired).encode())
+result['method_uptake'] = receipt('fixture-uptake.json',b'{"fixture_only":true}')
 if req['operation'] == 'recover' and status in {'RECOVERED_EXECUTED','RECOVERED_CANCELLED'}:
     # Distinct fixture receipts for the old work and the lookup.
     previous_witness = receipt('fixture-previous-execution.json', b'{"fixture_only":true,"previous_execution":true}')
@@ -48,6 +56,7 @@ if req['operation'] == 'recover' and status in {'RECOVERED_EXECUTED','RECOVERED_
         'lease_witness':lease,'isolation_witness':isolation,'budget_usage':usage,
         'proposal_only':req['prior_request']['proposal_only']}
     if mode=='bad-recovery': result['recovered']['event_key']='0'*64
+    result['recovered'].update(coupled_review=result['coupled_review'],method_uptake=result['method_uptake'])
 if mode=='bad-patch': result['artifacts'][0]['sha256']='0'*64
 if mode == 'wrong-event': result['event_key'] = 'f'*64
 result_path.write_text(json.dumps(result),encoding='utf-8')

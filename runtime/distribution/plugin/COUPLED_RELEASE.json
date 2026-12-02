@@ -1,0 +1,9 @@
+{
+  "schema": "pie-coupled-release-v0.1",
+  "version": "2026.12.02-coupled-1",
+  "core": "TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW",
+  "shared_implementation_sha256": "5ce33345a5143fa0ab1e9dcc27ac63ff000c2ddf7e605a725a4fb23d050244c9",
+  "repository_pile_sha256": "f6a9b75dc2228eb1d5b5a395ce3b6ec0e09cd8e5a1d7745bc7061afc518c52f1",
+  "source_role": "same implementation in host backend and CI",
+  "new_mathematical_laws": 0
+}

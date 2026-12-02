@@ -29,6 +29,9 @@ class FakeGitHub:
     def __init__(self, permission='write'):
         self.role=permission; self.asked=[]; self.calls=[]; self.comments=[]
     def permission(self, actor): self.asked.append(actor); return self.role
+    def authority(self):
+        return {'schema':'pie-original-repo-authority-v0.1','repository':self.repo,
+                'repository_id':12345,'branch':'main','revision':'a'*40,'source':'CONTROLLED_LOCAL_FIXTURE'}
     def target(self, kind, number):
         data=json.loads(fixture('pr' if kind=='pr' else 'issue'))
         return data['pull_request' if kind=='pr' else 'issue']

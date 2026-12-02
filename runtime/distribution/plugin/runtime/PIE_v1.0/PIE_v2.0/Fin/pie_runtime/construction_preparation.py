@@ -2,7 +2,7 @@
 from __future__ import annotations
 import json
 from pathlib import Path
-from .runtime_contracts import content_digest, contract_residue, file_digest
+from .runtime_contracts import content_digest, contract_residue, file_digest, runtime_contract_packets
 
 SCOPE = 'CHECKED_CONSTRUCTION_TEMPLATE_NOT_GENERATION_OR_EXECUTION'
 
@@ -58,7 +58,7 @@ def prepare_construction(payload, *, root, runtime_python=None, runtime_services
             return {**base,'status':'NEEDS_BINDINGS','target_operation':operation,
                 'intake':face,'required_relation':'FILL_TARGET_NATIVE_INTAKE',
                 'produced_artifacts':[_ref(p) for p in sorted(folder.rglob('*.json'))]}
-        parts, construction = compiled.get('runtime_contracts') or [], compiled.get('construction')
+        parts, construction = runtime_contract_packets(compiled,root=Path(root)), compiled.get('construction')
         if not parts or not construction:
             raise ValueError('TARGET_HAS_NO_TYPED_COMPOSITION')
         for part in parts:

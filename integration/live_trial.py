@@ -44,6 +44,9 @@ def main():
                 "kind": "repository", "number": 0, "target": "local-trial:" + ("crash" if prior or label == "crash" else label),
                 "event_key": hashlib.sha256(raw + str(out).encode()).hexdigest(),
                 "event_name": "workflow_dispatch", "event_sha256": adapter.sha(raw),
+                "authority": {"schema": "pie-original-repo-authority-v0.1", "repository": "RKovaldins/PIE_CI",
+                              "repository_id": config["repository_id"], "branch": "main", "revision": "a" * 40,
+                              "source": "CONTROLLED_LOCAL_FIXTURE"},
                 "authorization": "CURRENT_GITHUB_WRITE_PERMISSION", "publish_authorized": False,
                 "prior_event_key": prior, "budget": {"seconds": 180, "model_tokens": 2048,
                                                        "tool_steps": 12, "candidates": 2}}, raw
@@ -64,6 +67,14 @@ def main():
     before = count_native()
     duplicate = execute("duplicate", req, raw)
     checks.append({"id": "duplicate_no_redispatch", "passed": duplicate["status"] == "DUPLICATE" and before == count_native()})
+    following, following_raw = request("continued")
+    continued = execute("continued", following, following_raw)
+    continued_native = controller.read(Path(config["journal_root"]) / following["event_key"] / "result.json")
+    review = controller.bound(continued_native["coupled_review"])
+    uptake = controller.bound(continued_native["method_uptake"])
+    checks.append({"id": "next_event_consumes_prior_successor_as_its_baseline",
+                   "passed": continued["status"] == "EXECUTED" and bool(uptake["prior_method_returns"])
+                             and all(v["disposition"] == "UNCHANGED" for v in review["seats"].values())})
     crash_binding = controller.read(binding_path)
     crash_binding["argv"].append("--fault-after-native")
     controller.new(out / "crash-binding.json", crash_binding)

@@ -1,0 +1,13 @@
+{
+  "kind": "reviewer",
+  "expected": {
+    "unchanged": true,
+    "improvement": true,
+    "regression": true,
+    "domain_mismatch": true,
+    "typed_values": true,
+    "missing_seat": true,
+    "forged_verdict": true,
+    "actual_output_controls_exit": true
+  }
+}

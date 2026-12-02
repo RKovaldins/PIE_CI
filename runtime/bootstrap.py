@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import shutil
 import stat
 import subprocess
 import sys
@@ -55,6 +56,39 @@ def stage(archive, expected, dest):
             raise ValueError(f"Incomplete release layout: {p}")
     return root
 
+def apply_source_overlay(root, overlay, parent_sha256):
+    """Apply checked repo sources to a fresh, hash-verified binary base."""
+    root, overlay = root.resolve(strict=True), overlay.resolve(strict=True)
+    manifest = json.loads((overlay / "OVERLAY_MANIFEST.json").read_text(encoding="utf-8"))
+    if manifest.get("schema") != "pie-ci-source-overlay-v0.1" or manifest.get("parent_archive_sha256") != parent_sha256:
+        raise ValueError("Source overlay does not bind this binary base")
+    sources, seen = [], set()
+    for row in manifest["files"]:
+        relative = PurePosixPath(row["path"])
+        source, target = (overlay / relative).resolve(strict=True), (root / relative).resolve()
+        key = row["path"].casefold()
+        if (relative.is_absolute() or ".." in relative.parts or key in seen or
+            not source.is_relative_to(overlay) or not target.is_relative_to(root) or digest(source) != row["sha256"]):
+            raise ValueError("Unbound source overlay member")
+        seen.add(key)
+        sources.append((source, target))
+    # Validate every input before changing the fresh staging tree.
+    old = root / "TRANSFER_MANIFEST.json"
+    if old.exists():
+        shutil.copy2(old, root / "BASE_TRANSFER_MANIFEST.json")
+    for source, target in sources:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+    shutil.copy2(overlay / "OVERLAY_MANIFEST.json", root / "OVERLAY_MANIFEST.json")
+    entries = [{"path":p.relative_to(root).as_posix(),"sha256":digest(p),"role":"materialized-base-plus-source-successor"}
+               for p in sorted(root.rglob("*")) if p.is_file() and p != old]
+    encoded = json.dumps(entries,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()
+    old.write_text(json.dumps({"schema":"pie-materialized-transfer-v0.1","files":entries,
+        "content_set_sha256":hashlib.sha256(encoded).hexdigest()},indent=2)+"\n",encoding="utf-8")
+    return {"overlay_manifest_sha256":digest(overlay / "OVERLAY_MANIFEST.json"),"members":len(sources),
+            "parent_archive_sha256":parent_sha256,"transfer_manifest_sha256":digest(old)}
+
+
 def run(argv, env, cwd, out):
     r = subprocess.run([str(x) for x in argv], cwd=cwd, env=env,
                        capture_output=True, text=True, encoding="utf-8",
@@ -79,6 +113,7 @@ def main(argv=None):
     p.add_argument("--backend-port", type=int)
     p.add_argument("--opencode-backend-port", type=int)
     p.add_argument("--serena-port", type=int)
+    p.add_argument("--source-overlay", type=Path, help="Checked successor sources; binary base stays explicitly hash-bound")
     a = p.parse_args(argv)
     dest = a.destination.resolve()
     receipts = a.receipt_dir.resolve()
@@ -109,6 +144,8 @@ def main(argv=None):
         root = stage(a.archive.resolve(strict=True), a.sha256, dest)
         result["distribution_root"] = str(root)
         result["actual_archive_sha256"] = digest(a.archive)
+        if a.source_overlay:
+            result["source_overlay"] = apply_source_overlay(root, a.source_overlay, result["actual_archive_sha256"])
         env = {k: v for k, v in os.environ.items()
                if not k.startswith(("PIE_", "PLUGIN_", "CODEX_", "OPENAI_"))
                and k not in {"GITHUB_TOKEN", "GH_TOKEN", "ACTIONS_RUNTIME_TOKEN",

@@ -13,8 +13,9 @@
     },
     {
       "path": ".github/PIE/adapter.py",
-      "sha256": "05cf06d0252bbcd908a5e24050a2ddbd9973a36ab62116711cba907c068d8fbf",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "61dce8f0d74adec2081a506c221c76e86afd3990dd7ebcf5c09fb6cf93b8cbcb",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "05cf06d0252bbcd908a5e24050a2ddbd9973a36ab62116711cba907c068d8fbf"
     },
     {
       "path": ".github/PIE/runtime-binding.example.json",
@@ -68,8 +69,9 @@
     },
     {
       "path": ".github/tests/fixtures/runtime_fixture.py",
-      "sha256": "a626fd983d8e66a8bba2c58e41e4531708105b5574790ad56b37e1293dc412fa",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "71372a3aa58cd48bdc956019f7bc77239e47af102122f980393e73b34fff05ee",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "a626fd983d8e66a8bba2c58e41e4531708105b5574790ad56b37e1293dc412fa"
     },
     {
       "path": ".github/tests/fixtures/schedule.json",
@@ -83,18 +85,21 @@
     },
     {
       "path": ".github/tests/test_adapter.py",
-      "sha256": "1f9b80fa1a343f39c0d175b1a3a1c0dec84076a30ff4009cbb2f6f1c1bf30feb",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "508bbc57e381d91072657c7ee3bf532aea179d5c26898fcfb0f334f50c31034f",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "1f9b80fa1a343f39c0d175b1a3a1c0dec84076a30ff4009cbb2f6f1c1bf30feb"
     },
     {
       "path": ".github/workflows/pie-ci.yml",
-      "sha256": "931a18821a41a53f767889baa416d2b2b0f3d33b526c1fc1cc0170d1520ff722",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "34273569c81d89ebd2a551964db128c290df740fe198d087eedc9218ba3334fc",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "931a18821a41a53f767889baa416d2b2b0f3d33b526c1fc1cc0170d1520ff722"
     },
     {
       "path": ".github/workflows/pie-orchestrate.yml",
-      "sha256": "d7f00ad00a4d563e3eb4e7a7061867fc3f5abe233f2c3c73b126d1f77088fe97",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "b7fafb50e69320923cecec4b3b25727386d373a9060eb04e1a71716b4b8fcd55",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "d7f00ad00a4d563e3eb4e7a7061867fc3f5abe233f2c3c73b126d1f77088fe97"
     },
     {
       "path": "generators/README.md",
@@ -108,8 +113,9 @@
     },
     {
       "path": "runtime/bootstrap.py",
-      "sha256": "db211802eb21b828c0d720bdeab1f971fb546ed1b03adef59c0947ee21232bd2",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "7b984978182cab097e777527dcb5ba83dd555a4c77a14ca608a5247e737b50ce",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "db211802eb21b828c0d720bdeab1f971fb546ed1b03adef59c0947ee21232bd2"
     },
     {
       "path": "runtime/relocation_smoke.py",
@@ -118,13 +124,15 @@
     },
     {
       "path": "runtime/runner.py",
-      "sha256": "79f6ea3a0168d84e04a0275259ca95961f3f859cdd48fd131e5340e304cfb9ee",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "065204c4230895706983123cb710a6cd9ab30b3a27dd6c23d4aa289f4ef191cf",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "79f6ea3a0168d84e04a0275259ca95961f3f859cdd48fd131e5340e304cfb9ee"
     },
     {
       "path": "runtime/test_runtime.py",
-      "sha256": "8aa7d69cf25bea80f7dc6ee2f183fba2d9499ec6e1627018815d834a09855493",
-      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+      "sha256": "8c3508214dd1a8e992ae3c2278592105e2ab8d2f3011b8bf41685b2383006b5e",
+      "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE",
+      "parent_sha256": "8aa7d69cf25bea80f7dc6ee2f183fba2d9499ec6e1627018815d834a09855493"
     },
     {
       "path": "verification/EVIDENCE.json",
@@ -150,6 +158,62 @@
       "path": "verification/verification_gate.py",
       "sha256": "d216784f373364a6a0154bffc3dea7eccfb99fe4a1d7909b5d3f2e9c9432f253",
       "origin": "BROWSER_STAGING_OR_INTEGRATION_SOURCE"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "4d3d725e8de5b0bf7371077fbc7c58249596777d119a47b55b99dda4bf5e0852",
+      "origin": "COUPLED_METHOD_SUCCESSOR",
+      "parent_sha256": "a7190ef78ce05d47ebc5d77b03775d2a67ca67f650a4bf7bcaecbe5a9768c00d"
+    },
+    {
+      "path": "integration/checks.py",
+      "sha256": "c69de96fbb09640eefbf3121f5ef1c897e1317244bb6837379feb3fcec8d776b",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "integration/prepare_case.py",
+      "sha256": "c86cc33f17385aebeba2d388e623939672461f34d14fb1445bbf2ecefbb3d778",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "integration/probe_coupled.py",
+      "sha256": "f4ed2877ccbfd1524d513c9c8fcfa964178b459617d149dbb8eaf995c3501726",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "integration/test_coupled.py",
+      "sha256": "fd65cdff69a9cfc7475e759e5d96461b93d7a920c14c0e73c5a6e2c68113f25e",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "runtime/coupled_review.py",
+      "sha256": "5ce33345a5143fa0ab1e9dcc27ac63ff000c2ddf7e605a725a4fb23d050244c9",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "runtime/repo_pile.py",
+      "sha256": "f6a9b75dc2228eb1d5b5a395ce3b6ec0e09cd8e5a1d7745bc7061afc518c52f1",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "runtime/COUPLED_RELEASE.json",
+      "sha256": "e92d42215fdeb37fa63abd37b354e71f525a40ab98eefd148b0aad84c1179907",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "skills/pie-methods/SKILL.md",
+      "sha256": "f500b373d1706d6e22e34b11fd0e8159fcb5d2b5fae16546fbfe2f8492e9fa5a",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "skills/pie-ci-methods/SKILL.md",
+      "sha256": "e5b80e57e5df5c271876095991b39cc1649b2f9128dfd8950cfa9a944aab3d61",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
+    },
+    {
+      "path": "skills/pie-ci-skills/SKILL.md",
+      "sha256": "fce5951570f33f0b5c36d30e54d00e0b83337ada87d85b3e16617c8ca47661ab",
+      "origin": "COUPLED_METHOD_SUCCESSOR"
     }
   ],
   "distribution_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
@@ -204,5 +268,18 @@
     }
   ],
   "external_binary_acquisition": "Use runtime/bootstrap.py with the complete pinned distribution archive.",
-  "source_attribution": "Original browser products remain unchanged; integration changes are separate successors."
+  "source_attribution": "Original browser products remain unchanged; integration changes are separate successors.",
+  "source_successor": {
+    "version": "2026.12.02-coupled-1",
+    "release": {
+      "path": "runtime/COUPLED_RELEASE.json",
+      "sha256": "e92d42215fdeb37fa63abd37b354e71f525a40ab98eefd148b0aad84c1179907"
+    },
+    "binary_base_role": "Pinned historical archive supplies eight unchanged external binary dependencies; current sources use the checked source overlay."
+  },
+  "source_overlay": {
+    "path": "runtime/distribution/OVERLAY_MANIFEST.json",
+    "sha256": "410a665def6081e6f6c20eda1971e4cc52915056cdc71ffd85482ca884b5a294",
+    "files": 1750
+  }
 }

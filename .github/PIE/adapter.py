@@ -132,6 +132,23 @@ class GitHub:
     def target(self, kind, number):
         return self.api(f"/repos/{self.repo}/{'pulls' if kind == 'pr' else 'issues'}/{number}")
 
+    def authority(self):
+        """Refresh the original source repository, not a contributor's fork."""
+        repository = self.api(f"/repos/{self.repo}")
+        original = repository.get("source") or repository.get("parent") if repository.get("fork") else repository
+        name = original.get("full_name", "")
+        require(bool(REPO.fullmatch(name)), "ORIGINAL_AUTHOR_REPOSITORY_UNBOUND")
+        if name != repository.get("full_name"):
+            original = self.api(f"/repos/{name}")
+        branch = original.get("default_branch", "")
+        require(bool(branch), "AUTHOR_BRANCH_UNBOUND")
+        head = self.api(f"/repos/{name}/git/ref/heads/{urllib.parse.quote(branch, safe='')}")
+        revision = (head.get("object") or {}).get("sha", "")
+        require(bool(SHA.fullmatch(revision)), "AUTHOR_CURRENT_HEAD_UNBOUND")
+        return {"schema": "pie-original-repo-authority-v0.1", "repository": name,
+                "repository_id": original["id"], "branch": branch, "revision": revision,
+                "source": "GITHUB_API_CURRENT_HEAD", "observed_at_unix": time.time()}
+
 
 def authorize_event(raw, ctx, github):
     """Normalize a GitHub-produced payload. Authorization is NOT inferred from author_association."""
@@ -205,8 +222,8 @@ def authorize_event(raw, ctx, github):
         raise Refusal("UNSUPPORTED_EVENT", "IGNORED")
     if operation == "dream":
         require(kind == "repository" and ctx.get("dream_enabled") is True, "DREAMING_DISABLED_OR_WRONG_TARGET", "DENIED")
-    elif operation == "run": require(kind == "issue", "RUN_REQUIRES_ISSUE", "DENIED")
-    elif operation == "review": require(kind == "pr", "REVIEW_REQUIRES_PR", "DENIED")
+    elif operation == "run": require(kind == "issue" or (name == "workflow_dispatch" and kind == "repository"), "RUN_REQUIRES_ISSUE", "DENIED")
+    elif operation == "review": require(kind == "pr" or (name == "workflow_dispatch" and kind == "repository"), "REVIEW_REQUIRES_PR", "DENIED")
     if operation in {"cancel", "recover"}:
         require(isinstance(prior, str) and bool(HEX.fullmatch(prior)), "EXACT_PRIOR_EVENT_KEY_REQUIRED", "DENIED")
     else: require(prior is None, "UNEXPECTED_PRIOR_EVENT_KEY", "DENIED")
@@ -244,14 +261,16 @@ def authorize_event(raw, ctx, github):
         "source": source_ref, "comment_body": comment.get("body") if name == "issue_comment" else None,
         "budget": budget, "authorization": "SCHEDULE_OPT_IN" if name == "schedule" else "CURRENT_GITHUB_WRITE_PERMISSION",
         "proposal_only": operation == "dream", "publish_authorized": False,
-        "untrusted_source_policy": "DATA_ONLY; isolated execution required; no host credential access"}
+        "untrusted_source_policy": "DATA_ONLY; isolated execution required; no host credential access",
+        "authority": github.authority()}
 
 
 def status_report(req, status, reason, **extra):
     require(status in STATUSES, "INVALID_STATUS")
     return {"schema": REPORT, "event_key": req["event_key"], "target": req["target"],
             "repository_id": req["repository_id"], "kind": req["kind"], "number": req["number"],
-            "operation": req["operation"], "status": status, "reason": reason, **extra}
+            "operation": req["operation"], "status": status, "reason": reason,
+            "authority": req.get("authority"), **extra}
 
 
 class Ledger:
@@ -436,6 +455,15 @@ def validate_runtime_result(req, native, roots):
 
 
 def validate_execution_receipt(req, native, roots):
+    if native.get("status") in {"EXECUTED", "RECOVERED_EXECUTED"}:
+        import importlib.util
+        path = Path(__file__).resolve().parents[2] / "runtime/coupled_review.py"
+        spec = importlib.util.spec_from_file_location("pie_adapter_coupled_review", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        receipt = json.loads(bound_ref(native.get("coupled_review"), roots))
+        require(module.closure_ready(receipt), "COUPLED_REVIEW_REQUIRED")
+        bound_ref(native.get("method_uptake"), roots)
     c = native.get("actual_consequence") or {}
     require(c.get("passed") is True and isinstance(c.get("executed_step_count"), int) and not isinstance(c.get("executed_step_count"), bool) and 0 < c["executed_step_count"] <= req["budget"]["tool_steps"] and bool(c.get("contract_identity")), "PASSED_EXECUTION_RECEIPT_REQUIRED")
     # Byte binding is not semantic certification; these receipts must come from the trusted runtime.
@@ -625,6 +653,13 @@ def main():
         kind, number = e["PIE_TARGET_KIND"], int(e["PIE_TARGET_NUMBER"])
         expected_target = f"{e['PIE_REPOSITORY_ID']}:{kind}:{number}"
         if report and (report.get("target") != expected_target or report.get("kind") != kind or report.get("number") != number): report = None
+        if report and report.get("status") in OK:
+            authority = report.get("authority") or {}
+            require(authority.get("source") == "GITHUB_API_CURRENT_HEAD", "PUBLICATION_AUTHORITY_NOT_CURRENT_API_OBSERVATION")
+            refreshed = GitHub(e.get("GH_TOKEN"), authority["repository"]).authority()
+            if any(authority.get(k) != refreshed.get(k) for k in ("repository_id", "repository", "branch", "revision")):
+                summary("PIE publication: REVALIDATION_REQUIRED / original author's repository advanced; prior experiment retained.")
+                return 1
         body = publication_body(report, key, job_result, repository, e["GITHUB_RUN_ID"])
         summary(body)
         if kind in {"issue", "pr"}: upsert_comment(GitHub(e.get("GH_TOKEN"), repository), number, key, body)

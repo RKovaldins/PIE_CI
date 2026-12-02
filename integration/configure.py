@@ -7,9 +7,12 @@ import sys
 from controller import new, ref
 
 
-def configure(field, plugin, python, host, repository_id, routes=()):
+def configure(field, plugin, python, host, repository_id, routes=(), coupled_case=None):
     repo = Path(__file__).resolve().parents[1]
     field, plugin, python = [Path(p).resolve(strict=True) for p in (field, plugin, python)]
+    if coupled_case is None:
+        raise ValueError("Bind the executed candidate/core/examiner comparison case")
+    coupled_case = Path(coupled_case).resolve(strict=True)
     host = Path(host).resolve()
     host.mkdir(parents=True, exist_ok=False)
     workspace = host / "WORKSPACE.json"
@@ -36,10 +39,13 @@ def configure(field, plugin, python, host, repository_id, routes=()):
             raise ValueError("Route must select run, review or dream")
         selected[name] = {"request_source": ref(Path(path).resolve(strict=True))}
     config = {"schema": "pie-ci-host-controller-v0.1", "repository_id": repository_id,
-              "project_id": "pie-dev-repo-v1", "session_id": "codex-local-runner-20261201",
+              "project_id": "pie-dev-repo-v1", "session_id": "pie-ci-host::" + host.name,
               "workspace_file": str(workspace), "plugin": str(plugin), "python": str(python),
               "runner_script": str(repo / "runtime/runner.py"), "journal_root": str(host / "journal"),
               "verification_root": str(host / "verification"),
+              "coupled_review_case": ref(coupled_case),
+              "method_state_root": str(host / "method-state"),
+              "pile_root": str(host / "authority-pile"),
               "lease_file": str(field / "PIE_v2.0/claims/OPENCODE_RUNTIME.json"),
               "checkout": str(repo), "routes": selected,
               "software_checks": {k: [str(python), "-m", "unittest", "discover", "-s", s, "-p", p, "-v"]
@@ -63,7 +69,8 @@ def configure(field, plugin, python, host, repository_id, routes=()):
                "argv": [str(python), str(repo / "integration/controller.py"), "--config", str(config_file),
                         "--request", "{request}", "--result", "{result}"],
                "sources": [ref(p) for p in [python, repo / "integration/controller.py",
-                                            repo / "runtime/runner.py", config_file]],
+                                            repo / "runtime/runner.py", repo / "runtime/coupled_review.py",
+                                            repo / "runtime/repo_pile.py", coupled_case, config_file]],
                "receipt_roots": [str(host), str(data)],
                "budget_caps": {"seconds": 600, "model_tokens": 2048, "tool_steps": 12, "candidates": 2},
                "allow_review_artifacts": False}
@@ -77,6 +84,7 @@ if __name__ == "__main__":
     for name in ("field", "plugin", "python", "host"):
         p.add_argument("--" + name, required=True, type=Path)
     p.add_argument("--repository-id", required=True, type=int)
+    p.add_argument("--coupled-case", required=True, type=Path)
     p.add_argument("--route", action="append", default=[])
     a = p.parse_args()
-    print(json.dumps(configure(a.field, a.plugin, a.python, a.host, a.repository_id, a.route), indent=2))
+    print(json.dumps(configure(a.field, a.plugin, a.python, a.host, a.repository_id, a.route, a.coupled_case), indent=2))

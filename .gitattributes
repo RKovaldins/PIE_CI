@@ -1,2 +1,5 @@
 # Preserve bytes used by source-bound manifests on Windows and Linux.
 * -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Preserve the independently pinned model's original bytes, including its EOF.
+runtime/distribution/plugin/runtime/PIE_v1.0/PIE_v2.0/piles/PIE_development_v0_1/builds/analytic_continuation_recovery_v0_1/affine_constraint_model.py whitespace=blank-at-eol,-blank-at-eof,space-before-tab,cr-at-eol

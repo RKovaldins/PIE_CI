@@ -37,6 +37,28 @@ def source_current(row: Mapping[str, Any], root: Path) -> bool:
         return False
 
 
+def runtime_contract_packets(context: Mapping[str, Any], *, root: Path) -> list[dict]:
+    """Read the compact packet reference, preserving explicit inline overrides."""
+    if "runtime_contracts" in context:
+        packets = context.get("runtime_contracts") or []
+    elif context.get("runtime_contracts_source"):
+        binding = context["runtime_contracts_source"]
+        if not source_current(binding, root):
+            raise ValueError("stale retained runtime contracts")
+        path = resolve_path(binding["path"], root)
+        if path.stat().st_size > 16 * 1024 * 1024:
+            raise ValueError("retained runtime contracts exceed their aperture")
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if record.get("schema") != "pie-retained-runtime-contracts-v0.1":
+            raise ValueError("invalid retained runtime contracts")
+        packets = record["packets"]
+    else:
+        packets = []
+    if not isinstance(packets, list) or len(packets) > 64 or not all(isinstance(p, dict) for p in packets):
+        raise ValueError("bind at most 64 typed runtime contracts")
+    return list(packets)
+
+
 def expression_valid(value: Any, variables: Mapping[str, str], depth: int = 0) -> bool:
     if depth > 32:
         return False

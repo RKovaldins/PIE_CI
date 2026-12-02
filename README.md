@@ -1,5 +1,16 @@
 # PIE_CI — PIE develops PIE
 
+The [coupled method](docs/PIE_CI_METHODS.md) now examines the repo candidate and
+the PIE machinery examining it together, including the review procedure itself.
+Its shared implementation is used by the plugin/backend and CI. Every seat has
+an executed change, no-change or open disposition before finite work can close.
+
+A repository pile is bound to the **original author's latest observed repository
+revision**. Tests, experiments, builds and PR preparation remain evidence under
+that authority. Publication refreshes the author head; changes require
+revalidation. [Methods](skills/pie-ci-methods/SKILL.md) and
+[host bindings](skills/pie-ci-skills/SKILL.md) give the operational paths.
+
 GitHub events become admitted undertakings. An exclusive durable claim binds each undertaking to a host-approved PIE operation. Actual returns are retained before a result is reported. A repeated event reuses its record; an interrupted event requires explicit recovery.
 
 The repository contains the PIE runtime source distribution, browser-built GitHub and verification adapters, a trusted controller, and a bounded dreaming-derived worker. Source ancestry and dependency boundaries are recorded in `SOURCE_ASSEMBLY.json`.
@@ -9,14 +20,21 @@ The repository contains the PIE runtime source distribution, browser-built GitHu
 Configure the receiver field and private host state explicitly:
 
 ```powershell
-python integration/configure.py --field YOUR_FIELD --plugin YOUR_PLUGIN --python YOUR_PIE_PYTHON --host YOUR_PRIVATE_HOST_DIRECTORY --repository-id YOUR_REPOSITORY_ID
+python integration/prepare_case.py --out YOUR_FRESH_CASE_DIRECTORY
+python integration/configure.py --field YOUR_FIELD --plugin YOUR_PLUGIN --python YOUR_PIE_PYTHON --host YOUR_PRIVATE_HOST_DIRECTORY --repository-id YOUR_REPOSITORY_ID --coupled-case YOUR_FRESH_CASE_DIRECTORY/CASE.json
 ```
 
 The command prints the exact `WORKSPACE.json`, runtime binding and ledger locations. Set the runner's `PIE_RUNTIME_CONFIG` and `PIE_LEDGER_ROOT` to those returned paths. The selected installation and receiver stay separate from a GitHub job's checkout.
 
 The default approved operation checks the assembled source bindings through PIE. `--route run=REQUEST.json`, `--route review=REQUEST.json`, and `--route dream=REQUEST.json` bind other complete native requests by their exact bytes. This retains the installed registry's full capability selection rather than translating GitHub prose into privileged commands.
 
-For a fresh installation, `runtime/bootstrap.py` verifies and configures the complete pinned distribution archive. `runtime/distribution/` contains its source and portable assets. Eight model/training binaries remain external; their exact archive members and the complete archive digest are listed in `SOURCE_ASSEMBLY.json`. The complete distribution is required for model-backed operation.
+For a fresh installation, use `runtime/bootstrap.py` with the complete pinned
+base archive and `--source-overlay runtime/distribution`. The overlay binds the
+current source successor to that exact archive, preserves its model binaries,
+and verifies the materialized transfer before configuration. Eight model/training
+binaries remain external; their archive members and the complete base digest
+are listed in `SOURCE_ASSEMBLY.json`. `OVERLAY_MANIFEST.json` binds the updated
+sources. Receiver paths, Python and service ports remain explicit inputs.
 
 ## GitHub paths
 

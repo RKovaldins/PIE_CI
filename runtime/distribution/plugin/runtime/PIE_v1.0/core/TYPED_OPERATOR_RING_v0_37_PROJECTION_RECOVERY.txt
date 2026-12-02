@@ -1,0 +1,53 @@
+TYPED_OPERATOR_RING_v0_37_PROJECTION_RECOVERY
+
+PARENT_CORE_VERSION: TYPED_OPERATOR_RING_v0_36_RECOVERABLE_UNDERSTANDING
+PARENT_CORE_SHA256: f0930d2364ef4c0da1a5b81c6d1d291066e0d7717a295a43dd47055a4b747515
+OPERATOR_PARENT: operators/pie_main_operator_v1_15.py :: PIEMainOperatorV25
+OPERATOR_PARENT_SHA256: f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e
+OPERATOR_BINDING: operators/pie_main_operator_v1_16.py :: PIEMainOperatorV26
+IMPLEMENTATION_BINDING: PIE_v2.0/Fin/pie_runtime/projection_recovery.py
+STATUS: DEVELOPMENT_CORE_IMPLEMENTATION; INSTALLED_PLUGIN_UPDATE_EXCLUDED
+
+CONTRIBUTION:
+  A core-owned, source-bound entry to existing recovery and construction.
+  No new mathematical primitive is asserted. Parent laws/methods are unchanged.
+
+ENTRY:
+  Recover the generator already operating from available projections:
+  other systems, theories and models. This implementation realizes the
+  declared finite rational-linear case. Projection relations and operation
+  families are bound model inputs; arbitrary semantic recovery remains open.
+
+ADMITTED INPUT:
+  An immutable case_source binds a JSON model_source and observation_sources.
+  The model declares a rational-linear carrier of dimension 1..8, dimensionless
+  coordinates, 1..8 queries and an explicit family of at most 8 action matrices.
+  Each observation is a byte-bound row/value return. NULL, missing and stale
+  bindings withhold construction. Source binding is not semantic certification.
+
+EXISTING MATHEMATICS (REUSED):
+  F = {g : for every observation i, pi_i(g) = y_i}.
+  R* = span{q A_w : q in Q, w in the admitted operation family}.
+  q = q_bar R and R A_a = A_bar_a R.
+  Recover task coordinates when the observed affine fibre fixes every row of R.
+  Reuse thought_gremlin.recovery_kernel and its independently pinned affine model.
+  Reuse quotient_domain.candidates and quotient_domain.hypothesis.
+
+CONSEQUENCES:
+  An inconsistent fibre carries its conflicting observation sources.
+  Insufficient observations return actual derived separating probes.
+  A sufficient frame yields the existing constructor's executable quotient source.
+  Unidentified source directions remain explicit even when the undertaking closes.
+  Changing the admitted operation family recomputes the frame and can reopen work.
+  Generated source and an actual external execution remain distinct returns.
+  Refinement consumes actual continuation returns under the unchanged v0.36 laws.
+
+RECOVERY:
+  Drop the projection_recovery entry to recover PIEMainOperatorV25 unchanged.
+  Recovered laws and previously available local constructor behavior add no new
+  core mathematics. The implemented addition is their typed core-owner connection.
+
+VERIFICATION:
+  PIE_v2.0/piles/PIE_methods/actual_core_comparison_20261202/
+  Preserve parent-composition parity, binding controls, generated-program returns
+  and unresolved semantic/general-domain obligations. Plugin deployment is later.

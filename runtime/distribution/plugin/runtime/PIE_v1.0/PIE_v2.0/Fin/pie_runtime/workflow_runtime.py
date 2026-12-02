@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 
 from .runtime_contracts import (content_digest, file_digest, json_pointer,
-                                resolve_path, source_current, contract_residue)
+                                resolve_path, source_current, contract_residue, runtime_contract_packets)
 
 RUNTIME_ROOT = Path(__file__).resolve().parents[3]
 
@@ -92,7 +92,7 @@ def construction_context(context, *, root):
     # Existing source-bound aliases remain compatible, not proof of equality.
     if not binding["construction"].get("identity"):
         binding["construction"]["identity"] = _checked_construction_coordinate(binding)
-    parts = {part["identity"]: part for part in context.get("runtime_contracts") or []}
+    parts = {part["identity"]: part for part in runtime_contract_packets(context,root=root)}
     for part in binding["runtime_contracts"]:
         if part["identity"] in parts and parts[part["identity"]] != part:
             raise ValueError("construction_source conflicts with supplied component")

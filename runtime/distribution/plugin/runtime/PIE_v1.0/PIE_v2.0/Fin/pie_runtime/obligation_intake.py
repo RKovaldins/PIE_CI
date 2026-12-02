@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any, Mapping
 from .runtime_contracts import (CONTRACT_SCHEMA, content_digest, expression_valid,
                                 file_digest, json_pointer, resolve_path, source_current,
-                                source_chart, transport_chart)
+                                source_chart, transport_chart, runtime_contract_packets)
 from .modular_operations import recover_operation, operation_schema, compile_composition, declarations
 
 SCHEMA = "pie-obligation-intake-schema-v0.1"
@@ -303,20 +303,27 @@ def compile_intake(question: str, context: Mapping[str, Any], scope: str, *, roo
                       "consequence": capability["consequence"], "mechanism": {"steps": [step], "interfaces": []},
                       "trace": {"construction": ["source-bound schema -> universal translation -> typed demand -> existing capability"],
                                 "premises": formal}, "readout": capability["readout"], "residue": []}
-            compiled["runtime_contracts"] = list(context.get("runtime_contracts") or []) + [packet]
+            compiled["runtime_contracts"] = runtime_contract_packets(context, root=root) + [packet]
             request["alternative_ids"] = [identity]
             request["coverage"] = {"complete": True, "boundary": "only this declared existing capability; not all PIE tools", "source": schema_ref}
         elif selected.get("operation_declaration"):
             parts, construction = compile_composition(selected, request, input_ref, schema_ref, translator_ref, values=values, root=root)
-            compiled["runtime_contracts"] = list(context.get("runtime_contracts") or []) + parts
+            compiled["runtime_contracts"] = runtime_contract_packets(context, root=root) + parts
             compiled["construction"] = construction
-            compiled["operation_declaration"] = selected["operation_declaration"]
+            compiled.pop("operation_declaration", None)
+            compiled["operation_declaration_source"] = persist({
+                "schema": "pie-retained-operation-declaration-v0.1",
+                "declaration": selected["operation_declaration"]}, storage / "declarations")
             compiled["operation_values"] = values
             request["alternative_ids"] = [construction["identity"]]
             request["coverage"] = {"complete": True, "boundary": "only the explicitly requested source-declared composition; not all owner laws", "source": schema_ref}
         else:
             request["alternative_ids"] = list(selected.get("alternative_ids") or [])
             request["coverage"] = dict(selected.get("coverage") or {"complete": False, "boundary": "unclosed external-schema fiber", "source": schema_ref})
+        if "runtime_contracts" in compiled and selected.get("operation_declaration"):
+            compiled["runtime_contracts_source"] = persist({
+                "schema": "pie-retained-runtime-contracts-v0.1",
+                "packets": compiled.pop("runtime_contracts")}, storage / "contracts")
         compiled["derive_on_miss"] = context.get("derive_on_miss", True)
         face = {"status": "COMPILED", "schema_id": selected["identity"], "schema_source": schema_ref,
                 "pressure_source":pressure_ref,

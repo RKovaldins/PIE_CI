@@ -1,0 +1,8 @@
+{
+  "kind": "operator",
+  "expected": {
+    "coupled_entry": true,
+    "projection_entry_retained": true,
+    "inherited_mathematics": true
+  }
+}
