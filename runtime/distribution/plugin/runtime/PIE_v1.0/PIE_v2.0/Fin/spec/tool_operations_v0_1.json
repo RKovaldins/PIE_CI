@@ -357039,9 +357039,9 @@
                   "actor"
                 ],
                 "properties": {
-                  "action": {},
                   "actionable_surface": {},
-                  "actor": {}
+                  "actor": {},
+                  "action": {}
                 },
                 "additionalProperties": false
               },

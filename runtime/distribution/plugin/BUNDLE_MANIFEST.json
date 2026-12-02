@@ -1,5 +1,5 @@
 {
-  "content_set_sha256": "d5a4fa8fdd354b7c2701aba1c7d553a82df4dc978f1243c189c6e9aca4f7d4f5",
+  "content_set_sha256": "3c594710efa5e3278adc11d8a1e2204ef05dfb224558f11de29e6b2ac9b28856",
   "coupled_release": {
     "core": "TYPED_OPERATOR_RING_v0_38_COUPLED_REVIEW",
     "new_mathematical_laws": 0,
@@ -1300,7 +1300,7 @@
       "coupled_release": "2026.12.02-coupled-1",
       "path": "runtime/PIE_v1.0/PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
       "role": "all_tool_rebinding-runtime-closure",
-      "sha256": "45dce92969e3c2e5cadef8a38ef2fd7bd0264a5e2af1569bda46a6bb25d513e2"
+      "sha256": "46aed9460101d045a8f47f9c10632e78cd99095fe583381f060691bc269fafdf"
     },
     {
       "path": "runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_calibration_v0_1.py",
@@ -7675,7 +7675,7 @@
     {
       "path": "runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/source_admission.py",
       "role": "registered-tool-source-closure",
-      "sha256": "c0105e8e5e7052fb6adc2c1e777b2540f020bff00046cbf9de5250b41f26fca6"
+      "sha256": "a08fad976eea352fe41c7591a09fa5257465490f9b5409a88603911ea47218ad"
     },
     {
       "path": "runtime/PIE_v1.0/tools/PIE_colloseum_certify_thelean.py",

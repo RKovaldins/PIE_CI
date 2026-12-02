@@ -2,189 +2,679 @@
   "schema": "pie-additional-tool-sources-v0.1",
   "files": [
     {
+      "path": "operators/pie_main_operator_v1_0.py",
+      "sha256": "847ecbcf40ad3d89e72f1e16e7f8f723955ba17df32e615c207645aba52d60ae",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_1.py",
+      "sha256": "510d11dbb14cbebfe9923699ac65bc67ba24b6b6c22a2c378ad1b93dc8864b8b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_10.py",
+      "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_11.py",
+      "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_12.py",
+      "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_13.py",
+      "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_14.py",
+      "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_15.py",
+      "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_16.py",
+      "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_17.py",
+      "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_2.py",
+      "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_3.py",
+      "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_4.py",
+      "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_5.py",
+      "sha256": "3adc43b7c0e863debfaf048ef22d50cab2fca773d6f2d8459e69fb812d62bfbd",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_6.py",
+      "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_7.py",
+      "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_8.py",
+      "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "operators/pie_main_operator_v1_9.py",
+      "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/pie_active_instantiation_common_v0_1.py",
+      "sha256": "d4502dc176b4e9675891a43806d696a2e0d467aa1c5ba51e667061d02d565c66",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/proposed_orchestrator/orchestrator.py",
+      "sha256": "9db312d140615f7d488d5acbfb5c6ecb401cf4fa992d245cbf1cfbf91a8b8d33",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/proposed_orchestrator/tasks/seed.py",
+      "sha256": "203cd0f77a9efb711aec0d8050eac42016ddb2423d8b7b444ec22b0b78a0a726",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/proposed_orchestrator/tests/test_orchestrator_basic.py",
+      "sha256": "d37990c8c09e7f480d51ba136377ad973a585e63c716f96c6da0ca28ada666c5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_aperture_interface_core_promotion_v0_1.py",
+      "sha256": "dd21c51a5b788804327044936651c8048270e47689f49bec0d12ceee20a68d4c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_aperture_interface_core_update_sequence_v0_1.py",
+      "sha256": "ef7dd164e04cf1ad028061f3fc60c3a403368d73d16ac797ce9a33e4e39e33c7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_conjugate_operational_lanes_core_update_sequence_v0_1.py",
+      "sha256": "50bb49f486997cde830a676e2396e403e52e6f6060c2f057d9f37fb77c6b8355",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_core_update_sequence_v0_1.py",
+      "sha256": "2565838e919675fa2578d9b6c92ee671142b2890e93b903719143966a40e80d0",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_counterfactual_authority_core_update_sequence_v0_1.py",
+      "sha256": "2b7eb64eec2cc5dc4f252b81212d6990e28c830d7ad930cdf857712393b59466",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_epoch_13_live_state_ancestry_audit_v0_1.py",
+      "sha256": "3f8542bec10acaf29643724c7befededb0319be1cbcc73d70a9becb83dbd8add",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_honest_self_improvement_harness_v0_1.py",
+      "sha256": "ff02067220cc88a6d214baf1827cac28b415d026cf0bdfd0562e0ab5d730e629",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_operational_demand_translation_v0_1.py",
+      "sha256": "9814bbaf9750a36cf661e9efbb8022da305c942d0c722a46e18f6ced8ee544c2",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_active_instantiation_v0_1.py",
+      "sha256": "31e351d3a430054338f838459fd70de9c8b8bdd6713046e95fb13d0a320f6497",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_actuation_bridge_v0_1.py",
+      "sha256": "795793c75e2353973791309e5fc601039f3dafa1a82f5ea2ead80abfe460afc9",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_answer_selector_v0_1.py",
+      "sha256": "54432be5051dff229079d649b3c52091876593fad57c2b88c695efb856658c56",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_aperture_state_v0_1.py",
+      "sha256": "0ce8802e7446a49051a9f61adf2c7908395695073915ad44a47b23f5ed27d1e5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_chat_coherence_audit_v0_1.py",
+      "sha256": "6452425daa3583575c1a170e80690e76d3c376c23f58f672ed76b36b8c8e0d1f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_curvature_field_v0_1.py",
+      "sha256": "ccd77d810afacc5f8c227e59c72d23d95d7686da0be4f19f4c7cc16ccf67d96b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_curvature_memory_phase_4_proof_v0_1.py",
+      "sha256": "94f4edf92fa9cc23e0d699616df8bd0e67e4441d8a9d8199a6a5c6aa61d7f6dc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_curvature_memory_v0_1.py",
+      "sha256": "0f1e32dfc843bfc29ae8af616444fcc708d65b784f7c1d631319b9e18d6fc2b8",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_dual_lane_pre_reply_cycle_v0_1.py",
+      "sha256": "64ad0e98178d605bfec8245e4e0174801dfafa83c91729744d3fbf6f91bc1dec",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_dual_lane_system_perturbation_v0_1.py",
+      "sha256": "78f59a75351363c0595c96b3a550e4045e5cf7c0fa4a06450002a05d74019728",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_live_shadow_orchestration_v0_1.py",
+      "sha256": "661106aa8eac268c693cd11d84d608728251af9dcb68d04cb1633e01c5208e8b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_lossless_derivation_trace_audit_v0_1.py",
+      "sha256": "6c45fe8d5d5b232b7161f72906921bbcef223b409700049322843158caec41aa",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_lossless_derivation_trace_v0_1.py",
+      "sha256": "9faf787df6f2ed98105ca1382e558d738724ec9e0cfb9861f68c193def4bf1b2",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_necessary_expansion_v0_1.py",
+      "sha256": "964e3af2c96d6e7e3378f26e071137d74480e6a6681a9028761f01a5ef0ec6f4",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_request_aperture_v0_1.py",
+      "sha256": "61c1aabbd8d3bee53c4789b0325cc873f2b154bac4fd7676af689d79471fd547",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_self_sort_v0_1.py",
+      "sha256": "4e504a37b509fb034ec7fd2ce0fd8452d62a7374b9112f544f546d8ff1d0d5b9",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_self_sort_v0_2.py",
+      "sha256": "b7c888c836e16bf63c2cc397d70db1ffec1dbead15ca5520162b1c55f64967e6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_self_sort_v0_3.py",
+      "sha256": "e9d0ea969a3a1a3c56c0fcad32f63d6ea5331d7002491b9b90259fdb8efb7d0f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_self_sort_v0_4.py",
+      "sha256": "30d923e7a7f905c361253e7ca9587b5d3a1b25c41d8b4776586cc71526ff1338",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_self_sort_v0_5.py",
+      "sha256": "48085641c7471e13007fada403365fde88ad540e65007d844a2beb9a0d1685f7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_three_state_runtime_v0_1.py",
+      "sha256": "a4038bfa879c4924c7eeea402331490ab11cda800784d1bfb348b8c033cd65fc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_pie_world_carrier_v0_1.py",
+      "sha256": "22781093c7e76a777e8f20b75852d51d4fe6df2456503d2ad98e884444e9aab3",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_ratio_construendi_core_update_sequence_v0_1.py",
+      "sha256": "69449da834e01fa22926d700134d8a253badbcc5e4f3a6c58c45cb7687eafcdf",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_self_projection_primitive_core_update_sequence_v0_1.py",
+      "sha256": "6bc3c4b42d5a7874ed0e0fab6186ce6973981c93f1bcd6c7c4d7682e7893a338",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_tamagotchi_chat_loop_v0_1.py",
+      "sha256": "4289aab6aadbf13c0877e114bc34b08278e53bd87538feb14d2834d8bf0214dc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_ten_body_return_core_update_sequence_v0_1.py",
+      "sha256": "b2dc3e3cfbf730b403308986379b09bc94822f6dfe8886bcdc8ac603207dad60",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "orchestrator/run_triad_tensor_compiler_v0_1.py",
+      "sha256": "ad0e0ed87f0da5e204a972db5819ff5a1a8e5642d6305149e4d0c50ad5521fde",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
       "path": "PIE_v2.0/piles/cognition_claim_certification_v0_1/verification_sources/rh_comparator.json",
       "sha256": "8ea890e6ccda9cf3983ada343af18a41d12542036875a3936e7925ed5b1582ff",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/common.py",
       "sha256": "2f67a4ffd4d9970e8cf029914c38bb2d118a8e5472283fe4ae70b3d3d274af76",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/dependency_receipts.py",
       "sha256": "01bc57fa4b7d367133efd23984fa4638a68839fd772b517f49657aaeb9426f42",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/diagnostics.py",
       "sha256": "ecc4273e257c64dded05ea91e1975e3e12565817f97df69a38245c5c86ecdf5d",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/lean_certify.py",
       "sha256": "bddd084bc2871e67e8ff019df9dd3f1e089d99ffd52916c68d6eb74ea139d47d",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/manuscript_adapter.py",
       "sha256": "afb249abf5db02b27f19e5c5d90682c187dff0928d7ffc961fbbf3fb56aab739",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/math_code.py",
       "sha256": "d4094905e3e8ff9bc758eb5486abfc13242ab5bed2a3929fc8fc8cb3e65fb117",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/recovery.py",
       "sha256": "8bbeee0cc91a7cceabab2fcc5e4ee0f39c805b86bd727a225b904384de7d1798",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/resume_polish.py",
       "sha256": "1ee879f2d214c0df406f788c05b66e2466435ffeb359de4a0ff812ea3ff395fd",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/test_paragraph_contract.py",
       "sha256": "545b9fe647c1de496deb45bee8680de408156510c30344cb3e48f8f1b834fd0d",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/write_sublime.py",
       "sha256": "8749cdd01ae53bca95d9c61a3484073f4a9531d6d569436ed1ad02adb37f1a50",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/contracts.py",
       "sha256": "b53ab19a7f01999885993ec0fd34eb2d4e29a39e7ce435b1eeee072f76bc762e",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/math_codegen.py",
       "sha256": "46e693f2d42145d96ca959a1b7db78560343f0c43e9480892735fc39857f8152",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prepare_verification.py",
       "sha256": "de01bee41e6b45881750baac28da551ffedf1a0eb9b6091e560c57cf32c50bc9",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prose_assessment.py",
       "sha256": "028963a8dbfd7b99eb0e7f22483d0f34cbd0958a7e66131fef9b82fb163ae183",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/prose_receiver.py",
       "sha256": "19023c0a3db31deec37b22f00c931b76ac4cb92a4acd7febc79bf613fda5130b",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/run_trials.py",
       "sha256": "59dcffdd39cbe055f76db3f69a1415bffedd45cdc3f7530bdd8e5e181b9648df",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/tool_gateway.py",
       "sha256": "f190bc99444bb66d0920dec0afdec777081d785df7e1dfe2c4b8333ce3812f4f",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/piles/sublime_mechanism_tools_v0_1/writing.py",
       "sha256": "6290f1e0f25c04cc8f2dd51e0a1102a79a952206c1017eebaec9743132c6ce85",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/analytical_virtual_system_runtime_v0_1.py",
+      "sha256": "cc3589fd67600afe7db0565e96fddd9a0d9b36da53e72b5b1f08f93a18180808",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/audit_verification_path_v0_1.py",
+      "sha256": "dcab9a1cac2811f0b14169ad329eb5e22d590eb63f77b33c2984f0f13b625fa5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/bind_backward_symbolic_synthesis_v0_1.py",
+      "sha256": "09d0f75d4d1fe0dfb5fac6f03a2c6877fecfa3585b58f3d5d91c5af15ed13f6a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_constraint_pile_workspace_v0_1.py",
+      "sha256": "6a3839181d107f67506143a7611807f8a93c0e1f8343432dd579fe8960e82d43",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_em_gravity_scaling_coupling_pile_v0_1.py",
+      "sha256": "01c3722611f4966af67fd65d38f28344c29a54a785578e46a1055c92cfd87310",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_foreign_pile_v0_1.py",
+      "sha256": "382310fea15ecf8a1ebfd4f36412ee9ac37cd8e5697a71afe57ebecfbaffa88f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_language_document_update_archive_v0_1.py",
+      "sha256": "c9909e02fd965aa08801aafc344cd4285af884101cd1f0a50e793b0608b0bbbb",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_language_index_v0_1.py",
+      "sha256": "3112f759194a93d726f2a19c4df263a6f46973a5efda781a6b81d305032e52b6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_millennium_problems_pile_v0_1.py",
+      "sha256": "9fe994f6cfc7689eaacef72535d75cb73ae71642feef32fc11dc5e5f83fc1505",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/build_observer_mechanisms_examples_v0_1.py",
       "sha256": "6814bb27d2ad386b2cee3987930956bf195c348ba214e4f41ace62ff0e1d9ea8",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_pie_v2_workspace_v0_1.py",
+      "sha256": "68b64822f70749a8ad119166612f2aae93ba3ae44db7dec946c64ea5ff8a647e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_primes_riemann_hypothesis_pile_v0_1.py",
+      "sha256": "c16980bdc65ec5dc9dd4624195a44ba1867498942131d6eeffce64b6c619c0a8",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/build_primes_riemann_hypothesis_solution_v0_1.py",
+      "sha256": "c03ec21d1b832316a3add27b7d58f5981ecbbe2d0789a54ee3041efeabbb1399",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/build_research_discovery_example_v0_1.py",
       "sha256": "1c26b5bae28455e7b11ee1ef1ae6cb154d0aa8f52eaddf8ca1a99907b985443f",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/build_response_producer_case_v0_1.py",
       "sha256": "421ef5b1e8dfd8b2bf99b7850e20e37d2f74f3cf5b9c2c1cbbcf544a30005eb2",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/build_response_selection_cases_v0_1.py",
       "sha256": "a935be75b0b75dd5874d2b11ef9e85814f39ff07a00b8203ee4d57048d1f1276",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/compile_recovery_library_v0_1.py",
+      "sha256": "46b1c1a484a1abd07009523a58c1d0f670a1590df578ea3bf3b4e0b9bcf766ca",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/compile_sweep_transport_core_update_v0_1.py",
+      "sha256": "d8bc6bb3befdbe0110d641ea874e634dea0ed1dea8ecdf080fdbe01ec7e8b7b7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/construct_forced_generator_g_v0_1.py",
+      "sha256": "8cc72eb7cd0f60235820a99023e37de451ae8ab7a1155074e1aae9f18e5ddd63",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/dummy.py",
+      "sha256": "6bf08b60241823ab566bf7b9a05d861ff2d8ce2469b1b329d43ea15da55c4c11",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/ems_inspect.py",
       "sha256": "a3c7e00c7dec23505e58a364e890c8d21a71dcb523a5577d1f0d0e2f07dcafcd",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/ems_patch_inventory_keys.py",
       "sha256": "7ebf7ddf803d87dd18618302dcd05b48bf435b3b083f846a7b53a462d7d7eb19",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/ems_patch_keys.py",
       "sha256": "493cc31e5d92789ddcb58bebea38f1e8acf35e894a26ac26f51823da9f4a445a",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/fivew_to_cbrn1/convert.py",
       "sha256": "5ce73b20b083fdb03e2b0710c534806f28c6fc088537330c9e820053fdf8272d",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/fivew_to_cbrn1/test_convert.py",
       "sha256": "2d3f1476ff58e3822a7c05f502f95866f5b0318320a4062caf25fb872b738ee4",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/fivew_to_cbrn1/test_raw_message.py",
       "sha256": "ad0f9c78bf6beb902389dd5fc21f3628fb5fb5c9a77bc8720e50e12a98a74bfb",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_calibration_update_v0_1.py",
       "sha256": "d9ea96ea366820dd5325a6c99055d91ce0d0004d6c8f3f1b02d9b619c30000f2",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_construction_preparation_update_v0_1.py",
       "sha256": "0d8c490571ed37588bbadf200b59f17f0cb9572fa5637c94b5779e57cfea5159",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_language_document_update_v0_1.py",
+      "sha256": "cee1c1dd722142a071303ca9f5018ff5fe7558690c447b97f7d1eb6d1c18642c",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_manuscript_path_v0_1.py",
       "sha256": "6097c708cf5847f817a21878a4f005cb5c6349b7651f0bdc55888171899570e1",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_null_discovery_skill_v0_1.py",
       "sha256": "09d4589719b38419931d02bded342b6c7f289f346e9dc6399cd237a93905e588",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_observer_mechanisms_update_v0_1.py",
       "sha256": "75f814975cf83a3ba5ade1143403bc4da6a52522a031128ceef5585dccded5a5",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_plugin_verification_correction_v0_1.py",
+      "sha256": "6d0cf783d618b28c37240d4ca8a7b034a898f3621151da3a7d360337a996c00a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_recovery_library_v0_1.py",
+      "sha256": "4ceec4d246b7c2a685a5f991ba7279d82381ea7c0e286079c37fdf4c6c0038c2",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_research_discovery_update_v0_1.py",
       "sha256": "031a6d0aaee6ca7d744ad703bde999b97def1f7f50160b9a25fcd36a9f8a5bb0",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_response_producer_update_v0_1.py",
       "sha256": "c337da03fea8dc42a5b7226d51c1e179cbb3ccc7f14902e1a348bfdd91f08001",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/install_response_selection_update_v0_1.py",
       "sha256": "3109980d6c1b25e758e0780d248b7cde96246e22693f2e3dd09278df25c053b6",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/install_verification_path_v0_1.py",
+      "sha256": "7a79e347e8a2f7ccede3960bf12c27480a1812c62983c6d6694187b04fd944ba",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/materialize_architecture_pile_v0_1.py",
+      "sha256": "34286561025f21d34693e8068fc3770f0fe8c3b1748733508fb277549478e645",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/materialize_native_pile_packet_v0_1.py",
+      "sha256": "e8ea70ca5a7a6c11fa955c4f2a9de00380b10c7601019f05a70ce247119a272c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/materialize_plugin_reverification_v0_1.py",
+      "sha256": "7fa6b9797e821fce8f495d46e68b2f18235f590910107f0df6ebb8890e921202",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/materialize_verification_pilot_v0_1.py",
+      "sha256": "826456e1371ab6bc41fa57b1dc700e76f351808aef41c6bcf3d247301cd4b5a8",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/pie_language_index_v0_1.py",
+      "sha256": "4dd0e79a6ec890e7bb395ba94c20a2942f3c282dce661fcc89410b9f4404f2b8",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/probe_language_document_mcp_v0_1.py",
+      "sha256": "371dd04fe3b5432bf790eec4bfaec0246df90486af851b8b34de4ddc5bd50659",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/render_pie_entire_system_dag_v0_1.py",
+      "sha256": "9111463c26e727d8ace4974daa90e1500604cfc3b4129b2f97e00126c2859d30",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_analytical_virtual_system_compiler_v0_1.py",
+      "sha256": "058b8e577b8719cac2de6725c35817846b0f453c2fbe1f9ef5112d21c9a07f3f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_backward_symbolic_synthesis_v0_1.py",
+      "sha256": "69c3522abc57567e21f728e223d76a1e0a3b922ac408eb67017e2b2c7fef852d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_cokernel_return_morphism_v0_1.py",
+      "sha256": "51fde1cc58df12226c577039837da7438bba8e948ef3d93257456136c5924d31",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_constraint_pile_factory_v0_1.py",
+      "sha256": "aa0d6d39c60c69a3f51aa37659b3882a658c823dbb0815d284800b7c6861670d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_coupled_review_v0_1.py",
+      "sha256": "97290e0eae845b88f96a3ed8a6d1556b3c221a6a838887fc1c52ebee4f6a8af9",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_em_gravity_scaling_coupling_experiment_v0_1.py",
+      "sha256": "970a331384a60521da86bd9a1e326d521bcdc3e977f1e475da07a9f7f732f7f0",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_foreign_pile_scaffold_v0_1.py",
+      "sha256": "3198668486cd6ae4cbe8062e0f59d12d397d94e20ca4e17de942ff125fcf44b0",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_moving_world_claim_audit_v0_1.py",
+      "sha256": "f562d9dea1366972b5bebc8cab3ea40675db472038a553e1b1d12eb7f0010501",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_observer_orbit_invariant_audit_v0_1.py",
+      "sha256": "b324ffb5e41c5048a42d9ead357eef5fb6ddcb42d4746260a22a81b7ddd0332d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_pie_universal_translation_v0_1.py",
+      "sha256": "2661878d5352119dd0932a0abe13fac98570f27c195aac60b2b6a181346be7af",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_projective_genesis_cascade_v0_1.py",
+      "sha256": "70b9ab5b8565774b8dd4017da62edb70f2d18f572e78a56280dc5b17d15683f3",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_proof_v0_1.py",
+      "sha256": "2af4b3b915b2905d56afdac7e0392bb998b83f72ef4067ccf7a28e771b3fabfb",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_runtime_construction_audit_bridge_v0_1.py",
+      "sha256": "c343a17d8357d8e5d27ddc00f800ecbaf284d7499cce2c15b5dfe5010a4ec559",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_shell_fermi_quotient_audit_v0_1.py",
+      "sha256": "643fb112e167de526f7a4dfc9029735c71153362cccb05fe703bace9473b20a9",
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "PIE_v2.0/tools/run_source_admission_v0_1.py",
@@ -192,29 +682,659 @@
       "source": "development-tool-source"
     },
     {
+      "path": "PIE_v2.0/tools/run_sweep_lcdm_readout_v0_1.py",
+      "sha256": "a3b0214d6171d67dd65968ba4f339e1cc07fa3682587bd981fd54a6f59daa142",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_sweep_numeric_residue_audit_v0_1.py",
+      "sha256": "21dd5ab708c969a8c2aaca27283a5c8b527de5ee8a9db3b85d21663be0c3763c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_sweep_transport_operator_sequence_v0_1.py",
+      "sha256": "3f62530f027ad08d53108a86682db5f5dbb3938c145db04dec01555d1516614b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/run_world_secant_collision_proof_v0_1.py",
+      "sha256": "2e093a67df466e610127eee5680824d8a438f752d59140519923f61d47cb7042",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/test.py",
+      "sha256": "6bf08b60241823ab566bf7b9a05d861ff2d8ce2469b1b329d43ea15da55c4c11",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "PIE_v2.0/tools/validate_pie_v2_workspace_v0_1.py",
+      "sha256": "44338d071fa921b33763b5b753850b0e52b191f640fd3789a1ee9569091d45fc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_conjugate_operational_lanes_core_update_package_v0_1.py",
+      "sha256": "e300819119a937b4202587ddf085694cb3ebef26610ff38cea8b9417869e1201",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_counterfactual_authority_core_update_package_v0_1.py",
+      "sha256": "6cc5f60993310cc9f7a9628031f653ed62cecffeb1dba10ea8966cf8c4a902dc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_description_action_law_core_update_package_v0_1.py",
+      "sha256": "d3f5ec48020637d56fdb0f21f65565c12a347efb302a7d20453ad820e8f00b35",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_ratio_construendi_core_update_package_v0_1.py",
+      "sha256": "d7096d90c3e1ea2f8a7886ed099eb2358f9a6ef66050626a153f87e24cbf4176",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_readability_core_update_package_v0_1.py",
+      "sha256": "496d6237d6f3860e8ddadf40edc0da79d408f4cf3996bbe32c7b2d3eb677e428",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_same_same_space_core_update_package_v0_1.py",
+      "sha256": "74bbfca70dd11850a17086d65420de9bef3e3774c08b4731ba77f074f94f7449",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_self_projection_primitive_core_update_package_v0_1.py",
+      "sha256": "c14e0901aa53a67686ea4173adfdaafcc785e0f1fe2315645e3973f551a5afea",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_ten_body_return_core_update_package_v0_1.py",
+      "sha256": "2500410b8b1dcc20005cf370b7c1d12cc4339cb71d65cf4de953ac6a9cbdccac",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_update_law_candidate_packet_v0_1.py",
+      "sha256": "4e544e57b0575f3b24d08203b5c65ea49a46f5bb9a41035dacc8864d7c2a2219",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/compile_warp_stack_memory_core_update_package_v0_1.py",
+      "sha256": "52a952bb3ca60abb6717c2456c868e29536f5f177e678dc4c4f21baecbadf28c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/cycle_11_self_diagnostic_closure_check_v0_1.py",
+      "sha256": "a84a0871cdbf834223d7236b13e24d884266229a3bfbd789319739ef43811860",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/EITHER BULLSHIT OR PROVENENCErun_operator_derivation_primitive_generation_v0_1.py",
+      "sha256": "2cc4a84981b984223b3abbca91b56f9dd2df47019432912b6b7c3dd5d1a8f030",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
       "path": "tools/PIE_colloseum_certify_thelean.py",
       "sha256": "0e94d86a2e4b1a7f6569fb6bd7479bc8adab5c2826ffe570e3d1c672c82cca21",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "tools/PIE_math_code.py",
       "sha256": "a8b30ac9f7e74c9ad168ded1dae8d7991edb95dfa911b5290d9fd159322311e8",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "tools/PIE_math_code_score.py",
       "sha256": "52f37c453e978cfad401b557f83492db1f5141f14fe719440b60b2cfbdfa83d6",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "tools/PIE_write_sublime.py",
       "sha256": "bba27f714e79e86be4b2d3c460b3dfe9bd80be9396211099ab1772946a187a30",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
     },
     {
       "path": "tools/PIE_write_sublime_score.py",
       "sha256": "20d3e86a1539595dffa6cb8d9165738bbcd4e8edf4989feeec9832574cb20285",
-      "source": "development-tool-source"
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_1.py",
+      "sha256": "657e932cb5558d9184855d80e1bd4220a7280bcc2f238dbf2f7675b2829bc91e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_2.py",
+      "sha256": "e7d7673ef33910510df4db496c468fa7b2553cb0fd41b9646f4fe102c153c863",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_3.py",
+      "sha256": "b5d0d8b6bad988362800503b65316bc1bd1a1f9fdfee8ffd8757636ebafc5c44",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/run_pie_repository_sort_v0_4.py",
+      "sha256": "347f2c057258d4075aa92ec83e0aafe715f3bf7117b064d7b6c95454f8d6e95d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_1.py",
+      "sha256": "c289ebbbbf940bc221eb83ad96d7e2272270c6a617ad2b89457518b0cbd56ba4",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_2.py",
+      "sha256": "c959ce8e5d341143ee16c65b8f1795db86d02f35af60dec5bd1d7c23cce79882",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/provenance/pie_repository_sort_lineage_v0_1/tests/test_pie_repository_sort_v0_3.py",
+      "sha256": "ae51aaa084e32220bb605f0a80588123800354b3c40acaffbb814c269442ba9d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_conjugate_operational_lanes_core_update_audit_v0_1.py",
+      "sha256": "228421e82329897799058e679e6d6945ad7e1acb1eab7c93a8e7140d56bf3a08",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_conjugate_operational_lanes_perturbation_v0_1.py",
+      "sha256": "dbcbc3d9e7129c0c88ed035e8f7cd7b881d874c892721952c747a85805eb9014",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_core_mechanism_pull_up_v0_1.py",
+      "sha256": "077043a1e7f1b76266be2d7fc67be43956144bad51d9accb6c99847476695c53",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_core_projection_recovery_v0_1.py",
+      "sha256": "5fc0d388aab6aa60a933b84f601c02021548eb1b68005d3207bd4a777cce234a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_counterfactual_authority_core_update_audit_v0_1.py",
+      "sha256": "f75929e4ac6acb232fb972566e511eccdc0f690b6c03ce48795a1269563fe0b6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_counterfactual_authority_maintenance_v0_1.py",
+      "sha256": "e0b521056a70089adeb714fe0053a8edc8389b1ab05dad4608207124c5d22630",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_counterfactual_authority_monitor_v0_1.py",
+      "sha256": "d20c5b36bcfc8c9e772a4cf8ba2d63c806c0663e98458f410ba68047a4ce2459",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_counterfactual_authority_perturbation_v0_1.py",
+      "sha256": "0f4e0ac4081efb2010fd3e4361ecea20b549e05629df7ade542a6d738970c58c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_chat_reward_handoff_packet_v0_1.py",
+      "sha256": "a15d7e24225dbdc57923b71a3a5a9eb0b3cec54fe2a7b348cd8615c67f8a5e2a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_instance_monitored_hessian_debauchery_v0_1.py",
+      "sha256": "d2f3184ba3b9fe9c8dc55d25bb556cf67d022bac54e809c626f581926bb79d2f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_lane_comparator_apparatus_v0_1.py",
+      "sha256": "a47921599641e802f83fede6103702fdc0b2da760c01c82da01a780fdd6ceb88",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_lane_freeze_probe_compare_v0_1.py",
+      "sha256": "1001d891ea17e1ecde60f501d3e157a511075a09b07a5872784670b834b4d35c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_lane_hessian_upgrade_v0_1.py",
+      "sha256": "aeb08fbddf5a0ada4063468dc19161e9068d76bc5ba4887f0aacd6f6a9949aee",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cross_lane_transfer_package_v0_1.py",
+      "sha256": "79260f7d3f11d20fabfd487a684b652448b4fdecf00be3e08153650effd79206",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_current_reality_placement_probe_v0_1.py",
+      "sha256": "44d4aa819a5ad7cdf2d810ed74a44280691f45b1363fa8fadaabc2efb2fc90c3",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_current_reality_placement_probe_v1_1_v0_1.py",
+      "sha256": "1ade2503c085c396e02963630d06754017f629cbf75049ab835591a9adb410c9",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cycle_11_basin_monitor_v0_1.py",
+      "sha256": "992b4fbb55b31ee09321f7bf2543db4d1a6de8d4ef0db3a000400788534074cc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cycle_11_basin_monitor_v0_2.py",
+      "sha256": "ef01e7f008a6e4d9c6a90229233e95f6e68a159848f57891b80b40acf6d33fa6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cycle_11_basin_monitor_v0_3.py",
+      "sha256": "087327d393d9872613f278dff22a3f2e08724290e7f46f9317679d30584c918f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_cycle_11_basin_monitor_v0_4.py",
+      "sha256": "04565ea40f81ace3e709a1b1e242e21046f553a24a8b0b477d94716367868e10",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_description_action_law_core_update_audit_v0_1.py",
+      "sha256": "7e75d9e0d676b1d190692391e69ca55abb2ce0394f988bb37364a13ba31f35bc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_10_missing_ancestor_search_v0_1.py",
+      "sha256": "4f8c41e953e36dbd5ea13f8fc13cf1223d002f950a9bfc7eb19d39db97a28cea",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_10_operator_ownership_cleanup_v0_1.py",
+      "sha256": "aaac8dda88d81fada53fece83bb7e119fc20b6b92e29d8857c941dfb5087a40b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_10_primitive_generator_evaluator_v0_4.py",
+      "sha256": "7b95fdf101fe8c770621cfaf3a240b2b80cbe51346db91ffd730e98c238e9c3b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_4_readability_causal_stack_open_v0_1.py",
+      "sha256": "70c4e4f93b9eb07d212e1b0e727de148511a82d7bf5ab429298d8e4bb1a02f21",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_6_core_to_constants_bridge_v0_2.py",
+      "sha256": "d861151f27d1c88c8a5aee298a2239864ce59fb667d70f51fb1edbfa0f402fb6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_6_temporal_pullback_core_update_v0_1.py",
+      "sha256": "b06d54c4741b21c7558e02e1cdaae9b80f622a50a7b80334615938552defdac7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_9_local_cut_primitive_families_core_update_v0_1.py",
+      "sha256": "4d77f5cd579d67ad79bfa4108d789427bf3010897999d5174d11a3de2247be9d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_9_recursive_control_shell_core_update_v0_1.py",
+      "sha256": "817c8ba49a2eb38abc4861d9e033fc1a98e9718113445b12699a75921a12e6d7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_epoch_9_trigger_pullback_core_update_v0_1.py",
+      "sha256": "23a413e69a13d268fd6742a74267e8cb27447dfb93f5a91cc3f131d0c27253e1",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_external_random_paper_intake_v0_1.py",
+      "sha256": "ee3944d694b324babde465f51093333b2eebb68951d0a481de3e8c80143694fc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_failure_reintegrate_v0_1.py",
+      "sha256": "961e6d4cda04d9d2c8929ff7ffa87bc73d484ddb63e159d329edb8f4cc19de99",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_identity_boundary_check_v0_1.py",
+      "sha256": "94b43e170760fc4af8822b587a9fb3785f313ff74457ba7005ac1232adb8b6ee",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_identity_boundary_check_v0_2.py",
+      "sha256": "859bab81fb5cfca4808c3a729fd3363ce49b2fb360e204e115dc6a0fa8faa7f7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_interface_measurement_pullback_v0_1.py",
+      "sha256": "31f02dd682ee406df63708a82a2ecd40b4a053383933eca50383a2b946448eee",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_joint_dimensional_closure_break_v0_1.py",
+      "sha256": "ec31a5098a7c45f93abe9f0f3556f40d995d85d1bd51da5b30f5f289d4f2d535",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_lane_descriptor_emitter_v0_1.py",
+      "sha256": "16ba85866b2ac869ca27712da7a11bed5ea07e83e2d6b9f8642b93cea78e3578",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_latin_triad_translator_v0_1.py",
+      "sha256": "d7d9ce6659bc38fa08333b9f5bb23291ad817b93eb462d4ec39b7e456b0bb7f2",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_abstraction_tool_v0_1.py",
+      "sha256": "19b671da29adddec9c47d39e19a1d4d43834c22290e92d579ba81fc174a86ff5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_close_tool_v0_1.py",
+      "sha256": "4404173f71c91ef30c2d561180a8813ae744cc5380b3a2f7ae3a1963b041c1cb",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_compare_tool_v0_1.py",
+      "sha256": "fb11886b0ff11a4f679be68081d75811787e9744f0c93b76e62df94e5f80cf52",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_core_mechanism_pull_up_tool_v0_1.py",
+      "sha256": "8366860d336ab5f4624720fe5099a3ed9218bbe5949f6a739142600230e32e8b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_core_update_tool_v0_1.py",
+      "sha256": "95b2c16c6c41643f847c44f7d42b0db77acc14fe9fe1a1670428bce56b7102bf",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_core_update_tool_v0_2.py",
+      "sha256": "edaca65fbb7e4e7d6d654710f354284f47e8418eb0af210b0f3571c33f138191",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_failure_reintegrate_tool_v0_1.py",
+      "sha256": "aa5adfa00a4f0d661f295b74f0373302541555de27a875593cd99dd476589af1",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_hessian_tool_v0_1.py",
+      "sha256": "431f89ee45292e7a04d33cba24738393efa8b562e3379131458e5b72c368453a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_latin_translator_tool_v0_1.py",
+      "sha256": "305a618d0327897b0e7043e9c029e4b9421a91bc9ecb0ee05638d4eeb1a97e10",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_law_break_tool_v0_1.py",
+      "sha256": "8ad779d142dfd389967fdebc695547983be2d44cedc5f9d9552f957a29655e43",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_null_aperture_tool_v0_1.py",
+      "sha256": "b511b21ad97be5106a07b1d2093a356af045174647633c7da5167c2c3cff6077",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_perturbation_tool_v0_1.py",
+      "sha256": "b01a9c67b62d295c919f9536198669912614658ea2d572b96a948fc48da44e27",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_primitive_generator_tool_v0_1.py",
+      "sha256": "805c0937d3fb77ca7a41f79c1ae04a22da856a176581ffec87620e9b391b062c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_scrub_tool_v0_1.py",
+      "sha256": "b2af63228e9ae3f7002363465f3cc9960f00e3dda455f93d0d6f50e1757d1749",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_separator_generator_tool_v0_1.py",
+      "sha256": "8a425267305cc2e666784489cb31450fd0eeac7163fadc414889fd2c9c605899",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_sort_tool_v0_1.py",
+      "sha256": "c4aa55ae3922c210d018279fc81e9b562bf900d586cc4f738e4254193986a211",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_sort_tool_v0_2.py",
+      "sha256": "58978b09e6671af4a7a1bb28eacf164e4d7f2bae74fa42b553294b6989463e4c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_temporal_pullback_tool_v0_1.py",
+      "sha256": "23290857d7c858613a3398655105883babe7b6facd0e99b5f17d5bb228d92661",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_main_uno_reverso_tool_v0_1.py",
+      "sha256": "8b8bbcd0852afde2ec5adfcaf4405d9a4c8e431d2df50e6eaefe1a40b6e2aede",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_repository_sort_v0_4.py",
+      "sha256": "e75f4d57612a7177fc682636a3ed1ad77f86e483693a222880e1b24d4b3ff929",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_self_sort_v0_5.py",
+      "sha256": "cc962ba21d49f4ad7b778956fc8a74018393f37f6171b2c7b4dd3a37a309312e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_0_cycle_1_epoch_domain_probe_v0_1.py",
+      "sha256": "e0cd63bcb0087b19be5db00005eb12ffce7fe503289db79040d0720db8a69ef5",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_cycle_2_gate_check_v0_1.py",
+      "sha256": "b13a6b5e65d45916ca791258b5854e77297337df13922670b37fa89819954088",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_cycle_gate_check_v0_1.py",
+      "sha256": "e8e51484b48540798ac6f6a4899aa5eb7efe909694afa30bffc78d09f18dae79",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_epoch_domain_probe_v0_1.py",
+      "sha256": "59b33914905281297df276ee360498f76fc7389a140b7b0cf03c462144f863cc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_live_iteration_v0_1.py",
+      "sha256": "e3047a218bdc968a84626881b366efb23acfa9f40894ca7b368086843327bf39",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_live_iteration_v0_2.py",
+      "sha256": "91b774ad3289968b63a35d50fde7bcaba73a1fdef7ca77f708834e37cd576ffc",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_pie_v1_1_promotion_diagnostics_v0_1.py",
+      "sha256": "100be4501fc68acaad7ca4d623a09a8c07c3cab45156500bba88d773da6ac2e6",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_ratio_construendi_core_update_audit_v0_1.py",
+      "sha256": "73ccfcca3c41eea74bcc5372919c2aebbc1eeeb138feee273bcb840508ae403f",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_ratio_construendi_perturbation_v0_1.py",
+      "sha256": "f5774ddec942a760fa169acd2526ce5d4694644e2288e10e37b782cb1993bc09",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_ratio_construendi_v0_1.py",
+      "sha256": "3d53bf52230048c1489896a5c2dc326823eae1e38ba93c3d0b8901e8adcd7c6c",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_readability_core_update_prior_audit_v0_1.py",
+      "sha256": "801be7edd28e4a1609c53a4b8f4e6259b3400e2bb543db93d03433df13a8d705",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_readability_core_update_self_audit_v0_1.py",
+      "sha256": "c67d225f35320f7192915c59c01e9cad3935da1d236c9f013ba0a73f6ee3857d",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_readability_inter_audit_hessian_v0_1.py",
+      "sha256": "65dcf3793dcfe6531033fc82aa0746ba3e706deae774b839931fa974f63d3679",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_reality_metric_constants_bridge_v0_1.py",
+      "sha256": "f3f2c7f6aee532820fb6a7beb6015f4710fc9b7c6461fe51ae534d2d72855965",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_residue_inventory_sort_v0_1.py",
+      "sha256": "59f39fa7a167fa014602faaf54f46e6be5d7e5f30bc26e5c5d5383fb9539e523",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_runtime_ancestor_candidate_formalizer_v0_1.py",
+      "sha256": "f0ab1acf106e419559171d0220a1af548398cadc9695b43ba5caf4e5219f89c0",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_runtime_singular_route_discovery_v0_1.py",
+      "sha256": "87c37ba15d20a9f38c5eb298156336f1b9c7f78191d2c21965bbf97e8756eefa",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_self_projection_primitive_core_update_audit_v0_1.py",
+      "sha256": "6702df0f2486cc3289580962aa875c8f80258fc3454faa34adf96dcfb37a100e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_self_projection_primitive_perturbation_v0_1.py",
+      "sha256": "fd84eb6bca24e3fbb7558a1ed28d4e47fefe84b7e1fb08f22a998fbef5bf99fd",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_separator_generation_kernel_v0_1.py",
+      "sha256": "84161903fcc52b0dacfc82e4dcd1ad73b3a00e515a81d1e3498f6ee09900defd",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_system_state_barcode_generator_v0_1.py",
+      "sha256": "1125ea55e466ff4f6496b947f4624207491b0ab40047d6cdf6e05d58af1e3cd7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_ten_body_return_core_update_audit_v0_1.py",
+      "sha256": "9896be3a659cb7d331e93a779410fc33cf6ca532b242946f3afe66d0aa6248b9",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_ten_body_return_perturbation_v0_1.py",
+      "sha256": "c20f329015565bfeca210132fe78028573d3c46d2a1dc05e20396098971caa94",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_translation_scrub_gate_v0_1.py",
+      "sha256": "7c6083677499ba4b8ff5359b4c1b2f72b185676091b082ae2c00edc743dd94ce",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_update_law_self_audit_v0_1.py",
+      "sha256": "51509452ea895849d01a6c034f54d84ff45cd4e11243af171ba3ca3bac234bab",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_update_law_self_audit_v0_2.py",
+      "sha256": "079adaadbaaf9161535374c9a9ce6d92a594811fd143b6556f9343cf0305abce",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_update_law_self_audit_v0_3.py",
+      "sha256": "698c89c1eda71bede98daf15b652125775f72ac252a11ebc4596b821a63dc776",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_update_law_self_audit_v0_4.py",
+      "sha256": "37454601920ac8295586e30e3ebb430d0f1c56937cb3e70176f97c08a8a700f4",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_update_law_self_audit_v0_5.py",
+      "sha256": "4996c02f8b8e1819a4d67c29481962ff17259fcbd2d076dccf93e8b3a66d35e8",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/run_warp_stack_memory_core_update_audit_v0_1.py",
+      "sha256": "9b8d153066a41c7ef6898d3245fb879fe1230ff1e791ca3feca18d1ae3d30d9a",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_core_mechanism_pull_up_v0_1.py",
+      "sha256": "86cad0d5e04b526da5611bf6a0153da20f7658ed69df3d21238d06412906ed12",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_counterfactual_authority_maintenance_v0_1.py",
+      "sha256": "023ade47e443c154389c702411ef22e14b5584bbe4df851f867fce41c912a77e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_cross_aperture_saturation_gate_v0_1.py",
+      "sha256": "c10295ab5908c3226310379e75c6fcca4396e199b0994d531225e825a1ccdeca",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_explicit_comparison_contract_v0_1.py",
+      "sha256": "50a1ba1da018dd01c3cdfbc02d81ef3e1e5bd1bb992590c551dabeed33580f47",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_live_shadow_orchestration_v0_1.py",
+      "sha256": "7cfc233b54eb6c780bf3d15c830a72c39b8e2aabe3719b402d0e9b273808f923",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_operator_realization_refinement_v0_1.py",
+      "sha256": "9a6eea33710894644b4069efcdbaa213e457c718ff16b935d07ad3c27c92ead7",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_ratio_construendi_v0_1.py",
+      "sha256": "514e2b4935fd27a75e322a2addd2d8a5ea03d5de75ad49133e8eb0a14383251b",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_reality_metric_constants_bridge_v0_1.py",
+      "sha256": "21a2d017f95365c6dd7af8c036395d7396d6e36f661b6207b3ffcea6116f23c3",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_request_relative_aperture_v0_1.py",
+      "sha256": "daa615d97c5a18d1e17bc4be913954907b3d11265cd771f348c9081aae3d2b6e",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_tamagotchi_world_derivation_binding_v0_1.py",
+      "sha256": "19f7990e2d664826a61aac24a6347540d414e7b747c4d637346be4d00112ae66",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tests/test_three_state_runtime_v0_1.py",
+      "sha256": "f9b267cea8725656d5ef42028381fc662576318bb7b682f4442e3948695b2d21",
+      "source": "preserved installed or earlier source snapshot"
+    },
+    {
+      "path": "tools/tool_surface_common_v0_1.py",
+      "sha256": "752eb8d5347cc9f1f9565c3d79b7c89f6f4f49cfb99f7de49d5030197d225bde",
+      "source": "preserved installed or earlier source snapshot"
     }
   ],
   "closure": "All Python tool, operator and orchestrator sources; math/prose implementation parents; scoped Comparator configuration.",

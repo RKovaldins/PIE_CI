@@ -20,6 +20,9 @@ class SourceAdmissionTests(unittest.TestCase):
         self.repo = self.root / "repo"
         self.repo.mkdir()
         self.command("init", "-q")
+        # Match the publication's byte-preserving Git contract. The gate must
+        # reject a tested working copy whose bytes differ from its Git blob.
+        (self.repo / ".gitattributes").write_bytes(b"* -text\n")
         (self.repo / "code.py").write_text("value = 1\n")
         self.commit("base")
         self.base = self.command("rev-parse", "HEAD")
@@ -32,7 +35,7 @@ class SourceAdmissionTests(unittest.TestCase):
         seats = {}
         for seat in ("candidate", "core", "examiner"):
             data = compare_observations({"control": True}, {"control": True}, {"control": True})
-            data["executions"] = [{"phase": phase, "returncode": 0, "stdout": '{"control": true}'} for phase in ("before", "after")]
+            data["executions"] = [{"phase": phase, "returncode": 0, "stdout": '{"control": true}', "snapshot": file_ref(self.repo / "code.py")} for phase in ("before", "after")]
             seats[seat] = data
         self.review = {"schema": "pie-coupled-review-result-v0.1", "status": "COUPLED_REVIEW_CLOSED",
                        "seats": seats, "case_source": self.case, "source_bindings": []}
@@ -53,7 +56,8 @@ class SourceAdmissionTests(unittest.TestCase):
             "base_revision": self.base, "candidate_revision": self.candidate, "artifact": self.artifact}
         self.policy = {"schema": "pie-source-admission-policy-v0.1", "repository": "fixture/project",
             "authority": self.save("authority.json", self.authority), "evidence_roots": [str(self.root)],
-            "required_claim_scope": ["source"], "verifier_sha256": "trusted-fixture-verifier", "coupled_case": self.case}
+            "required_claim_scope": ["source"], "verifier_sha256": "trusted-fixture-verifier", "coupled_case": self.case,
+            "source_coverage": [{"pattern": "code.py", "claims": ["source"]}, {"pattern": "core/*", "claims": ["source"]}]}
 
     def command(self, *args):
         result = subprocess.run(["git", "-c", "safe.directory=" + str(self.repo), "-c", "user.name=Fixture",
@@ -85,6 +89,17 @@ class SourceAdmissionTests(unittest.TestCase):
         self.commit("unverified successor")
         self.request["candidate_revision"] = self.command("rev-parse", "HEAD")
         with self.assertRaisesRegex(ValueError, "EXACT_CANDIDATE_TREE"):
+            self.run_admission()
+
+    def test_uncovered_changed_interface_rejected(self):
+        self.policy["source_coverage"] = []
+        with self.assertRaisesRegex(ValueError, "INTERFACE_UNCOVERED"):
+            self.run_admission()
+
+    def test_reviewed_source_must_belong_to_candidate_commit(self):
+        (self.repo / "code.py").write_text("value = 999\n")
+        self.review["seats"]["candidate"]["executions"][1]["snapshot"] = file_ref(self.repo / "code.py")
+        with self.assertRaisesRegex(ValueError, "TESTED_SOURCE_DIFFERS"):
             self.run_admission()
 
     def test_unrelated_authority_rejected(self):

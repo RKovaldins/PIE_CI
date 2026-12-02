@@ -4,6 +4,7 @@ This consumes trusted-host evidence. It does not generate a certificate, replace
 Colosseum, execute a worker, or turn a model's proposed verdict into authority.
 """
 import hashlib
+import fnmatch
 import json
 from pathlib import Path
 import re
@@ -62,13 +63,13 @@ def snapshot(repo, base, candidate):
         name = raw.decode("utf-8")
         entries = git(repo, "ls-tree", "-z", candidate, "--", name, binary=True)
         if not entries:
-            changes.append({"path": name, "deleted": True})
+            changes.append({"relative_path": name, "deleted": True})
             continue
         mode, kind, oid = entries.split(b"\t", 1)[0].decode().split()
         if kind != "blob" or mode not in {"100644", "100755"}:
             raise ValueError("BIND_REGULAR_SOURCE_FILE: " + name)
         data = git(repo, "cat-file", "blob", oid, binary=True)
-        changes.append({"path": name, "mode": mode, "sha256": hashlib.sha256(data).hexdigest()})
+        changes.append({"relative_path": name, "mode": mode, "sha256": hashlib.sha256(data).hexdigest()})
     if not changes:
         raise ValueError("NO_SOURCE_CHANGE_TO_ADMIT")
     return {"schema": "pie-source-tree-v0.1", "base_revision": base,
@@ -99,6 +100,13 @@ def admit(request, policy, *, repo):
     required = policy["required_claim_scope"]
     if not required or len(required) != len(set(required)):
         raise ValueError("BIND_NONEMPTY_AUTHORITY_CLAIM_SCOPE")
+    for change in current["changes"]:
+        covered = set()
+        for route in policy.get("source_coverage", []):
+            if fnmatch.fnmatchcase(change["relative_path"], route["pattern"]):
+                covered.update(route["claims"])
+        if not covered or not covered.issubset(set(required)):
+            raise ValueError("CHANGED_SOURCE_INTERFACE_UNCOVERED: " + change["relative_path"])
     witness = bound(request["verification"], roots)
     if not (witness.get("passed") is True and witness.get("executed_step_count") == 4
             and len(witness.get("actual_results", [])) == 4 and str(witness.get("contract_identity", "")).startswith(("Verify::", "Verify_2::"))):
@@ -154,13 +162,22 @@ def admit(request, policy, *, repo):
     case = bound(policy["coupled_case"], roots)
     if case.get("candidate_artifact") != artifact_ref:
         raise ValueError("COUPLED_REVIEW_IS_FOR_ANOTHER_CANDIDATE")
+    tested = review["seats"]["candidate"]["executions"][1]["snapshot"]
+    tested_path = Path(tested["path"]).resolve(strict=True)
+    try:
+        tested_relative = tested_path.relative_to(Path(repo).resolve(strict=True)).as_posix()
+    except ValueError as exc:
+        raise ValueError("BIND_TESTED_SOURCE_TO_CANDIDATE_REPOSITORY") from exc
+    tested_blob = git(repo, "show", request["candidate_revision"] + ":" + tested_relative, binary=True)
+    if hashlib.sha256(tested_blob).hexdigest() != tested["sha256"]:
+        raise ValueError("TESTED_SOURCE_DIFFERS_FROM_CANDIDATE_COMMIT")
     for binding in review.get("source_bindings", []):
         path = Path(binding["path"]).resolve(strict=True)
         if not any(path.is_relative_to(Path(r).resolve(strict=True)) for r in roots) or file_ref(path) != binding:
             raise ValueError("STALE_COUPLED_SOURCE_BINDING")
     # Admission of ordinary code can preserve the core. Changing the core also
     # requires its existing, separately bound core-update sequence.
-    core_changed = any(x["path"].startswith(("core/", "operators/")) or "/core/" in x["path"] or "/operators/" in x["path"] for x in current["changes"])
+    core_changed = any(x["relative_path"].startswith(("core/", "operators/")) or "/core/" in x["relative_path"] or "/operators/" in x["relative_path"] for x in current["changes"])
     if core_changed:
         sequence = bound(request.get("core_sequence", {}), roots)
         if (sequence.get("schema") != "pie_core_update_sequence_v0_1" or sequence.get("verdict") != "CORE_UPDATE_SEQUENCE_SEATED"

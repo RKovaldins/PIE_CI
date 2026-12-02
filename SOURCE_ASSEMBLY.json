@@ -219,7 +219,7 @@
     },
     {
       "path": "backend/DEPENDENCY_MAP.json",
-      "sha256": "5403012e03c18dc0d34401b64496ffe0372dc8e61a9d93f28e7166bb212e4631",
+      "sha256": "aaca5d893955a8e5519dbb6ea852e9e52f4966b4c3eb0ac1ae11245c9cf365aa",
       "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
       "parent_sha256": "14e5e3f3fc6cd7ed1174ea28782e92106076850b62ec972da8cb79802c2b3082"
     },
@@ -230,7 +230,7 @@
     },
     {
       "path": "backend/TOOLS.json",
-      "sha256": "d8efecfdd151825c33ad9db88844e7f6ef6343fe3683de081c5137ac8446f0c0",
+      "sha256": "102760bfff6245ffd83e5b4e88be1e53379847844617e16bb475f5c263e38313",
       "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
       "parent_sha256": "93b5bab1437406f05b5c6e450be1f7abe10f6ab9e109f82db98db3fc2a921fd3"
     },
@@ -293,13 +293,13 @@
     },
     {
       "path": "integration/test_source_admission.py",
-      "sha256": "61484e963feba2369cae342c317bb5430134abede301103874356353dd570e60",
+      "sha256": "5986b0a4ce9df7da6c142300c7451f823cf80ba1892a23c92d4036a5397f9804",
       "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
       "parent_sha256": "71e61ac4f09eb61a5bf6906a5c13cda98d6a0d17c91fd9035b57b8b78baf7bb1"
     },
     {
       "path": "runtime/source_admission.py",
-      "sha256": "c0105e8e5e7052fb6adc2c1e777b2540f020bff00046cbf9de5250b41f26fca6",
+      "sha256": "a08fad976eea352fe41c7591a09fa5257465490f9b5409a88603911ea47218ad",
       "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
       "parent_sha256": "82d8a962ff2911ae3cf81e453aca09b7882a27fd42993d938fd8788dc9c24c50"
     },
@@ -325,8 +325,9 @@
     },
     {
       "path": "backend/ADDITIONAL_TOOL_SOURCES.json",
-      "sha256": "5e00c21040df62c176e4955909aa5244ffb2be6147a708c3f760782647fb8d99",
-      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR"
+      "sha256": "06d6f9a3c83b0fad8b15a0fe7d7484996569da2d24463162792e4811fa3fbb49",
+      "origin": "SOURCE_ADMISSION_AND_WORKER_BINDING_SUCCESSOR",
+      "parent_sha256": "5e00c21040df62c176e4955909aa5244ffb2be6147a708c3f760782647fb8d99"
     },
     {
       "path": "workers/openai/NATIVE_DECLARATION.json",

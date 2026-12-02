@@ -236,7 +236,7 @@
     },
     {
       "path": "plugin/BUNDLE_MANIFEST.json",
-      "sha256": "b7375f6cb7e58b9b10d73937acbb9e4f939b2e7846a905f8f247f58fb8e4c806"
+      "sha256": "7afcc5702b5222c5b47f975a5b432eff780e6d7c1676bcbcdfd13efc45908a7b"
     },
     {
       "path": "plugin/COUPLED_RELEASE.json",
@@ -1768,7 +1768,7 @@
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/source_admission.py",
-      "sha256": "c0105e8e5e7052fb6adc2c1e777b2540f020bff00046cbf9de5250b41f26fca6"
+      "sha256": "a08fad976eea352fe41c7591a09fa5257465490f9b5409a88603911ea47218ad"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
@@ -2036,7 +2036,7 @@
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
-      "sha256": "45dce92969e3c2e5cadef8a38ef2fd7bd0264a5e2af1569bda46a6bb25d513e2"
+      "sha256": "46aed9460101d045a8f47f9c10632e78cd99095fe583381f060691bc269fafdf"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_calibration_v0_1.py",
@@ -6348,7 +6348,7 @@
     },
     {
       "path": "RELEASE.json",
-      "sha256": "3361dade5e00cf4ed90188e0b64884051ed460984342ce0fb8612089890ff44a"
+      "sha256": "99f802f9104ffbe12a7a444bfdc5505f4cffaf62cd0c69ae00962901061e21e0"
     },
     {
       "path": "RELEASE_ACCEPTANCE.json",

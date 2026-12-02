@@ -6,7 +6,7 @@
   "license": "MIT",
   "dependencies": "DEPENDENCIES.json",
   "installed_parent_content_set_sha256": "d30c6ffcfdcfbb640dd5bba0a5603064160f67cc9cd1a63a7a99e724e1fe4750",
-  "release_bundle_content_set_sha256": "d5a4fa8fdd354b7c2701aba1c7d553a82df4dc978f1243c189c6e9aca4f7d4f5",
+  "release_bundle_content_set_sha256": "3c594710efa5e3278adc11d8a1e2204ef05dfb224558f11de29e6b2ac9b28856",
   "parent_version": "0.1.0+release.20261128.2",
   "parent_archive": "PIE_plugin_20261128_02.zip",
   "parent_archive_sha256": "efb8193d17dabeff22b8ef312668bfe5f8109dd8d84e87a082adba53a0d54d54",
