@@ -1,0 +1,429 @@
+{
+  "schema": "pie-public-source-admission-observations-v0.1",
+  "role": "Path-independent projection of retained native execution returns; original witness hashes retained.",
+  "source_revision": "01fc9c2ad9d1e93ac6df52fd2013cac40d01bcb6",
+  "source": {
+    "native_witness_sha256": "1889815724a3a5d8a054c19553b649ce49d1ebe7732245ce749e32dac0345919",
+    "executed_components": [
+      "VerificationIntake",
+      "VerificationAdmitted",
+      "VerificationTrial",
+      "VerificationResult"
+    ],
+    "claim_scope": [
+      "exact_tree",
+      "complete_path",
+      "coupled",
+      "tool_sources",
+      "worker_bindings"
+    ],
+    "certificate": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "dependency_boundary": "DEPENDENCIES_BOUND",
+    "open_seats": [],
+    "colosseum_stages": [
+      "Separation",
+      "Normalization",
+      "Exact-state construction",
+      "Law trial",
+      "Recoverability exit"
+    ],
+    "laws": [
+      {
+        "id": "test_claim_count_cannot_discharge_substantive_obligation",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_core_change_requires_existing_sequence",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_empty_dependency_binding_map_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_exact_candidate_admitted",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_forged_coupled_verdict_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_missing_colosseum_stage_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_missing_hessian_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_open_dependencies_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_other_case_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_other_tree_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_presence_only_law_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_reviewed_source_must_belong_to_candidate_commit",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_smaller_claim_scope_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_stale_action_parameters_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_stale_artifact_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_unbound_obligation_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_uncovered_changed_interface_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_unrelated_authority_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_wrong_verifier_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "coupled_closed",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "core_unchanged",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "examiner_unchanged",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "all_registered_sources_present",
+        "resident_id": "tool_sources",
+        "passed": true
+      },
+      {
+        "id": "all_development_tool_scripts_present",
+        "resident_id": "tool_sources",
+        "passed": true
+      },
+      {
+        "id": "worker_protocol_passed",
+        "resident_id": "worker_bindings",
+        "passed": true
+      },
+      {
+        "id": "tool_clis_passed",
+        "resident_id": "worker_bindings",
+        "passed": true
+      },
+      {
+        "id": "existing_semantic_controls_current",
+        "resident_id": "worker_bindings",
+        "passed": true
+      }
+    ],
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+    "delta_H": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "runtime_pid": 19044,
+    "startup_bundle_digest": "9edf9a42838fc113aed633a1f6fa5afc222af6a0a1db4f5d5b13960040d6df42"
+  },
+  "installed": {
+    "native_witness_sha256": "e4e3ff68a0aa84598ed8a68cb61504193433c0478a0f5a736e5eac901cf13beb",
+    "executed_components": [
+      "VerificationIntake",
+      "VerificationAdmitted",
+      "VerificationTrial",
+      "VerificationResult"
+    ],
+    "claim_scope": [
+      "exact_tree",
+      "complete_path",
+      "coupled",
+      "tool_sources",
+      "worker_bindings"
+    ],
+    "certificate": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "predicate_verdict": "SCOPED_EXECUTABLE_PREDICATES_PASSED",
+    "dependency_boundary": "DEPENDENCIES_BOUND",
+    "open_seats": [],
+    "colosseum_stages": [
+      "Separation",
+      "Normalization",
+      "Exact-state construction",
+      "Law trial",
+      "Recoverability exit"
+    ],
+    "laws": [
+      {
+        "id": "test_claim_count_cannot_discharge_substantive_obligation",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_core_change_requires_existing_sequence",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_empty_dependency_binding_map_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_exact_candidate_admitted",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_forged_coupled_verdict_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_missing_colosseum_stage_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_missing_hessian_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_open_dependencies_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_other_case_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_other_tree_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_presence_only_law_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_reviewed_source_must_belong_to_candidate_commit",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_smaller_claim_scope_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_stale_action_parameters_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_stale_artifact_rejected",
+        "resident_id": "exact_tree",
+        "passed": true
+      },
+      {
+        "id": "test_unbound_obligation_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_uncovered_changed_interface_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_unrelated_authority_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "test_wrong_verifier_rejected",
+        "resident_id": "complete_path",
+        "passed": true
+      },
+      {
+        "id": "coupled_closed",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "core_unchanged",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "examiner_unchanged",
+        "resident_id": "coupled",
+        "passed": true
+      },
+      {
+        "id": "all_registered_sources_present",
+        "resident_id": "tool_sources",
+        "passed": true
+      },
+      {
+        "id": "all_development_tool_scripts_present",
+        "resident_id": "tool_sources",
+        "passed": true
+      },
+      {
+        "id": "worker_protocol_passed",
+        "resident_id": "worker_bindings",
+        "passed": true
+      },
+      {
+        "id": "tool_clis_passed",
+        "resident_id": "worker_bindings",
+        "passed": true
+      },
+      {
+        "id": "existing_semantic_controls_current",
+        "resident_id": "worker_bindings",
+        "passed": true
+      }
+    ],
+    "hessian_verdict": "MATCHED_SOURCE_BOUND_HESSIANS",
+    "delta_H": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "runtime_pid": 18880,
+    "startup_bundle_digest": "885218aba3156482fd96cf874997a6bb851aa7719b7138ff55b9aa0b40f40b26"
+  },
+  "software_checks": {
+    "adapter": 47,
+    "runtime": 12,
+    "verification": 11,
+    "coupled": 7,
+    "source_admission": 19,
+    "total": 96,
+    "github_run": "https://github.com/RKovaldins/PIE_CI/actions/runs/46980304201"
+  },
+  "other_controls": {
+    "relocated_openai_protocol": 6,
+    "exposed_tool_help_entrypoints": 5,
+    "retained_semantic_worker_source_controls": 15
+  },
+  "scope": "Exact source-admission consumer, source exposure and worker protocol controls. General candidate synthesis, debt ordering and interpretation recovery retain their existing construction obligations.",
+  "publication": "Initial source admitted and published by ordinary fast-forward. Workflow dispatch tests the same authorize/publish split on the following evidence-only revision."
+}

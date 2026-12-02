@@ -15,6 +15,9 @@ by source file and line, alongside the external processes. Package versions,
 licenses, notices and optional components remain in the distribution's
 [`DEPENDENCIES.json`](../runtime/distribution/DEPENDENCIES.json).
 
+The source-admission and live-backend results are in
+[`evidence/source-admission`](../evidence/source-admission/ACCEPTANCE.md).
+
 The main connections are:
 
 | Component | Source entry | Role |
