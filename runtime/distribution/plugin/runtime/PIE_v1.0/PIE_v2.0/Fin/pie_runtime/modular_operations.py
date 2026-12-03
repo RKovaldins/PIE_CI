@@ -164,7 +164,7 @@ def input_sources(values, fields, root):
                 if not source_current(value, base):
                     raise ValueError("stale input/ancestry source: " + str(value["path"]))
                 path = resolve_path(value["path"], base)
-                key = (str(path), value["sha256"])
+                key = (str(path), value["sha256"], value.get('pointer',''))
                 if key in found:
                     return
                 found[key] = dict(value, path=str(path))

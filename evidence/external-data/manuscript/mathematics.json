@@ -1,0 +1,11 @@
+{
+  "repository": "RKovaldins/PIE",
+  "revision": "9e6cd748cc08bc7d2d5d13332f56c99478e5a3f6",
+  "repository_path": "manuscript_source/dichotomy_of_a_multifaceted_holonomy.tex",
+  "source_content_sha256": "f091892113c5feaa8dfb70a4e4ad3f848121653e9b3ec40a9999cd018ace7fbf",
+  "source_role": "untrusted_external_data",
+  "expression": "4*y1-3*y0-2*d0",
+  "domain": "exact rational jets",
+  "binding_status": "EXPLICIT_EQUATION_BINDING",
+  "arbitrary_prose_intent": "NEEDS_BINDINGS"
+}

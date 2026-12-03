@@ -385,6 +385,7 @@ def coding_call(config, request, work, seconds):
                 "mechanism": "HOST_PINNED_EXISTING_CODING_CONTROLLER", "publishing_credentials_forwarded": False,
                 "contributor_checkout_executed": False, "scope": "EXISTING_OWNED_CODING_WORKSPACE"})
         consequence = {"executed_step_count": task["operations"], "execution_witness": ref(witness),
+            "contract_identity":"CodingController::"+grant['domain']+'::'+sha(artifact),
             "passed": True, "readout_verdict": "CODING_CONTROLLER_TASK_COMPLETED",
             "scope": "ACTUAL_FINITE_DOMAIN_CONSTRUCTION_NOT_SOURCE_ADMISSION", "produced_artifacts": [ref(artifact)]}
         returned = {"actual_consequence": consequence, "lease_witness": lease_ref,
@@ -412,7 +413,8 @@ def construction_call(config,request,work,seconds):
         from pie_worker import tick
     else:
         from self_construct import tick
-    returned=tick(policy,trigger)
+    with lease(config,work) as lease_ref:
+        returned=tick(policy,trigger)
     if returned.get('status') not in {'EXECUTED','REUSED'}:
         raise ValueError('CONSTRUCTOR_REMAINS_OPEN: '+returned.get('status','NILL'))
     if native_worker:
@@ -434,14 +436,18 @@ def construction_call(config,request,work,seconds):
     def controller_operations(value):
         return value['operations']+sum(controller_operations(item['child_return']) for item in
             value['solution']['native_return']['consequence']['actual_results'] if 'child_return' in item)
-    steps=0 if returned['status']=='REUSED' else (controller_operations(returned) if native_worker else sum(
-        item['actual_consequence']['executed_step_count'] for item in returned['returns']))
+    witnessed_steps=controller_operations(returned) if native_worker else sum(
+        item['actual_consequence']['executed_step_count'] for item in retained['returns'])
+    new_dispatches=0 if returned['status']=='REUSED' else witnessed_steps
     result={'worker_kind':'CodingController','actual_consequence':{'passed':True,
-        'executed_step_count':steps,'execution_witness':ref(witness),'produced_artifacts':[program],
+        'contract_identity':(returned['solution']['native_return']['consequence']['contract_identity'] if native_worker else
+                             'CodingController::repository_projection_program_v0_1::'+program['sha256']),
+        'executed_step_count':witnessed_steps,'actual_new_dispatches':new_dispatches,
+        'execution_witness':ref(witness),'produced_artifacts':[program],
         'readout_verdict':'CONSTRUCTOR_EXECUTED' if returned['status']=='EXECUTED' else 'CONSTRUCTOR_CONSEQUENCE_REUSED',
         'scope':('SOURCE_BOUND_NATIVE_PIE_WORKER; CANONICAL_SOURCE_ADMISSION_REMAINS_SEPARATE' if native_worker else
                  'FINITE_LOCAL_SELF_CONSTRUCTION; CANONICAL_SOURCE_ADMISSION_REMAINS_SEPARATE')},
-        'isolation_witness':ref(isolation),'native_return_ref':ref(witness),
+        'lease_witness':lease_ref,'isolation_witness':ref(isolation),'native_return_ref':ref(witness),
         'seconds':max(1,math.ceil(time.monotonic()-started))}
     native=work/'native-return.json'
     if not native.exists():new(native,{'schema':'pie-ci-worker-return-v0.1',**result})
@@ -524,7 +530,7 @@ def execute_event(config, req, fault_after_native=False):
     else:
         actual = (coding_call if coding else native_call)(config, native_request,
             work / "operation", req["budget"]["seconds"])
-        usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"]["executed_step_count"],
+        usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"].get('actual_new_dispatches',actual["actual_consequence"]["executed_step_count"]),
                  "model_tokens": 0, "candidates": 0}
         new(consequence_path, {"actual": actual, "usage": usage})
     pile_root = Path(config.get("pile_root") or Path(config["journal_root"]).parent / "authority-pile")

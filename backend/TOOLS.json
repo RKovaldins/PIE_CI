@@ -2,7 +2,7 @@
   "schema": "pie-public-tool-source-index-v0.1",
   "backend_root": "../runtime/distribution/plugin/runtime/PIE_v1.0",
   "registry": "PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
-  "registry_sha256": "99e8a2e0c16db3e21017933bcf1f2d1d61bcfca3e41d6f662abd3737510dd5b8",
+  "registry_sha256": "23fad133958d37c8594a43a3ece33afbc98fc555b2edaf1c1ee63c3f7e09aeaf",
   "operation_count": 1877,
   "tools": [
     {
@@ -26115,17 +26115,17 @@
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
           "symbol": "export_descendants",
-          "sha256": "7485d80533b5205b23e0faa922105e8001d63c8b7b8f9d7af44baaa9f8fe4b9b"
+          "sha256": "ffb515294ba7d3e4c906d4e0d58285fa5fad207ba3e567cf1e529b2879882575"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
           "symbol": "sort_descendants",
-          "sha256": "7485d80533b5205b23e0faa922105e8001d63c8b7b8f9d7af44baaa9f8fe4b9b"
+          "sha256": "ffb515294ba7d3e4c906d4e0d58285fa5fad207ba3e567cf1e529b2879882575"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
           "symbol": "recover_owner",
-          "sha256": "7485d80533b5205b23e0faa922105e8001d63c8b7b8f9d7af44baaa9f8fe4b9b"
+          "sha256": "ffb515294ba7d3e4c906d4e0d58285fa5fad207ba3e567cf1e529b2879882575"
         }
       ],
       "script": null
@@ -26368,7 +26368,7 @@
     },
     {
       "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-      "sha256": "7485d80533b5205b23e0faa922105e8001d63c8b7b8f9d7af44baaa9f8fe4b9b"
+      "sha256": "ffb515294ba7d3e4c906d4e0d58285fa5fad207ba3e567cf1e529b2879882575"
     },
     {
       "path": "PIE_v2.0/Fin/pie_runtime/obligation_intake.py",

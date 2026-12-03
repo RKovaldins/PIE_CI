@@ -90,6 +90,14 @@ class WorkerControls(unittest.TestCase):
         result=input_sources({'source':binding},{'source':{'source_bound':True}},self.directory)
         self.assertIn(str(self.fixture.resolve()),[r['path'] for r in result])
 
+    def test_two_views_of_one_source_retain_both_dependencies(self):
+        other=self.directory/'other.json';native.put(other,{'independent':True})
+        document=self.directory/'views.json'
+        native.put(document,{'left':{'source':native.source(self.fixture)},'right':{'source':native.source(other)}})
+        values={key:dict(native.source(document),pointer='/'+key) for key in ['left','right']}
+        result=input_sources(values,{key:{'source_bound':True} for key in values},self.directory)
+        self.assertIn(str(other.resolve()),[r['path'] for r in result])
+
     def test_model_service_is_withheld_before_execution(self):
         self.request.update(operation='ProposeConstruction',allowed_operations=['ProposeConstruction'],values={})
         with self.assertRaisesRegex(ValueError,'WORKER_SERVICE_BINDING_WITHHELD'):
