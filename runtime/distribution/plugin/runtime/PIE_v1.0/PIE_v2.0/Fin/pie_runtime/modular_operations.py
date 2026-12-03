@@ -154,22 +154,27 @@ def operation_schema(row):
 def input_sources(values, fields, root):
     """Recover declared source references, including their explicitly linked data."""
     found = {}
-    def visit(value, remaining=4):
+    def visit(value, remaining=4, containing_directory=None):
         if isinstance(value, dict):
             if "path" in value and "sha256" in value:
-                if not source_current(value, root):
+                # Explicit ./ and ../ links belong to their containing source;
+                # repository-relative paths retain the declared field root.
+                raw=str(value['path']).replace('\\','/')
+                base=containing_directory if containing_directory is not None and raw.startswith(('./','../')) else root
+                if not source_current(value, base):
                     raise ValueError("stale input/ancestry source: " + str(value["path"]))
-                path = resolve_path(value["path"], root)
+                path = resolve_path(value["path"], base)
                 key = (str(path), value["sha256"])
                 if key in found:
                     return
                 found[key] = dict(value, path=str(path))
                 if remaining and path.suffix == ".json" and path.stat().st_size <= 256 * 1024:
-                    visit(json.loads(path.read_text(encoding="utf-8")), remaining-1)
+                    selected=json_pointer(json.loads(path.read_text(encoding="utf-8")),value.get('pointer',''))
+                    visit(selected, remaining-1,path.parent)
             else:
-                for child in value.values(): visit(child, remaining)
+                for child in value.values(): visit(child, remaining,containing_directory)
         elif isinstance(value, list):
-            for child in value: visit(child, remaining)
+            for child in value: visit(child, remaining,containing_directory)
         if len(found) > 128:
             raise ValueError("source closure exceeds 128; refine the input field")
     for name, rule in fields.items():

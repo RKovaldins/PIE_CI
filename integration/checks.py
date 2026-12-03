@@ -45,14 +45,16 @@ def main():
     checks = [("adapter", ".github/tests", "test_adapter.py"), ("runtime", "runtime", "test_runtime.py"),
               ("verification", "verification", "test_verification_gate.py"),
               ("coupled", "integration", "test_coupled.py"),
-              ("source_admission", "integration", "test_source_admission.py")]
+              ("source_admission", "integration", "test_source_admission.py"),
+              ("constructor", "generators", "test_constructor.py"),
+              ("pie_worker", "generators", "test_pie_worker.py")]
     passed, records = True, []
     revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, timeout=10)
     tested_revision = revision.stdout.strip() if revision.returncode == 0 else None
     status = subprocess.run(["git", "status", "--porcelain", "--untracked-files=normal"],
                             cwd=ROOT, capture_output=True, text=True, timeout=15)
     inputs = []
-    for area in (".github/PIE", ".github/tests", ".github/workflows", "integration", "runtime", "verification"):
+    for area in (".github/PIE", ".github/tests", ".github/workflows", "integration", "runtime", "verification", "generators"):
         for path in sorted((ROOT / area).rglob("*")):
             if path.is_file() and path.suffix in {".py", ".json", ".yml", ".yaml"} and not any(
                     part in {"distribution", "__pycache__"} for part in path.relative_to(ROOT).parts):

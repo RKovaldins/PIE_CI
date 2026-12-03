@@ -1688,7 +1688,7 @@
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-      "sha256": "8be15b768c0754ac904ba69a06b1d3aa0a634b2a124de4bf8bf5744a7386e47e"
+      "sha256": "7485d80533b5205b23e0faa922105e8001d63c8b7b8f9d7af44baaa9f8fe4b9b"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/obligation_intake.py",
@@ -1705,6 +1705,10 @@
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/operation_worker.py",
       "sha256": "7b28bfb762f251ca8ca441f2ec15a1ba6989020fef5128e8b6e56e489013e137"
+    },
+    {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+      "sha256": "f60f92b0c9970fb6561e402dc077193458a547a8206401b12f4f940e0f7b9e27"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
@@ -1771,6 +1775,18 @@
       "sha256": "a08fad976eea352fe41c7591a09fa5257465490f9b5409a88603911ea47218ad"
     },
     {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+      "sha256": "69518f01a46aa25be47e02eb715019c4467a85d4190d4343a3947789e9504d4b"
+    },
+    {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+      "sha256": "0908cf7c5f938b95a4cf74589613989bf677e58325314c47f4cbcf1245489911"
+    },
+    {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+      "sha256": "c25e097be7bb6a5c671725e35a906b5a2186532cd5ac50e316ef2d144afab0d0"
+    },
+    {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
       "sha256": "5cbb68f090551e8a45b3ea3a3a7300f733f1282a1db9d49f5d5854c46b161eef"
     },
@@ -1787,6 +1803,10 @@
       "sha256": "9aedd7173d3fac1fc976e313aae4f145f2820c479b92eb2373fb9adeba44a466"
     },
     {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/pie_domain.py",
+      "sha256": "a96a7bd12f1cbf945ff09e1c9b5066edf822f5d7cb069fe8b867d8c693e54494"
+    },
+    {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
       "sha256": "b4833779cc8642d2364cf87c89df777322a598d413c36c190b760779f7c12812"
     },
@@ -1797,6 +1817,10 @@
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
       "sha256": "fbd9290917adc24218f03a11f1b610c01825ddfc26081229cd211ef4775a1e8c"
+    },
+    {
+      "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/repository_domain.py",
+      "sha256": "cb341a1f90d5b0a964e1992a35e494e51b5b5c493a1e238cd0a485770c9bdf44"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/pie_runtime/thought_gremlin/runtime.py",
@@ -2032,11 +2056,11 @@
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/runtime_operations_v0_1.json",
-      "sha256": "c7acc5fd99acb1284cb1d5ee8c42c109afe71e2b17ff98821abab4803491e3c3"
+      "sha256": "95ddb05a2bf08ebb6e9bfa342179ecf3b2320de991a74c7385fcaf87a8d5b49d"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/spec/tool_operations_v0_1.json",
-      "sha256": "46aed9460101d045a8f47f9c10632e78cd99095fe583381f060691bc269fafdf"
+      "sha256": "99e8a2e0c16db3e21017933bcf1f2d1d61bcfca3e41d6f662abd3737510dd5b8"
     },
     {
       "path": "plugin/runtime/PIE_v1.0/PIE_v2.0/Fin/tests/test_calibration_v0_1.py",

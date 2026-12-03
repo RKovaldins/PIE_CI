@@ -21,9 +21,9 @@ def write(path, value):
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def export(plugin, repository):
+def export(plugin, repository, source_root=None):
     plugin, repository = Path(plugin).resolve(strict=True), Path(repository).resolve(strict=True)
-    installed = plugin / "runtime/PIE_v1.0"
+    installed = Path(source_root).resolve(strict=True) if source_root else plugin / "runtime/PIE_v1.0"
     distribution = repository / "runtime/distribution"
     public_plugin = distribution / "plugin"
     backend = public_plugin / "runtime/PIE_v1.0"
@@ -46,7 +46,9 @@ def export(plugin, repository):
             for child in value:
                 collect(child)
 
+    runtime_registry=installed/'PIE_v2.0/Fin/spec/runtime_operations_v0_1.json'
     collect(registry)
+    collect(json.loads(runtime_registry.read_text(encoding='utf-8-sig')))
     for folder in ("PIE_v2.0/Fin/pie_runtime", "PIE_v2.0/Fin/factorio_factory"):
         needed.update(p.relative_to(installed).as_posix() for p in (installed / folder).rglob("*.py") if "__pycache__" not in p.parts)
     copied = []
@@ -61,6 +63,8 @@ def export(plugin, repository):
     target_registry.parent.mkdir(parents=True, exist_ok=True)
     if registry_path.resolve() != target_registry.resolve():
         shutil.copyfile(registry_path, target_registry)
+    runtime_target=backend/runtime_registry.relative_to(installed)
+    if runtime_registry.resolve()!=runtime_target.resolve():shutil.copyfile(runtime_registry,runtime_target)
     all_sources = sorted({*needed, *(p.relative_to(backend).as_posix() for p in backend.rglob("*.py")
         if "__pycache__" not in p.parts)})
     imports = {}
@@ -78,7 +82,10 @@ def export(plugin, repository):
                 imports.setdefault(dependency, []).append({"source": relative, "line": node.lineno, "import": name})
     tools = []
     missing = []
-    for index, operation in enumerate(registry["operations"]):
+    indexed=[(registry_path,index,operation) for index,operation in enumerate(registry['operations'])]
+    indexed += [(runtime_registry,index,operation) for index,operation in enumerate(
+        json.loads(runtime_registry.read_text(encoding='utf-8-sig'))['operations'])]
+    for operation_registry,index, operation in indexed:
         bindings = []
         for component in operation.get("components", []):
             name = component.get("implementation")
@@ -89,6 +96,7 @@ def export(plugin, repository):
                 else:
                     bindings.append({"path": name, "symbol": component.get("symbol"), "sha256": sha(path)})
         tools.append({"identity": operation["identity"], "intake_schema": (operation.get("intake") or {}).get("identity"),
+            "registry":operation_registry.relative_to(installed).as_posix(),
             "registry_pointer": "/operations/" + str(index), "implementations": bindings,
             "script": operation.get("rebinding", {}).get("script") if isinstance(operation.get("rebinding"), dict) else None})
     if missing:
@@ -121,5 +129,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--plugin", type=Path, required=True)
     parser.add_argument("--repository", type=Path, required=True)
+    parser.add_argument("--source-root",type=Path,help="Explicit tested backend source successor; installed default remains unchanged")
     args = parser.parse_args()
-    print(json.dumps(export(args.plugin, args.repository)))
+    print(json.dumps(export(args.plugin, args.repository,args.source_root)))

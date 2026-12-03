@@ -7,7 +7,7 @@ import sys
 from controller import new, ref
 
 
-def configure(field, plugin, python, host, repository_id, routes=(), coupled_case=None):
+def configure(field, plugin, python, host, repository_id, routes=(), coupled_case=None, coding_request=None):
     repo = Path(__file__).resolve().parents[1]
     field, plugin, python = [Path(p).resolve(strict=True) for p in (field, plugin, python)]
     if coupled_case is None:
@@ -38,6 +38,12 @@ def configure(field, plugin, python, host, repository_id, routes=(), coupled_cas
         if name not in {"run", "review", "dream"}:
             raise ValueError("Route must select run, review or dream")
         selected[name] = {"request_source": ref(Path(path).resolve(strict=True))}
+    if coding_request is not None:
+        coding_request = Path(coding_request).resolve(strict=True)
+        if json.loads(coding_request.read_text(encoding="utf-8")).get("schema") not in {
+                'pie-ci-coding-controller-request-v0.1','pie-ci-self-construction-request-v0.1','pie-ci-pie-worker-request-v0.1'}:
+            raise ValueError("Bind a CodingController request with an actual task grant")
+        selected["run"] = {"worker": "CodingController", "request_source": ref(coding_request)}
     config = {"schema": "pie-ci-host-controller-v0.1", "repository_id": repository_id,
               "project_id": "pie-dev-repo-v1", "session_id": "pie-ci-host::" + host.name,
               "workspace_file": str(workspace), "plugin": str(plugin), "python": str(python),
@@ -72,7 +78,8 @@ def configure(field, plugin, python, host, repository_id, routes=(), coupled_cas
                                             repo / "runtime/runner.py", repo / "runtime/coupled_review.py",
                                             repo / "runtime/repo_pile.py", coupled_case, config_file]],
                "receipt_roots": [str(host), str(data)],
-               "budget_caps": {"seconds": 600, "model_tokens": 2048, "tool_steps": 12, "candidates": 2},
+               "budget_caps": {"seconds": 600, "model_tokens": 2048,
+                               "tool_steps": 300 if coding_request is not None else 12, "candidates": 2},
                "allow_review_artifacts": False}
     new(host / "RUNTIME_BINDING.json", binding)
     return {"workspace_file": str(workspace), "runtime_config": str(host / "RUNTIME_BINDING.json"),
@@ -86,5 +93,7 @@ if __name__ == "__main__":
     p.add_argument("--repository-id", required=True, type=int)
     p.add_argument("--coupled-case", required=True, type=Path)
     p.add_argument("--route", action="append", default=[])
+    p.add_argument("--coding-request", type=Path)
     a = p.parse_args()
-    print(json.dumps(configure(a.field, a.plugin, a.python, a.host, a.repository_id, a.route, a.coupled_case), indent=2))
+    print(json.dumps(configure(a.field, a.plugin, a.python, a.host, a.repository_id,
+        a.route, a.coupled_case, a.coding_request), indent=2))
