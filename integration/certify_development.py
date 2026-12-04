@@ -5,6 +5,7 @@ Colosseum, matched Hessians or source admission with a local pass label.
 """
 import argparse
 import copy
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -125,7 +126,8 @@ def certify(policy, job, state, directory):
                        'statement': residents[key]['obligations'][0]} for key in scope]},
         'certification_dependencies': {'pile': {'source': authority['specification_sources'][0]},
             'plan': {'source': plan}, 'build': {'source': state['construction']}, 'updates': []}}
-    request = {'question': 'Verify', 'scope': 'PIE_CI_self_development_' + state['candidate'],
+    scope_prefix = 'PIE_CI_self_development_' + state['candidate'] + '_'
+    request = {'question': 'Verify', 'scope': scope_prefix + hashlib.sha256(canonical(values)).hexdigest()[:16],
         'context': {'execution_authorized': True, 'intake': {'schema_id': 'pie.intake.verify', 'values': values}}}
     config = read(policy['native_config'])
     first = native(config, request, out / 'native-open')
@@ -133,6 +135,8 @@ def certify(policy, job, state, directory):
     update = write(out / 'UPDATE.json', {'schema': 'pie-self-development-update-v0.1',
         'target': artifact, 'coupled_review': file_ref(review_path), 'post_build_verification': {'source': first, 'pointer': '/actual_results/3'}})
     values['certification_dependencies']['updates'] = [{'source': update}]
+    # Each immutable prepared target owns a distinct native trial scope.
+    request['scope'] = scope_prefix + hashlib.sha256(canonical(values)).hexdigest()[:16]
     witness = native(config, request, out / 'native-closed')
     admission_policy = {'schema': 'pie-source-admission-policy-v0.1', 'repository': policy['repository'],
         'authority': authority_ref, 'required_claim_scope': scope, 'evidence_roots': policy['evidence_roots'],
