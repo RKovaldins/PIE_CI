@@ -46,6 +46,7 @@ def main():
               ("verification", "verification", "test_verification_gate.py"),
               ("coupled", "integration", "test_coupled.py"),
               ("source_admission", "integration", "test_source_admission.py"),
+              ("self_development", "integration", "test_self_development.py"),
               ("constructor", "generators", "test_constructor.py"),
               ("pie_worker", "generators", "test_pie_worker.py")]
     passed, records = True, []

@@ -1,0 +1,29 @@
+name: PIE self-development
+'on':
+  workflow_dispatch:
+  schedule:
+    - cron: '*/15 * * * *'
+permissions: {}
+concurrency:
+  group: pie-self-development
+  cancel-in-progress: false
+jobs:
+  construct-and-admit:
+    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && vars.PIE_AUTOMATION_ENABLED == 'true' }}
+    runs-on: [pie-local-trusted, pie-runtime, windows-x64]
+    environment: pie-runtime
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Construct, trial, certify, publish and consume the successor
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not $env:PIE_SELF_DEVELOP_POLICY -or -not $env:PIE_SELF_DEVELOP_PYTHON) { throw 'Bind host self-development policy and Python' }
+          & $env:PIE_SELF_DEVELOP_PYTHON -B generators/self_develop.py --policy $env:PIE_SELF_DEVELOP_POLICY --once
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
