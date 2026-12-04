@@ -98,5 +98,28 @@ class SelfDevelopmentTests(unittest.TestCase):
             result = dev.execute(self.policy, self.source)
             self.assertEqual(result['status'], 'REUSED'); constructor.assert_not_called()
 
+    def test_published_frame_enters_existing_worker(self):
+        import self_construct
+        from repository_evaluator import validate
+        oracle = self.root / 'oracle.py'
+        oracle.write_text('def signature(record): return record.get("a")\n')
+        contract = write(self.root / 'contract.json', {'fields': ['a'], 'values': {'a': [1, 2]},
+            'probe_pairs': [], 'oracle': file_ref(oracle)})
+        result = write(self.root / 'construction.json', {'contract': contract})
+        policy = {'source_program': {'checkout': str(self.repo), 'relative_path': 'frame.py',
+                                    'construction_result': result}}
+        program, observed = self_construct.ensure_program(policy)
+        self.assertNotEqual(program.project({'a': 1}), program.project({'a': 2}))
+        self.assertEqual(observed['program'], file_ref(self.target))
+
+    def test_published_frame_inadequacy_refused(self):
+        import self_construct
+        oracle = self.root / 'oracle.py'; oracle.write_text('def signature(record): return record.get("b")\n')
+        contract = write(self.root / 'contract.json', {'fields': ['a','b'], 'values': {'a': [1,2], 'b': [1,2]},
+            'probe_pairs': [], 'oracle': file_ref(oracle)})
+        result = write(self.root / 'construction.json', {'contract': contract})
+        with self.assertRaisesRegex(ValueError, 'lost its declared adequacy'):
+            self_construct.ensure_program({'source_program': {'checkout': str(self.repo), 'relative_path': 'frame.py', 'construction_result': result}})
+
 
 if __name__ == '__main__': unittest.main()

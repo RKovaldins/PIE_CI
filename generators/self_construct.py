@@ -117,6 +117,25 @@ def construct(config):
 
 
 def ensure_program(policy):
+    if policy.get('source_program'):
+        # A published constructor can now be consumed by the ordinary worker.
+        # Source identity and independent carrier adequacy are both required.
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+        from runtime.source_admission import git
+        checkout=Path(policy['source_program']['checkout']).resolve(strict=True)
+        relative=policy['source_program']['relative_path']
+        candidate=(checkout/relative).resolve(strict=True)
+        if not candidate.is_relative_to(checkout) or '.git' in candidate.relative_to(checkout).parts:
+            raise ValueError('published frame outside repository')
+        if candidate.read_bytes()!=git(checkout,'show','HEAD:'+relative,binary=True):
+            raise ValueError('published frame differs from source tree')
+        from repository_evaluator import contract,validate
+        result=read(bound(policy['source_program']['construction_result']))
+        data,oracle=contract(bound(result['contract']))
+        program=module(candidate)
+        if not validate(data,oracle,program)['passed']:
+            raise ValueError('published frame lost its declared adequacy')
+        return program,dict(result,program=ref(candidate))
     active=Path(policy['journal_root'])/'ACTIVE_PROGRAM.json'
     if active.exists():
         value=read(active)
