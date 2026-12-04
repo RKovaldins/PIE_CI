@@ -56,7 +56,7 @@ def native(config, request, directory):
 def certify(policy, job, state, directory):
     repo = Path(policy['checkout']).resolve(strict=True)
     out = Path(directory); out.mkdir(parents=True, exist_ok=True)
-    artifact = write(out / 'ARTIFACT.json', snapshot(repo, state['base'], state['candidate']))
+    artifact = dict(write(out / 'ARTIFACT.json', snapshot(repo, state['base'], state['candidate'])), source_id='candidate')
     existed = bool(git(repo, 'ls-tree', state['base'], '--', job['target']))
     parent = out / ('parent.py' if existed else 'parent-absence.json')
     parent_bytes = (git(repo, 'show', state['base'] + ':' + job['target'], binary=True) if existed
@@ -114,10 +114,28 @@ def certify(policy, job, state, directory):
     scope = list(residents)
     params = write(out / 'PARAMETERS.json', {'schema': 'pie_matched_hessian_parameters_v0_1', 'step': 0.05,
         'sectors': {'self_development': scope}, 'biases': {}})
-    plan = write(out / 'PLAN.json', {'schema': 'pie-self-development-plan-v0.1',
+    plan = write(out / 'PLAN.json', {'schema': 'pie-assisted-plan-v0.1',
         'steps': ['CodingController construction', 'Coupled comparison', 'Full native Verify and Colosseum',
                   'Exact source admission', 'Fast-forward publication', 'Successor execution'],
+        'sources': [state['construction'], artifact],
         'construction': state['construction'], 'source': file_ref(repo / 'generators/self_develop.py')})
+    construction = bound_read(state['construction'])
+    if job['constructor'] == 'repository_projection_program_v0_1':
+        # Transport the actual retained OpenCode returns into the verifier's
+        # existing execution-receipt interface. No proposed operation is counted.
+        journal = Path(construction['journal']['path']).parent
+        logs = list(journal.glob('*_api.jsonl'))
+        if len(logs) != 1: raise ValueError('BUILD_EXECUTOR_LOG_NEEDS_BINDINGS')
+        actual = [json.loads(row) for row in logs[0].read_text(encoding='utf-8').splitlines()]
+        actual = [row for row in actual if row.get('event') == 'api_return']
+        if not actual or construction.get('status') != 'CONSTRUCTED' or not construction['trial']['passed']:
+            raise ValueError('ACTUAL_CONSTRUCTOR_BUILD_REQUIRED')
+        build = write(out / 'BUILD.json', {'contract_identity': 'CodingController::repository_projection_program_v0_1',
+            'passed': True, 'actual_results': actual, 'executed_step_count': len(actual),
+            'construction': state['construction'], 'executor_trace': file_ref(logs[0]),
+            'scope': 'Actual retained constructor/OpenCode returns, transported into the existing execution receipt format.'})
+    else:
+        build = state['construction']
     values = {'authority': authority, 'claim_scope': scope, 'parameters_source': params,
         'claim_target': {'kind': 'artifact', 'source': artifact},
         'contestant': {'identity': 'CodingController_self_development', 'source_bindings': [measurement, dict(artifact, source_id='candidate')],
@@ -125,7 +143,7 @@ def certify(policy, job, state, directory):
             'faces': [{'id': key, 'source_id': 'measurement', 'source_face': key, 'data_pointer': '',
                        'statement': residents[key]['obligations'][0]} for key in scope]},
         'certification_dependencies': {'pile': {'source': authority['specification_sources'][0]},
-            'plan': {'source': plan}, 'build': {'source': state['construction']}, 'updates': []}}
+            'plan': {'source': plan}, 'build': {'source': build}, 'updates': []}}
     scope_prefix = 'PIE_CI_self_development_' + state['candidate'] + '_'
     request = {'question': 'Verify', 'scope': scope_prefix + hashlib.sha256(canonical(values)).hexdigest()[:16],
         'context': {'execution_authorized': True, 'intake': {'schema_id': 'pie.intake.verify', 'values': values}}}
@@ -134,7 +152,7 @@ def certify(policy, job, state, directory):
     # Actual coupled update and prior native execution close the update seat.
     update = write(out / 'UPDATE.json', {'schema': 'pie-self-development-update-v0.1',
         'target': artifact, 'coupled_review': file_ref(review_path), 'post_build_verification': {'source': first, 'pointer': '/actual_results/3'}})
-    values['certification_dependencies']['updates'] = [{'source': update}]
+    values['certification_dependencies']['updates'] = [{'source': first, 'pointer': '/actual_results/3'}]
     # Each immutable prepared target owns a distinct native trial scope.
     request['scope'] = scope_prefix + hashlib.sha256(canonical(values)).hexdigest()[:16]
     witness = native(config, request, out / 'native-closed')
