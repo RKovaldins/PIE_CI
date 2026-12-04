@@ -63880,7 +63880,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64155,7 +64155,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64422,7 +64422,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -64685,7 +64685,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -71077,7 +71077,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_derivation_atlas_sft_v0_1.py",
@@ -71251,7 +71251,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_derivation_atlas_sft_v0_1.py",
@@ -71441,7 +71441,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_derivation_atlas_sft_v0_1.py",
@@ -73128,7 +73128,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -73298,7 +73298,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -73448,7 +73448,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -73598,7 +73598,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -73753,7 +73753,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -73914,7 +73914,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -74082,7 +74082,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -74237,7 +74237,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -74408,7 +74408,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -74587,7 +74587,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -74791,7 +74791,7 @@
       "ancestry": [
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -75791,6 +75791,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76105,6 +76109,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76388,6 +76396,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -76675,6 +76687,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -76958,6 +76974,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -77256,6 +77276,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -77542,6 +77566,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -77818,6 +77846,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -78098,6 +78130,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -78374,6 +78410,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -78662,6 +78702,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -78946,6 +78990,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -79234,6 +79282,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -79518,6 +79570,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -79806,6 +79862,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -80090,6 +80150,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -80378,6 +80442,10 @@
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
         },
         {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
+        },
+        {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
           "sha256": "5c3109cb346512d2aaefbd630d97bbff862c1df57d0c6ce24a559f3a17d7f987"
         },
@@ -80654,6 +80722,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -80941,6 +81013,10 @@
         {
           "path": "PIE_v2.0/Fin/factorio/mod-list.json",
           "sha256": "b82f87d888c39a979308b3af0c0aa8036418274720a705ead52250b9689943ce"
+        },
+        {
+          "path": "PIE_v2.0/Fin/factorio/runtime/fin-server.json",
+          "sha256": "5e4654048ec22fbe0ebfc6c4ebf9ae58ee7291081947d7c723ca9656c961a211"
         },
         {
           "path": "PIE_v2.0/Fin/factorio/runtime/supervisor-qec-state.json",
@@ -81963,7 +82039,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -82157,7 +82233,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -82335,7 +82411,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -82536,7 +82612,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -82716,7 +82792,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -82906,7 +82982,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -83095,7 +83171,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/runs/pie_development_assistant_v0_1/derivation-atlas/atlas-index.json",
-          "sha256": "049cc98c1b0f3591c1717473cbd5a34c025d25e8211893b6f453af5494fd4569"
+          "sha256": "ff8affc4cb8a5937e577de0d0eda5f1cf4fbf3f3577d32a197c2a2405ee08138"
         },
         {
           "path": "PIE_v2.0/Fin/tools/build_dual_qwen_face_sft_v0_1.py",
@@ -191546,7 +191622,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -191784,7 +191860,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -191998,7 +192074,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -192228,7 +192304,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -192442,7 +192518,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -192666,7 +192742,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -192891,7 +192967,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -312900,7 +312976,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -313152,7 +313228,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -313395,7 +313471,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -313633,7 +313709,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -313864,7 +313940,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -314113,7 +314189,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -314364,7 +314440,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -314603,7 +314679,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -314837,7 +314913,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -315073,7 +315149,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -315299,7 +315375,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -315546,7 +315622,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -315794,7 +315870,7 @@
       "ancestry": [
         {
           "path": "candidates/self_projection_primitive_core_update_package_v0_1/self_projection_primitive_core_update_package_v0_1.json",
-          "sha256": "e23af9f57cfd74fe1c347ca066303cb0c52f3c26ffbf79b0730c2514ea34fea4"
+          "sha256": "aafcfb5eb2aaee175f3043eca23c7414c2d0e6da33172c5705ccd3464dde61d2"
         },
         {
           "path": "operators/pie_main_operator_v1_10.py",
@@ -356900,63 +356976,63 @@
           "sha256": "0beeee1c9fa64dadd6ef32bafdb6a72c2ae29473350cf0d2662481f0396b7668"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_17.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_17.py",
           "sha256": "05e1379f579fe2829957913f88d3c5d6477b5261dd407e261ae72e8ead042a09"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_16.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_16.py",
           "sha256": "7f336d77111abe0157327e55057a6ed1ac74f3509a7681181768f8ebe27011cb"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_15.py",
           "sha256": "f6ba5f93002397fdab9e7af0400476d09f3de78289d633228d4ceb920878048e"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_14.py",
           "sha256": "c81dad54c532d76a7f6ad8200e1d7c48025fa8b88e68bbc460e9c799dcf704b5"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_13.py",
           "sha256": "12475895104c45834a33971d35acd39a33b85a088b29d8058fce44a7d8592387"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_12.py",
           "sha256": "f75ee3659edcbc660d057d3bad4f91876b84146816d7314db72df260c5271300"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_11.py",
           "sha256": "20c41c4f2515167f4fd0718157d14cf6f9db7179b81b5993fd3d614f90a4fd07"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_10.py",
           "sha256": "264b49a7c44d07e793cb71134a59cc7a3ab9f0190b0d3875ac6bf7bbbeabfb7b"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_9.py",
           "sha256": "e7d81852e2738e72cabe5e97e778df4693d4d51ccfb5301561d86f2d9bd9d994"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_8.py",
           "sha256": "783f40805b468416929ba06b8ba1617886ce3ea68b5ecb275ce9bb11ff1363ab"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_7.py",
           "sha256": "9f38231690a348d10e1e121318755045dde06935c288f9e051821301c5b2f6c7"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_6.py",
           "sha256": "9f083cb929d83663f8aec6a10c6d6a9a0aba240808c27aabca7939300d32e5e4"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_4.py",
           "sha256": "9f208697dd65f7582ac9adc232f58bd9eaf40d3e5c9be4dfca008327f6209813"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_3.py",
           "sha256": "636bc55f325e9e275aaf5b89414edfb0dd5b01cb7a2989f6284ff03828a5abe7"
         },
         {
-          "path": "C:\\Users\\Administrator\\Downloads\\11D\\FIIIIIIn\\PIE_v1.0\\ci\\runtime\\distribution\\plugin\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
+          "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\personal\\pie-host-runtime\\0.1.0+codex.20260928180854\\runtime\\PIE_v1.0\\operators\\pie_main_operator_v1_2.py",
           "sha256": "af47906f198626209c170caf23b78f81ef305670784ddfd14b7b64adb694e865"
         }
       ],
@@ -357039,8 +357115,8 @@
                   "actor"
                 ],
                 "properties": {
-                  "actionable_surface": {},
                   "actor": {},
+                  "actionable_surface": {},
                   "action": {}
                 },
                 "additionalProperties": false
@@ -360859,7 +360935,7 @@
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/modular_operations.py",
-          "sha256": "8be15b768c0754ac904ba69a06b1d3aa0a634b2a124de4bf8bf5744a7386e47e"
+          "sha256": "ffb515294ba7d3e4c906d4e0d58285fa5fad207ba3e567cf1e529b2879882575"
         },
         {
           "path": "PIE_v2.0/Fin/pie_runtime/workflow_runtime.py",
@@ -363244,7 +363320,7 @@
           "python_type": "source_declared_data",
           "line": 20,
           "column": 19,
-          "default_expression": "(('alpha_inv', ('alpha_inv', 'alpha inverse', 'inverse fine structure', 'fine-structure', 'fine structure', '480pi/11', '480π/11')), ('alpha_s', ('alpha_s', 'strong coupling')), ('sin2_thetaW', ('sin2_thetaw', 'theta_w', 'theta w', 'weak angle', 'weinberg angle')), ('proton_electron_ratio', ('proton electron ratio', 'proton/electron', 'p/e', 'm_p/m_e')), ('z0_ohm', ('z0', 'z_0', 'vacuum impedance', '120pi', '120π')), ('Lambda_obs_m_minus2', ('lambda_obs', 'observed vacuum', 'vacuum curvature', 'cosmological constant')))"
+          "default_expression": "(('alpha_inv', ('alpha_inv', 'alpha inverse', 'inverse fine structure', 'fine-structure', 'fine structure', '480pi/11', '480Ļ€/11')), ('alpha_s', ('alpha_s', 'strong coupling')), ('sin2_thetaW', ('sin2_thetaw', 'theta_w', 'theta w', 'weak angle', 'weinberg angle')), ('proton_electron_ratio', ('proton electron ratio', 'proton/electron', 'p/e', 'm_p/m_e')), ('z0_ohm', ('z0', 'z_0', 'vacuum impedance', '120pi', '120Ļ€')), ('Lambda_obs_m_minus2', ('lambda_obs', 'observed vacuum', 'vacuum curvature', 'cosmological constant')))"
         },
         "global:REPLAY_ALIASES": {
           "kind": "module_data",
@@ -363293,7 +363369,7 @@
         "literal:21:123": {
           "kind": "path_literal",
           "python_type": "str",
-          "default": "480π/11",
+          "default": "480Ļ€/11",
           "line": 21,
           "column": 123
         },
@@ -379756,7 +379832,7 @@
         "literal:16:27": {
           "kind": "path_literal",
           "python_type": "str",
-          "default": "(?:\\w|[\\u0300-\\u036f])+(?:['’-](?:\\w|[\\u0300-\\u036f])+)*|[^\\w\\s]",
+          "default": "(?:\\w|[\\u0300-\\u036f])+(?:['ā€™-](?:\\w|[\\u0300-\\u036f])+)*|[^\\w\\s]",
           "line": 16,
           "column": 27
         },
@@ -381398,7 +381474,7 @@
         "literal:120:25": {
           "kind": "path_literal",
           "python_type": "str",
-          "default": "<<|>>|->|:=|\\*\\*|(?:\\w|[\\u0300-\\u036f])+(?:['’-](?:\\w|[\\u0300-\\u036f])+)*|[^\\w\\s]",
+          "default": "<<|>>|->|:=|\\*\\*|(?:\\w|[\\u0300-\\u036f])+(?:['ā€™-](?:\\w|[\\u0300-\\u036f])+)*|[^\\w\\s]",
           "line": 120,
           "column": 25
         },
@@ -382865,7 +382941,7 @@
         "literal:150:16": {
           "kind": "path_literal",
           "python_type": "str",
-          "default": "S_{t+1}=0.60S_t+0.26SĢ„_t+0.10/Lambda_eff-0.10I_{t+1}+0.08R_{t+1}",
+          "default": "S_{t+1}=0.60S_t+0.26SÄ¢ā€˛_t+0.10/Lambda_eff-0.10I_{t+1}+0.08R_{t+1}",
           "line": 150,
           "column": 16
         },

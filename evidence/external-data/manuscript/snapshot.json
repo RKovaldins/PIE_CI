@@ -1,0 +1,14 @@
+{
+  "prose": {
+    "source": {
+      "path": "./semantics.json",
+      "sha256": "e4104291dcc052debbf655b2c424c9499d980899675f90021161592c813810ad"
+    }
+  },
+  "equation": {
+    "source": {
+      "path": "./mathematics.json",
+      "sha256": "c120482d823a11d9e5fead863ddeab80c07e7dd7a97366d42bc0027c4ad15f33"
+    }
+  }
+}

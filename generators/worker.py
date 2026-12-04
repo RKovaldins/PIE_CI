@@ -15,6 +15,14 @@ from controller import bound, encoded, native_call, new, read, ref
 
 
 def tick(policy, trigger):
+    if policy.get('worker') == 'CodingController':
+        if policy.get('pipeline')=='PIE_WORKER':
+            from pie_worker import tick as pie_tick
+            return pie_tick(policy,trigger)
+        from self_construct import tick as construct_tick
+        return construct_tick(policy,trigger)
+    if policy.get('LLM') is False:
+        raise ValueError('LLM disabled: bind the CodingController construction route')
     config = bound(policy["controller_config"])
     native_request = bound(policy["generation_request"])
     pressure = {"generation_request": policy["generation_request"],
@@ -64,13 +72,27 @@ if __name__ == "__main__":
     p.add_argument("--trigger", choices=["manual", "source-change", "interval"], default="manual")
     p.add_argument("--once", action="store_true")
     a = p.parse_args()
-    policy = read(a.policy)
-    if a.trigger not in policy.get("enabled_triggers", []):
-        raise SystemExit("Trigger is not enabled by this host policy")
     while True:
-        result = tick(policy, a.trigger)
+        policy = read(a.policy)
+        if a.trigger not in policy.get("enabled_triggers", []):
+            raise SystemExit("Trigger is not enabled by this host policy")
+        if (Path(policy['journal_root']) / 'STOP').exists():
+            break
+        try:
+            result = tick(policy, a.trigger)
+        except Exception as error:
+            result = {'status':'NEEDS_BINDINGS','worker_kind':policy.get('worker'),
+                      'error':type(error).__name__+': '+str(error),'effect_replay_authorized':False}
+        if policy.get('worker')=='CodingController':
+            from self_construct import save
+            import os
+            save(Path(policy['journal_root'])/'WORKER_STATUS.json',
+                 {'pid':os.getpid(),'observed_at':time.time(),'status':'RUNNING',
+                  'policy':str(a.policy.resolve()),'last_result':result,
+                  'LLM':False,'next_tick_seconds':policy.get('interval_seconds')})
         print(json.dumps(result), flush=True)
         if a.once:
+            if result.get('status')=='NEEDS_BINDINGS':raise SystemExit(1)
             break
         interval = policy.get("interval_seconds")
         if not isinstance(interval, int) or interval < 60:

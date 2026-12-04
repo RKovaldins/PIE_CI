@@ -16,6 +16,9 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
+import urllib.parse
+import urllib.request
 
 HEX = re.compile(r"[0-9a-f]{64}\Z")
 RESULT = "pie-github-runtime-result-v0.1"
@@ -254,6 +257,203 @@ def base_request(req):
         "runtime_binding", "prior_request", "prior_request_sha256"}}
 
 
+def coding_http(binding, path, body=None):
+    """Use only the explicitly bound, existing local CodingController."""
+    endpoint = binding["endpoint"]
+    parsed = urllib.parse.urlsplit(endpoint)
+    if (parsed.scheme != "http" or parsed.hostname not in {"127.0.0.1", "localhost"}
+            or parsed.username or parsed.password or parsed.path not in {"", "/"}
+            or parsed.query or parsed.fragment or not parsed.port):
+        raise ValueError("CODING_CONTROLLER_LOOPBACK_BINDING_REQUIRED")
+
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *args, **kwargs):
+            raise ValueError("CODING_CONTROLLER_REDIRECT_REFUSED")
+
+    headers = {"Content-Type": "application/json"}
+    if body is not None:
+        token = Path(binding["token_file"]).read_text(encoding="utf-8").strip()
+        if not token or len(token) > 1024 or any(c.isspace() for c in token):
+            raise ValueError("CODING_CONTROLLER_CAPABILITY_INVALID")
+        headers["Authorization"] = "Bearer " + token
+    request = urllib.request.Request(endpoint.rstrip("/") + path,
+        data=encoded(body) if body is not None else None, headers=headers)
+    timeout = binding.get("timeout_seconds", 30)
+    if not isinstance(timeout, (int, float)) or isinstance(timeout, bool) or not 1 <= timeout <= 60:
+        raise ValueError("CODING_CONTROLLER_BOUNDED_TIMEOUT_REQUIRED")
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())
+    with opener.open(request, timeout=timeout) as response:
+        payload = response.read(4_000_001)
+    if len(payload) > 4_000_000:
+        raise ValueError("CODING_CONTROLLER_RETURN_TOO_LARGE")
+    return json.loads(payload)
+
+
+def coding_call(config, request, work, seconds):
+    """Carry an actual CodingController task; do not generate its actions here."""
+    if request.get('schema') in {'pie-ci-self-construction-request-v0.1','pie-ci-pie-worker-request-v0.1'}:
+        return construction_call(config,request,work,seconds)
+    if request.get("schema") != "pie-ci-coding-controller-request-v0.1":
+        raise ValueError("CODING_CONTROLLER_REQUEST_UNBOUND")
+    binding, grant = request["runtime"], bound(request["grant_source"])
+    if grant.get("execution_authorized") is not True:
+        raise ValueError("CODING_CONTROLLER_EXECUTION_GRANT_MISSING")
+    for name in ("python", "evaluator", "executor_binding"):
+        source = grant[name]
+        if sha(Path(source["path"])) != source["sha256"]:
+            raise ValueError("CODING_CONTROLLER_GRANT_SOURCE_CHANGED")
+    for source in grant.get("model_sources", []):
+        if sha(Path(source["path"])) != source["sha256"]:
+            raise ValueError("CODING_CONTROLLER_MODEL_SOURCE_CHANGED")
+    work.mkdir(parents=True, exist_ok=True)
+    request_path = work / "coding-request.json"
+    if request_path.exists():
+        if read(request_path) != request:
+            raise ValueError("CODING_CONTROLLER_REQUEST_CONFLICT")
+    else:
+        new(request_path, request)
+    final = work / "coding-result.json"
+    if final.exists():
+        result = read(final)
+        bound(result["actual_consequence"]["execution_witness"])
+        for artifact in result["actual_consequence"]["produced_artifacts"]:
+            if sha(Path(artifact["path"])) != artifact["sha256"]:
+                raise ValueError("CODING_CONTROLLER_ARTIFACT_CHANGED")
+        return result
+
+    def observe():
+        health = coding_http(binding, "/health")
+        if health.get("identity") != binding["identity"]:
+            raise ValueError("CODING_CONTROLLER_IDENTITY_CHANGED")
+        expected = binding.get("implementation", {})
+        if not expected or any(health.get("implementation", {}).get(k) != v for k, v in expected.items()):
+            raise ValueError("CODING_CONTROLLER_IMPLEMENTATION_CHANGED")
+        return coding_http(binding, "/coding")
+
+    started = time.monotonic()
+    acknowledgement = work / "coding-acknowledgement.json"
+    intent = work / "coding-intent.json"
+    lease_work = work / ("lease-%d-%d" % (os.getpid(), time.time_ns()))
+    lease_work.mkdir()
+    with lease(config, lease_work) as lease_ref:
+        state = observe()
+        if acknowledgement.exists():
+            ack = read(acknowledgement)
+            if ack["request_sha256"] != digest(encoded(request)):
+                raise ValueError("CODING_CONTROLLER_ACKNOWLEDGEMENT_CONFLICT")
+            task_id = ack["task_id"]
+        else:
+            if intent.exists():
+                raise ValueError("CODING_CONTROLLER_DISPATCH_AMBIGUOUS; ORIGINAL_NOT_REPLAYED")
+            if any(t.get("status") == "running" for t in state["tasks"].values()):
+                raise ValueError("CODING_CONTROLLER_BUSY")
+            new(intent, {"request_sha256": digest(encoded(request)), "runtime_identity": binding["identity"]})
+            returned = coding_http(binding, "/coding/start", grant)
+            task_id = returned.get("task_id", "")
+            if not re.fullmatch(r"[0-9a-f]{32}", task_id):
+                raise ValueError("CODING_CONTROLLER_TASK_ACKNOWLEDGEMENT_INVALID")
+            new(acknowledgement, {"request_sha256": digest(encoded(request)), "task_id": task_id})
+        sequence = len(list(work.glob("coding-observation-*.json")))
+        while True:
+            state = observe()
+            task = state["tasks"].get(task_id)
+            if not task or task.get("domain") != grant["domain"]:
+                raise ValueError("CODING_CONTROLLER_ACKNOWLEDGED_TASK_MISMATCH")
+            new(work / ("coding-observation-%06d.json" % sequence), state)
+            sequence += 1
+            if task["status"] == "completed":
+                break
+            if task["status"] != "running":
+                raise ValueError("CODING_CONTROLLER_TASK_OPEN: " + task["status"])
+            if time.monotonic() - started >= seconds:
+                raise ValueError("CODING_CONTROLLER_DEADLINE; ACKNOWLEDGED_TASK_RETAINED")
+            time.sleep(min(0.25, max(0.001, seconds - (time.monotonic() - started))))
+        solution = task.get("solution") or {}
+        directory = Path(grant["directory"]).resolve(strict=True)
+        artifact = (directory / solution["path"]).resolve(strict=True)
+        if not artifact.is_relative_to(directory):
+            raise ValueError("CODING_CONTROLLER_ARTIFACT_OUTSIDE_TASK")
+        witness = work / "coding-return.json"
+        new(witness, {"schema": "pie-ci-coding-controller-return-v0.1", "task_id": task_id,
+            "request": ref(request_path), "acknowledgement": ref(acknowledgement),
+            "runtime_identity": binding["identity"], "actual_task": task,
+            "artifact": ref(artifact), "observation_count": sequence,
+            "scope": "ACTUAL_CODING_CONTROLLER_CONSTRUCTION; NOT_FORMAL_CERTIFICATION"})
+        isolation = work / "isolation.json"
+        if not isolation.exists():
+            new(isolation, {"schema": "pie-trusted-operation-boundary-v0.1",
+                "mechanism": "HOST_PINNED_EXISTING_CODING_CONTROLLER", "publishing_credentials_forwarded": False,
+                "contributor_checkout_executed": False, "scope": "EXISTING_OWNED_CODING_WORKSPACE"})
+        consequence = {"executed_step_count": task["operations"], "execution_witness": ref(witness),
+            "contract_identity":"CodingController::"+grant['domain']+'::'+sha(artifact),
+            "passed": True, "readout_verdict": "CODING_CONTROLLER_TASK_COMPLETED",
+            "scope": "ACTUAL_FINITE_DOMAIN_CONSTRUCTION_NOT_SOURCE_ADMISSION", "produced_artifacts": [ref(artifact)]}
+        returned = {"actual_consequence": consequence, "lease_witness": lease_ref,
+            "isolation_witness": ref(isolation), "native_return_ref": ref(witness),
+            "worker_kind": "CodingController", "seconds": max(1, math.ceil(time.monotonic() - started))}
+        # Retain the same envelope used by recovery-manifest construction.
+        native_return = work / "native-return.json"
+        if not native_return.exists():
+            new(native_return, {"schema": "pie-ci-worker-return-v0.1", "worker_kind": "CodingController", **returned})
+        new(final, returned)
+        return returned
+
+
+def construction_call(config,request,work,seconds):
+    """Project the host-pinned constructor into the existing event workflow."""
+    policy=bound(request['policy_source'])
+    if policy.get('worker')!='CodingController' or policy.get('LLM') is not False:
+        raise ValueError('NON_LLM_CONSTRUCTOR_POLICY_REQUIRED')
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'generators'))
+    work.mkdir(parents=True,exist_ok=True)
+    trigger=request.get('trigger','manual')
+    started=time.monotonic()
+    native_worker=policy.get('pipeline')=='PIE_WORKER'
+    if native_worker:
+        from pie_worker import tick
+    else:
+        from self_construct import tick
+    with lease(config,work) as lease_ref:
+        returned=tick(policy,trigger)
+    if returned.get('status') not in {'EXECUTED','REUSED'}:
+        raise ValueError('CONSTRUCTOR_REMAINS_OPEN: '+returned.get('status','NILL'))
+    if native_worker:
+        if returned.get('passed') is not True:raise ValueError('NATIVE_WORKER_GOAL_NOT_PASSED')
+        program={'path':str(Path(policy['directory'])/returned['solution']['path']),
+                 'sha256':returned['solution']['id']}
+    else:
+        retained=bound(returned['prior']) if returned['status']=='REUSED' else returned
+        program=retained['construction']['program']
+    if sha(Path(program['path']))!=program['sha256']:raise ValueError('CONSTRUCTOR_PROGRAM_CHANGED')
+    witness=work/'construction-return.json'
+    if witness.exists():
+        if read(witness)!=returned:raise ValueError('CONSTRUCTOR_RETURN_CONFLICT')
+    else:new(witness,returned)
+    isolation=work/'isolation.json'
+    if not isolation.exists():new(isolation,{'schema':'pie-trusted-operation-boundary-v0.1',
+        'mechanism':'SOURCE_BOUND_CODING_CONTROLLER_CONSTRUCTOR','publishing_credentials_forwarded':False,
+        'contributor_checkout_executed':False,'scope':'FINITE_GENERATED_PROGRAM_AND_ACTUAL_OPENCODE_RETURNS'})
+    def controller_operations(value):
+        return value['operations']+sum(controller_operations(item['child_return']) for item in
+            value['solution']['native_return']['consequence']['actual_results'] if 'child_return' in item)
+    witnessed_steps=controller_operations(returned) if native_worker else sum(
+        item['actual_consequence']['executed_step_count'] for item in retained['returns'])
+    new_dispatches=0 if returned['status']=='REUSED' else witnessed_steps
+    result={'worker_kind':'CodingController','actual_consequence':{'passed':True,
+        'contract_identity':(returned['solution']['native_return']['consequence']['contract_identity'] if native_worker else
+                             'CodingController::repository_projection_program_v0_1::'+program['sha256']),
+        'executed_step_count':witnessed_steps,'actual_new_dispatches':new_dispatches,
+        'execution_witness':ref(witness),'produced_artifacts':[program],
+        'readout_verdict':'CONSTRUCTOR_EXECUTED' if returned['status']=='EXECUTED' else 'CONSTRUCTOR_CONSEQUENCE_REUSED',
+        'scope':('SOURCE_BOUND_NATIVE_PIE_WORKER; CANONICAL_SOURCE_ADMISSION_REMAINS_SEPARATE' if native_worker else
+                 'FINITE_LOCAL_SELF_CONSTRUCTION; CANONICAL_SOURCE_ADMISSION_REMAINS_SEPARATE')},
+        'lease_witness':lease_ref,'isolation_witness':ref(isolation),'native_return_ref':ref(witness),
+        'seconds':max(1,math.ceil(time.monotonic()-started))}
+    native=work/'native-return.json'
+    if not native.exists():new(native,{'schema':'pie-ci-worker-return-v0.1',**result})
+    return result
+
+
 def execute_event(config, req, fault_after_native=False):
     authority = pile_module().check_authority(req.get("authority"))
     key = req.get("event_key", "")
@@ -286,9 +486,11 @@ def execute_event(config, req, fault_after_native=False):
         new(done, result)
         return result
     consequence_path = work / "consequence.json"
-    if (work / "operation").exists() and not consequence_path.exists():
-        raise ValueError("AMBIGUOUS_DISPATCH_REQUIRES_EXPLICIT_RECOVERY")
     operation = req.get("operation")
+    route = config.get("routes", {}).get(operation, {})
+    coding = route.get("worker") == "CodingController"
+    if (work / "operation").exists() and not consequence_path.exists() and not coding:
+        raise ValueError("AMBIGUOUS_DISPATCH_REQUIRES_EXPLICIT_RECOVERY")
     if operation == "cancel":
         result = {"schema": RESULT, "event_key": key, "status": "CANCEL_REQUESTED",
                   "prior_event_key": req.get("prior_event_key"), "request_sha256": digest(encoded(base_request(req)))}
@@ -326,8 +528,9 @@ def execute_event(config, req, fault_after_native=False):
         actual, usage = retained["actual"], retained["usage"]
         bound(actual["actual_consequence"]["execution_witness"])
     else:
-        actual = native_call(config, native_request, work / "operation", req["budget"]["seconds"])
-        usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"]["executed_step_count"],
+        actual = (coding_call if coding else native_call)(config, native_request,
+            work / "operation", req["budget"]["seconds"])
+        usage = {"seconds": actual.pop("seconds"), "tool_steps": actual["actual_consequence"].get('actual_new_dispatches',actual["actual_consequence"]["executed_step_count"]),
                  "model_tokens": 0, "candidates": 0}
         new(consequence_path, {"actual": actual, "usage": usage})
     pile_root = Path(config.get("pile_root") or Path(config["journal_root"]).parent / "authority-pile")

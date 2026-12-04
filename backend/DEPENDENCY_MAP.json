@@ -289,6 +289,11 @@
           "import": "__future__"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 7,
+          "import": "__future__"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
           "line": 6,
           "import": "__future__"
@@ -1926,6 +1931,11 @@
           "import": "argparse"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 8,
+          "import": "argparse"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/run_factorio_domain_cycle_v0_1.py",
           "line": 3,
           "import": "argparse"
@@ -2669,6 +2679,11 @@
           "import": "collections.abc"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+          "line": 8,
+          "import": "collections"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/runtime.py",
           "line": 4,
           "import": "collections"
@@ -2848,6 +2863,11 @@
           "import": "contextlib"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 9,
+          "import": "contextlib"
+        },
+        {
           "source": "PIE_v2.0/tools/fivew_to_cbrn1/test_convert.py",
           "line": 2,
           "import": "contextlib"
@@ -3007,6 +3027,11 @@
           "import": "copy"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 10,
+          "import": "copy"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
           "line": 8,
           "import": "copy"
@@ -3034,6 +3059,16 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/script_rebinding.py",
           "line": 11,
+          "import": "copy"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 7,
+          "import": "copy"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+          "line": 6,
           "import": "copy"
         },
         {
@@ -4438,6 +4473,11 @@
       "standard_library": true,
       "entry_points": [
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 220,
+          "import": "fcntl"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py",
           "line": 73,
           "import": "fcntl"
@@ -4796,6 +4836,11 @@
           "import": "hashlib"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 11,
+          "import": "hashlib"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
           "line": 10,
           "import": "hashlib"
@@ -4831,6 +4876,16 @@
           "import": "hashlib"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 8,
+          "import": "hashlib"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+          "line": 6,
+          "import": "hashlib"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/opencode.py",
           "line": 4,
           "import": "hashlib"
@@ -4848,6 +4903,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
           "line": 7,
+          "import": "hashlib"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/repository_domain.py",
+          "line": 6,
           "import": "hashlib"
         },
         {
@@ -6621,6 +6681,11 @@
           "import": "itertools"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/repository_domain.py",
+          "line": 7,
+          "import": "itertools"
+        },
+        {
           "source": "PIE_v2.0/piles/pie_math_code_write_sublime_v0_1/src/math_code.py",
           "line": 12,
           "import": "itertools"
@@ -6912,6 +6977,11 @@
           "import": "json"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 12,
+          "import": "json"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
           "line": 12,
           "import": "json"
@@ -6962,6 +7032,16 @@
           "import": "json"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 9,
+          "import": "json"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+          "line": 7,
+          "import": "json"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/opencode.py",
           "line": 5,
           "import": "json"
@@ -6974,6 +7054,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/quotient_domain.py",
           "line": 9,
+          "import": "json"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/repository_domain.py",
+          "line": 8,
           "import": "json"
         },
         {
@@ -8532,6 +8617,16 @@
           "import": "math"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 10,
+          "import": "math"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+          "line": 7,
+          "import": "math"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
           "line": 8,
           "import": "math"
@@ -8549,6 +8644,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery.py",
           "line": 11,
+          "import": "math"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/repository_domain.py",
+          "line": 9,
           "import": "math"
         },
         {
@@ -8831,6 +8931,11 @@
           "import": "msvcrt"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 215,
+          "import": "msvcrt"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py",
           "line": 65,
           "import": "msvcrt"
@@ -8851,6 +8956,11 @@
       "dependency": "numpy",
       "standard_library": false,
       "entry_points": [
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/constructive.py",
+          "line": 9,
+          "import": "numpy"
+        },
         {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/context.py",
           "line": 9,
@@ -8980,6 +9090,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/operation_adapters.py",
           "line": 71,
+          "import": "os"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 13,
           "import": "os"
         },
         {
@@ -9460,6 +9575,11 @@
           "import": "pathlib"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 14,
+          "import": "pathlib"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/primitive_family_construction.py",
           "line": 15,
           "import": "pathlib"
@@ -9522,6 +9642,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/source_admission.py",
           "line": 9,
+          "import": "pathlib"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 11,
           "import": "pathlib"
         },
         {
@@ -12509,6 +12634,11 @@
       "standard_library": true,
       "entry_points": [
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 12,
+          "import": "sqlite3"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py",
           "line": 13,
           "import": "sqlite3"
@@ -12893,6 +13023,11 @@
           "import": "sympy"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding_domain.py",
+          "line": 8,
+          "import": "sympy"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/recovery_kernel.py",
           "line": 10,
           "import": "sympy"
@@ -13021,6 +13156,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/operation_worker.py",
           "line": 5,
+          "import": "sys"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 15,
           "import": "sys"
         },
         {
@@ -14414,6 +14554,11 @@
           "import": "threading"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 13,
+          "import": "threading"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/packets.py",
           "line": 14,
           "import": "threading"
@@ -14540,8 +14685,18 @@
           "import": "time"
         },
         {
+          "source": "PIE_v2.0/Fin/pie_runtime/pie_worker.py",
+          "line": 16,
+          "import": "time"
+        },
+        {
           "source": "PIE_v2.0/Fin/pie_runtime/research_discovery.py",
           "line": 13,
+          "import": "time"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 14,
           "import": "time"
         },
         {
@@ -16579,6 +16734,11 @@
         {
           "source": "PIE_v2.0/Fin/pie_runtime/recovery_library.py",
           "line": 10,
+          "import": "uuid"
+        },
+        {
+          "source": "PIE_v2.0/Fin/pie_runtime/thought_gremlin/coding.py",
+          "line": 15,
           "import": "uuid"
         },
         {

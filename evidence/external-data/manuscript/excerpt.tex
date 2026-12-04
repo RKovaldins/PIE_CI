@@ -1,0 +1,54 @@
+The undertaking requires the value at $2$ of the remainder modulo $m$. Polynomial division gives $f=mh+r$, $\deg r<3$. For $(a_0,b_0,c_0)=Jf$,
+\[
+r(z)=a_0+b_0z+(c_0-a_0-b_0)z^2,
+\qquad
+q(f):=r(2)=4c_0-3a_0-2b_0.
+\]
+Thus $\ker J\subseteq\ker q$: the supplied jets determine the task. The general family with observations $(3,2,10)$ is
+\begin{equation}\label{eq:polynomialfamily}
+f(z)=3+2z+5z^2+(a+bz)z^2(z-1),\qquad a,b\in\Q.
+\end{equation}
+Every member has $q(f)=27$, whereas its raw value is
+\[
+f(2)=27+4a+8b.
+\]
+The task is settled while two source coordinates remain free. Changing the derivative observation from $2$ to $3$ while retaining $f(0)=3$ and $f(1)=10$ changes the quotient task to $25$.
+
+Now admit differentiation $D=d/dz$. The same quotient query after the new operation is
+\begin{equation}\label{eq:derivativetask}
+q(Df)=4f'(1)-3f'(0)-2f''(0)=22+8a+4b.
+\end{equation}
+The formerly unresolved coordinates now affect a required consequence. Equivalently, $Jm=0$ but $J(Dm)$ includes $m''(0)=-2$ and $m'(1)=1$, so
+$D(\ker J)\not\subseteq\ker J$.
+The end can persist while the means of pursuing it change what the representation must retain.
+
+\begin{proposition}[Two exact information-rank progressions]
+\label{prop:345}
+In coefficient coordinates $(1,z,z^2,z^3,z^4)$, the remainder query has row $q=(1,2,4,4,4)$. Its differentiation orbit is
+\[
+\mathcal O_D=
+\begin{pmatrix}
+1&2&4&4&4\\
+0&1&4&12&16\\
+0&0&2&12&48\\
+0&0&0&6&48\\
+0&0&0&0&24
+\end{pmatrix},
+\]
+with successive ranks $1,2,3,4,5$. Starting from the available jet matrix
+\[
+J=\begin{pmatrix}
+1&0&0&0&0\\0&1&0&0&0\\1&1&1&1&1
+\end{pmatrix},
+\]
+the protocol adding $qD$ and then $qD^2$ has ranks
+\[
+\rank J=3,\quad
+\rank\begin{pmatrix}J\\qD\end{pmatrix}=4,\quad
+\rank\begin{pmatrix}J\\qD\\qD^2\end{pmatrix}=5.
+\]
+\end{proposition}
+\begin{proof}
+The $j$th column of $D$ contains $j$ in row $j-1$ for $j=1,\ldots,4$. Right multiplication gives the displayed rows. The triangular determinant of $\mathcal O_D$ is $288$. Row reduction of the second progression gives determinant $248$ for the final five-row matrix. The first three and first four rows have ranks three and four respectively.
+\end{proof}
+The present question has a complete answer with two source dimensions still open. Continuing its query through repeated differentiation eventually requires all five coordinates of this carrier. Intermediate ranks depend on the observation protocol: admitting the full next jet $JD$ at once gives $\rank\binom{J}{JD}=5$. The $3\to4\to5$ progression specifically records the staged single-task-query protocol.
