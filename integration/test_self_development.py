@@ -1,6 +1,7 @@
 """Adversarial broker controls; separate live runs supply native certificates."""
 import copy
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -84,6 +85,13 @@ class SelfDevelopmentTests(unittest.TestCase):
         from certify_development import native
         directory = self.root / 'uncertain'; directory.mkdir()
         with self.assertRaisesRegex(ValueError, 'NATIVE_EFFECT_UNCERTAIN'): native({}, {}, directory)
+
+    def test_windows_publication_config_preserves_empty_helper(self):
+        previous = os.environ.get('GIT_CONFIG_PARAMETERS')
+        with dev.publication_credentials():
+            value = self.git('config', '--get-all', 'credential.helper').splitlines()
+            self.assertEqual(value[-2:], ['', '!gh auth git-credential'])
+        self.assertEqual(os.environ.get('GIT_CONFIG_PARAMETERS'), previous)
 
     def test_published_reuse_checks_remote_and_source(self):
         work = Path(self.policy['journal_root']) / self.source['sha256']; work.mkdir(parents=True)

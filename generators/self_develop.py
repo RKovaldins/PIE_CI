@@ -55,6 +55,20 @@ def destination(repo, relative):
     return path
 
 
+@contextmanager
+def publication_credentials():
+    # Windows removes empty environment values. Git's parameter transport can
+    # preserve the required empty helper reset without changing global config.
+    previous = os.environ.get('GIT_CONFIG_PARAMETERS')
+    parameters = "'credential.helper=' 'credential.helper=!gh auth git-credential'"
+    os.environ['GIT_CONFIG_PARAMETERS'] = ((previous or '') + ' ' + parameters).strip()
+    try:
+        yield
+    finally:
+        if previous is None: os.environ.pop('GIT_CONFIG_PARAMETERS', None)
+        else: os.environ['GIT_CONFIG_PARAMETERS'] = previous
+
+
 def construct_source(job):
     """Existing constructors are interchangeable; neither can certify itself."""
     request = read(bound(job['construction']))
@@ -160,7 +174,7 @@ def _execute(policy, job_source, repo, journal):
         if git(repo, 'rev-parse', 'HEAD') != state['candidate'] or git(repo, 'status', '--porcelain'):
             raise ValueError('CANDIDATE_WORKTREE_CHANGED')
         from certify_development import certify
-        certification = certify(policy, job, state, work / 'certification')
+        certification = certify(policy, job, state, work / 'certification' / state['candidate'])
         state.update(certification=certification, artifact=certification['artifact'], phase='ADMITTED')
         save(state_path, state)
     if state['phase'] == 'ADMITTED':
@@ -171,17 +185,8 @@ def _execute(policy, job_source, repo, journal):
         grant = read(bound(state['certification']['grant']))
         # Existing publisher checks exact original-author head and fast-forward ancestry.
         # Use the approved account for this broker process only.
-        previous = {key: os.environ.get(key) for key in ('GIT_CONFIG_COUNT', 'GIT_CONFIG_KEY_0',
-            'GIT_CONFIG_VALUE_0', 'GIT_CONFIG_KEY_1', 'GIT_CONFIG_VALUE_1')}
-        try:
-            os.environ.update(GIT_CONFIG_COUNT='2', GIT_CONFIG_KEY_0='credential.helper',
-                GIT_CONFIG_VALUE_0='', GIT_CONFIG_KEY_1='credential.helper',
-                GIT_CONFIG_VALUE_1='!gh auth git-credential')
+        with publication_credentials():
             publication = publish(grant, repo, repository, branch)
-        finally:
-            for key, value in previous.items():
-                if value is None: os.environ.pop(key, None)
-                else: os.environ[key] = value
         state.update(publication=publication, phase='PUBLISHED', status='SOURCE_PUBLISHED')
         save(state_path, state)
     return state
