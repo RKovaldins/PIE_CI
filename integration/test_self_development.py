@@ -89,7 +89,7 @@ class SelfDevelopmentTests(unittest.TestCase):
         work = Path(self.policy['journal_root']) / self.source['sha256']; work.mkdir(parents=True)
         artifact = write(self.root / 'artifact.json', {'candidate_tree': self.git('rev-parse', 'HEAD^{tree}')})
         state = {'job': self.source, 'phase': 'PUBLISHED', 'candidate': self.base,
-                 'artifact': artifact, 'generated': file_ref(self.target)}
+                 'artifact': dict(artifact, source_id='candidate'), 'generated': file_ref(self.target)}
         dev.save(work / 'STATE.json', state)
         original = dev.git
         def fake(repo, *args, **kwargs):

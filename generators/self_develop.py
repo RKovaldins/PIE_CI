@@ -110,7 +110,7 @@ def _execute(policy, job_source, repo, journal):
             if git(repo, 'rev-parse', 'HEAD') != remote:
                 raise ValueError('AUTHOR_HEAD_ADVANCED_RECOVERY_REQUIRED')
             return dict(state, status='SUPERSEDED', new_constructor_operations=0)
-        expected = read(bound(state['artifact']))
+        expected = read(bound({key: state['artifact'][key] for key in ('path', 'sha256')}))
         actual = git(repo, 'rev-parse', remote + '^{tree}')
         if actual != expected['candidate_tree']:
             raise ValueError('PUBLISHED_TREE_CHANGED')
