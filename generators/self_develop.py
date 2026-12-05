@@ -207,14 +207,19 @@ def project(policy, record):
 
 def tick(policy):
     outputs = []
-    for source in policy['jobs']:
+    pressure = None
+    if policy.get('standing_pressure'):
+        from standing_issue import tick as pressure_tick
+        pressure = pressure_tick(read(bound(policy['standing_pressure'])))
+    for source in policy.get('jobs', []):
         outputs.append(execute(policy, source))
     observations = []
     for source in policy.get('observations', []):
         record = read(bound(source))
         observations.append({'input': source, 'result': project(policy, record)})
     return {'schema': 'pie-self-development-tick-v0.1', 'results': outputs,
-            'observations': observations, 'worker': 'CodingController', 'model_tokens': 0}
+            'standing_pressure': pressure, 'observations': observations,
+            'worker': 'CodingController', 'model_tokens': 0}
 
 
 def main():
