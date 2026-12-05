@@ -17,6 +17,7 @@ sys.path[:0] = [str(CI), str(CI / 'generators')]
 from runtime.source_admission import canonical, file_ref
 from self_construct import save
 from self_develop import owner
+import observation_history
 
 MARKER = re.compile(r'<!-- pie-standing-pressure: (\{[^\n]+\}) -->')
 
@@ -169,6 +170,8 @@ def projection_output(actual):
     value = actual['output']
     if value.get('invocation_returned') is True:
         value = value['output']
+    if value.get('port') == 'NativeExecutionRequirement' and value.get('status') == 'NEEDS_BINDINGS':
+        return value
     if value.get('port') != 'ProjectionRecoveryResult' or not value.get('status'):
         raise ValueError('ACTUAL_PROJECTION_DOMAIN_RETURN_REQUIRED')
     return value
@@ -248,11 +251,11 @@ def step(policy, execute):
         raise ValueError('TYPED_PROJECTION_CATALOG_REQUIRED')
     if len(catalog['cases']) > 128: raise ValueError('BOUNDED_PROJECTION_CATALOG_REQUIRED')
     pending = []
-    ids = set()
+    inquiries = [item['inquiry_id'] for item in catalog['cases']]
+    if len(set(inquiries)) != len(inquiries): raise ValueError('UNIQUE_INQUIRY_OWNERSHIP_REQUIRED')
+    ids = set(inquiries)
     for item in catalog['cases']:
         inquiry = item['inquiry_id']
-        if inquiry in ids: raise ValueError('UNIQUE_INQUIRY_OWNERSHIP_REQUIRED')
-        ids.add(inquiry)
         try:
             case = bound(item['case_source'], policy['evidence_roots'])
             operation, values, missing, sources, projection = native_case(case, policy)
@@ -260,21 +263,32 @@ def step(policy, execute):
             pending.append({'inquiry_id': inquiry, 'relation': 'BIND_PROJECTION_CASE', 'state': 'OPEN', 'detail': str(error)}); continue
         if missing:
             pending.extend(dict(need, inquiry_id=inquiry) for need in missing); continue
-        mechanism = [file_ref(path) for path in policy.get('mechanism_paths', [])]
-        identity_data = {'case': item['case_source'], 'dependencies': sources}
-        if mechanism: identity_data['mechanism'] = mechanism
-        identity = digest(identity_data)
         previous = state['cases'].get(inquiry)
-        if previous and previous['identity'] == identity and previous.get('interpretation') == 1:
+        continuity = None
+        if projection:
+            try:
+                continuity = observation_history.accumulate(case, inquiry, previous, work,
+                                                            policy['evidence_roots'], bound)
+            except (OSError, ValueError, KeyError) as error:
+                pending.append({'inquiry_id': inquiry, 'relation': 'BIND_RETAINED_OBSERVATIONS',
+                                'state': 'OPEN', 'detail': str(error)}); continue
+        mechanism = [file_ref(path) for path in [__file__, observation_history.__file__,
+                                                *policy.get('mechanism_paths', [])]]
+        identity_data = {'case': item['case_source'], 'dependencies': sources,
+                         'mechanism': mechanism, 'runtime': policy.get('runtime'),
+                         'operation_sources': policy.get('operation_sources', {}).get(operation, [])}
+        if continuity: identity_data['continuity'] = continuity
+        identity = digest(identity_data)
+        if previous and previous['identity'] == identity and previous.get('interpretation') == 2:
             pending.extend(previous['requirements']); continue
         if projection:
-            values = {'arguments': {'payload': {'case_source': item['case_source']}, 'source_root': policy['source_root']}}
+            values = {'arguments': {'payload': {'case_source': continuity['case_source']}, 'source_root': policy['source_root']}}
         actual = execute(policy, operation, values, work / ('case-' + identity))
         # Invocation succeeded and domain recovery succeeded are different readouts.
         output = projection_output(actual) if projection else actual['output']
         if not projection and output.get('invocation_returned') is True:
             output = output['output']
-        requirements = []
+        requirements = list(continuity['requirements']) if continuity else []
         if output.get('status') == 'NEEDS_BINDINGS':
             requirements.append({'relation': output.get('required_relation', 'BIND_RECOVERY_INPUT'), 'state': 'OPEN'})
         elif output.get('probes'):
@@ -284,7 +298,10 @@ def step(policy, execute):
             requirements.append({'relation': 'INVESTIGATE_CONFLICTING_SOURCES', 'state': 'OPEN', 'owner': inquiry})
         construction = output.get('construction')
         produced = None
-        if isinstance(construction, dict) and isinstance(construction.get('source'), str):
+        construction_admitted = (isinstance(construction, dict) and isinstance(construction.get('source'), str)
+                                 and output.get('admitted') is True and not requirements
+                                 and (not projection or output.get('status') == 'PROJECTION_CLASS_CONSTRUCTED'))
+        if isinstance(construction, dict) and isinstance(construction.get('source'), str) and construction_admitted:
             program = work / ('RECOVERED-' + identity + '.py')
             data = construction['source'].encode()
             compile(data, str(program), 'exec')
@@ -293,12 +310,21 @@ def step(policy, execute):
             produced = file_ref(program)
         result_path = work / ('RETURN-' + identity + '-' + digest(actual) + '.json'); save(result_path, actual)
         record = {'identity': identity, 'input': item, 'return': file_ref(result_path), 'requirements': requirements,
-                  'domain_status': output.get('status'), 'produced_artifact': produced, 'interpretation': 1,
+                  'domain_status': output.get('status'), 'produced_artifact': produced, 'interpretation': 2,
+                  'observation_history': continuity['history_source'] if continuity else None,
+                  'effective_case': continuity['case_source'] if continuity else item['case_source'],
+                  'continuation_admitted': construction_admitted,
                   'previous_return': previous['return'] if previous else None}
         state['cases'][inquiry] = record; state['returns'].append(record['return']); save(state_path, state)
         return dict(base, status='PROGRESSED', action=operation, inquiry_id=inquiry,
                     domain_status=output.get('status'), actual=actual, requirements=requirements,
+                    continuity=continuity, continuation_admitted=construction_admitted,
                     supporting_requirements=pending, produced_artifact=produced, parent_return=record['previous_return'])
+    for inquiry, previous in state['cases'].items():
+        if inquiry not in ids:
+            pending.extend(previous['requirements'])
+            pending.append({'inquiry_id': inquiry, 'relation': 'RESUME_RETAINED_INQUIRY', 'state': 'OPEN',
+                            'previous_return': previous['return']})
     save(state_path, state)
     return dict(base, status='WAITING_FOR_EVIDENCE', requirements=pending,
                 completed_case_count=len(state['cases']), actual_new_operations=0,

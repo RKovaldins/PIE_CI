@@ -178,5 +178,138 @@ class StandingIssueTests(unittest.TestCase):
         self.assertEqual(Path(first['issue_snapshot']['path']).read_text(),self.body)
         self.assertEqual(first['packet_snapshot'],second['packet_snapshot'])
 
+    def replace_observations(self, policy, observations, model=None):
+        path=self.root/'case.json'; case=json.loads(path.read_text())
+        if model is not None:
+            target=self.root/('model-'+pressure.digest(model)+'.json');target.write_bytes(canonical(model))
+            case['model_source']=file_ref(target)
+        case['observation_sources']=[]
+        for value in observations:
+            target=self.root/('observation-'+pressure.digest(value)+'.json');target.write_bytes(canonical(value))
+            case['observation_sources'].append(file_ref(target))
+        path.write_bytes(canonical(case))
+        catalog=self.root/'catalog.json'; value=json.loads(catalog.read_text())
+        value['cases'][1]['case_source']=file_ref(path);catalog.write_bytes(canonical(value))
+
+    def history_values(self, result):
+        effective=pressure.bound(result['continuity']['case_source'],[self.root])
+        return [pressure.bound(source,[self.root]) for source in effective['observation_sources']]
+
+    def test_latest_input_cannot_drop_earlier_observations(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        a={'row':[1,0],'value':2};b={'row':[0,1],'value':3}
+        self.replace_observations(policy,[a]);pressure.tick(policy,execute);pressure.tick(policy,execute)
+        self.replace_observations(policy,[b]);result=pressure.tick(policy,execute)
+        self.assertCountEqual(self.history_values(result),[a,b])
+
+    def test_matching_observations_remain_constraints(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        a={'row':[1,0],'value':2};b={'row':[2,0],'value':4};bad={'row':[2,0],'value':5}
+        self.replace_observations(policy,[a,b]);pressure.tick(policy,execute);pressure.tick(policy,execute)
+        self.replace_observations(policy,[bad]);result=pressure.tick(policy,execute)
+        self.assertCountEqual(self.history_values(result),[a,b,bad])
+
+    def test_same_operation_in_different_states_is_not_one_anchor(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        a={'op':'push','args':[2],'state':[0,0],'row':[0,2,1],'value':2}
+        b={'op':'push','args':[2],'state':[2,3],'row':[5,2,1],'value':5}
+        self.replace_observations(policy,[a,b]);pressure.tick(policy,execute);result=pressure.tick(policy,execute)
+        self.assertCountEqual(self.history_values(result),[a,b])
+
+    def test_revised_source_keeps_old_json_pointer_view(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        source=self.root/'measurements.json';source.write_bytes(canonical({'a':{'row':[1],'value':2}}))
+        path=self.root/'case.json';case=json.loads(path.read_text())
+        case['observation_sources']=[dict(file_ref(source),pointer='/a')];path.write_bytes(canonical(case))
+        catalog=self.root/'catalog.json';data=json.loads(catalog.read_text());data['cases'][1]['case_source']=file_ref(path)
+        catalog.write_bytes(canonical(data));pressure.tick(policy,execute);pressure.tick(policy,execute)
+        source.write_bytes(canonical({'a':{'row':[1],'value':3}}))
+        case['observation_sources']=[dict(file_ref(source),pointer='/a')];path.write_bytes(canonical(case))
+        data['cases'][1]['case_source']=file_ref(path);catalog.write_bytes(canonical(data))
+        result=pressure.tick(policy,execute)
+        self.assertCountEqual(self.history_values(result),[{'row':[1],'value':2},{'row':[1],'value':3}])
+        history=pressure.bound(result['continuity']['history_source'],[self.root])
+        origins=[o['origin'] for c in history['contexts'].values() for o in c['observations'].values()]
+        self.assertEqual([o['pointer'] for o in origins],['/a','/a'])
+
+    def construction_executor(self, calls, status='PROJECTION_CLASS_CONSTRUCTED', admitted=True):
+        basic=self.fixture_executor(calls)
+        def execute(policy,operation,values,directory):
+            result=basic(policy,operation,values,directory)
+            if operation!='ConstructPile':
+                result['output']['output']={'port':'ProjectionRecoveryResult','status':status,'admitted':admitted,
+                    'construction':{'source':'def read():\n    return 17\n'},'probes':[]}
+            return result
+        return execute
+
+    def test_changed_context_requires_transport_before_materialization(self):
+        policy=self.fixture_policy();calls=[];execute=self.construction_executor(calls)
+        self.replace_observations(policy,[{'row':[1],'value':2}])
+        pressure.tick(policy,execute);first=pressure.tick(policy,execute)
+        self.replace_observations(policy,[{'row':[1],'value':3}],model={'schema':'new-frame'})
+        second=pressure.tick(policy,execute)
+        self.assertIsNotNone(first['produced_artifact']);self.assertIsNone(second['produced_artifact'])
+        self.assertFalse(second['continuation_admitted'])
+        self.assertEqual(second['requirements'][0]['relation'],'BIND_PRIOR_OBSERVATION_TRANSPORT')
+        self.assertEqual(Path(first['produced_artifact']['path']).read_text(),'def read():\n    return 17\n')
+
+    def test_multiple_observations_have_stable_identity_after_restart(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        self.replace_observations(policy,[{'row':[1,0],'value':2},{'row':[0,1],'value':3}])
+        pressure.tick(policy,execute);pressure.tick(policy,execute)
+        result=pressure.tick(policy,execute)
+        self.assertEqual(result['status'],'WAITING_FOR_EVIDENCE');self.assertEqual(len(calls),2)
+        self.assertEqual(result['actual_new_operations'],0)
+
+    def test_conflicting_return_cannot_materialize_a_supplied_program(self):
+        policy=self.fixture_policy();calls=[]
+        execute=self.construction_executor(calls,status='INCONSISTENT_FIBRE',admitted=False)
+        pressure.tick(policy,execute);result=pressure.tick(policy,execute)
+        self.assertIsNone(result['produced_artifact']);self.assertFalse(result['continuation_admitted'])
+        self.assertEqual(result['requirements'][0]['relation'],'INVESTIGATE_CONFLICTING_SOURCES')
+
+    def test_underidentified_return_cannot_materialize_a_supplied_program(self):
+        policy=self.fixture_policy();calls=[]
+        execute=self.construction_executor(calls,status='FRAME_UNOBSERVED',admitted=False)
+        pressure.tick(policy,execute);result=pressure.tick(policy,execute)
+        self.assertIsNone(result['produced_artifact'])
+
+    def test_changed_runtime_cannot_reuse_old_recovery(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        pressure.tick(policy,execute);pressure.tick(policy,execute)
+        policy['runtime']={'evaluator':{'sha256':'changed'}}
+        result=pressure.tick(policy,execute)
+        self.assertEqual(len(calls),3);self.assertIsNotNone(result['parent_return'])
+
+    def test_removing_case_does_not_remove_its_unresolved_pressure(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        pressure.tick(policy,execute);pressure.tick(policy,execute)
+        path=self.root/'catalog.json';path.write_bytes(canonical({'schema':'pie-projection-catalog-v0.1','cases':[]}))
+        result=pressure.tick(policy,execute)
+        self.assertTrue(any(r['relation']=='OBSERVE_SEPARATING_PROBE' for r in result['requirements']))
+        self.assertTrue(any(r['relation']=='RESUME_RETAINED_INQUIRY' for r in result['requirements']))
+        self.assertEqual(len(calls),2)
+
+    def test_corrupted_retained_evidence_is_not_silently_replaced(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        pressure.tick(policy,execute);first=pressure.tick(policy,execute)
+        Path(first['continuity']['history_source']['path']).write_text('{}')
+        result=pressure.tick(policy,execute)
+        self.assertEqual(len(calls),2)
+        self.assertTrue(any(r['relation']=='BIND_RETAINED_OBSERVATIONS' for r in result['requirements']))
+
+    def test_duplicate_inquiry_is_rejected_before_case_dispatch(self):
+        policy=self.fixture_policy();calls=[];execute=self.fixture_executor(calls)
+        pressure.tick(policy,execute)
+        path=self.root/'catalog.json';value=json.loads(path.read_text());value['cases'].append(value['cases'][1])
+        path.write_bytes(canonical(value))
+        with self.assertRaisesRegex(ValueError,'UNIQUE_INQUIRY'):pressure.tick(policy,execute)
+        self.assertEqual(calls,['ConstructPile'])
+
+    def test_native_requirement_remains_a_requirement(self):
+        value=pressure.projection_output({'output':{'port':'NativeExecutionRequirement',
+            'status':'NEEDS_BINDINGS','required_relation':'BIND_EXECUTOR'}})
+        self.assertEqual(value['required_relation'],'BIND_EXECUTOR')
+
 
 if __name__ == '__main__': unittest.main()

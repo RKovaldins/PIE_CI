@@ -22,6 +22,25 @@ case contributes its generated source while the standing problem remains open.
 Restart retains unresolved pressure and performs no repeated native operations
 when its source inputs are unchanged.
 
+For projection recovery, `generators/observation_history.py` now freezes every
+source view, including its original hash and JSON pointer. A later case supplies
+additional evidence; omitting an old observation does not delete its constraint.
+Matching, redundant and contradictory observations all reach the existing native
+recovery mechanism. Empty fibres remain conflicts, with no successor program
+materialized. The complete declared model binds the comparison context within
+each inquiry. It is not replaced by an operation label or a scalar readout.
+
+A changed model preserves both contexts and opens an observation-transport
+requirement. Its independently constructed candidate remains withheld until that
+join is supplied. Removing an inquiry from the latest catalog also retains its
+unresolved requirements. Runtime and reader changes invalidate reuse; frozen
+input ordering is deterministic across restart. Old journals without observation
+history require their preceding source case to remain recoverable for migration.
+
+`integration/test_standing_issue.py` contains the retained adversarial controls;
+`integration/probe_continuation.py` applies those same controls to before and after
+source snapshots for the existing coupled-review and source-admission path.
+
 The initial adapter supports the existing rational-linear projection case. The
 catalog also accepts existing PIE `question/context.intake` envelopes for other
 host-admitted operations. Native capability admission and the existing worker's
@@ -49,5 +68,5 @@ The local trial's policy and complete receipts are retained outside this release
 tree; private workstation paths are not part of the issue.
 
 Source promotion continues through the existing coupled review, full PIE
-verification, certification and exact-tree admission path. The preview does not
-authorize posting an issue, publishing this branch or activating production.
+verification, certification and exact-tree admission path. Posting an issue and
+activating its host-bound policy are separate deployment operations.
