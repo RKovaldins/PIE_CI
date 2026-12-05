@@ -311,5 +311,26 @@ class StandingIssueTests(unittest.TestCase):
             'status':'NEEDS_BINDINGS','required_relation':'BIND_EXECUTOR'}})
         self.assertEqual(value['required_relation'],'BIND_EXECUTOR')
 
+    def test_native_intake_accepts_bound_python_source(self):
+        policy=self.fixture_policy();source=self.root/'model.py';source.write_text('def model(x):\n    return x\n')
+        case={'question':'ConstructPile','context':{'intake':{'schema_id':'pie.intake.construct_pile',
+             'values':{'sources':[file_ref(source)]}}}}
+        operation,values,missing,sources,projection=pressure.native_case(case,policy)
+        self.assertEqual(missing,[]);self.assertEqual(sources,[file_ref(source)])
+        self.assertEqual(operation,'ConstructPile');self.assertFalse(projection)
+
+    def test_native_intake_rejects_stale_non_json_source(self):
+        policy=self.fixture_policy();source=self.root/'model.py';source.write_text('version=1')
+        binding=file_ref(source);source.write_text('version=2')
+        case={'question':'ConstructPile','context':{'intake':{'schema_id':'pie.intake.construct_pile',
+             'values':{'sources':[binding]}}}}
+        self.assertEqual(pressure.native_case(case,policy)[2][0]['relation'],'BIND_CURRENT_NATIVE_INPUT_SOURCE')
+
+    def test_json_selector_still_requires_a_json_source(self):
+        policy=self.fixture_policy();source=self.root/'model.py';source.write_text('version=1')
+        case={'question':'ConstructPile','context':{'intake':{'schema_id':'pie.intake.construct_pile',
+             'values':{'sources':[dict(file_ref(source),pointer='/model')]}}}}
+        self.assertEqual(pressure.native_case(case,policy)[2][0]['relation'],'BIND_CURRENT_NATIVE_INPUT_SOURCE')
+
 
 if __name__ == '__main__': unittest.main()

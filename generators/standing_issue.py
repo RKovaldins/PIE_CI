@@ -30,15 +30,20 @@ def digest(value):
     return hashlib.sha256(canonical(value)).hexdigest()
 
 
-def bound(source, roots):
+def source_bytes(source, roots):
     path = Path(source['path']).resolve(strict=True)
     if not any(path.is_relative_to(Path(root).resolve(strict=True)) for root in roots):
         raise ValueError('PRESSURE_SOURCE_OUTSIDE_HOST_ROOTS')
     if any(part in {'.git', '.aws', '.credentials'} for part in path.parts):
         raise ValueError('PRIVATE_CONTROL_SOURCE_REFUSED')
-    if file_ref(path)['sha256'] != source['sha256']:
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != source['sha256']:
         raise ValueError('STALE_PRESSURE_SOURCE')
-    value = read(path)
+    return data
+
+
+def bound(source, roots):
+    value = json.loads(source_bytes(source, roots).decode('utf-8-sig'))
     for token in source.get('pointer', '').split('/')[1:]:
         key = token.replace('~1', '/').replace('~0', '~')
         value = value[int(key)] if isinstance(value, list) else value[key]
@@ -193,7 +198,12 @@ def native_case(case, policy):
     def visit(value):
         if isinstance(value, dict):
             if 'path' in value and 'sha256' in value:
-                try: bound(value, policy['evidence_roots']); sources.append(value)
+                try:
+                    # Code, PDFs and other whole-file sources bind by bytes.
+                    # A JSON selector additionally requires a valid JSON view.
+                    if value.get('pointer'): bound(value, policy['evidence_roots'])
+                    else: source_bytes(value, policy['evidence_roots'])
+                    sources.append(value)
                 except (ValueError, KeyError, OSError) as error:
                     missing.append({'relation':'BIND_CURRENT_NATIVE_INPUT_SOURCE','state':'OPEN','detail':str(error)})
             else:
