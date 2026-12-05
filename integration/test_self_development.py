@@ -88,9 +88,14 @@ class SelfDevelopmentTests(unittest.TestCase):
 
     def test_windows_publication_config_preserves_empty_helper(self):
         previous = os.environ.get('GIT_CONFIG_PARAMETERS')
-        with dev.publication_credentials():
-            value = self.git('config', '--get-all', 'credential.helper').splitlines()
-            self.assertEqual(value[-2:], ['', '!gh auth git-credential'])
+        empty_config = self.root / 'empty-global-gitconfig'; empty_config.write_bytes(b'')
+        with patch.dict(os.environ, {'GIT_CONFIG_NOSYSTEM': '1', 'GIT_CONFIG_GLOBAL': str(empty_config)}):
+            with dev.publication_credentials():
+                # The leading empty helper is the subject of this assertion.
+                # Preserve raw stdout; the general Git helper strips whitespace.
+                value = subprocess.check_output(['git', '-c', 'safe.directory=' + str(self.repo),
+                    '-C', str(self.repo), 'config', '--get-all', 'credential.helper']).decode().splitlines()
+                self.assertEqual(value, ['', '!gh auth git-credential'])
         self.assertEqual(os.environ.get('GIT_CONFIG_PARAMETERS'), previous)
 
     def test_published_reuse_checks_remote_and_source(self):
